@@ -1,0 +1,31 @@
+{
+  "name": "chipsift",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ChipSift - a daily-updating tech news and discovery site. Static React frontend with a scheduled Node fetch job.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch": "node scripts/fetch-data.js",
+    "fetch:links": "node scripts/check-course-links.js",
+    "update": "npm run fetch && npm run fetch:links && npm run sitemap",
+    "sitemap": "node scripts/make-sitemap.js",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name chipsift --branch main --commit-dirty=true"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "rss-parser": "^3.13.0",
+    "tailwindcss": "^3.4.17",
+    "vite": "^7.1.9",
+    "wrangler": "^4.170.0"
+  }
+}

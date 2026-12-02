@@ -1,0 +1,99 @@
+import { SECTION_BY_ID, accentFor } from "../lib/sections.js";
+import { relativeTime } from "../lib/format.js";
+import { Icon } from "./Icon.jsx";
+
+/** Slide-over panel listing everything the visitor saved in localStorage. */
+export function SavedPanel({ open, onClose, items, onRemove, onClear }) {
+  if (!open) return null;
+  return (
+    <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="Saved stories">
+      <button type="button" className="absolute inset-0 bg-slate-950/50 backdrop-blur-sm" aria-label="Close saved list" onClick={onClose} />
+      <aside className="relative flex h-full w-full max-w-md flex-col border-l border-slate-200 bg-white shadow-2xl dark:border-white/10 dark:bg-slate-900">
+        <header className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-white/10">
+          <div>
+            <h2 className="font-display text-[15px] font-bold text-slate-900 dark:text-white">Saved for later</h2>
+            <p className="text-[11.5px] text-slate-500 dark:text-slate-400">
+              {items.length ? `${items.length} item${items.length === 1 ? "" : "s"} stored in this browser` : "Stored in this browser only"}
+            </p>
+          </div>
+          <div className="flex items-center gap-1">
+            {items.length ? (
+              <button
+                type="button"
+                onClick={onClear}
+                className="rounded-full px-2.5 py-1 text-[11.5px] font-medium text-slate-500 transition hover:bg-slate-100 hover:text-rose-600 dark:hover:bg-white/5 dark:hover:text-rose-300"
+              >
+                Clear all
+              </button>
+            ) : null}
+            <button
+              type="button"
+              onClick={onClose}
+              className="flex h-8 w-8 items-center justify-center rounded-full text-slate-400 transition hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-white/5 dark:hover:text-white"
+              aria-label="Close"
+            >
+              <Icon name="close" className="h-4 w-4" />
+            </button>
+          </div>
+        </header>
+
+        <div className="flex-1 overflow-y-auto p-3">
+          {items.length === 0 ? (
+            <div className="mt-16 flex flex-col items-center gap-2 text-center">
+              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-slate-100 text-slate-400 dark:bg-white/5">
+                <Icon name="bookmark" className="h-5 w-5" />
+              </span>
+              <p className="text-[13px] font-semibold text-slate-800 dark:text-slate-100">Nothing saved yet</p>
+              <p className="max-w-[16rem] text-[12.5px] text-slate-500 dark:text-slate-400">
+                Tap the bookmark icon on any story, repository or course to keep it here.
+              </p>
+            </div>
+          ) : (
+            <ul className="space-y-1.5">
+              {items.map((item) => {
+                const accent = accentFor(item.section);
+                const section = SECTION_BY_ID[item.section];
+                return (
+                  <li
+                    key={item.id}
+                    className="group flex items-start gap-2.5 rounded-xl border border-slate-200 p-2.5 transition hover:border-slate-300 dark:border-white/10 dark:hover:border-white/20"
+                  >
+                    <span className={`mt-0.5 rounded-full px-1.5 py-0.5 text-[9.5px] font-bold uppercase tracking-wide ${accent.chip}`}>
+                      {section?.short || "Item"}
+                    </span>
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="min-w-0 flex-1"
+                    >
+                      <span className="clamp-2 block text-[12.5px] font-semibold leading-snug text-slate-900 dark:text-slate-100">
+                        {item.title}
+                      </span>
+                      <span className="mt-0.5 block truncate text-[11px] text-slate-500 dark:text-slate-400">
+                        {item.source}
+                        {item.publishedAt ? ` · ${relativeTime(item.publishedAt)}` : ""}
+                      </span>
+                    </a>
+                    <button
+                      type="button"
+                      onClick={() => onRemove(item.id)}
+                      className="mt-0.5 rounded-full p-1 text-slate-300 transition hover:bg-slate-100 hover:text-rose-600 dark:text-slate-600 dark:hover:bg-white/5 dark:hover:text-rose-300"
+                      aria-label={`Remove ${item.title} from saved`}
+                    >
+                      <Icon name="close" className="h-3.5 w-3.5" />
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </div>
+
+        <footer className="border-t border-slate-200 px-4 py-2.5 text-[10.5px] leading-relaxed text-slate-400 dark:border-white/10 dark:text-slate-500">
+          Saved items live in this browser's local storage. Clearing site data removes them.
+        </footer>
+      </aside>
+    </div>
+  );
+}

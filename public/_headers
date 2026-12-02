@@ -1,0 +1,14 @@
+# Cache policy for Cloudflare Pages.
+#
+# The site is a static bundle with a daily data refresh, so the rules differ by
+# what the file is: hashed assets never change, the JSON is refreshed once a
+# day, and index.html must always be revalidated so a new build is picked up.
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/data/*
+  Cache-Control: public, max-age=300
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate

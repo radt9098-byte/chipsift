@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ChipSift">
+  <style>
+    /* A favicon renders outside the page, so it cannot inherit Tailwind's
+       .dark class. prefers-color-scheme lets one file serve both themes. */
+    .bg { fill: #ffffff; }
+    .bracket { stroke: #0f172a; }
+    .bar { fill: #0284c7; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0b0f1a; }
+      .bracket { stroke: #f8fafc; }
+      .bar { fill: #38bdf8; }
+    }
+  </style>
+
+  <rect class="bg" width="32" height="32" rx="7" />
+
+  <!-- Simplified from the header mark: two heavier bars instead of three, so
+       the glyph stays readable at 16px. -->
+  <g fill="none" class="bracket" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.2 7.9 4 16l8.2 8.1" />
+    <path d="M19.8 7.9 28 16l-8.2 8.1" />
+  </g>
+  <g class="bar">
+    <rect x="10.4" y="11" width="11.2" height="3.4" rx="1.7" />
+    <rect x="10.4" y="17.6" width="11.2" height="3.4" rx="1.7" />
+  </g>
+</svg>

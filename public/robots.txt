@@ -1,0 +1,9 @@
+# ChipSift is a public news digest: everything here is meant to be indexed.
+User-agent: *
+Allow: /
+
+# The JSON data files are the same stories the pages already render, so there
+# is no reason for a crawler to spend its budget on them.
+Disallow: /data/
+
+Sitemap: https://chipsift.pages.dev/sitemap.xml

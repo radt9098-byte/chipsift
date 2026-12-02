@@ -1,20 +1,40 @@
 {
-  "generatedAt": "2026-12-02T14:38:14.737Z",
+  "generatedAt": "2026-12-02T14:46:28.478Z",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-02T14:38:14.737Z",
+    "generatedAt": "2026-12-02T14:46:28.478Z",
     "day": "2026-12-02",
-    "durationMs": 180947,
+    "durationMs": 29597,
     "homeCount": 5,
     "failures": [],
     "skippedSources": [
       {
+        "id": "cnx-software",
+        "name": "CNX Software",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "reddit-technology",
+        "name": "r/technology",
+        "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
+      },
+      {
         "id": "reddit-hardware",
         "name": "r/hardware",
-        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 0)"
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+      },
+      {
+        "id": "reddit-opensource",
+        "name": "r/opensource",
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+      },
+      {
+        "id": "reddit-programming",
+        "name": "r/programming",
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
       }
     ],
-    "githubAuthenticated": false,
+    "githubAuthenticated": true,
     "videoChannels": [
       {
         "id": "mkbhd",
@@ -153,10 +173,10 @@
       }
     ],
     "stats": {
-      "fetched": 1067,
-      "kept": 656,
+      "fetched": 1002,
+      "kept": 650,
       "duplicatesDropped": 1,
-      "staleDropped": 140,
+      "staleDropped": 58,
       "buzzMatches": 0
     }
   },
@@ -181,11 +201,11 @@
       "author": "Alan Patterson",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 1.052,
+      "rank": 1.051,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.845,
+        "recency": 0.844,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -201,7 +221,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "349 points and 76 comments on Hacker News. Source: deepmind.google",
+      "summary": "362 points and 82 comments on Hacker News. Source: deepmind.google",
       "image": "",
       "publishedAt": "2026-12-02T08:41:23.000Z",
       "category": "news",
@@ -215,16 +235,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50726701",
       "stats": {
-        "points": 349,
-        "comments": 76
+        "points": 362,
+        "comments": 82
       },
-      "rank": 1.478,
+      "rank": 1.48,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.814,
-        "hnPoints": 349,
-        "hn": 0.509,
+        "recency": 0.813,
+        "hnPoints": 362,
+        "hn": 0.512,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -271,10 +291,10 @@
       "sourceKind": "github",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-      "publishedAt": "2026-12-02T14:36:37Z",
+      "publishedAt": "2026-12-02T14:45:56Z",
       "createdAt": "2026-04-14T00:51:32Z",
-      "pushedAt": "2026-12-02T14:36:37Z",
-      "updatedAt": "2026-12-02T14:36:31Z",
+      "pushedAt": "2026-12-02T14:45:56Z",
+      "updatedAt": "2026-12-02T14:46:08Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -293,9 +313,9 @@
         "dsh-plugin",
         "html"
       ],
-      "stars": 486888,
-      "forks": 117883,
-      "openIssues": 1168,
+      "stars": 486899,
+      "forks": 117886,
+      "openIssues": 1167,
       "license": "MIT",
       "homepage": "https://rea.tools",
       "isNew": false,
@@ -303,16 +323,16 @@
       "score": 1.24,
       "site": "https://github.com",
       "stats": {
-        "stars": 486888,
-        "forks": 117883
+        "stars": 486899,
+        "forks": 117886
       },
-      "starsGained": 1563,
+      "starsGained": 1574,
       "starsGainedMeasured": true,
       "historyDays": 1,
-      "rank": 2.9,
+      "rank": 2.902,
       "rankParts": {
-        "starsGained": 1563,
-        "growth": 1.331,
+        "starsGained": 1574,
+        "growth": 1.332,
         "total": 0.948,
         "active": 0.25,
         "isNew": 0
@@ -326,7 +346,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "647 points and 147 comments on Hacker News. Source: astral.sh",
+      "summary": "650 points and 147 comments on Hacker News. Source: astral.sh",
       "image": "",
       "publishedAt": "2026-12-01T16:55:20.000Z",
       "category": "dev",
@@ -341,16 +361,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50717444",
       "stats": {
-        "points": 647,
+        "points": 650,
         "comments": 147
       },
       "rank": 1.444,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.727,
-        "hnPoints": 647,
-        "hn": 0.562,
+        "recency": 0.726,
+        "hnPoints": 650,
+        "hn": 0.563,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -359,19 +379,19 @@
     }
   ],
   "totals": {
-    "kept": 656,
-    "collected": 1067,
-    "staleDropped": 140,
+    "kept": 650,
+    "collected": 1002,
+    "staleDropped": 58,
     "duplicatesDropped": 1,
-    "cappedDropped": 270,
+    "cappedDropped": 293,
     "buzzMatches": 0,
     "sections": {
       "devices": 110,
-      "semiconductors": 71,
+      "semiconductors": 66,
       "news": 140,
       "opensource": 150,
       "videos": 74,
-      "dev": 62,
+      "dev": 61,
       "courses": 49
     }
   },
@@ -419,7 +439,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 1321
+      "ms": 155
     },
     {
       "id": "ars",
@@ -427,7 +447,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 1110
+      "ms": 185
     },
     {
       "id": "techcrunch",
@@ -435,7 +455,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 1022
+      "ms": 159
     },
     {
       "id": "wired",
@@ -443,7 +463,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 1178
+      "ms": 240
     },
     {
       "id": "ieee",
@@ -451,7 +471,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 2367
+      "ms": 315
     },
     {
       "id": "theregister",
@@ -459,15 +479,15 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 3962
+      "ms": 557
     },
     {
       "id": "cnx-software",
       "name": "CNX Software",
-      "items": 32,
-      "ok": true,
-      "error": null,
-      "ms": 2538
+      "items": 0,
+      "ok": false,
+      "error": "HTTP 403",
+      "ms": 250
     },
     {
       "id": "eejournal",
@@ -475,7 +495,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 2164
+      "ms": 505
     },
     {
       "id": "semidigest",
@@ -483,7 +503,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 3708
+      "ms": 1900
     },
     {
       "id": "toms",
@@ -491,7 +511,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 4190
+      "ms": 394
     },
     {
       "id": "techpowerup",
@@ -499,7 +519,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 3131
+      "ms": 194
     },
     {
       "id": "gsmarena",
@@ -507,7 +527,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 2322
+      "ms": 897
     },
     {
       "id": "androidauthority",
@@ -515,7 +535,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 936
+      "ms": 180
     },
     {
       "id": "9to5mac",
@@ -523,7 +543,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 1105
+      "ms": 154
     },
     {
       "id": "hackaday",
@@ -531,7 +551,7 @@
       "items": 7,
       "ok": true,
       "error": null,
-      "ms": 1760
+      "ms": 98
     },
     {
       "id": "servethehome",
@@ -539,7 +559,7 @@
       "items": 6,
       "ok": true,
       "error": null,
-      "ms": 1527
+      "ms": 371
     },
     {
       "id": "semieng",
@@ -547,7 +567,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 9524
+      "ms": 1097
     },
     {
       "id": "eetimes",
@@ -555,7 +575,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 1363
+      "ms": 103
     },
     {
       "id": "phoronix",
@@ -563,7 +583,7 @@
       "items": 32,
       "ok": true,
       "error": null,
-      "ms": 625
+      "ms": 106
     },
     {
       "id": "lwn",
@@ -571,7 +591,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 1982
+      "ms": 127
     },
     {
       "id": "github-blog",
@@ -579,7 +599,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 591
+      "ms": 118
     },
     {
       "id": "infoq",
@@ -587,7 +607,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 1599
+      "ms": 512
     },
     {
       "id": "sdtimes",
@@ -595,7 +615,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 2127
+      "ms": 905
     },
     {
       "id": "changelog",
@@ -603,7 +623,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 3681
+      "ms": 185
     },
     {
       "id": "arxiv-ai",
@@ -611,7 +631,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 4541
+      "ms": 141
     },
     {
       "id": "arxiv-ar",
@@ -619,22 +639,22 @@
       "items": 14,
       "ok": true,
       "error": null,
-      "ms": 1233
+      "ms": 34
     },
     {
       "id": "hackernews",
       "name": "Hacker News",
-      "items": 28,
+      "items": 26,
       "ok": true,
       "error": null
     },
     {
       "id": "github",
       "name": "GitHub",
-      "items": 216,
+      "items": 267,
       "ok": true,
-      "error": "new-all: HTTP 403; new-python: HTTP 403; active-updated: HTTP 403",
-      "authenticated": false,
+      "error": null,
+      "authenticated": true,
       "remaining": null,
       "queries": 16
     },
@@ -648,33 +668,30 @@
     {
       "id": "reddit-technology",
       "name": "r/technology",
-      "items": 32,
-      "ok": true,
-      "error": null,
-      "via": "pullpush"
+      "items": 0,
+      "ok": false,
+      "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-hardware",
       "name": "r/hardware",
       "items": 0,
       "ok": false,
-      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 0)"
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-opensource",
       "name": "r/opensource",
-      "items": 34,
-      "ok": true,
-      "error": null,
-      "via": "pullpush"
+      "items": 0,
+      "ok": false,
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-programming",
       "name": "r/programming",
-      "items": 16,
-      "ok": true,
-      "error": null,
-      "via": "pullpush"
+      "items": 0,
+      "ok": false,
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "videos",
@@ -822,7 +839,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "349 points and 76 comments on Hacker News. Source: deepmind.google",
+        "summary": "362 points and 82 comments on Hacker News. Source: deepmind.google",
         "image": "",
         "publishedAt": "2026-12-02T08:41:23.000Z",
         "category": "news",
@@ -836,16 +853,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50726701",
         "stats": {
-          "points": 349,
-          "comments": 76
+          "points": 362,
+          "comments": 82
         },
-        "rank": 1.478,
+        "rank": 1.48,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.814,
-          "hnPoints": 349,
-          "hn": 0.509,
+          "recency": 0.813,
+          "hnPoints": 362,
+          "hn": 0.512,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -859,7 +876,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "329 points and 164 comments on Hacker News. Source: simonwillison.net",
+        "summary": "336 points and 165 comments on Hacker News. Source: simonwillison.net",
         "image": "",
         "publishedAt": "2026-12-02T01:56:11.000Z",
         "category": "news",
@@ -874,16 +891,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50724017",
         "stats": {
-          "points": 329,
-          "comments": 164
+          "points": 336,
+          "comments": 165
         },
-        "rank": 1.434,
+        "rank": 1.435,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.776,
-          "hnPoints": 329,
-          "hn": 0.504,
+          "recency": 0.775,
+          "hnPoints": 336,
+          "hn": 0.506,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -910,11 +927,11 @@
         "author": "Jay Peters",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.072,
+        "rank": 1.071,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.849,
+          "recency": 0.848,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -942,11 +959,11 @@
         "author": "Andrew Liszewski",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.069,
+        "rank": 1.068,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.846,
+          "recency": 0.845,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -972,11 +989,11 @@
         "author": "Avril Silva, Inside Climate News",
         "score": 1.12,
         "site": "https://arstechnica.com",
-        "rank": 1.064,
+        "rank": 1.063,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.846,
+          "recency": 0.845,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -994,7 +1011,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "210 points and 85 comments on Hacker News. Source: xetera.dev",
+        "summary": "214 points and 86 comments on Hacker News. Source: xetera.dev",
         "image": "",
         "publishedAt": "2026-12-02T00:08:29.000Z",
         "category": "devices",
@@ -1008,16 +1025,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50723105",
         "stats": {
-          "points": 210,
-          "comments": 85
+          "points": 214,
+          "comments": 86
         },
-        "rank": 1.385,
+        "rank": 1.386,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.766,
-          "hnPoints": 210,
-          "hn": 0.465,
+          "recency": 0.765,
+          "hnPoints": 214,
+          "hn": 0.466,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -1025,39 +1042,39 @@
         "section": "devices"
       },
       {
-        "id": "d00d6823baea",
-        "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
-        "url": "https://retrocomputing.stackexchange.com/questions/15611",
+        "id": "d9f9ae7d4508",
+        "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+        "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "154 points and 62 comments on Hacker News. Source: retrocomputing.stackexchange.com",
+        "summary": "40 points and 10 comments on Hacker News. Source: cepr.harvard.edu",
         "image": "",
-        "publishedAt": "2026-12-01T00:27:51.000Z",
+        "publishedAt": "2026-12-02T13:30:34.000Z",
         "category": "devices",
-        "categoryConfidence": 0.58,
-        "categorySignal": 1.25,
+        "categoryConfidence": 0.67,
+        "categorySignal": 2.25,
         "tags": [
           "hackernews"
         ],
-        "author": "Skyfall106",
-        "score": 1.5,
+        "author": "geox",
+        "score": 1.4375946189065785,
         "site": "https://news.ycombinator.com",
-        "discussionUrl": "https://news.ycombinator.com/item?id=50708988",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50728799",
         "stats": {
-          "points": 154,
-          "comments": 62
+          "points": 40,
+          "comments": 10
         },
-        "rank": 1.238,
+        "rank": 1.31,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.645,
-          "hnPoints": 154,
-          "hn": 0.438,
+          "recency": 0.842,
+          "hnPoints": 40,
+          "hn": 0.323,
           "presentation": 0.08,
           "preprint": 0,
-          "editorial": 0.075
+          "editorial": 0.066
         },
         "section": "devices"
       },
@@ -1108,11 +1125,11 @@
         "author": "",
         "score": 1,
         "site": "https://www.gsmarena.com/",
-        "rank": 1.04,
+        "rank": 1.039,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.84,
+          "recency": 0.839,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1140,7 +1157,7 @@
         "author": "btarunr",
         "score": 0.95,
         "site": "https://www.techpowerup.com",
-        "rank": 1.038,
+        "rank": 1.037,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
@@ -1183,7 +1200,7 @@
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.746,
+          "recency": 0.745,
           "hnPoints": 120,
           "hn": 0.417,
           "presentation": 0.08,
@@ -1212,11 +1229,11 @@
         "author": "Alan Patterson",
         "score": 1.05,
         "site": "https://www.eetimes.com/",
-        "rank": 1.052,
+        "rank": 1.051,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.845,
+          "recency": 0.844,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1242,11 +1259,11 @@
         "author": "Tim Boescke and Sebastian Requena Witzig, ams OSRAM",
         "score": 1.05,
         "site": "https://www.eetimes.com/",
-        "rank": 1.049,
+        "rank": 1.048,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.842,
+          "recency": 0.841,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1275,11 +1292,11 @@
         "author": "Jowi Morales",
         "score": 1.05,
         "site": "https://www.tomshardware.com/feeds.xml",
-        "rank": 1.047,
+        "rank": 1.046,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.839,
+          "recency": 0.838,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1305,11 +1322,11 @@
         "author": "TheLostSwede",
         "score": 0.95,
         "site": "https://www.techpowerup.com",
-        "rank": 1.035,
+        "rank": 1.034,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.842,
+          "recency": 0.841,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1330,10 +1347,10 @@
         "sourceKind": "github",
         "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
         "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-        "publishedAt": "2026-12-02T14:36:37Z",
+        "publishedAt": "2026-12-02T14:45:56Z",
         "createdAt": "2026-04-14T00:51:32Z",
-        "pushedAt": "2026-12-02T14:36:37Z",
-        "updatedAt": "2026-12-02T14:36:31Z",
+        "pushedAt": "2026-12-02T14:45:56Z",
+        "updatedAt": "2026-12-02T14:46:08Z",
         "category": "opensource",
         "tags": [
           "ai",
@@ -1352,9 +1369,9 @@
           "dsh-plugin",
           "html"
         ],
-        "stars": 486888,
-        "forks": 117883,
-        "openIssues": 1168,
+        "stars": 486899,
+        "forks": 117886,
+        "openIssues": 1167,
         "license": "MIT",
         "homepage": "https://rea.tools",
         "isNew": false,
@@ -1362,16 +1379,16 @@
         "score": 1.24,
         "site": "https://github.com",
         "stats": {
-          "stars": 486888,
-          "forks": 117883
+          "stars": 486899,
+          "forks": 117886
         },
-        "starsGained": 1563,
+        "starsGained": 1574,
         "starsGainedMeasured": true,
         "historyDays": 1,
-        "rank": 2.9,
+        "rank": 2.902,
         "rankParts": {
-          "starsGained": 1563,
-          "growth": 1.331,
+          "starsGained": 1574,
+          "growth": 1.332,
           "total": 0.948,
           "active": 0.25,
           "isNew": 0
@@ -1391,7 +1408,7 @@
         "publishedAt": "2026-12-01T22:33:12Z",
         "createdAt": "2026-01-18T00:51:51Z",
         "pushedAt": "2026-12-01T22:33:12Z",
-        "updatedAt": "2026-12-02T14:37:38Z",
+        "updatedAt": "2026-12-02T14:45:37Z",
         "category": "opensource",
         "tags": [
           "active-popular"
@@ -1407,8 +1424,8 @@
           "mcp",
           "productivity"
         ],
-        "stars": 314995,
-        "forks": 46181,
+        "stars": 315005,
+        "forks": 46182,
         "openIssues": 262,
         "license": "MIT",
         "homepage": "https://ecc.tools",
@@ -1417,16 +1434,16 @@
         "score": 1.2,
         "site": "https://github.com",
         "stats": {
-          "stars": 314995,
-          "forks": 46181
+          "stars": 315005,
+          "forks": 46182
         },
-        "starsGained": 1050,
+        "starsGained": 1060,
         "starsGainedMeasured": true,
         "historyDays": 1,
-        "rank": 2.763,
+        "rank": 2.765,
         "rankParts": {
-          "starsGained": 1050,
-          "growth": 1.259,
+          "starsGained": 1060,
+          "growth": 1.261,
           "total": 0.916,
           "active": 0.239,
           "isNew": 0
@@ -1446,14 +1463,14 @@
         "publishedAt": "2026-11-30T22:42:24Z",
         "createdAt": "2026-02-03T11:15:53Z",
         "pushedAt": "2026-11-30T22:42:24Z",
-        "updatedAt": "2026-12-02T14:37:12Z",
+        "updatedAt": "2026-12-02T14:46:22Z",
         "category": "opensource",
         "tags": [
           "active-popular"
         ],
         "language": "Shell",
         "topics": [],
-        "stars": 337636,
+        "stars": 337643,
         "forks": 28466,
         "openIssues": 259,
         "license": "MIT",
@@ -1463,16 +1480,16 @@
         "score": 1.21,
         "site": "https://github.com",
         "stats": {
-          "stars": 337636,
+          "stars": 337643,
           "forks": 28466
         },
-        "starsGained": 966,
+        "starsGained": 973,
         "starsGainedMeasured": true,
         "historyDays": 1,
-        "rank": 2.731,
+        "rank": 2.733,
         "rankParts": {
-          "starsGained": 966,
-          "growth": 1.244,
+          "starsGained": 973,
+          "growth": 1.245,
           "total": 0.921,
           "active": 0.223,
           "isNew": 0
@@ -1492,7 +1509,7 @@
         "publishedAt": "2026-12-02T09:31:34Z",
         "createdAt": "2024-04-15T21:02:29Z",
         "pushedAt": "2026-12-02T09:31:34Z",
-        "updatedAt": "2026-12-02T14:36:28Z",
+        "updatedAt": "2026-12-02T14:46:19Z",
         "category": "opensource",
         "tags": [
           "ai",
@@ -1509,7 +1526,7 @@
           "data-extraction",
           "html-to-markdown"
         ],
-        "stars": 215013,
+        "stars": 215015,
         "forks": 11460,
         "openIssues": 864,
         "license": "AGPL-3.0",
@@ -1519,16 +1536,16 @@
         "score": 1.17,
         "site": "https://github.com",
         "stats": {
-          "stars": 215013,
+          "stars": 215015,
           "forks": 11460
         },
-        "starsGained": 978,
+        "starsGained": 980,
         "starsGainedMeasured": true,
         "historyDays": 1,
         "rank": 2.729,
         "rankParts": {
-          "starsGained": 978,
-          "growth": 1.246,
+          "starsGained": 980,
+          "growth": 1.247,
           "total": 0.889,
           "active": 0.246,
           "isNew": 0
@@ -1548,16 +1565,17 @@
         "publishedAt": "2026-12-02T10:25:43Z",
         "createdAt": "2026-11-26T21:26:45Z",
         "pushedAt": "2026-12-02T10:25:43Z",
-        "updatedAt": "2026-12-02T14:34:43Z",
+        "updatedAt": "2026-12-02T14:44:38Z",
         "category": "opensource",
         "tags": [
+          "new-all",
           "new"
         ],
         "language": "Rust",
         "topics": [],
-        "stars": 3126,
-        "forks": 472,
-        "openIssues": 271,
+        "stars": 3128,
+        "forks": 473,
+        "openIssues": 272,
         "license": "GPL-3.0",
         "homepage": "",
         "isNew": true,
@@ -1565,15 +1583,15 @@
         "score": 1.2,
         "site": "https://github.com",
         "stats": {
-          "stars": 3126,
-          "forks": 472
+          "stars": 3128,
+          "forks": 473
         },
-        "starsGained": 1027,
+        "starsGained": 1029,
         "starsGainedMeasured": true,
         "historyDays": 1,
-        "rank": 2.585,
+        "rank": 2.586,
         "rankParts": {
-          "starsGained": 1027,
+          "starsGained": 1029,
           "growth": 1.255,
           "total": 0.583,
           "active": 0.247,
@@ -1603,16 +1621,16 @@
           "video",
           "semiconductors"
         ],
-        "views": 720101,
+        "views": 720330,
         "embedUrl": "https://www.youtube-nocookie.com/embed/g6mOO3D9Mkc",
         "channelUrl": "https://www.youtube.com/channel/UC1LpsuAUaKoMzzJSEt5WImw",
         "weight": 1.2,
-        "ageDays": 2.6,
+        "ageDays": 2.7,
         "videoScore": 0.93,
         "rank": 0.93,
         "rankParts": {
           "videoScore": 0.93,
-          "views": 720101
+          "views": 720330
         },
         "section": "videos"
       },
@@ -1673,7 +1691,7 @@
           "engineering",
           "science"
         ],
-        "views": 43133,
+        "views": 44431,
         "embedUrl": "https://www.youtube-nocookie.com/embed/wWyB3UKfO0c",
         "channelUrl": "https://www.youtube.com/channel/UCivA7_KLKWo43tFcCkFvydw",
         "weight": 1.1,
@@ -1682,7 +1700,7 @@
         "rank": 0.902,
         "rankParts": {
           "videoScore": 0.902,
-          "views": 43133
+          "views": 44431
         },
         "section": "videos"
       },
@@ -1706,16 +1724,16 @@
           "video",
           "ai"
         ],
-        "views": 46166,
+        "views": 48250,
         "embedUrl": "https://www.youtube-nocookie.com/embed/qDpU-JsDfz4",
         "channelUrl": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
         "weight": 1.05,
         "ageDays": 0.2,
-        "videoScore": 0.872,
-        "rank": 0.872,
+        "videoScore": 0.873,
+        "rank": 0.873,
         "rankParts": {
-          "videoScore": 0.872,
-          "views": 46166
+          "videoScore": 0.873,
+          "views": 48250
         },
         "section": "videos"
       },
@@ -1741,7 +1759,7 @@
           "devices",
           "hardware"
         ],
-        "views": 1298623,
+        "views": 1298625,
         "embedUrl": "https://www.youtube-nocookie.com/embed/XL8BtBxD1IQ",
         "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
         "weight": 1,
@@ -1750,7 +1768,7 @@
         "rank": 0.867,
         "rankParts": {
           "videoScore": 0.867,
-          "views": 1298623
+          "views": 1298625
         },
         "section": "videos"
       }
@@ -1763,7 +1781,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "647 points and 147 comments on Hacker News. Source: astral.sh",
+        "summary": "650 points and 147 comments on Hacker News. Source: astral.sh",
         "image": "",
         "publishedAt": "2026-12-01T16:55:20.000Z",
         "category": "dev",
@@ -1778,16 +1796,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50717444",
         "stats": {
-          "points": 647,
+          "points": 650,
           "comments": 147
         },
         "rank": 1.444,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.727,
-          "hnPoints": 647,
-          "hn": 0.562,
+          "recency": 0.726,
+          "hnPoints": 650,
+          "hn": 0.563,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -1818,11 +1836,11 @@
           "points": 551,
           "comments": 187
         },
-        "rank": 1.389,
+        "rank": 1.388,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.686,
+          "recency": 0.685,
           "hnPoints": 551,
           "hn": 0.548,
           "presentation": 0.08,
@@ -1848,11 +1866,11 @@
         "author": "Sergio De Simone",
         "score": 0.98,
         "site": "https://www.infoq.com",
-        "rank": 1.025,
+        "rank": 1.024,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.828,
+          "recency": 0.827,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1878,11 +1896,11 @@
         "author": "Jeff Smith",
         "score": 0.98,
         "site": "https://www.infoq.com",
-        "rank": 1.025,
+        "rank": 1.024,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.828,
+          "recency": 0.827,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -2136,11 +2154,11 @@
   },
   "counts": {
     "devices": 110,
-    "semiconductors": 71,
+    "semiconductors": 66,
     "news": 140,
     "opensource": 150,
     "videos": 74,
-    "dev": 62,
+    "dev": 61,
     "courses": 49
   }
 }

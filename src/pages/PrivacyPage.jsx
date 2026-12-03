@@ -154,10 +154,10 @@ export function PrivacyPage() {
         <p>
           Questions, or a deletion request:{" "}
           <a
-            href="mailto:radt9098@yahoo.com"
+            href="mailto:radt9098@gmail.com"
             className="font-medium text-cyan-700 underline underline-offset-2 dark:text-cyan-300"
           >
-            radt9098@yahoo.com
+            radt9098@gmail.com
           </a>
         </p>
       </Section>

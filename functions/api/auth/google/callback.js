@@ -12,7 +12,7 @@ import {
   randomId,
   sessionCookie,
 } from "../../_auth.js";
-import { exchangeCode, fetchProfile } from "../../_google.js";
+import { describeFailure, exchangeCode, fetchProfile } from "../../_google.js";
 
 function bounce(origin, next, params = {}) {
   const target = new URL(next || "/", origin);
@@ -56,8 +56,10 @@ export async function onRequestGet({ request, env }) {
   try {
     const tokens = await exchangeCode({ code, request, env });
     profile = await fetchProfile(tokens.access_token);
-  } catch {
-    return bounce(origin, next, { error: "google_failed" });
+  } catch (error) {
+    // The reason code is deliberately specific: a mismatched redirect address
+    // and a wrong client secret need completely different fixes.
+    return bounce(origin, next, { error: "google_failed", reason: describeFailure(error) });
   }
 
   const email = normalizeEmail(profile.email);

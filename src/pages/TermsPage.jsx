@@ -100,6 +100,21 @@ export function TermsPage() {
             version. Continuing to use the site after a change means the new version applies.
           </p>
         </div>
+
+        <div>
+          <h2 className="font-display text-[16px] font-bold text-slate-900 dark:text-white">
+            Contact
+          </h2>
+          <p className="mt-2">
+            Questions about these terms, or a request to delete your account:{" "}
+            <a
+              href="mailto:radt9098@gmail.com"
+              className="font-medium text-cyan-700 underline underline-offset-2 dark:text-cyan-300"
+            >
+              radt9098@gmail.com
+            </a>
+          </p>
+        </div>
       </div>
 
       <p className="mt-10 border-t border-slate-200 pt-5 text-[12.5px] text-slate-500 dark:border-white/10 dark:text-slate-400">

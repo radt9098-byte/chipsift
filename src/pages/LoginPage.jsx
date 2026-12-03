@@ -40,6 +40,23 @@ const ERROR_TEXT = {
 };
 
 /**
+ * Why Google's half of the exchange failed, in plain terms.
+ *
+ * Shown instead of the generic message so a fix is obvious: these two cases
+ * account for almost every setup mistake, and they need opposite corrections.
+ */
+const REASON_TEXT = {
+  redirect_uri_mismatch:
+    "The callback address does not match the one registered in Google. Add https://chipsift.pages.dev/api/auth/google/callback to the OAuth client's authorized redirect URIs.",
+  invalid_client:
+    "Google rejected the app's credentials. Check that the client ID and secret in Cloudflare belong to the same OAuth client.",
+  code_expired: "That sign-in took too long to come back. Please try again.",
+  profile_unavailable:
+    "Google would not share your profile details, so the account could not be created.",
+  token_exchange_failed: "Google refused to exchange the sign-in code. Please try again.",
+};
+
+/**
  * Sign in or create an account.
  *
  * One form, two modes. The copy is deliberately plain: what an account is for
@@ -59,7 +76,11 @@ export function LoginPage() {
   const [password, setPassword] = useState("");
   const [name, setName] = useState("");
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState(() => ERROR_TEXT[params.get("error")] || "");
+  const [error, setError] = useState(() => {
+    // A specific reason from the callback beats the generic failure message.
+    const reason = REASON_TEXT[params.get("reason")] || "";
+    return reason || ERROR_TEXT[params.get("error")] || "";
+  });
 
   // "next" decides where a successful sign-in lands. Only same-site paths are
   // honoured, matching the server's own rule.

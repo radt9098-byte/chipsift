@@ -12,6 +12,24 @@ export function redirectUri(request, env) {
   return `${url.origin}/api/auth/google/callback`;
 }
 
+/**
+ * Turn a Google failure into a short, safe reason code.
+ *
+ * Google's error bodies name the actual problem ("redirect_uri_mismatch",
+ * "invalid_client"), and knowing which one it is turns an opaque failure into
+ * a one-line fix. Only this fixed vocabulary is ever surfaced - never the raw
+ * body, which can echo request details, and never any credential.
+ */
+export function describeFailure(error) {
+  const text = String(error?.message || "").toLowerCase();
+  if (text.includes("redirect_uri_mismatch")) return "redirect_uri_mismatch";
+  if (text.includes("invalid_client")) return "invalid_client";
+  if (text.includes("invalid_grant")) return "code_expired";
+  if (text.includes("userinfo")) return "profile_unavailable";
+  if (text.includes("token exchange")) return "token_exchange_failed";
+  return "unknown";
+}
+
 /** Exchange the one-time code for an access token. */
 export async function exchangeCode({ code, request, env }) {
   const response = await fetch("https://oauth2.googleapis.com/token", {

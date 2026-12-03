@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T17:26:49.532Z",
+  "generatedAt": "2026-12-03T18:07:31.772Z",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-03T17:26:49.532Z",
+    "generatedAt": "2026-12-03T18:07:31.772Z",
     "day": "2026-12-03",
-    "durationMs": 29987,
+    "durationMs": 28301,
     "homeCount": 5,
     "failures": [],
     "skippedSources": [
@@ -16,12 +16,12 @@
       {
         "id": "reddit-technology",
         "name": "r/technology",
-        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+        "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
       },
       {
         "id": "reddit-hardware",
         "name": "r/hardware",
-        "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
       },
       {
         "id": "reddit-opensource",
@@ -173,10 +173,10 @@
       }
     ],
     "stats": {
-      "fetched": 1281,
-      "kept": 749,
+      "fetched": 1276,
+      "kept": 748,
       "duplicatesDropped": 0,
-      "staleDropped": 112,
+      "staleDropped": 113,
       "buzzMatches": 1
     }
   },
@@ -198,11 +198,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 1.039,
+      "rank": 1.035,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.839,
+        "recency": 0.835,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -218,7 +218,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "959 points and 216 comments on Hacker News. Source: lists.zx2c4.com",
+      "summary": "968 points and 216 comments on Hacker News. Source: lists.zx2c4.com",
       "image": "",
       "publishedAt": "2026-12-02T21:26:00.000Z",
       "category": "news",
@@ -233,16 +233,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
       "stats": {
-        "points": 959,
+        "points": 968,
         "comments": 216
       },
-      "rank": 1.487,
+      "rank": 1.484,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.736,
-        "hnPoints": 959,
-        "hn": 0.596,
+        "recency": 0.732,
+        "hnPoints": 968,
+        "hn": 0.597,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -269,11 +269,11 @@
       "author": "Jay Peters",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 1.065,
+      "rank": 1.061,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.842,
+        "recency": 0.838,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -292,10 +292,10 @@
       "sourceKind": "github",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-      "publishedAt": "2026-12-03T17:26:38Z",
+      "publishedAt": "2026-12-03T18:06:00Z",
       "createdAt": "2026-04-14T00:51:32Z",
-      "pushedAt": "2026-12-03T17:26:38Z",
-      "updatedAt": "2026-12-03T17:26:36Z",
+      "pushedAt": "2026-12-03T18:06:00Z",
+      "updatedAt": "2026-12-03T18:06:40Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -314,9 +314,9 @@
         "dsh-plugin",
         "html"
       ],
-      "stars": 488275,
+      "stars": 488308,
       "forks": 118097,
-      "openIssues": 1197,
+      "openIssues": 1198,
       "license": "MIT",
       "homepage": "https://rea.tools",
       "isNew": false,
@@ -324,16 +324,16 @@
       "score": 1.24,
       "site": "https://github.com",
       "stats": {
-        "stars": 488275,
+        "stars": 488308,
         "forks": 118097
       },
-      "starsGained": 2950,
+      "starsGained": 2983,
       "starsGainedMeasured": true,
       "historyDays": 2,
-      "rank": 3.055,
+      "rank": 3.058,
       "rankParts": {
-        "starsGained": 2950,
-        "growth": 1.446,
+        "starsGained": 2983,
+        "growth": 1.448,
         "total": 0.948,
         "active": 0.25,
         "isNew": 0
@@ -359,11 +359,11 @@
       "author": "Tom Warren",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 1.07,
+      "rank": 1.066,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.848,
+        "recency": 0.844,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -374,11 +374,11 @@
     }
   ],
   "totals": {
-    "kept": 749,
-    "collected": 1281,
-    "staleDropped": 112,
+    "kept": 748,
+    "collected": 1276,
+    "staleDropped": 113,
     "duplicatesDropped": 0,
-    "cappedDropped": 420,
+    "cappedDropped": 415,
     "buzzMatches": 1,
     "sections": {
       "devices": 110,
@@ -387,7 +387,7 @@
       "games": 90,
       "opensource": 150,
       "videos": 74,
-      "dev": 66,
+      "dev": 65,
       "courses": 49
     }
   },
@@ -437,10 +437,10 @@
     {
       "id": "verge",
       "name": "The Verge",
-      "items": 10,
+      "items": 9,
       "ok": true,
       "error": null,
-      "ms": 240
+      "ms": 261
     },
     {
       "id": "ars",
@@ -448,7 +448,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 113
+      "ms": 200
     },
     {
       "id": "techcrunch",
@@ -456,7 +456,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 159
+      "ms": 220
     },
     {
       "id": "wired",
@@ -464,7 +464,7 @@
       "items": 34,
       "ok": true,
       "error": null,
-      "ms": 193
+      "ms": 297
     },
     {
       "id": "ieee",
@@ -472,7 +472,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 334
+      "ms": 356
     },
     {
       "id": "theregister",
@@ -480,7 +480,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 678
+      "ms": 816
     },
     {
       "id": "cnx-software",
@@ -488,7 +488,7 @@
       "items": 0,
       "ok": false,
       "error": "HTTP 403",
-      "ms": 527
+      "ms": 227
     },
     {
       "id": "eejournal",
@@ -496,7 +496,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 510
+      "ms": 346
     },
     {
       "id": "semidigest",
@@ -504,7 +504,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 1970
+      "ms": 2125
     },
     {
       "id": "toms",
@@ -512,7 +512,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 409
+      "ms": 243
     },
     {
       "id": "techpowerup",
@@ -520,7 +520,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 245
+      "ms": 520
     },
     {
       "id": "gsmarena",
@@ -528,7 +528,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 844
+      "ms": 1142
     },
     {
       "id": "androidauthority",
@@ -536,7 +536,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 131
+      "ms": 160
     },
     {
       "id": "9to5mac",
@@ -544,7 +544,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 151
+      "ms": 231
     },
     {
       "id": "hackaday",
@@ -552,7 +552,7 @@
       "items": 7,
       "ok": true,
       "error": null,
-      "ms": 142
+      "ms": 186
     },
     {
       "id": "servethehome",
@@ -560,7 +560,7 @@
       "items": 6,
       "ok": true,
       "error": null,
-      "ms": 418
+      "ms": 292
     },
     {
       "id": "semieng",
@@ -568,7 +568,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 1013
+      "ms": 1279
     },
     {
       "id": "eetimes",
@@ -576,7 +576,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 223
+      "ms": 312
     },
     {
       "id": "phoronix",
@@ -584,7 +584,7 @@
       "items": 31,
       "ok": true,
       "error": null,
-      "ms": 164
+      "ms": 104
     },
     {
       "id": "lwn",
@@ -592,7 +592,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 98
+      "ms": 321
     },
     {
       "id": "github-blog",
@@ -600,7 +600,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 313
+      "ms": 95
     },
     {
       "id": "infoq",
@@ -608,7 +608,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 586
+      "ms": 362
     },
     {
       "id": "sdtimes",
@@ -616,7 +616,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 730
+      "ms": 718
     },
     {
       "id": "changelog",
@@ -624,7 +624,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 187
+      "ms": 411
     },
     {
       "id": "eurogamer",
@@ -632,7 +632,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 282
+      "ms": 226
     },
     {
       "id": "pcgamer",
@@ -640,7 +640,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 138
+      "ms": 131
     },
     {
       "id": "rps",
@@ -648,7 +648,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 158
+      "ms": 127
     },
     {
       "id": "gamesindustry",
@@ -656,7 +656,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 165
+      "ms": 238
     },
     {
       "id": "gamedeveloper",
@@ -664,7 +664,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 562
+      "ms": 1607
     },
     {
       "id": "vg247",
@@ -672,7 +672,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 257
+      "ms": 184
     },
     {
       "id": "polygon",
@@ -680,7 +680,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 300
+      "ms": 739
     },
     {
       "id": "nintendolife",
@@ -688,7 +688,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 325
+      "ms": 467
     },
     {
       "id": "pushsquare",
@@ -696,7 +696,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 369
+      "ms": 428
     },
     {
       "id": "arxiv-ai",
@@ -704,7 +704,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 308
+      "ms": 131
     },
     {
       "id": "arxiv-ar",
@@ -712,19 +712,19 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 181
+      "ms": 43
     },
     {
       "id": "hackernews",
       "name": "Hacker News",
-      "items": 36,
+      "items": 37,
       "ok": true,
       "error": null
     },
     {
       "id": "github",
       "name": "GitHub",
-      "items": 255,
+      "items": 250,
       "ok": true,
       "error": null,
       "authenticated": true,
@@ -743,14 +743,14 @@
       "name": "r/technology",
       "items": 0,
       "ok": false,
-      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+      "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-hardware",
       "name": "r/hardware",
       "items": 0,
       "ok": false,
-      "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-opensource",
@@ -912,7 +912,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "2608 points and 1238 comments on Hacker News. Source: nsa.gov",
+        "summary": "2624 points and 1249 comments on Hacker News. Source: nsa.gov",
         "image": "",
         "publishedAt": "2026-12-02T15:52:27.000Z",
         "category": "news",
@@ -926,16 +926,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50730738",
         "stats": {
-          "points": 2608,
-          "comments": 1238
+          "points": 2624,
+          "comments": 1249
         },
-        "rank": 1.545,
+        "rank": 1.542,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.707,
-          "hnPoints": 2608,
-          "hn": 0.683,
+          "recency": 0.703,
+          "hnPoints": 2624,
+          "hn": 0.684,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -949,7 +949,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "515 points and 239 comments on Hacker News. Source: blog.cloudflare.com",
+        "summary": "561 points and 284 comments on Hacker News. Source: blog.cloudflare.com",
         "image": "",
         "publishedAt": "2026-12-03T12:26:38.000Z",
         "category": "news",
@@ -963,16 +963,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50744609",
         "stats": {
-          "points": 515,
-          "comments": 239
+          "points": 561,
+          "comments": 284
         },
-        "rank": 1.517,
+        "rank": 1.521,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.82,
-          "hnPoints": 515,
-          "hn": 0.543,
+          "recency": 0.816,
+          "hnPoints": 561,
+          "hn": 0.55,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -980,27 +980,30 @@
         "section": "news"
       },
       {
-        "id": "13412e63d994",
-        "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-        "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
+        "id": "2c4933b89b10",
+        "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+        "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
         "source": "The Verge",
         "sourceId": "verge",
         "sourceKind": "rss",
-        "summary": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports.",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK092_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-03T16:45:45.000Z",
+        "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation,\" according...",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
         "category": "news",
-        "categoryConfidence": 1,
-        "categorySignal": 0,
-        "tags": [],
+        "categoryConfidence": 0.48,
+        "categorySignal": 2.7,
+        "tags": [
+          "ai",
+          "web"
+        ],
         "author": "Jay Peters",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.068,
+        "rank": 1.072,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.846,
+          "recency": 0.849,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1010,30 +1013,29 @@
         "section": "news"
       },
       {
-        "id": "5f9f0efcb0c4",
-        "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-        "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+        "id": "0be58a1c96b2",
+        "title": "LinkedIn still has a ton of AI posts",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
         "source": "The Verge",
         "sourceId": "verge",
         "sourceKind": "rss",
-        "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and...",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-03T16:24:27.000Z",
+        "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg.",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-03T17:30:05.000Z",
         "category": "news",
         "categoryConfidence": 1,
-        "categorySignal": 3,
+        "categorySignal": 3.4,
         "tags": [
-          "ai",
-          "research"
+          "ai"
         ],
-        "author": "Jess Weatherbed",
+        "author": "Stevie Bonifield",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.066,
+        "rank": 1.069,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.844,
+          "recency": 0.846,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1059,11 +1061,11 @@
         "author": "Jonathan M. Gitlin",
         "score": 1.12,
         "site": "https://arstechnica.com",
-        "rank": 1.053,
+        "rank": 1.049,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.835,
+          "recency": 0.831,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1097,13 +1099,13 @@
         "discussionUrl": "https://news.ycombinator.com/item?id=50730306",
         "stats": {
           "points": 159,
-          "comments": 60
+          "comments": 63
         },
-        "rank": 1.3,
+        "rank": 1.297,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.705,
+          "recency": 0.701,
           "hnPoints": 159,
           "hn": 0.441,
           "presentation": 0.08,
@@ -1137,11 +1139,11 @@
           "points": 102,
           "comments": 19
         },
-        "rank": 1.264,
+        "rank": 1.261,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.707,
+          "recency": 0.703,
           "hnPoints": 102,
           "hn": 0.403,
           "presentation": 0.08,
@@ -1170,11 +1172,11 @@
         "author": "Jay Peters",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.065,
+        "rank": 1.061,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.842,
+          "recency": 0.838,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1184,35 +1186,32 @@
         "section": "devices"
       },
       {
-        "id": "a3e11b373ed1",
-        "title": "Backbone made a free PC game streaming app for phones and TVs, and it rules",
-        "url": "https://www.theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on",
-        "source": "The Verge",
-        "sourceId": "verge",
+        "id": "db0f9f72d5b7",
+        "title": "Motorola Signature 27 in for review",
+        "url": "https://www.gsmarena.com/motorola_signature_27_in_for_review-news-75758.php",
+        "source": "GSMArena",
+        "sourceId": "gsmarena",
         "sourceKind": "rss",
-        "summary": "Backbone's phone-gripping controllers are great, and its mobile app has long been a convenient way to stream console games on the go. Now Backbone is adding PC game streaming to the menu - and it's free even if you don't have one of the company's controllers.",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/marathonbackbone.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-03T14:30:00.000Z",
+        "summary": "Well, it took its sweet time, but the Motorola Signature 27 finally landed at our office door. And as the cliche goes, it was well worth the wait. We'll get into it right after we unbox this Moto, but it's special. Ours is the PANTONE Capulet Olive, and there's also the PANTONE Coal Smoke.",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-sginature-27-ifr/-184x111/gsmarena_000.jpg",
+        "publishedAt": "2026-12-03T18:02:02.000Z",
         "category": "devices",
-        "categoryConfidence": 0.53,
-        "categorySignal": 4,
-        "tags": [
-          "mobile",
-          "gaming"
-        ],
-        "author": "Cameron Faulkner",
-        "score": 1.15,
-        "site": "https://www.theverge.com",
-        "rank": 1.055,
+        "categoryConfidence": 1,
+        "categorySignal": 1,
+        "tags": [],
+        "author": "",
+        "score": 1,
+        "site": "https://www.gsmarena.com/",
+        "rank": 1.049,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.832,
+          "recency": 0.849,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": 0.022
+          "editorial": 0
         },
         "section": "devices"
       },
@@ -1236,11 +1235,11 @@
         "author": "Dan Robinson",
         "score": 0.98,
         "site": "https://www.theregister.com",
-        "rank": 1.045,
+        "rank": 1.041,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.848,
+          "recency": 0.844,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1268,11 +1267,11 @@
         "author": "",
         "score": 1,
         "site": "https://www.gsmarena.com/",
-        "rank": 1.039,
+        "rank": 1.035,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.839,
+          "recency": 0.835,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1298,11 +1297,11 @@
         "author": "Daniel Englisch and Dr. Thomas Wirschem, Radar Product Group, Infineon...",
         "score": 1.05,
         "site": "https://www.eetimes.com/",
-        "rank": 1.037,
+        "rank": 1.033,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.829,
+          "recency": 0.825,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1328,11 +1327,11 @@
         "author": "EE Times",
         "score": 1.05,
         "site": "https://www.eetimes.com/",
-        "rank": 1.036,
+        "rank": 1.032,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.828,
+          "recency": 0.824,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1360,11 +1359,11 @@
         "author": "",
         "score": 0.9,
         "site": "https://www.nintendolife.com/feeds/latest",
-        "rank": 1.031,
+        "rank": 1.027,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.846,
+          "recency": 0.842,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1393,11 +1392,11 @@
         "author": "Ryan Christoffel",
         "score": 0.9,
         "site": "https://9to5mac.com/",
-        "rank": 1.02,
+        "rank": 1.016,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.835,
+          "recency": 0.831,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1427,43 +1426,11 @@
         "author": "Tom Warren",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.07,
+        "rank": 1.066,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.848,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": 0.022
-        },
-        "section": "games"
-      },
-      {
-        "id": "83b2714e208d",
-        "title": "Metroid Prime 4: Beyond is over half off for Switch 2",
-        "url": "https://www.theverge.com/gadgets/1049312/metroid-prime-4-switch-2-controller-eufy-security-cam-deal-sale",
-        "source": "The Verge",
-        "sourceId": "verge",
-        "sourceKind": "rss",
-        "summary": "The Nintendo Switch 2 has a lot of great games, but it’s fun to play one that feels like it really sings on the updated hardware. While Metroid Prime 4: Beyond also launched for the original Switch, it runs and looks best on the Switch 2, with higher-resolution graphics and smooth 60 frames per...",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/metroid.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-03T15:17:48.000Z",
-        "category": "games",
-        "categoryConfidence": 0.77,
-        "categorySignal": 19.05,
-        "tags": [
-          "gaming"
-        ],
-        "author": "Cameron Faulkner",
-        "score": 1.15,
-        "site": "https://www.theverge.com",
-        "rank": 1.059,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.837,
+          "recency": 0.844,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1489,11 +1456,11 @@
         "author": "Robert Purchese",
         "score": 1.02,
         "site": "https://www.eurogamer.net/feed",
-        "rank": 1.052,
+        "rank": 1.047,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.849,
+          "recency": 0.844,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1522,11 +1489,11 @@
         "author": "Jon Hicks",
         "score": 1.05,
         "site": "https://www.gamesindustry.biz/feed",
-        "rank": 1.05,
+        "rank": 1.046,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.842,
+          "recency": 0.838,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1536,23 +1503,27 @@
         "section": "games"
       },
       {
-        "id": "64786ff00ea6",
-        "title": "Activision's Halo will be made by newly-acquired Methodical Games, led by Call of Duty and Epic vets",
-        "url": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
-        "source": "PC Gamer",
-        "sourceId": "pcgamer",
+        "id": "3e7c86956e3b",
+        "title": "Arc Raiders Gets Surprise Dropped on Xbox Game Pass",
+        "url": "https://www.polygon.com/xbox-game-pass-adds-arc-raiders/",
+        "source": "Polygon",
+        "sourceId": "polygon",
         "sourceKind": "rss",
-        "summary": "\"We're excited to work with them to make a Halo game for all the longtime fans and for a new generation of gamers,\" said studio head Frank Gigliotti.",
-        "image": "https://cdn.mos.cms.futurecdn.net/p2E7b584n3iXTMQYw2h7U9-1920-80.jpg",
-        "publishedAt": "2026-12-03T17:05:00.000Z",
+        "summary": "Xbox Game Pass subscribers can play extraction shooter Arc Raiders right now after surprise addition to the service",
+        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/arc-raiders-shrouded-sky.jpg",
+        "publishedAt": "2026-12-03T17:45:26.000Z",
         "category": "games",
-        "categoryConfidence": 0.94,
-        "categorySignal": 31.95,
-        "tags": [],
-        "author": "Morgan Park",
-        "score": 1,
-        "site": "https://www.pcgamer.com/rss/",
-        "rank": 1.048,
+        "categoryConfidence": 0.85,
+        "categorySignal": 14.85,
+        "tags": [
+          "gpu",
+          "gaming",
+          "gamepass"
+        ],
+        "author": "Willa Rowe",
+        "score": 0.98,
+        "site": "https://www.polygon.com ",
+        "rank": 1.045,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
@@ -1561,7 +1532,39 @@
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": 0
+          "editorial": -0.003
+        },
+        "section": "games"
+      },
+      {
+        "id": "696ecf15601b",
+        "title": "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
+        "url": "https://www.polygon.com/halo-activision-reveals-new-studio/",
+        "source": "Polygon",
+        "sourceId": "polygon",
+        "sourceKind": "rss",
+        "summary": "Activision just announced that Methodical Games will lead development on the next Halo game.",
+        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/halo-campaign-evolved-ending-explained-header.jpg",
+        "publishedAt": "2026-12-03T17:40:39.000Z",
+        "category": "games",
+        "categoryConfidence": 1,
+        "categorySignal": 24.35,
+        "tags": [
+          "release"
+        ],
+        "author": "Elijah Gonzalez",
+        "score": 0.98,
+        "site": "https://www.polygon.com ",
+        "rank": 1.044,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.847,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": -0.003
         },
         "section": "games"
       }
@@ -1577,10 +1580,10 @@
         "sourceKind": "github",
         "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
         "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-        "publishedAt": "2026-12-03T17:26:38Z",
+        "publishedAt": "2026-12-03T18:06:00Z",
         "createdAt": "2026-04-14T00:51:32Z",
-        "pushedAt": "2026-12-03T17:26:38Z",
-        "updatedAt": "2026-12-03T17:26:36Z",
+        "pushedAt": "2026-12-03T18:06:00Z",
+        "updatedAt": "2026-12-03T18:06:40Z",
         "category": "opensource",
         "tags": [
           "ai",
@@ -1599,9 +1602,9 @@
           "dsh-plugin",
           "html"
         ],
-        "stars": 488275,
+        "stars": 488308,
         "forks": 118097,
-        "openIssues": 1197,
+        "openIssues": 1198,
         "license": "MIT",
         "homepage": "https://rea.tools",
         "isNew": false,
@@ -1609,16 +1612,16 @@
         "score": 1.24,
         "site": "https://github.com",
         "stats": {
-          "stars": 488275,
+          "stars": 488308,
           "forks": 118097
         },
-        "starsGained": 2950,
+        "starsGained": 2983,
         "starsGainedMeasured": true,
         "historyDays": 2,
-        "rank": 3.055,
+        "rank": 3.058,
         "rankParts": {
-          "starsGained": 2950,
-          "growth": 1.446,
+          "starsGained": 2983,
+          "growth": 1.448,
           "total": 0.948,
           "active": 0.25,
           "isNew": 0
@@ -1635,10 +1638,10 @@
         "sourceKind": "github",
         "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "image": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "publishedAt": "2026-12-03T17:25:37Z",
+        "publishedAt": "2026-12-03T18:06:52Z",
         "createdAt": "2026-03-17T03:28:57Z",
-        "pushedAt": "2026-12-03T17:25:37Z",
-        "updatedAt": "2026-12-03T17:26:45Z",
+        "pushedAt": "2026-12-03T18:06:52Z",
+        "updatedAt": "2026-12-03T18:07:15Z",
         "category": "opensource",
         "tags": [],
         "language": "TypeScript",
@@ -1652,9 +1655,9 @@
           "ghostty",
           "grok-bot"
         ],
-        "stars": 153848,
-        "forks": 9871,
-        "openIssues": 10604,
+        "stars": 153885,
+        "forks": 9872,
+        "openIssues": 10644,
         "license": "MIT",
         "homepage": "https://orca.dev",
         "isNew": false,
@@ -1662,15 +1665,15 @@
         "score": 1.14,
         "site": "https://github.com",
         "stats": {
-          "stars": 153848,
-          "forks": 9871
+          "stars": 153885,
+          "forks": 9872
         },
-        "starsGained": 5582,
+        "starsGained": 5619,
         "starsGainedMeasured": true,
         "historyDays": 2,
         "rank": 3.053,
         "rankParts": {
-          "starsGained": 5582,
+          "starsGained": 5619,
           "growth": 1.5,
           "total": 0.865,
           "active": 0.25,
@@ -1688,10 +1691,10 @@
         "sourceKind": "github",
         "summary": "No description provided.",
         "image": "https://avatars.githubusercontent.com/u/155425657?v=4",
-        "publishedAt": "2026-12-03T17:25:24Z",
+        "publishedAt": "2026-12-03T18:05:48Z",
         "createdAt": "2026-11-27T20:42:34Z",
-        "pushedAt": "2026-12-03T17:25:24Z",
-        "updatedAt": "2026-12-03T17:26:38Z",
+        "pushedAt": "2026-12-03T18:05:48Z",
+        "updatedAt": "2026-12-03T18:00:49Z",
         "category": "opensource",
         "tags": [
           "new-all",
@@ -1699,8 +1702,8 @@
         ],
         "language": "Rust",
         "topics": [],
-        "stars": 6163,
-        "forks": 803,
+        "stars": 6182,
+        "forks": 806,
         "openIssues": 89,
         "license": "MIT",
         "homepage": "",
@@ -1709,19 +1712,74 @@
         "score": 1.26,
         "site": "https://github.com",
         "stats": {
-          "stars": 6163,
-          "forks": 803
+          "stars": 6182,
+          "forks": 806
         },
-        "starsGained": 3704,
+        "starsGained": 3723,
         "starsGainedMeasured": true,
         "historyDays": 2,
-        "rank": 2.946,
+        "rank": 2.947,
         "rankParts": {
-          "starsGained": 3704,
-          "growth": 1.487,
+          "starsGained": 3723,
+          "growth": 1.488,
           "total": 0.632,
           "active": 0.25,
           "isNew": 0.12
+        },
+        "section": "opensource"
+      },
+      {
+        "id": "938a4ccfcef9",
+        "fullName": "pingdotgg/t3code",
+        "title": "pingdotgg/t3code",
+        "url": "https://github.com/pingdotgg/t3code",
+        "source": "GitHub",
+        "sourceId": "github",
+        "sourceKind": "github",
+        "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "image": "https://avatars.githubusercontent.com/u/89191727?v=4",
+        "publishedAt": "2026-12-03T18:05:47Z",
+        "createdAt": "2026-02-08T23:46:22Z",
+        "pushedAt": "2026-12-03T18:05:47Z",
+        "updatedAt": "2026-12-03T18:06:11Z",
+        "category": "opensource",
+        "tags": [
+          "ai"
+        ],
+        "language": "TypeScript",
+        "topics": [
+          "agent-orchestration",
+          "agents",
+          "ai",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "code",
+          "vibe-coding"
+        ],
+        "stars": 88311,
+        "forks": 15308,
+        "openIssues": 4274,
+        "license": "MIT",
+        "homepage": "https://t3.codes",
+        "isNew": false,
+        "ageDays": 298,
+        "score": 1.09,
+        "site": "https://github.com",
+        "stats": {
+          "stars": 88311,
+          "forks": 15308
+        },
+        "starsGained": 2869,
+        "starsGainedMeasured": true,
+        "historyDays": 2,
+        "rank": 2.937,
+        "rankParts": {
+          "starsGained": 2869,
+          "growth": 1.441,
+          "total": 0.824,
+          "active": 0.25,
+          "isNew": 0
         },
         "section": "opensource"
       },
@@ -1735,10 +1793,10 @@
         "sourceKind": "github",
         "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
         "image": "https://avatars.githubusercontent.com/u/263823322?v=4",
-        "publishedAt": "2026-12-03T16:52:33Z",
+        "publishedAt": "2026-12-03T17:55:43Z",
         "createdAt": "2026-12-02T18:09:07Z",
-        "pushedAt": "2026-12-03T16:52:33Z",
-        "updatedAt": "2026-12-03T17:26:23Z",
+        "pushedAt": "2026-12-03T17:55:43Z",
+        "updatedAt": "2026-12-03T18:07:05Z",
         "category": "opensource",
         "tags": [
           "new-all",
@@ -1755,9 +1813,9 @@
           "rust",
           "step"
         ],
-        "stars": 3881,
-        "forks": 318,
-        "openIssues": 56,
+        "stars": 3996,
+        "forks": 326,
+        "openIssues": 57,
         "license": "GPL-3.0",
         "homepage": "",
         "isNew": true,
@@ -1765,75 +1823,19 @@
         "score": 1.22,
         "site": "https://github.com",
         "stats": {
-          "stars": 3881,
-          "forks": 318
+          "stars": 3996,
+          "forks": 326
         },
-        "starsGained": 3881,
+        "starsGained": 3996,
         "starsGainedMeasured": true,
         "historyDays": 0,
-        "rank": 2.927,
+        "rank": 2.935,
         "rankParts": {
-          "starsGained": 3881,
-          "growth": 1.495,
-          "total": 0.598,
+          "starsGained": 3996,
+          "growth": 1.5,
+          "total": 0.6,
           "active": 0.25,
           "isNew": 0.12
-        },
-        "section": "opensource"
-      },
-      {
-        "id": "f9e06ce4b304",
-        "fullName": "firecrawl/firecrawl",
-        "title": "firecrawl/firecrawl",
-        "url": "https://github.com/firecrawl/firecrawl",
-        "source": "GitHub",
-        "sourceId": "github",
-        "sourceKind": "github",
-        "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "image": "https://avatars.githubusercontent.com/u/135057108?v=4",
-        "publishedAt": "2026-12-03T16:34:33Z",
-        "createdAt": "2024-04-15T21:02:29Z",
-        "pushedAt": "2026-12-03T16:34:33Z",
-        "updatedAt": "2026-12-03T17:25:54Z",
-        "category": "opensource",
-        "tags": [
-          "ai",
-          "active-popular"
-        ],
-        "language": "TypeScript",
-        "topics": [
-          "ai",
-          "ai-agents",
-          "ai-crawler",
-          "ai-scraping",
-          "ai-search",
-          "crawler",
-          "data-extraction",
-          "html-to-markdown"
-        ],
-        "stars": 216071,
-        "forks": 11526,
-        "openIssues": 876,
-        "license": "AGPL-3.0",
-        "homepage": "https://firecrawl.dev",
-        "isNew": false,
-        "ageDays": 962,
-        "score": 1.17,
-        "site": "https://github.com",
-        "stats": {
-          "stars": 216071,
-          "forks": 11526
-        },
-        "starsGained": 2036,
-        "starsGainedMeasured": true,
-        "historyDays": 2,
-        "rank": 2.911,
-        "rankParts": {
-          "starsGained": 2036,
-          "growth": 1.379,
-          "total": 0.889,
-          "active": 0.249,
-          "isNew": 0
         },
         "section": "opensource"
       }
@@ -1861,16 +1863,16 @@
           "devices",
           "hardware"
         ],
-        "views": 265676,
+        "views": 268005,
         "embedUrl": "https://www.youtube-nocookie.com/embed/mFbO8RIJNWQ",
         "channelUrl": "https://www.youtube.com/channel/UCI8iQa1hv7oV_Z8D35vVuSg",
         "weight": 1.1,
         "ageDays": 1.3,
-        "videoScore": 0.895,
-        "rank": 0.895,
+        "videoScore": 0.894,
+        "rank": 0.894,
         "rankParts": {
-          "videoScore": 0.895,
-          "views": 265676
+          "videoScore": 0.894,
+          "views": 268005
         },
         "section": "videos"
       },
@@ -1894,16 +1896,16 @@
           "video",
           "semiconductors"
         ],
-        "views": 760633,
+        "views": 761357,
         "embedUrl": "https://www.youtube-nocookie.com/embed/g6mOO3D9Mkc",
         "channelUrl": "https://www.youtube.com/channel/UC1LpsuAUaKoMzzJSEt5WImw",
         "weight": 1.2,
         "ageDays": 3.8,
-        "videoScore": 0.879,
-        "rank": 0.879,
+        "videoScore": 0.877,
+        "rank": 0.877,
         "rankParts": {
-          "videoScore": 0.879,
-          "views": 760633
+          "videoScore": 0.877,
+          "views": 761357
         },
         "section": "videos"
       },
@@ -1927,16 +1929,16 @@
           "video",
           "ai"
         ],
-        "views": 49798,
+        "views": 62303,
         "embedUrl": "https://www.youtube-nocookie.com/embed/rQktQuQajV0",
         "channelUrl": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
         "weight": 1.05,
         "ageDays": 0.3,
-        "videoScore": 0.868,
-        "rank": 0.868,
+        "videoScore": 0.872,
+        "rank": 0.872,
         "rankParts": {
-          "videoScore": 0.868,
-          "views": 49798
+          "videoScore": 0.872,
+          "views": 62303
         },
         "section": "videos"
       },
@@ -1962,16 +1964,16 @@
           "engineering",
           "science"
         ],
-        "views": 132813,
+        "views": 133952,
         "embedUrl": "https://www.youtube-nocookie.com/embed/wWyB3UKfO0c",
         "channelUrl": "https://www.youtube.com/channel/UCivA7_KLKWo43tFcCkFvydw",
         "weight": 1.1,
-        "ageDays": 1.5,
-        "videoScore": 0.868,
-        "rank": 0.868,
+        "ageDays": 1.6,
+        "videoScore": 0.867,
+        "rank": 0.867,
         "rankParts": {
-          "videoScore": 0.868,
-          "views": 132813
+          "videoScore": 0.867,
+          "views": 133952
         },
         "section": "videos"
       },
@@ -1995,16 +1997,16 @@
           "video",
           "dev"
         ],
-        "views": 1171351,
+        "views": 1198111,
         "embedUrl": "https://www.youtube-nocookie.com/embed/_uakNjlJ718",
         "channelUrl": "https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA",
         "weight": 1,
         "ageDays": 0.9,
-        "videoScore": 0.864,
-        "rank": 0.864,
+        "videoScore": 0.863,
+        "rank": 0.863,
         "rankParts": {
-          "videoScore": 0.864,
-          "views": 1171351
+          "videoScore": 0.863,
+          "views": 1198111
         },
         "section": "videos"
       }
@@ -2017,7 +2019,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "82 points and 65 comments on Hacker News. Source: github.com",
+        "summary": "86 points and 69 comments on Hacker News. Source: github.com",
         "image": "",
         "publishedAt": "2026-12-03T12:28:00.000Z",
         "category": "dev",
@@ -2032,16 +2034,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50744619",
         "stats": {
-          "points": 82,
-          "comments": 65
+          "points": 86,
+          "comments": 69
         },
         "rank": 1.279,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.82,
-          "hnPoints": 82,
-          "hn": 0.384,
+          "recency": 0.816,
+          "hnPoints": 86,
+          "hn": 0.388,
           "presentation": 0,
           "preprint": 0,
           "editorial": 0.075
@@ -2049,39 +2051,39 @@
         "section": "dev"
       },
       {
-        "id": "962b6e4b0202",
-        "title": "NPM crossed 1T monthly downloads in September",
-        "url": "https://jonchurch.com/npm-global-trend/",
+        "id": "c7a36024d979",
+        "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+        "url": "https://github.com/dellarb/registreasy",
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "83 points and 60 comments on Hacker News. Source: jonchurch.com",
+        "summary": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle.",
         "image": "",
-        "publishedAt": "2026-12-02T18:45:29.000Z",
+        "publishedAt": "2026-12-03T04:53:34.000Z",
         "category": "dev",
-        "categoryConfidence": 0.8,
-        "categorySignal": 2,
+        "categoryConfidence": 0.53,
+        "categorySignal": 2.7,
         "tags": [
           "hackernews"
         ],
-        "author": "jonchurch_",
-        "score": 1.5,
+        "author": "dellarb",
+        "score": 1.4510708379251147,
         "site": "https://news.ycombinator.com",
-        "discussionUrl": "https://news.ycombinator.com/item?id=50733695",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50740889",
         "stats": {
-          "points": 83,
-          "comments": 60
+          "points": 44,
+          "comments": 31
         },
-        "rank": 1.261,
+        "rank": 1.251,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.722,
-          "hnPoints": 83,
-          "hn": 0.385,
+          "recency": 0.773,
+          "hnPoints": 44,
+          "hn": 0.331,
           "presentation": 0.08,
           "preprint": 0,
-          "editorial": 0.075
+          "editorial": 0.068
         },
         "section": "dev"
       },
@@ -2107,22 +2109,22 @@
         ],
         "author": "Patrick Kelly",
         "readingTime": 3,
-        "score": 1.0166666666666666,
+        "score": 1.0298635410079375,
         "site": "https://dev.to",
         "stats": {
-          "reactions": 9,
+          "reactions": 11,
           "comments": 0
         },
-        "rank": 1.042,
+        "rank": 1.04,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.839,
+          "recency": 0.835,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": 0.002
+          "editorial": 0.004
         },
         "section": "dev"
       },
@@ -2145,11 +2147,11 @@
         "author": "Sergio De Simone",
         "score": 0.98,
         "site": "https://www.infoq.com",
-        "rank": 1.02,
+        "rank": 1.016,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.823,
+          "recency": 0.819,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -2175,11 +2177,11 @@
         "author": "Simon Sharwood",
         "score": 0.98,
         "site": "https://www.theregister.com",
-        "rank": 0.964,
+        "rank": 0.96,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.767,
+          "recency": 0.763,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -2199,9 +2201,9 @@
         "sourceKind": "course",
         "summary": "The shell, editors, version control, debugging and profiling - the practical skills CS degrees skip.",
         "image": "",
-        "publishedAt": "2026-12-03T17:20:08.361Z",
+        "publishedAt": "2026-12-03T17:26:51.551Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-03T17:20:08.361Z",
+        "lastCheckedAt": "2026-12-03T17:26:51.551Z",
         "category": "courses",
         "tags": [
           "cs",
@@ -2240,9 +2242,9 @@
         "sourceKind": "course",
         "summary": "Google's fast-paced introduction with interactive Colab exercises, covering regression through neural networks.",
         "image": "",
-        "publishedAt": "2026-12-03T17:20:07.912Z",
+        "publishedAt": "2026-12-03T17:26:50.708Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-03T17:20:07.912Z",
+        "lastCheckedAt": "2026-12-03T17:26:50.708Z",
         "category": "courses",
         "tags": [
           "ml",
@@ -2281,9 +2283,9 @@
         "sourceKind": "course",
         "summary": "Harvard's flagship introduction to programming and computer science, covering C, Python, SQL and web.",
         "image": "",
-        "publishedAt": "2026-12-03T17:20:07.372Z",
+        "publishedAt": "2026-12-03T17:26:50.555Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-03T17:20:07.372Z",
+        "lastCheckedAt": "2026-12-03T17:26:50.555Z",
         "category": "courses",
         "tags": [
           "cs",
@@ -2326,9 +2328,9 @@
         "sourceKind": "course",
         "summary": "A 12-week, 24-lesson curriculum on GitHub covering symbolic AI through neural networks and ethics.",
         "image": "",
-        "publishedAt": "2026-12-03T17:20:07.254Z",
+        "publishedAt": "2026-12-03T17:26:50.315Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-03T17:20:07.254Z",
+        "lastCheckedAt": "2026-12-03T17:26:50.315Z",
         "category": "courses",
         "tags": [
           "ai",
@@ -2359,29 +2361,29 @@
         "section": "courses"
       },
       {
-        "id": "rust-book",
-        "title": "The Rust Programming Language",
-        "url": "https://doc.rust-lang.org/book/",
-        "source": "Rust Project",
+        "id": "nand2tetris",
+        "title": "Build a Modern Computer from First Principles",
+        "url": "https://www.nand2tetris.org/",
+        "source": "Nand2Tetris",
         "sourceId": "courses",
         "sourceKind": "course",
-        "summary": "The official, free Rust book with an interactive version and exercises for each chapter.",
+        "summary": "Build a working computer, from NAND gates to an assembler, OS and a running game. Free course material.",
         "image": "",
-        "publishedAt": "2026-12-03T17:20:08.332Z",
+        "publishedAt": "2026-12-03T17:26:51.574Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-03T17:20:08.332Z",
+        "lastCheckedAt": "2026-12-03T17:26:51.574Z",
         "category": "courses",
         "tags": [
-          "rust",
-          "cs"
+          "cs",
+          "hardware"
         ],
         "topics": [
-          "rust",
-          "cs"
+          "cs",
+          "hardware"
         ],
         "level": "intermediate",
-        "provider": "Rust Project",
-        "durationHours": 25,
+        "provider": "Nand2Tetris",
+        "durationHours": 80,
         "certificate": false,
         "free": true,
         "featured": true,
@@ -2389,7 +2391,7 @@
         "linkOk": true,
         "linkStatus": 200,
         "score": 1,
-        "site": "https://doc.rust-lang.org",
+        "site": "https://www.nand2tetris.org",
         "rank": 2.3,
         "rankParts": {
           "featured": 1,
@@ -2408,7 +2410,7 @@
     "games": 90,
     "opensource": 150,
     "videos": 74,
-    "dev": 66,
+    "dev": 65,
     "courses": 49
   }
 }

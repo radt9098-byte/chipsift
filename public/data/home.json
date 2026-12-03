@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T07:23:30.370Z",
+  "generatedAt": "2026-12-03T11:00:08.488Z",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-03T07:23:30.370Z",
+    "generatedAt": "2026-12-03T11:00:08.488Z",
     "day": "2026-12-03",
-    "durationMs": 137629,
+    "durationMs": 32848,
     "homeCount": 5,
     "failures": [],
     "skippedSources": [
@@ -12,9 +12,29 @@
         "id": "cnx-software",
         "name": "CNX Software",
         "error": "HTTP 403"
+      },
+      {
+        "id": "reddit-technology",
+        "name": "r/technology",
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+      },
+      {
+        "id": "reddit-hardware",
+        "name": "r/hardware",
+        "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
+      },
+      {
+        "id": "reddit-opensource",
+        "name": "r/opensource",
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+      },
+      {
+        "id": "reddit-programming",
+        "name": "r/programming",
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
       }
     ],
-    "githubAuthenticated": false,
+    "githubAuthenticated": true,
     "videoChannels": [
       {
         "id": "mkbhd",
@@ -138,7 +158,7 @@
         "name": "Two Minute Papers",
         "handle": "TwoMinutePapers",
         "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
-        "items": 11,
+        "items": 12,
         "ok": true,
         "error": null
       },
@@ -147,47 +167,49 @@
         "name": "Hardware Unboxed",
         "handle": "Hardwareunboxed",
         "channelId": "UCI8iQa1hv7oV_Z8D35vVuSg",
-        "items": 14,
+        "items": 13,
         "ok": true,
         "error": null
       }
     ],
     "stats": {
-      "fetched": 1405,
-      "kept": 751,
+      "fetched": 1288,
+      "kept": 744,
       "duplicatesDropped": 0,
-      "staleDropped": 220,
+      "staleDropped": 110,
       "buzzMatches": 1
     }
   },
   "hero": [
     {
-      "id": "365ab37d9bcc",
-      "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
-      "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
+      "id": "69202c3aecac",
+      "title": "Securing Ethernet All The Way To The Automotive Edge",
+      "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+      "source": "Semiconductor Engineering",
+      "sourceId": "semieng",
       "sourceKind": "rss",
-      "summary": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
-      "image": "https://cdn.mos.cms.futurecdn.net/GCJikpRHmWUxXP4cbcfUpZ-1920-80.jpg",
-      "publishedAt": "2026-12-02T21:30:00.000Z",
+      "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach.",
+      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Rambus_Securing-Ethernet-Automotive-Edge-fig1.webp?resize=1643%2C632&#038;ssl=1",
+      "publishedAt": "2026-12-03T08:05:01.000Z",
       "category": "semiconductors",
-      "categoryConfidence": 0.72,
-      "categorySignal": 4.65,
-      "tags": [],
-      "author": "Jhet Borja",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.999,
+      "categoryConfidence": 0.52,
+      "categorySignal": 0,
+      "tags": [
+        "security"
+      ],
+      "author": "Vincent van der Leest",
+      "score": 1.1,
+      "site": "https://semiengineering.com/",
+      "rank": 1.047,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.791,
+        "recency": 0.832,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.008
+        "editorial": 0.015
       },
       "section": "semiconductors"
     },
@@ -198,7 +220,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "2030 points and 988 comments on Hacker News. Source: nsa.gov",
+      "summary": "2314 points and 1127 comments on Hacker News. Source: nsa.gov",
       "image": "",
       "publishedAt": "2026-12-02T15:52:27.000Z",
       "category": "news",
@@ -212,52 +234,57 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50730738",
       "stats": {
-        "points": 2030,
-        "comments": 988
+        "points": 2314,
+        "comments": 1127
       },
-      "rank": 1.496,
+      "rank": 1.568,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.76,
-        "hnPoints": 2030,
-        "hn": 0.662,
-        "presentation": 0,
+        "recency": 0.74,
+        "hnPoints": 2314,
+        "hn": 0.673,
+        "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
       },
       "section": "news"
     },
     {
-      "id": "a7e04eb81ab8",
-      "title": "More OnePlus Pad Go 2r specs appear in a Google Play Console listing",
-      "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
-      "sourceKind": "rss",
-      "summary": "We've already seen the OnePlus Pad Go 2r in Google's supported devices list, and it also recently showed up in the Geekbench database with the MediaTek Helio G99 chipset, 6GB of RAM, and Android 17.",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-pad-go-2r-google-play-console/-184x111/gsmarena_000.jpg",
-      "publishedAt": "2026-12-03T05:38:02.000Z",
+      "id": "a60480b4ce32",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "204 points and 198 comments on Hacker News. Source: cbc.ca",
+      "image": "",
+      "publishedAt": "2026-12-02T16:35:22.000Z",
       "category": "devices",
-      "categoryConfidence": 0.66,
-      "categorySignal": 2,
+      "categoryConfidence": 0.78,
+      "categorySignal": 4.25,
       "tags": [
-        "mobile",
-        "gaming"
+        "hackernews",
+        "laptops"
       ],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 1.039,
+      "author": "cf100clunk",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50731512",
+      "stats": {
+        "points": 204,
+        "comments": 198
+      },
+      "rank": 1.282,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.839,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
+        "recency": 0.744,
+        "hnPoints": 204,
+        "hn": 0.462,
+        "presentation": 0,
         "preprint": 0,
-        "editorial": 0
+        "editorial": 0.075
       },
       "section": "devices"
     },
@@ -271,10 +298,10 @@
       "sourceKind": "github",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "image": "https://avatars.githubusercontent.com/u/127256420?v=4",
-      "publishedAt": "2026-12-03T07:22:27Z",
+      "publishedAt": "2026-12-03T10:57:41Z",
       "createdAt": "2026-03-17T03:28:57Z",
-      "pushedAt": "2026-12-03T07:22:27Z",
-      "updatedAt": "2026-12-03T07:23:22Z",
+      "pushedAt": "2026-12-03T10:57:41Z",
+      "updatedAt": "2026-12-03T10:59:56Z",
       "category": "opensource",
       "tags": [],
       "language": "TypeScript",
@@ -288,9 +315,9 @@
         "ghostty",
         "grok-bot"
       ],
-      "stars": 152620,
-      "forks": 9811,
-      "openIssues": 10515,
+      "stars": 153115,
+      "forks": 9836,
+      "openIssues": 10532,
       "license": "MIT",
       "homepage": "https://orca.dev",
       "isNew": false,
@@ -298,15 +325,15 @@
       "score": 1.14,
       "site": "https://github.com",
       "stats": {
-        "stars": 152620,
-        "forks": 9811
+        "stars": 153115,
+        "forks": 9836
       },
-      "starsGained": 4354,
+      "starsGained": 4849,
       "starsGainedMeasured": true,
       "historyDays": 2,
       "rank": 3.053,
       "rankParts": {
-        "starsGained": 4354,
+        "starsGained": 4849,
         "growth": 1.5,
         "total": 0.864,
         "active": 0.25,
@@ -315,49 +342,48 @@
       "section": "opensource"
     },
     {
-      "id": "45e9192232f2",
-      "title": "Yo-kai Watch 4 Localisation Was \"Serious\" - Ex Level-5 Employee Explains Why The Fourth Entry Got Cancelled In The West",
-      "url": "https://www.nintendolife.com/news/2026/12/yo-kai-watch-4-localisation-was-serious-ex-level-5-employee-explains-why-the-fourth-entry-got-cancelled-in-the-west",
-      "source": "Nintendo Life",
-      "sourceId": "nintendolife",
+      "id": "1980dadc3519",
+      "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
       "sourceKind": "rss",
-      "summary": "And how \"one specific reason\" tied to Nintendo allegedly played a part. Yo-kai Watch 4 never got its local release in the end, and if you're wondering what happened, former Level-5 Abby graphics designer Matt Matoba has now reportedly shed some light on the situation.",
-      "image": "https://images.nintendolife.com/ff49c46c1ddd0/large.jpg",
-      "publishedAt": "2026-12-03T06:55:00.000Z",
+      "summary": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
+      "image": "https://cdn.mos.cms.futurecdn.net/9B3425Eqf34eo34UkHiRsH-1920-80.png",
+      "publishedAt": "2026-12-03T10:54:09.000Z",
       "category": "games",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.75,
+      "categoryConfidence": 0.53,
+      "categorySignal": 4.65,
       "tags": [
-        "release",
         "gaming"
       ],
-      "author": "",
-      "score": 0.9,
-      "site": "https://www.nintendolife.com/feeds/latest",
-      "rank": 1.032,
+      "author": "Ben Stockton",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.057,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.847,
+        "recency": 0.849,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": -0.015
+        "editorial": 0.008
       },
       "section": "games"
     }
   ],
   "totals": {
-    "kept": 751,
-    "collected": 1405,
-    "staleDropped": 220,
+    "kept": 744,
+    "collected": 1288,
+    "staleDropped": 110,
     "duplicatesDropped": 0,
     "cappedDropped": 434,
     "buzzMatches": 1,
     "sections": {
       "devices": 110,
-      "semiconductors": 70,
+      "semiconductors": 63,
       "news": 140,
       "games": 90,
       "opensource": 150,
@@ -415,7 +441,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 635
+      "ms": 217
     },
     {
       "id": "ars",
@@ -423,7 +449,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 632
+      "ms": 229
     },
     {
       "id": "techcrunch",
@@ -431,15 +457,15 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 705
+      "ms": 249
     },
     {
       "id": "wired",
       "name": "Wired",
-      "items": 30,
+      "items": 32,
       "ok": true,
       "error": null,
-      "ms": 839
+      "ms": 320
     },
     {
       "id": "ieee",
@@ -447,7 +473,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 1709
+      "ms": 417
     },
     {
       "id": "theregister",
@@ -455,7 +481,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 2463
+      "ms": 763
     },
     {
       "id": "cnx-software",
@@ -463,7 +489,7 @@
       "items": 0,
       "ok": false,
       "error": "HTTP 403",
-      "ms": 1142
+      "ms": 290
     },
     {
       "id": "eejournal",
@@ -471,7 +497,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 1433
+      "ms": 512
     },
     {
       "id": "semidigest",
@@ -479,7 +505,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 3593
+      "ms": 3745
     },
     {
       "id": "toms",
@@ -487,7 +513,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 3365
+      "ms": 338
     },
     {
       "id": "techpowerup",
@@ -495,7 +521,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 2919
+      "ms": 587
     },
     {
       "id": "gsmarena",
@@ -503,7 +529,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 2108
+      "ms": 889
     },
     {
       "id": "androidauthority",
@@ -511,7 +537,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 1283
+      "ms": 152
     },
     {
       "id": "9to5mac",
@@ -519,7 +545,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 1196
+      "ms": 235
     },
     {
       "id": "hackaday",
@@ -527,7 +553,7 @@
       "items": 7,
       "ok": true,
       "error": null,
-      "ms": 913
+      "ms": 152
     },
     {
       "id": "servethehome",
@@ -535,7 +561,7 @@
       "items": 6,
       "ok": true,
       "error": null,
-      "ms": 1128
+      "ms": 278
     },
     {
       "id": "semieng",
@@ -543,7 +569,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 3023
+      "ms": 31795
     },
     {
       "id": "eetimes",
@@ -551,7 +577,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 603
+      "ms": 237
     },
     {
       "id": "phoronix",
@@ -559,7 +585,7 @@
       "items": 31,
       "ok": true,
       "error": null,
-      "ms": 252
+      "ms": 138
     },
     {
       "id": "lwn",
@@ -567,7 +593,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 1624
+      "ms": 301
     },
     {
       "id": "github-blog",
@@ -575,7 +601,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 1001
+      "ms": 97
     },
     {
       "id": "infoq",
@@ -583,7 +609,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 1402
+      "ms": 359
     },
     {
       "id": "sdtimes",
@@ -591,7 +617,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 1254
+      "ms": 808
     },
     {
       "id": "changelog",
@@ -599,7 +625,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 2802
+      "ms": 428
     },
     {
       "id": "eurogamer",
@@ -607,7 +633,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 976
+      "ms": 301
     },
     {
       "id": "pcgamer",
@@ -615,7 +641,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 2041
+      "ms": 191
     },
     {
       "id": "rps",
@@ -623,7 +649,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 2275
+      "ms": 154
     },
     {
       "id": "gamesindustry",
@@ -631,7 +657,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 1861
+      "ms": 174
     },
     {
       "id": "gamedeveloper",
@@ -639,7 +665,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 2522
+      "ms": 651
     },
     {
       "id": "vg247",
@@ -647,7 +673,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 1588
+      "ms": 194
     },
     {
       "id": "polygon",
@@ -655,7 +681,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 2552
+      "ms": 757
     },
     {
       "id": "nintendolife",
@@ -663,7 +689,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 1132
+      "ms": 525
     },
     {
       "id": "pushsquare",
@@ -671,7 +697,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 1244
+      "ms": 362
     },
     {
       "id": "arxiv-ai",
@@ -679,7 +705,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 1629
+      "ms": 138
     },
     {
       "id": "arxiv-ar",
@@ -687,22 +713,22 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 778
+      "ms": 61
     },
     {
       "id": "hackernews",
       "name": "Hacker News",
-      "items": 34,
+      "items": 37,
       "ok": true,
       "error": null
     },
     {
       "id": "github",
       "name": "GitHub",
-      "items": 276,
+      "items": 264,
       "ok": true,
       "error": null,
-      "authenticated": false,
+      "authenticated": true,
       "remaining": null,
       "queries": 16
     },
@@ -716,34 +742,30 @@
     {
       "id": "reddit-technology",
       "name": "r/technology",
-      "items": 33,
-      "ok": true,
-      "error": null,
-      "via": "pullpush"
+      "items": 0,
+      "ok": false,
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-hardware",
       "name": "r/hardware",
-      "items": 26,
-      "ok": true,
-      "error": null,
-      "via": "pullpush"
+      "items": 0,
+      "ok": false,
+      "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-opensource",
       "name": "r/opensource",
-      "items": 34,
-      "ok": true,
-      "error": null,
-      "via": "pullpush"
+      "items": 0,
+      "ok": false,
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-programming",
       "name": "r/programming",
-      "items": 17,
-      "ok": true,
-      "error": null,
-      "via": "pullpush"
+      "items": 0,
+      "ok": false,
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "videos",
@@ -861,7 +883,7 @@
     {
       "id": "video-two-minute-papers",
       "name": "Two Minute Papers",
-      "items": 11,
+      "items": 12,
       "ok": true,
       "error": null,
       "kind": "youtube"
@@ -869,7 +891,7 @@
     {
       "id": "video-hardware-unboxed",
       "name": "Hardware Unboxed",
-      "items": 14,
+      "items": 13,
       "ok": true,
       "error": null,
       "kind": "youtube"
@@ -885,13 +907,50 @@
   "sections": {
     "news": [
       {
+        "id": "f99a10659097",
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "source": "Hacker News",
+        "sourceId": "hackernews",
+        "sourceKind": "hackernews",
+        "summary": "2314 points and 1127 comments on Hacker News. Source: nsa.gov",
+        "image": "",
+        "publishedAt": "2026-12-02T15:52:27.000Z",
+        "category": "news",
+        "categoryConfidence": 0.78,
+        "categorySignal": 1.95,
+        "tags": [
+          "hackernews"
+        ],
+        "author": "intunderflow",
+        "score": 1.5,
+        "site": "https://news.ycombinator.com",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50730738",
+        "stats": {
+          "points": 2314,
+          "comments": 1127
+        },
+        "rank": 1.568,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.74,
+          "hnPoints": 2314,
+          "hn": 0.673,
+          "presentation": 0.08,
+          "preprint": 0,
+          "editorial": 0.075
+        },
+        "section": "news"
+      },
+      {
         "id": "dd3c9087b248",
         "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "682 points and 150 comments on Hacker News. Source: lists.zx2c4.com",
+        "summary": "827 points and 181 comments on Hacker News. Source: lists.zx2c4.com",
         "image": "",
         "publishedAt": "2026-12-02T21:26:00.000Z",
         "category": "news",
@@ -906,16 +965,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
         "stats": {
-          "points": 682,
-          "comments": 150
+          "points": 827,
+          "comments": 181
         },
-        "rank": 1.513,
+        "rank": 1.509,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.791,
-          "hnPoints": 682,
-          "hn": 0.567,
+          "recency": 0.771,
+          "hnPoints": 827,
+          "hn": 0.584,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -923,99 +982,29 @@
         "section": "news"
       },
       {
-        "id": "30cf1b1b70a4",
-        "title": "Anthropic and OpenAI should release their secret internal models",
-        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-        "source": "Hacker News",
-        "sourceId": "hackernews",
-        "sourceKind": "hackernews",
-        "summary": "683 points and 437 comments on Hacker News. Source: dwarkesh.com",
-        "image": "",
-        "publishedAt": "2026-12-02T20:28:54.000Z",
-        "category": "news",
-        "categoryConfidence": 0.71,
-        "categorySignal": 5.95,
-        "tags": [
-          "hackernews",
-          "release"
-        ],
-        "author": "jekude",
-        "score": 1.5,
-        "site": "https://news.ycombinator.com",
-        "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
-        "stats": {
-          "points": 683,
-          "comments": 437
-        },
-        "rank": 1.508,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.786,
-          "hnPoints": 683,
-          "hn": 0.567,
-          "presentation": 0.08,
-          "preprint": 0,
-          "editorial": 0.075
-        },
-        "section": "news"
-      },
-      {
-        "id": "dfcacccd7c47",
-        "title": "Google rolls out Gemini 4 Live with faster replies and live translation",
-        "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
-        "source": "GSMArena",
-        "sourceId": "gsmarena",
-        "sourceKind": "rss",
-        "summary": "Google has announced Gemini 4 Live and Gemini 4 Live Translate, building on Gemini 3.8 Live and Gemini 3.5 Live Translate. The company says the new models make real-time conversations and live speech translation feel more immediate, and both are starting to roll out today.",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/gemini-4-live/-184x111/gsmarena_000.jpg",
-        "publishedAt": "2026-12-03T06:40:02.000Z",
-        "category": "news",
-        "categoryConfidence": 0.83,
-        "categorySignal": 3,
-        "tags": [
-          "release"
-        ],
-        "author": "",
-        "score": 1,
-        "site": "https://www.gsmarena.com/",
-        "rank": 1.046,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.846,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": 0
-        },
-        "section": "news"
-      },
-      {
-        "id": "eec83c207d5b",
-        "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-        "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+        "id": "6168eca2fd84",
+        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
         "source": "The Verge",
         "sourceId": "verge",
         "sourceKind": "rss",
-        "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-03T02:27:25.000Z",
+        "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI.",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-03T10:28:30.000Z",
         "category": "news",
         "categoryConfidence": 1,
-        "categorySignal": 0,
+        "categorySignal": 5.3,
         "tags": [
-          "gpu"
+          "ai"
         ],
-        "author": "Lauren Feiner",
+        "author": "Jess Weatherbed",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.043,
+        "rank": 1.069,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.82,
+          "recency": 0.847,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1025,34 +1014,66 @@
         "section": "news"
       },
       {
-        "id": "a6aa1ba39c50",
-        "title": "Frontier AI Lab Rumored to Have Cracked Advanced Cryptography",
-        "url": "https://www.techpowerup.com/355439/frontier-ai-lab-rumored-to-have-cracked-advanced-cryptography",
-        "source": "TechPowerUp",
-        "sourceId": "techpowerup",
+        "id": "2ebee520b4d2",
+        "title": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
+        "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+        "source": "Wired",
+        "sourceId": "wired",
         "sourceKind": "rss",
-        "summary": "A frontier AI lab is rumored to have cracked advanced cryptography used in critical banking and financial infrastructure, with some sources suggesting that RSA 2048-bit and essentially all elliptical curve cryptography seems to have been cracked by a frontier AI model that's under development.",
-        "image": "https://www.techpowerup.com/img/VDB4mQCRJhhz06FK.jpg",
-        "publishedAt": "2026-12-03T07:06:23.000Z",
+        "summary": "Mike Benz pushed conspiracy theories that helped inspire DOGE to destroy USAID. Then the government hired him. The result? The release of files that have put people at risk all over the world.",
+        "image": "https://media.wired.com/photos/6b0de95e6288ff43dc95ad82/master/pass/113026-usaid-files.jpg",
+        "publishedAt": "2026-12-03T10:30:00.000Z",
         "category": "news",
-        "categoryConfidence": 0.81,
-        "categorySignal": 2.4,
+        "categoryConfidence": 0.52,
+        "categorySignal": 0,
         "tags": [
-          "ai"
+          "release"
         ],
-        "author": "btarunr",
-        "score": 0.95,
-        "site": "https://www.techpowerup.com",
-        "rank": 1.041,
+        "author": "Vittoria Elliott, Molly Knight Raskin",
+        "score": 1,
+        "site": "https://www.wired.com",
+        "rank": 1.047,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.848,
+          "recency": 0.847,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": -0.008
+          "editorial": 0
+        },
+        "section": "news"
+      },
+      {
+        "id": "c7d7e290af20",
+        "title": "The Peripheral Challenge Of Physical AI",
+        "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+        "source": "Semiconductor Engineering",
+        "sourceId": "semieng",
+        "sourceKind": "rss",
+        "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.",
+        "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Cadence_Peripheral-Challenge-Physical-AI-fig1.webp?resize=1201%2C805&#038;ssl=1",
+        "publishedAt": "2026-12-03T08:03:36.000Z",
+        "category": "news",
+        "categoryConfidence": 0.73,
+        "categorySignal": 1.25,
+        "tags": [
+          "ai"
+        ],
+        "author": "Joe Chen",
+        "score": 1.1,
+        "site": "https://semiengineering.com/",
+        "rank": 1.047,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.832,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.015
         },
         "section": "news"
       }
@@ -1080,16 +1101,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50730306",
         "stats": {
-          "points": 146,
-          "comments": 57
+          "points": 152,
+          "comments": 58
         },
-        "rank": 1.346,
+        "rank": 1.33,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.758,
-          "hnPoints": 146,
-          "hn": 0.433,
+          "recency": 0.738,
+          "hnPoints": 152,
+          "hn": 0.437,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -1103,7 +1124,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "95 points and 19 comments on Hacker News. Source: praveenperera.com",
+        "summary": "96 points and 19 comments on Hacker News. Source: praveenperera.com",
         "image": "",
         "publishedAt": "2026-12-02T15:51:19.000Z",
         "category": "devices",
@@ -1118,16 +1139,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50730725",
         "stats": {
-          "points": 95,
+          "points": 96,
           "comments": 19
         },
-        "rank": 1.311,
+        "rank": 1.293,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.76,
-          "hnPoints": 95,
-          "hn": 0.396,
+          "recency": 0.74,
+          "hnPoints": 96,
+          "hn": 0.397,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -1135,30 +1156,62 @@
         "section": "devices"
       },
       {
-        "id": "a7e04eb81ab8",
-        "title": "More OnePlus Pad Go 2r specs appear in a Google Play Console listing",
-        "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php",
+        "id": "c90c010875ed",
+        "title": "Amazon just broke its own record for the largest launch contract in history",
+        "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+        "source": "Ars Technica",
+        "sourceId": "ars",
+        "sourceKind": "rss",
+        "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg",
+        "publishedAt": "2026-12-03T10:31:08.000Z",
+        "category": "devices",
+        "categoryConfidence": 0.82,
+        "categorySignal": 2.65,
+        "tags": [
+          "release"
+        ],
+        "author": "Stephen Clark",
+        "score": 1.12,
+        "site": "https://arstechnica.com",
+        "rank": 1.065,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.847,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.018
+        },
+        "section": "devices"
+      },
+      {
+        "id": "80a1d512247b",
+        "title": "nubia S3 unveiled with a 120Hz screen and 50MP camera",
+        "url": "https://www.gsmarena.com/nubia_s3_features_price_sale_date-news-75750.php",
         "source": "GSMArena",
         "sourceId": "gsmarena",
         "sourceKind": "rss",
-        "summary": "We've already seen the OnePlus Pad Go 2r in Google's supported devices list, and it also recently showed up in the Geekbench database with the MediaTek Helio G99 chipset, 6GB of RAM, and Android 17.",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-pad-go-2r-google-play-console/-184x111/gsmarena_000.jpg",
-        "publishedAt": "2026-12-03T05:38:02.000Z",
+        "summary": "nubia has unveiled a new sub-$200 5G smartphone called the nubia S3. The nubia S3 is powered by the Unisoc T8300 SoC, paired with 4GB of RAM. It runs Android 16 out of the box and has 128GB of onboard storage, expandable by up to 1TB via a microSD card.",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/nubia-s3-official/-184x111/gsmarena_001.jpg",
+        "publishedAt": "2026-12-03T10:42:02.000Z",
         "category": "devices",
-        "categoryConfidence": 0.66,
-        "categorySignal": 2,
+        "categoryConfidence": 0.88,
+        "categorySignal": 4.45,
         "tags": [
-          "mobile",
-          "gaming"
+          "chips",
+          "mobile"
         ],
         "author": "",
         "score": 1,
         "site": "https://www.gsmarena.com/",
-        "rank": 1.039,
+        "rank": 1.048,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.839,
+          "recency": 0.848,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1168,103 +1221,98 @@
         "section": "devices"
       },
       {
-        "id": "c5aa543d926d",
-        "title": "Microsoft Office 2024 Professional Plus Drops to $39.97",
-        "url": "https://www.techpowerup.com/355357/microsoft-office-2024-professional-plus-drops-to-usd-39-97",
-        "source": "TechPowerUp",
-        "sourceId": "techpowerup",
+        "id": "f7fe6abce593",
+        "title": "Survey reveals users overwhelmingly want RCS to work beyond Google Messages",
+        "url": "https://www.androidauthority.com/google-open-rcs-apis-third-party-apps-poll-results-3742510/",
+        "source": "Android Authority",
+        "sourceId": "androidauthority",
         "sourceKind": "rss",
-        "summary": "Need the full Office desktop suite on a Windows machine without signing up for Microsoft 365? Get Microsoft Office 2024 Professional Plus for Windows for $39.97 (reg. $249.99) while the early Black Friday price holds.",
-        "image": "https://www.techpowerup.com/img/vNlVnm0TgnrkXlhR.jpg",
-        "publishedAt": "2026-12-03T06:33:42.000Z",
+        "summary": "Readers are sick and tired of Google's app or nothing for RCS.",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2025/03/Google-Messages-upcoming-Redesign_1-scaled.jpg",
+        "publishedAt": "2026-12-03T10:40:47.000Z",
         "category": "devices",
         "categoryConfidence": 1,
         "categorySignal": 0,
         "tags": [],
-        "author": "btarunr",
-        "score": 0.95,
-        "site": "https://www.techpowerup.com",
-        "rank": 1.037,
+        "author": "Andy Walker",
+        "score": 0.92,
+        "site": "https://www.androidauthority.com/",
+        "rank": 1.036,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.845,
+          "recency": 0.848,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": -0.008
-        },
-        "section": "devices"
-      },
-      {
-        "id": "8464682f315d",
-        "title": "(PR) TerraMaster Introduces D4-321 4-Bay DAS with 10Gbps USB Connectivity and Up to 128TB Capacity",
-        "url": "https://www.techpowerup.com/355026/terramaster-introduces-d4-321-4-bay-das-with-10gbps-usb-connectivity-and-up-to-128tb-capacity",
-        "source": "TechPowerUp",
-        "sourceId": "techpowerup",
-        "sourceKind": "rss",
-        "summary": "TerraMaster, a provider of network-attached storage (NAS) and direct-attached storage (DAS) solutions, today announced the D4-321, a four-bay DAS enclosure designed for content creators, home users, small businesses and professionals managing large volumes of data.",
-        "image": "https://www.techpowerup.com/img/xUrFYPTTcHNpRum3.jpg",
-        "publishedAt": "2026-12-03T06:01:00.000Z",
-        "category": "devices",
-        "categoryConfidence": 1,
-        "categorySignal": 0,
-        "tags": [
-          "release"
-        ],
-        "author": "btarunr",
-        "score": 0.95,
-        "site": "https://www.techpowerup.com",
-        "rank": 1.034,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.842,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.008
+          "editorial": -0.012
         },
         "section": "devices"
       }
     ],
     "semiconductors": [
       {
-        "id": "2ce1c1170863",
-        "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-        "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-        "source": "Hacker News",
-        "sourceId": "hackernews",
-        "sourceKind": "hackernews",
-        "summary": "133 points and 46 comments on Hacker News. Source: spectrum.ieee.org",
-        "image": "",
-        "publishedAt": "2026-12-01T20:30:45.000Z",
+        "id": "69202c3aecac",
+        "title": "Securing Ethernet All The Way To The Automotive Edge",
+        "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+        "source": "Semiconductor Engineering",
+        "sourceId": "semieng",
+        "sourceKind": "rss",
+        "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach.",
+        "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Rambus_Securing-Ethernet-Automotive-Edge-fig1.webp?resize=1643%2C632&#038;ssl=1",
+        "publishedAt": "2026-12-03T08:05:01.000Z",
         "category": "semiconductors",
-        "categoryConfidence": 0.58,
-        "categorySignal": 1.25,
+        "categoryConfidence": 0.52,
+        "categorySignal": 0,
         "tags": [
-          "hackernews"
+          "security"
         ],
-        "author": "hasheddan",
-        "score": 1.5,
-        "site": "https://news.ycombinator.com",
-        "discussionUrl": "https://news.ycombinator.com/item?id=50720630",
-        "stats": {
-          "points": 133,
-          "comments": 46
-        },
-        "rank": 1.241,
+        "author": "Vincent van der Leest",
+        "score": 1.1,
+        "site": "https://semiengineering.com/",
+        "rank": 1.047,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.661,
-          "hnPoints": 133,
-          "hn": 0.425,
-          "presentation": 0.08,
+          "recency": 0.832,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
           "preprint": 0,
-          "editorial": 0.075
+          "editorial": 0.015
+        },
+        "section": "semiconductors"
+      },
+      {
+        "id": "c7baee72861c",
+        "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+        "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+        "source": "Semiconductor Engineering",
+        "sourceId": "semieng",
+        "sourceKind": "rss",
+        "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications.",
+        "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Siemens_chiplet-innovation-UCIe-4-fig1.webp?resize=1536%2C1024&#038;ssl=1",
+        "publishedAt": "2026-12-03T08:04:06.000Z",
+        "category": "semiconductors",
+        "categoryConfidence": 0.74,
+        "categorySignal": 4,
+        "tags": [
+          "ai"
+        ],
+        "author": "Kartik Sahajpal",
+        "score": 1.1,
+        "site": "https://semiengineering.com/",
+        "rank": 1.047,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.832,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.015
         },
         "section": "semiconductors"
       },
@@ -1285,11 +1333,11 @@
         "author": "Jhet Borja",
         "score": 1.05,
         "site": "https://www.tomshardware.com/feeds.xml",
-        "rank": 0.999,
+        "rank": 0.979,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.791,
+          "recency": 0.771,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1317,11 +1365,11 @@
         "author": "EE Times",
         "score": 1.05,
         "site": "https://www.eetimes.com/",
-        "rank": 0.997,
+        "rank": 0.977,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.79,
+          "recency": 0.769,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1347,46 +1395,16 @@
         "author": "DrUsmanSaleem",
         "score": 0.95,
         "site": "https://www.techpowerup.com",
-        "rank": 0.996,
+        "rank": 0.976,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.804,
+          "recency": 0.783,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
           "editorial": -0.008
-        },
-        "section": "semiconductors"
-      },
-      {
-        "id": "bda6e5526ff0",
-        "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
-        "url": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
-        "source": "EE Times",
-        "sourceId": "eetimes",
-        "sourceKind": "rss",
-        "summary": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses.",
-        "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_286166543-e1796244939928.jpeg",
-        "publishedAt": "2026-12-02T20:58:04.000Z",
-        "category": "semiconductors",
-        "categoryConfidence": 1,
-        "categorySignal": 0.7,
-        "tags": [],
-        "author": "EE Times",
-        "score": 1.05,
-        "site": "https://www.eetimes.com/",
-        "rank": 0.996,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.788,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": 0.008
         },
         "section": "semiconductors"
       }
@@ -1399,7 +1417,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "204 points and 137 comments on Hacker News. Source: twitter.com",
+        "summary": "215 points and 155 comments on Hacker News. Source: twitter.com",
         "image": "",
         "publishedAt": "2026-12-02T17:42:25.000Z",
         "category": "games",
@@ -1414,16 +1432,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50732593",
         "stats": {
-          "points": 204,
-          "comments": 137
+          "points": 215,
+          "comments": 155
         },
-        "rank": 1.387,
+        "rank": 1.372,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.77,
-          "hnPoints": 204,
-          "hn": 0.462,
+          "recency": 0.75,
+          "hnPoints": 215,
+          "hn": 0.467,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -1431,26 +1449,57 @@
         "section": "games"
       },
       {
-        "id": "45e9192232f2",
-        "title": "Yo-kai Watch 4 Localisation Was \"Serious\" - Ex Level-5 Employee Explains Why The Fourth Entry Got Cancelled In The West",
-        "url": "https://www.nintendolife.com/news/2026/12/yo-kai-watch-4-localisation-was-serious-ex-level-5-employee-explains-why-the-fourth-entry-got-cancelled-in-the-west",
-        "source": "Nintendo Life",
-        "sourceId": "nintendolife",
+        "id": "1980dadc3519",
+        "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+        "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+        "source": "Tom's Hardware",
+        "sourceId": "toms",
         "sourceKind": "rss",
-        "summary": "And how \"one specific reason\" tied to Nintendo allegedly played a part. Yo-kai Watch 4 never got its local release in the end, and if you're wondering what happened, former Level-5 Abby graphics designer Matt Matoba has now reportedly shed some light on the situation.",
-        "image": "https://images.nintendolife.com/ff49c46c1ddd0/large.jpg",
-        "publishedAt": "2026-12-03T06:55:00.000Z",
+        "summary": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
+        "image": "https://cdn.mos.cms.futurecdn.net/9B3425Eqf34eo34UkHiRsH-1920-80.png",
+        "publishedAt": "2026-12-03T10:54:09.000Z",
         "category": "games",
-        "categoryConfidence": 0.78,
-        "categorySignal": 1.75,
+        "categoryConfidence": 0.53,
+        "categorySignal": 4.65,
         "tags": [
-          "release",
           "gaming"
         ],
-        "author": "",
-        "score": 0.9,
-        "site": "https://www.nintendolife.com/feeds/latest",
-        "rank": 1.032,
+        "author": "Ben Stockton",
+        "score": 1.05,
+        "site": "https://www.tomshardware.com/feeds.xml",
+        "rank": 1.057,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.849,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.008
+        },
+        "section": "games"
+      },
+      {
+        "id": "d6dc8ae6e3f6",
+        "title": "British Esports Federation and Loughborough University form parliamentary group to support UK esports",
+        "url": "https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports",
+        "source": "GamesIndustry.biz",
+        "sourceId": "gamesindustry",
+        "sourceKind": "rss",
+        "summary": "A UK parliamentary group has been formed to support esports and physical sports played in virtual settings.",
+        "image": "https://assetsio.gnwcdn.com/appg.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "publishedAt": "2026-12-03T10:26:30.000Z",
+        "category": "games",
+        "categoryConfidence": 1,
+        "categorySignal": 11.75,
+        "tags": [
+          "esports"
+        ],
+        "author": "Sophie McEvoy",
+        "score": 1.05,
+        "site": "https://www.gamesindustry.biz/feed",
+        "rank": 1.054,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
@@ -1459,105 +1508,67 @@
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": -0.015
+          "editorial": 0.008
         },
         "section": "games"
       },
       {
-        "id": "87729958ee31",
-        "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-        "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-        "source": "The Verge",
-        "sourceId": "verge",
+        "id": "e4bc70dfdf41",
+        "title": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
+        "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+        "source": "Tom's Hardware",
+        "sourceId": "toms",
         "sourceKind": "rss",
-        "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and...",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-02T23:27:44.000Z",
+        "summary": "Microsoft’s DirectStorage 1.4 and GACL 1.2 bring Zstd compression and texture conditioning for smaller Windows game assets.",
+        "image": "https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-1920-80.jpg",
+        "publishedAt": "2026-12-03T10:00:00.000Z",
         "category": "games",
-        "categoryConfidence": 0.86,
-        "categorySignal": 3.7,
-        "tags": [
-          "release",
-          "gaming"
-        ],
-        "author": "Jay Peters",
-        "score": 1.15,
-        "site": "https://www.theverge.com",
-        "rank": 1.025,
+        "categoryConfidence": 0.78,
+        "categorySignal": 1.95,
+        "tags": [],
+        "author": "Shane Downing",
+        "score": 1.05,
+        "site": "https://www.tomshardware.com/feeds.xml",
+        "rank": 1.051,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.803,
+          "recency": 0.844,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": 0.022
+          "editorial": 0.008
         },
         "section": "games"
       },
       {
-        "id": "b4826abe283e",
-        "title": "Nintendo Mobile Game 'Pictonico' Adds Game Pack Vol. 3 And Pet Face Support",
-        "url": "https://www.nintendolife.com/news/2026/12/nintendo-mobile-game-pictonico-adds-game-pack-vol-3-and-pet-face-support",
-        "source": "Nintendo Life",
-        "sourceId": "nintendolife",
+        "id": "408d900d19c1",
+        "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+        "source": "Eurogamer",
+        "sourceId": "eurogamer",
         "sourceKind": "rss",
-        "summary": "Put your pets in the game! As you might recall, Nintendo surprised fans earlier this year with the release of its new WarioWare-like title, Pictonico! on mobile. This free-to-play started with two paid volumes of minigames, and in an update this week, it's added a third volume.",
-        "image": "https://images.nintendolife.com/3ef102db4dbff/large.jpg",
-        "publishedAt": "2026-12-03T04:30:00.000Z",
+        "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there. Rockstar has revealed that when it started working on a sequel to GTA 5 - which featured three playable characters - the developer thought the...",
+        "image": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=690&quality=85&format=jpg&auto=webp",
+        "publishedAt": "2026-12-03T09:32:20.000Z",
         "category": "games",
-        "categoryConfidence": 0.95,
-        "categorySignal": 11.45,
-        "tags": [
-          "release",
-          "gaming"
-        ],
-        "author": "",
-        "score": 0.9,
-        "site": "https://www.nintendolife.com/feeds/latest",
-        "rank": 1.017,
+        "categoryConfidence": 0.99,
+        "categorySignal": 28.3,
+        "tags": [],
+        "author": "Sherif Saed",
+        "score": 1.02,
+        "site": "https://www.eurogamer.net/feed",
+        "rank": 1.044,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.832,
+          "recency": 0.841,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": -0.015
-        },
-        "section": "games"
-      },
-      {
-        "id": "2c96832d91fa",
-        "title": "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
-        "url": "https://www.polygon.com/powerwash-simulator-2-cozy-games-no-farming-combat/",
-        "source": "Polygon",
-        "sourceId": "polygon",
-        "sourceKind": "rss",
-        "summary": "PowerWash Simulator 2 skips farming, combat, and big drama, and still ranks among the coziest games around",
-        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/powerwash-simulator-2-dirty-dj-booth.png",
-        "publishedAt": "2026-12-03T02:00:18.000Z",
-        "category": "games",
-        "categoryConfidence": 1,
-        "categorySignal": 4.7,
-        "tags": [
-          "gaming"
-        ],
-        "author": "Rebecca Corgan",
-        "score": 0.98,
-        "site": "https://www.polygon.com ",
-        "rank": 1.015,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.818,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.003
+          "editorial": 0.003
         },
         "section": "games"
       }
@@ -1573,10 +1584,10 @@
         "sourceKind": "github",
         "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "image": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "publishedAt": "2026-12-03T07:22:27Z",
+        "publishedAt": "2026-12-03T10:57:41Z",
         "createdAt": "2026-03-17T03:28:57Z",
-        "pushedAt": "2026-12-03T07:22:27Z",
-        "updatedAt": "2026-12-03T07:23:22Z",
+        "pushedAt": "2026-12-03T10:57:41Z",
+        "updatedAt": "2026-12-03T10:59:56Z",
         "category": "opensource",
         "tags": [],
         "language": "TypeScript",
@@ -1590,9 +1601,9 @@
           "ghostty",
           "grok-bot"
         ],
-        "stars": 152620,
-        "forks": 9811,
-        "openIssues": 10515,
+        "stars": 153115,
+        "forks": 9836,
+        "openIssues": 10532,
         "license": "MIT",
         "homepage": "https://orca.dev",
         "isNew": false,
@@ -1600,15 +1611,15 @@
         "score": 1.14,
         "site": "https://github.com",
         "stats": {
-          "stars": 152620,
-          "forks": 9811
+          "stars": 153115,
+          "forks": 9836
         },
-        "starsGained": 4354,
+        "starsGained": 4849,
         "starsGainedMeasured": true,
         "historyDays": 2,
         "rank": 3.053,
         "rankParts": {
-          "starsGained": 4354,
+          "starsGained": 4849,
           "growth": 1.5,
           "total": 0.864,
           "active": 0.25,
@@ -1626,10 +1637,10 @@
         "sourceKind": "github",
         "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
         "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-        "publishedAt": "2026-12-03T07:23:14Z",
+        "publishedAt": "2026-12-03T10:57:22Z",
         "createdAt": "2026-04-14T00:51:32Z",
-        "pushedAt": "2026-12-03T07:23:14Z",
-        "updatedAt": "2026-12-03T07:22:01Z",
+        "pushedAt": "2026-12-03T10:57:22Z",
+        "updatedAt": "2026-12-03T10:59:47Z",
         "category": "opensource",
         "tags": [
           "ai",
@@ -1648,9 +1659,9 @@
           "dsh-plugin",
           "html"
         ],
-        "stars": 487676,
-        "forks": 118021,
-        "openIssues": 1189,
+        "stars": 487899,
+        "forks": 118060,
+        "openIssues": 1192,
         "license": "MIT",
         "homepage": "https://rea.tools",
         "isNew": false,
@@ -1658,16 +1669,16 @@
         "score": 1.24,
         "site": "https://github.com",
         "stats": {
-          "stars": 487676,
-          "forks": 118021
+          "stars": 487899,
+          "forks": 118060
         },
-        "starsGained": 2351,
+        "starsGained": 2574,
         "starsGainedMeasured": true,
         "historyDays": 2,
-        "rank": 3,
+        "rank": 3.022,
         "rankParts": {
-          "starsGained": 2351,
-          "growth": 1.405,
+          "starsGained": 2574,
+          "growth": 1.421,
           "total": 0.948,
           "active": 0.25,
           "isNew": 0
@@ -1684,10 +1695,10 @@
         "sourceKind": "github",
         "summary": "No description provided.",
         "image": "https://avatars.githubusercontent.com/u/155425657?v=4",
-        "publishedAt": "2026-12-03T07:17:31Z",
+        "publishedAt": "2026-12-03T10:53:17Z",
         "createdAt": "2026-11-27T20:42:34Z",
-        "pushedAt": "2026-12-03T07:17:31Z",
-        "updatedAt": "2026-12-03T07:20:54Z",
+        "pushedAt": "2026-12-03T10:53:17Z",
+        "updatedAt": "2026-12-03T10:59:30Z",
         "category": "opensource",
         "tags": [
           "new-all",
@@ -1695,29 +1706,84 @@
         ],
         "language": "Rust",
         "topics": [],
-        "stars": 5846,
-        "forks": 761,
-        "openIssues": 66,
+        "stars": 5975,
+        "forks": 774,
+        "openIssues": 64,
         "license": "MIT",
         "homepage": "",
         "isNew": true,
-        "ageDays": 5,
-        "score": 1.25,
+        "ageDays": 6,
+        "score": 1.26,
         "site": "https://github.com",
         "stats": {
-          "stars": 5846,
-          "forks": 761
+          "stars": 5975,
+          "forks": 774
         },
-        "starsGained": 3387,
+        "starsGained": 3516,
         "starsGainedMeasured": true,
         "historyDays": 2,
-        "rank": 2.921,
+        "rank": 2.931,
         "rankParts": {
-          "starsGained": 3387,
-          "growth": 1.471,
-          "total": 0.628,
+          "starsGained": 3516,
+          "growth": 1.478,
+          "total": 0.629,
           "active": 0.25,
           "isNew": 0.12
+        },
+        "section": "opensource"
+      },
+      {
+        "id": "938a4ccfcef9",
+        "fullName": "pingdotgg/t3code",
+        "title": "pingdotgg/t3code",
+        "url": "https://github.com/pingdotgg/t3code",
+        "source": "GitHub",
+        "sourceId": "github",
+        "sourceKind": "github",
+        "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "image": "https://avatars.githubusercontent.com/u/89191727?v=4",
+        "publishedAt": "2026-12-03T10:58:10Z",
+        "createdAt": "2026-02-08T23:46:22Z",
+        "pushedAt": "2026-12-03T10:58:10Z",
+        "updatedAt": "2026-12-03T10:59:11Z",
+        "category": "opensource",
+        "tags": [
+          "ai"
+        ],
+        "language": "TypeScript",
+        "topics": [
+          "agent-orchestration",
+          "agents",
+          "ai",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "code",
+          "vibe-coding"
+        ],
+        "stars": 87933,
+        "forks": 15257,
+        "openIssues": 4243,
+        "license": "MIT",
+        "homepage": "https://t3.codes",
+        "isNew": false,
+        "ageDays": 297,
+        "score": 1.09,
+        "site": "https://github.com",
+        "stats": {
+          "stars": 87933,
+          "forks": 15257
+        },
+        "starsGained": 2491,
+        "starsGainedMeasured": true,
+        "historyDays": 2,
+        "rank": 2.902,
+        "rankParts": {
+          "starsGained": 2491,
+          "growth": 1.415,
+          "total": 0.824,
+          "active": 0.25,
+          "isNew": 0
         },
         "section": "opensource"
       },
@@ -1731,10 +1797,10 @@
         "sourceKind": "github",
         "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "image": "https://avatars.githubusercontent.com/u/135057108?v=4",
-        "publishedAt": "2026-12-02T15:41:06Z",
+        "publishedAt": "2026-12-03T09:04:56Z",
         "createdAt": "2024-04-15T21:02:29Z",
-        "pushedAt": "2026-12-02T15:41:06Z",
-        "updatedAt": "2026-12-03T07:19:28Z",
+        "pushedAt": "2026-12-03T09:04:56Z",
+        "updatedAt": "2026-12-03T10:59:34Z",
         "category": "opensource",
         "tags": [
           "ai",
@@ -1751,83 +1817,28 @@
           "data-extraction",
           "html-to-markdown"
         ],
-        "stars": 215680,
-        "forks": 11501,
-        "openIssues": 871,
+        "stars": 215819,
+        "forks": 11503,
+        "openIssues": 873,
         "license": "AGPL-3.0",
         "homepage": "https://firecrawl.dev",
         "isNew": false,
-        "ageDays": 961,
+        "ageDays": 962,
         "score": 1.17,
         "site": "https://github.com",
         "stats": {
-          "stars": 215680,
-          "forks": 11501
+          "stars": 215819,
+          "forks": 11503
         },
-        "starsGained": 1645,
+        "starsGained": 1784,
         "starsGainedMeasured": true,
         "historyDays": 2,
-        "rank": 2.848,
+        "rank": 2.878,
         "rankParts": {
-          "starsGained": 1645,
-          "growth": 1.34,
+          "starsGained": 1784,
+          "growth": 1.355,
           "total": 0.889,
-          "active": 0.239,
-          "isNew": 0
-        },
-        "section": "opensource"
-      },
-      {
-        "id": "89fa0f04c591",
-        "fullName": "affaan-m/ECC",
-        "title": "affaan-m/ECC",
-        "url": "https://github.com/affaan-m/ECC",
-        "source": "GitHub",
-        "sourceId": "github",
-        "sourceKind": "github",
-        "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "image": "https://avatars.githubusercontent.com/u/124439313?v=4",
-        "publishedAt": "2026-12-01T22:33:12Z",
-        "createdAt": "2026-01-18T00:51:51Z",
-        "pushedAt": "2026-12-01T22:33:12Z",
-        "updatedAt": "2026-12-03T07:15:25Z",
-        "category": "opensource",
-        "tags": [
-          "active-popular"
-        ],
-        "language": "JavaScript",
-        "topics": [
-          "ai-agents",
-          "anthropic",
-          "claude",
-          "claude-code",
-          "developer-tools",
-          "llm",
-          "mcp",
-          "productivity"
-        ],
-        "stars": 315480,
-        "forks": 46239,
-        "openIssues": 266,
-        "license": "MIT",
-        "homepage": "https://ecc.tools",
-        "isNew": false,
-        "ageDays": 319,
-        "score": 1.2,
-        "site": "https://github.com",
-        "stats": {
-          "stars": 315480,
-          "forks": 46239
-        },
-        "starsGained": 1535,
-        "starsGainedMeasured": true,
-        "historyDays": 2,
-        "rank": 2.845,
-        "rankParts": {
-          "starsGained": 1535,
-          "growth": 1.328,
-          "total": 0.916,
-          "active": 0.227,
+          "active": 0.249,
           "isNew": 0
         },
         "section": "opensource"
@@ -1856,16 +1867,16 @@
           "devices",
           "hardware"
         ],
-        "views": 230377,
+        "views": 243707,
         "embedUrl": "https://www.youtube-nocookie.com/embed/mFbO8RIJNWQ",
         "channelUrl": "https://www.youtube.com/channel/UCI8iQa1hv7oV_Z8D35vVuSg",
         "weight": 1.1,
-        "ageDays": 0.9,
-        "videoScore": 0.913,
-        "rank": 0.913,
+        "ageDays": 1,
+        "videoScore": 0.907,
+        "rank": 0.907,
         "rankParts": {
-          "videoScore": 0.913,
-          "views": 230377
+          "videoScore": 0.907,
+          "views": 243707
         },
         "section": "videos"
       },
@@ -1889,16 +1900,16 @@
           "video",
           "semiconductors"
         ],
-        "views": 747817,
+        "views": 754649,
         "embedUrl": "https://www.youtube-nocookie.com/embed/g6mOO3D9Mkc",
         "channelUrl": "https://www.youtube.com/channel/UC1LpsuAUaKoMzzJSEt5WImw",
         "weight": 1.2,
-        "ageDays": 3.3,
-        "videoScore": 0.898,
-        "rank": 0.898,
+        "ageDays": 3.5,
+        "videoScore": 0.891,
+        "rank": 0.891,
         "rankParts": {
-          "videoScore": 0.898,
-          "views": 747817
+          "videoScore": 0.891,
+          "views": 754649
         },
         "section": "videos"
       },
@@ -1924,16 +1935,16 @@
           "engineering",
           "science"
         ],
-        "views": 106050,
+        "views": 119533,
         "embedUrl": "https://www.youtube-nocookie.com/embed/wWyB3UKfO0c",
         "channelUrl": "https://www.youtube.com/channel/UCivA7_KLKWo43tFcCkFvydw",
         "weight": 1.1,
-        "ageDays": 1.1,
-        "videoScore": 0.885,
-        "rank": 0.885,
+        "ageDays": 1.3,
+        "videoScore": 0.88,
+        "rank": 0.88,
         "rankParts": {
-          "videoScore": 0.885,
-          "views": 106050
+          "videoScore": 0.88,
+          "views": 119533
         },
         "section": "videos"
       },
@@ -1957,16 +1968,16 @@
           "video",
           "dev"
         ],
-        "views": 761794,
+        "views": 925004,
         "embedUrl": "https://www.youtube-nocookie.com/embed/_uakNjlJ718",
         "channelUrl": "https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA",
         "weight": 1,
-        "ageDays": 0.5,
-        "videoScore": 0.875,
-        "rank": 0.875,
+        "ageDays": 0.6,
+        "videoScore": 0.872,
+        "rank": 0.872,
         "rankParts": {
-          "videoScore": 0.875,
-          "views": 761794
+          "videoScore": 0.872,
+          "views": 925004
         },
         "section": "videos"
       },
@@ -1992,16 +2003,16 @@
           "devices",
           "hardware"
         ],
-        "views": 927770,
+        "views": 1084001,
         "embedUrl": "https://www.youtube-nocookie.com/embed/9Kz-qwby4Ew",
         "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
         "weight": 1,
-        "ageDays": 0.6,
-        "videoScore": 0.874,
-        "rank": 0.874,
+        "ageDays": 0.7,
+        "videoScore": 0.87,
+        "rank": 0.87,
         "rankParts": {
-          "videoScore": 0.874,
-          "views": 927770
+          "videoScore": 0.87,
+          "views": 1084001
         },
         "section": "videos"
       }
@@ -2032,11 +2043,11 @@
           "points": 714,
           "comments": 160
         },
-        "rank": 1.37,
+        "rank": 1.353,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.644,
+          "recency": 0.627,
           "hnPoints": 714,
           "hn": 0.571,
           "presentation": 0.08,
@@ -2066,16 +2077,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50736332",
         "stats": {
-          "points": 68,
-          "comments": 16
+          "points": 71,
+          "comments": 19
         },
-        "rank": 1.313,
+        "rank": 1.296,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.79,
-          "hnPoints": 68,
-          "hn": 0.368,
+          "recency": 0.77,
+          "hnPoints": 71,
+          "hn": 0.371,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -2099,11 +2110,11 @@
         "author": "Simon Sharwood",
         "score": 0.98,
         "site": "https://www.theregister.com",
-        "rank": 1.022,
+        "rank": 1.001,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.825,
+          "recency": 0.804,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -2133,22 +2144,22 @@
         ],
         "author": "Lauren Lee👩🏼‍💻",
         "readingTime": 4,
-        "score": 1.0631256001588048,
+        "score": 1.0737371134703677,
         "site": "https://dev.to",
         "stats": {
-          "reactions": 18,
+          "reactions": 21,
           "comments": 0
         },
-        "rank": 0.993,
+        "rank": 0.974,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.783,
+          "recency": 0.763,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
-          "editorial": 0.009
+          "editorial": 0.011
         },
         "section": "dev"
       },
@@ -2169,11 +2180,11 @@
         "author": "Robert Krzaczyński",
         "score": 0.98,
         "site": "https://www.infoq.com",
-        "rank": 0.97,
+        "rank": 0.95,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.773,
+          "recency": 0.753,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -2397,7 +2408,7 @@
   },
   "counts": {
     "devices": 110,
-    "semiconductors": 70,
+    "semiconductors": 63,
     "news": 140,
     "games": 90,
     "opensource": 150,

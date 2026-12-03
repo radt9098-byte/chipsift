@@ -193,6 +193,33 @@ export function Icon({ name, className = "h-4 w-4", strokeWidth = 1.8, ...props 
           <path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18" />
         </svg>
       );
+    case "user":
+      return (
+        <svg {...common}>
+          <circle cx="12" cy="8" r="3.6" />
+          <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+        </svg>
+      );
+    case "logout":
+      return (
+        <svg {...common}>
+          <path d="M14 4h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4" />
+          <path d="M10 8l-4 4 4 4M6 12h9" />
+        </svg>
+      );
+    case "cloud-check":
+      return (
+        <svg {...common}>
+          <path d="M6.5 18a4 4 0 0 1 .3-8 5.5 5.5 0 0 1 10.5 1.4A3.6 3.6 0 0 1 17.5 18h-11Z" />
+          <path d="m9.5 13.5 1.7 1.7 3.3-3.4" />
+        </svg>
+      );
+    case "cloud":
+      return (
+        <svg {...common}>
+          <path d="M6.5 18a4 4 0 0 1 .3-8 5.5 5.5 0 0 1 10.5 1.4A3.6 3.6 0 0 1 17.5 18h-11Z" />
+        </svg>
+      );
     default:
       return null;
   }

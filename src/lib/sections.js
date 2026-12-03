@@ -28,6 +28,15 @@ export const SECTIONS = [
     kind: "story",
   },
   {
+    id: "games",
+    slug: "games",
+    label: "Games",
+    short: "Games",
+    blurb: "Game news, releases, studios and the business of play",
+    accent: "lime",
+    kind: "story",
+  },
+  {
     id: "opensource",
     slug: "github",
     label: "Open Source & GitHub",
@@ -66,7 +75,16 @@ export const SECTIONS = [
 ];
 
 /** Homepage block order, exactly as specified. */
-export const HOME_ORDER = ["news", "devices", "semiconductors", "opensource", "videos", "dev", "courses"];
+export const HOME_ORDER = [
+  "news",
+  "devices",
+  "semiconductors",
+  "games",
+  "opensource",
+  "videos",
+  "dev",
+  "courses",
+];
 
 export const SECTION_BY_ID = Object.fromEntries(SECTIONS.map((section) => [section.id, section]));
 export const SECTION_BY_SLUG = Object.fromEntries(SECTIONS.map((section) => [section.slug, section]));
@@ -103,6 +121,17 @@ export const ACCENTS = {
     chip: "bg-violet-100 text-violet-800 dark:bg-violet-400/15 dark:text-violet-200",
     border: "hover:border-violet-400/50 dark:hover:border-violet-300/30",
     solid: "bg-violet-600 hover:bg-violet-500 dark:bg-violet-400 dark:hover:bg-violet-300",
+  },
+  lime: {
+    text: "text-lime-600 dark:text-lime-300",
+    bg: "bg-lime-50 dark:bg-lime-400/10",
+    ring: "ring-lime-500/20 dark:ring-lime-300/20",
+    dot: "bg-lime-500",
+    gradient: "from-lime-500/20 via-lime-500/5 to-transparent",
+    hover: "group-hover:text-lime-600 dark:group-hover:text-lime-300",
+    chip: "bg-lime-100 text-lime-800 dark:bg-lime-400/15 dark:text-lime-200",
+    border: "hover:border-lime-400/50 dark:hover:border-lime-300/30",
+    solid: "bg-lime-600 hover:bg-lime-500 dark:bg-lime-400 dark:hover:bg-lime-300",
   },
   amber: {
     text: "text-amber-600 dark:text-amber-300",

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 
 import { useTheme } from "./hooks/useTheme.js";
+import { useAuth } from "./hooks/useAuth.js";
 import { useBookmarks } from "./hooks/useBookmarks.js";
 import { useHome } from "./hooks/useData.js";
 import { SECTIONS, SECTION_BY_SLUG } from "./lib/sections.js";
@@ -14,13 +15,16 @@ import { SavedPanel } from "./components/SavedPanel.jsx";
 export default function App() {
   const home = useHome();
   const { theme, toggle } = useTheme();
+  const auth = useAuth();
   const {
     list: savedList,
     count: savedCount,
     toggle: toggleSaved,
     has: isSaved,
     clear: clearSaved,
-  } = useBookmarks();
+    syncing: savedSyncing,
+    syncError: savedSyncError,
+  } = useBookmarks({ signedIn: auth.signedIn, userId: auth.user?.id || null });
 
   const location = useLocation();
   const [searchOpen, setSearchOpen] = useState(false);
@@ -71,6 +75,7 @@ export default function App() {
     onToggleSaved: toggleSaved,
     counts,
     siteInfo,
+    auth,
     openSearch: () => setSearchOpen(true),
   };
 
@@ -90,6 +95,7 @@ export default function App() {
           activeSection={activeSection}
           savedCount={savedCount}
           theme={theme}
+          auth={auth}
           onToggleTheme={toggle}
           onOpenSaved={() => setSavedOpen(true)}
           onOpenSearch={() => setSearchOpen(true)}
@@ -112,6 +118,9 @@ export default function App() {
           items={savedList}
           onRemove={(id) => toggleSaved({ id })}
           onClear={clearSaved}
+          auth={auth}
+          syncing={savedSyncing}
+          syncError={savedSyncError}
         />
         <SourcesDialog
           open={sourcesOpen}

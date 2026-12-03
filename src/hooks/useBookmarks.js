@@ -1,6 +1,26 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+
+import { api } from "../lib/api.js";
 
 const STORAGE_KEY = "chipsift:bookmarks";
+const OWNER_KEY = "chipsift:bookmarks-owner";
+
+function readOwner() {
+  try {
+    return localStorage.getItem(OWNER_KEY) || null;
+  } catch {
+    return null;
+  }
+}
+
+function writeOwner(value) {
+  try {
+    if (value) localStorage.setItem(OWNER_KEY, value);
+    else localStorage.removeItem(OWNER_KEY);
+  } catch {
+    /* ignore */
+  }
+}
 
 function read() {
   try {
@@ -21,52 +41,158 @@ function write(value) {
   }
 }
 
-/**
- * Bookmarks stored in localStorage as { [id]: itemSnapshot } so the saved
- * list renders even for items that have rotated out of the daily feed.
- */
-export function useBookmarks() {
-  const [bookmarks, setBookmarks] = useState(read);
+/** Shape sent to the server, kept small: the fields the saved panel renders. */
+function toRecord(item) {
+  return {
+    id: item.id,
+    title: item.title,
+    url: item.url,
+    source: item.source,
+    summary: item.summary,
+    image: item.image,
+    publishedAt: item.publishedAt,
+    section: item.section || item.category,
+    savedAt: item.savedAt || new Date().toISOString(),
+    language: item.language,
+    stars: item.stars,
+    level: item.level,
+    provider: item.provider,
+  };
+}
 
+/**
+ * Bookmarks.
+ *
+ * Saving always works: the first click writes to localStorage and nothing waits
+ * on a network round trip. When a visitor is signed in the same change is also
+ * sent to the account, and the account's list becomes the source of truth — so
+ * a story saved on a phone appears on a laptop.
+ *
+ * The local copy is kept as a cache even when signed in: a cold load renders
+ * instantly, and the site still works if the API is unreachable.
+ */
+export function useBookmarks({ signedIn = false, userId = null } = {}) {
+  const [bookmarks, setBookmarks] = useState(read);
+  const [syncing, setSyncing] = useState(false);
+  const [syncError, setSyncError] = useState(null);
+
+  const signedInRef = useRef(signedIn);
+  signedInRef.current = signedIn;
+  const userIdRef = useRef(userId);
+  userIdRef.current = userId;
+
+  // The current map, readable synchronously. `toggle` must decide add-vs-remove
+  // and tell the server in the same tick, so it cannot wait for a re-render.
+  const bookmarksRef = useRef(bookmarks);
+  bookmarksRef.current = bookmarks;
+
+  const commit = useCallback((next) => {
+    bookmarksRef.current = next;
+    write(next);
+    setBookmarks(next);
+  }, []);
+
+  // Keep other tabs on the same device in step.
   useEffect(() => {
     const onStorage = (event) => {
-      if (event.key === STORAGE_KEY) setBookmarks(read());
+      if (event.key !== STORAGE_KEY) return;
+      const next = read();
+      bookmarksRef.current = next;
+      setBookmarks(next);
     };
     window.addEventListener("storage", onStorage);
     return () => window.removeEventListener("storage", onStorage);
   }, []);
 
-  const toggle = useCallback((item) => {
-    setBookmarks((current) => {
-      const next = { ...current };
-      if (next[item.id]) {
-        delete next[item.id];
-      } else {
-        next[item.id] = {
-          id: item.id,
-          title: item.title,
-          url: item.url,
-          source: item.source,
-          summary: item.summary,
-          image: item.image,
-          publishedAt: item.publishedAt,
-          section: item.section || item.category,
-          savedAt: new Date().toISOString(),
-          language: item.language,
-          stars: item.stars,
-          level: item.level,
-          provider: item.provider,
-        };
+  const applyServerList = useCallback(
+    (items) => {
+      const next = {};
+      for (const entry of items || []) {
+        if (!entry || !entry.id || !entry.payload) continue;
+        next[entry.id] = { ...entry.payload, id: entry.id, savedAt: entry.savedAt || entry.payload.savedAt };
       }
-      write(next);
-      return next;
-    });
-  }, []);
+      commit(next);
+    },
+    [commit],
+  );
+
+  /**
+   * Runs when the visitor becomes signed in: push everything saved on this
+   * device to the account, then take the merged list back. Nothing is deleted,
+   * so a device that has been collecting saves for months does not lose them.
+   *
+   * The local cache is tagged with the account that owns it. If someone else
+   * signs in on this device (a shared computer), the previous person's saves are
+   * not uploaded into the new account: the cache is replaced instead.
+   */
+  useEffect(() => {
+    if (!signedIn) return undefined;
+
+    let active = true;
+    setSyncing(true);
+    setSyncError(null);
+
+    const owner = readOwner();
+    const localItems = owner && userId && owner !== userId ? [] : Object.values(read());
+
+    api
+      .mergeBookmarks(localItems)
+      .then((data) => {
+        if (!active) return;
+        if (userId) writeOwner(userId);
+        applyServerList(data?.items);
+      })
+      .catch(() => {
+        if (!active) return;
+        // Offline or the API is unhappy: keep working locally and say so once.
+        setSyncError("Saved items are on this device only right now.");
+      })
+      .finally(() => {
+        if (active) setSyncing(false);
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [signedIn, userId, applyServerList]);
+
+  const toggle = useCallback(
+    (item) => {
+      const current = bookmarksRef.current;
+      const next = { ...current };
+      let removed;
+
+      if (current[item.id]) {
+        delete next[item.id];
+        removed = true;
+      } else {
+        next[item.id] = toRecord({ ...item, savedAt: new Date().toISOString() });
+        removed = false;
+      }
+
+      commit(next);
+
+      if (signedInRef.current) {
+        setSyncError(null);
+        if (removed) {
+          api.removeBookmark(item.id).catch(() => setSyncError("Could not update your account."));
+        } else {
+          api
+            .mergeBookmarks([next[item.id]])
+            .catch(() => setSyncError("Could not update your account."));
+        }
+      }
+    },
+    [commit],
+  );
 
   const clear = useCallback(() => {
-    setBookmarks({});
-    write({});
-  }, []);
+    commit({});
+
+    if (signedInRef.current) {
+      api.clearBookmarks().catch(() => setSyncError("Could not update your account."));
+    }
+  }, [commit]);
 
   const list = useMemo(
     () => Object.values(bookmarks).sort((a, b) => (b.savedAt || "").localeCompare(a.savedAt || "")),
@@ -75,7 +201,7 @@ export function useBookmarks() {
 
   const has = useCallback((id) => Boolean(bookmarks[id]), [bookmarks]);
 
-  return { bookmarks, list, count: list.length, toggle, clear, has };
+  return { bookmarks, list, count: list.length, toggle, clear, has, syncing, syncError };
 }
 
 export function useLocalStorageState(key, initialValue) {

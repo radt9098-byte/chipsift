@@ -38,14 +38,14 @@ const HOME_FILE = path.join(OUT_DIR, "home.json");
 const HISTORY_FILE = path.join(OUT_DIR, "github-history.json");
 
 /** Sections that get their own page and their own pair of files. */
-const PAGE_SECTIONS = ["devices", "semiconductors", "news", "opensource", "videos", "dev", "courses"];
+const PAGE_SECTIONS = ["devices", "semiconductors", "news", "games", "opensource", "videos", "dev", "courses"];
 
 /**
  * Homepage block order, exactly as specified. The UI reads this order from
  * src/lib/sections.js, but writing home.json in the same order keeps the data
  * file readable on its own.
  */
-const HOME_ORDER = ["news", "devices", "semiconductors", "opensource", "videos", "dev", "courses"];
+const HOME_ORDER = ["news", "devices", "semiconductors", "games", "opensource", "videos", "dev", "courses"];
 
 const startedAt = Date.now();
 const log = (...args) => console.log(...args);

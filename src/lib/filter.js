@@ -50,6 +50,7 @@ export function buildFacets(items, kind) {
       provider: counted((item) => item.provider),
     };
   }
+  if (kind === "story") return { tag: counted((item) => topTag(item)) };
   return {};
 }
 
@@ -62,6 +63,7 @@ export function applyFilters(items, { query = "", filters = {}, sort = "rank" } 
     if (filters.channel && item.source !== filters.channel) return false;
     if (filters.level && item.level !== filters.level) return false;
     if (filters.provider && item.provider !== filters.provider) return false;
+    if (filters.tag && !(item.tags || []).includes(filters.tag)) return false;
     if (terms.length) {
       const haystack = searchText(item);
       if (!terms.every((term) => haystack.includes(term))) return false;
@@ -70,6 +72,16 @@ export function applyFilters(items, { query = "", filters = {}, sort = "rank" } 
   });
 
   return sortItems(filtered, sort);
+}
+
+/**
+ * The most specific tag for an item, used as its facet value. Tags are written
+ * in a deliberate order by the collector, so the first is the most precise:
+ * "esports" before the generic "gaming".
+ */
+function topTag(item) {
+  const tags = item.tags || [];
+  return tags[0] || "";
 }
 
 export function sortItems(items, sort) {

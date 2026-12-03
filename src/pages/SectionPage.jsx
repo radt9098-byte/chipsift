@@ -13,6 +13,15 @@ import { Icon } from "../components/Icon.jsx";
 
 const PAGE_SIZE = 24;
 
+/** Human labels for the tag facet. Falls back to the raw tag. */
+const TAG_LABELS = {
+  gaming: "General",
+  esports: "Esports",
+  gamepass: "Subscriptions",
+  indie: "Indie",
+  release: "Releases",
+};
+
 /**
  * One full section: the whole ranked list, search, facet filters, sorting and
  * "load more". Reached from the homepage preview and from the header.
@@ -172,6 +181,18 @@ export function SectionPage({ sectionId }) {
                     options={facets.channel || []}
                     onChange={(value) => update({ channel: value })}
                     allLabel="All channels"
+                  />
+                ) : null}
+                {section.id === "games" && facets.tag?.length ? (
+                  <FilterSelect
+                    label="Topic"
+                    value={filters.tag || ""}
+                    options={facets.tag.slice(0, 12).map((option) => ({
+                      ...option,
+                      label: TAG_LABELS[option.value] || option.value,
+                    }))}
+                    onChange={(value) => update({ tag: value })}
+                    allLabel="All topics"
                   />
                 ) : null}
                 {kind === "course" ? (

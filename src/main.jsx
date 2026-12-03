@@ -5,6 +5,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import App from "./App.jsx";
 import { HomePage } from "./pages/HomePage.jsx";
 import { SectionPage } from "./pages/SectionPage.jsx";
+import { LoginPage } from "./pages/LoginPage.jsx";
 import { NotFoundPage } from "./pages/NotFoundPage.jsx";
 import { SECTIONS } from "./lib/sections.js";
 import "./index.css";
@@ -47,6 +48,7 @@ ReactDOM.createRoot(container).render(
               element={<SectionPage sectionId={section.id} />}
             />
           ))}
+          <Route path="login" element={<LoginPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>

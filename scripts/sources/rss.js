@@ -12,7 +12,7 @@ import {
   toIsoDate,
   truncate,
 } from "../lib/text.js";
-import { extractTags, routeItem } from "../lib/classify.js";
+import { extractTags, isPromotional, routeItem } from "../lib/classify.js";
 
 const parser = new Parser({
   customFields: {
@@ -99,6 +99,11 @@ async function fetchOneFeed(feed) {
     const title = htmlToText(item.title || "", { maxLength: 240 });
     if (!link || !title) continue;
 
+    // Shopping content is not news. Dropping it here keeps it out of every
+    // section rather than only Games, since coupons appear in general feeds
+    // too.
+    if (isPromotional(title)) continue;
+
     const publishedAt = toIsoDate(
       item.isoDate || item.pubDate || item.published || item.updated || item.dcDate || item.date,
     );
@@ -108,6 +113,10 @@ async function fetchOneFeed(feed) {
       summary,
       fallbackCategory: feed.category,
       sourceKind: feed.kind || "rss",
+      url: link,
+      // A mixed-topic publication must not be trusted just because its feed is
+      // labelled "games": Polygon covers film as well as games.
+      mixedTopics: Boolean(feed.mixedTopics),
     });
     if (!route.keep) continue;
     const { category, confidence, signal } = route;

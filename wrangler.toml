@@ -1,0 +1,10 @@
+name = "chipsift"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+# Accounts and synced bookmarks. The site is otherwise static; this database
+# exists only so a saved story follows a visitor between devices.
+[[d1_databases]]
+binding = "DB"
+database_name = "chipsift-db"
+database_id = "2fb9815f-1b08-4247-a615-b377a65a1270"

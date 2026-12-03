@@ -59,6 +59,17 @@ export const RSS_FEEDS = [
   { id: "sdtimes", name: "SD Times", url: "https://sdtimes.com/feed/", category: "dev", weight: 0.94 },
   { id: "changelog", name: "The Changelog", url: "https://changelog.com/feed", category: "opensource", weight: 0.96, maxItems: 20 },
 
+  // Games (game news, releases, studios; the playable arcade is separate)
+  { id: "eurogamer", name: "Eurogamer", url: "https://www.eurogamer.net/feed", category: "games", weight: 1.02 },
+  { id: "pcgamer", name: "PC Gamer", url: "https://www.pcgamer.com/rss/", category: "games", weight: 1.0 },
+  { id: "rps", name: "Rock Paper Shotgun", url: "https://www.rockpapershotgun.com/feed", category: "games", weight: 0.95, maxItems: 30 },
+  { id: "gamesindustry", name: "GamesIndustry.biz", url: "https://www.gamesindustry.biz/feed", category: "games", weight: 1.05 },
+  { id: "gamedeveloper", name: "Game Developer", url: "https://www.gamedeveloper.com/rss.xml", category: "games", weight: 0.98, maxItems: 30 },
+  { id: "vg247", name: "VG247", url: "https://www.vg247.com/feed", category: "games", weight: 0.92 },
+  { id: "polygon", name: "Polygon", url: "https://www.polygon.com/rss/index.xml", category: "games", weight: 0.98, maxItems: 25, mixedTopics: true },
+  { id: "nintendolife", name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest", category: "games", weight: 0.9, maxItems: 25 },
+  { id: "pushsquare", name: "Push Square", url: "https://www.pushsquare.com/feeds/latest", category: "games", weight: 0.9, maxItems: 25 },
+
   // Research papers (optional section, shown inside Tech News)
   { id: "arxiv-ai", name: "arXiv cs.AI", url: "https://rss.arxiv.org/rss/cs.AI", category: "news", weight: 0.8, tags: ["paper", "ai"], maxItems: 30 },
   { id: "arxiv-ar", name: "arXiv cs.AR", url: "https://rss.arxiv.org/rss/cs.AR", category: "semiconductors", weight: 0.78, tags: ["paper", "hardware"], maxItems: 20 },
@@ -138,6 +149,7 @@ export const CATEGORIES = [
   { id: "devices", label: "Hardware & Devices", blurb: "Phones, laptops, chips and gadgets" },
   { id: "semiconductors", label: "Semiconductors", blurb: "Fabs, process nodes and chip design" },
   { id: "news", label: "Tech News", blurb: "AI, software, science and industry" },
+  { id: "games", label: "Games", blurb: "Game news, releases, studios and the business of play" },
   { id: "opensource", label: "Open Source", blurb: "New and fast-growing repositories" },
   { id: "videos", label: "Tech Videos", blurb: "New uploads from hand-picked tech channels" },
   { id: "dev", label: "Dev News", blurb: "Frameworks, languages and releases" },

@@ -7,6 +7,7 @@ export const CATEGORY_LIMITS = {
   devices: 110,
   semiconductors: 90,
   news: 140,
+  games: 90,
   opensource: 150,
   videos: 120,
   dev: 110,
@@ -409,6 +410,7 @@ const HERO_SECTION_WEIGHT = {
   news: 1.0,
   devices: 0.98,
   semiconductors: 1.0,
+  games: 0.94,
   opensource: 0.95,
   videos: 0.96,
   dev: 0.9,
@@ -459,7 +461,7 @@ function spreadRanking(items, { maxPerSource = 2 } = {}) {
 }
 
 /** Sections where one publisher could otherwise dominate the top. */
-const SPREAD_SECTIONS = new Set(["news", "devices", "semiconductors", "dev"]);
+const SPREAD_SECTIONS = new Set(["news", "devices", "semiconductors", "games", "dev"]);
 
 /**
  * The homepage preview for one section.

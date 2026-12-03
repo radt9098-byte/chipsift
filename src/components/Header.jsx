@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { Link, NavLink } from "react-router-dom";
 
 import { accentFor, SECTIONS, routeFor } from "../lib/sections.js";
+import { AccountMenu } from "./AccountMenu.jsx";
 import { Icon } from "./Icon.jsx";
 import { Logo } from "./Logo.jsx";
 
@@ -16,6 +17,7 @@ export function Header({
   activeSection,
   savedCount,
   theme,
+  auth,
   onToggleTheme,
   onOpenSaved,
   onOpenSearch,
@@ -123,6 +125,8 @@ export function Header({
           >
             <Icon name={theme === "dark" ? "sun" : "moon"} className="h-4 w-4" />
           </button>
+
+          <AccountMenu auth={auth} onOpenSaved={onOpenSaved} savedCount={savedCount} />
         </div>
       </div>
 

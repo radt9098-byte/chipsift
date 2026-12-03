@@ -2,8 +2,8 @@ import { SECTION_BY_ID, accentFor } from "../lib/sections.js";
 import { relativeTime } from "../lib/format.js";
 import { Icon } from "./Icon.jsx";
 
-/** Slide-over panel listing everything the visitor saved in localStorage. */
-export function SavedPanel({ open, onClose, items, onRemove, onClear }) {
+/** Slide-over panel listing everything the visitor saved. */
+export function SavedPanel({ open, onClose, items, onRemove, onClear, auth, syncing, syncError }) {
   if (!open) return null;
   return (
     <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="Saved stories">
@@ -13,7 +13,13 @@ export function SavedPanel({ open, onClose, items, onRemove, onClear }) {
           <div>
             <h2 className="font-display text-[15px] font-bold text-slate-900 dark:text-white">Saved for later</h2>
             <p className="text-[11.5px] text-slate-500 dark:text-slate-400">
-              {items.length ? `${items.length} item${items.length === 1 ? "" : "s"} stored in this browser` : "Stored in this browser only"}
+              {syncing
+                ? "Syncing with your account…"
+                : auth?.user
+                  ? `${items.length} item${items.length === 1 ? "" : "s"} · synced to ${auth.user.email}`
+                  : items.length
+                    ? `${items.length} item${items.length === 1 ? "" : "s"} stored in this browser`
+                    : "Stored in this browser only"}
             </p>
           </div>
           <div className="flex items-center gap-1">
@@ -91,7 +97,18 @@ export function SavedPanel({ open, onClose, items, onRemove, onClear }) {
         </div>
 
         <footer className="border-t border-slate-200 px-4 py-2.5 text-[10.5px] leading-relaxed text-slate-400 dark:border-white/10 dark:text-slate-500">
-          Saved items live in this browser's local storage. Clearing site data removes them.
+          {auth?.user ? (
+            <>Saved stories follow you to any device you sign in on.</>
+          ) : (
+            <>
+              Saved items live in this browser&apos;s local storage.{" "}
+              <a href="/login" className="font-semibold text-slate-600 underline-offset-2 hover:underline dark:text-slate-300">
+                Sign in
+              </a>{" "}
+              to keep them on every device.
+            </>
+          )}
+          {syncError ? <span className="mt-1 block text-rose-500 dark:text-rose-400">{syncError}</span> : null}
         </footer>
       </aside>
     </div>

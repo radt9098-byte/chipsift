@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      /* Google wants a square image, so the mark is centred on a 512px canvas
+         with generous padding rather than filling the frame edge to edge. */
+      html, body { margin: 0; padding: 0; background: #ffffff; }
+      #frame { width: 512px; height: 512px; display: flex; align-items: center; justify-content: center; }
+      svg { width: 384px; height: 384px; }
+    </style>
+  </head>
+  <body>
+    <div id="frame">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Brackets in near-black so the mark reads on a white background. -->
+        <g stroke="#0f172a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11.8 8.8 4.4 16l7.4 7.2" />
+          <path d="M20.2 8.8 27.6 16l-7.4 7.2" />
+        </g>
+        <!-- Bars stay cyan, matching the site's accent. -->
+        <g fill="#06b6d4">
+          <rect x="10.2" y="10.6" width="11.6" height="2.4" rx="1.2" />
+          <rect x="10.2" y="14.8" width="11.6" height="2.4" rx="1.2" />
+          <rect x="10.2" y="19" width="11.6" height="2.4" rx="1.2" />
+        </g>
+      </svg>
+    </div>
+  </body>
+</html>

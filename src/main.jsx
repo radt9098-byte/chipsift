@@ -6,6 +6,8 @@ import App from "./App.jsx";
 import { HomePage } from "./pages/HomePage.jsx";
 import { SectionPage } from "./pages/SectionPage.jsx";
 import { LoginPage } from "./pages/LoginPage.jsx";
+import { PrivacyPage } from "./pages/PrivacyPage.jsx";
+import { TermsPage } from "./pages/TermsPage.jsx";
 import { NotFoundPage } from "./pages/NotFoundPage.jsx";
 import { SECTIONS } from "./lib/sections.js";
 import "./index.css";
@@ -49,6 +51,8 @@ ReactDOM.createRoot(container).render(
             />
           ))}
           <Route path="login" element={<LoginPage />} />
+          <Route path="privacy" element={<PrivacyPage />} />
+          <Route path="terms" element={<TermsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>

@@ -18,6 +18,10 @@ const urls = [
     priority: "0.8",
     changefreq: "daily",
   })),
+  // Legal pages are linked from the footer on every page, so they belong in the
+  // sitemap even though they never change.
+  { loc: `${ORIGIN}/privacy`, priority: "0.3", changefreq: "yearly" },
+  { loc: `${ORIGIN}/terms`, priority: "0.3", changefreq: "yearly" },
 ];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>

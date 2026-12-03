@@ -26,7 +26,14 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
               traffic and credit belong to them.
             </p>
             <p className="mt-2 text-[11px] text-slate-400 dark:text-slate-500">
-              No accounts, no tracking, no paid APIs. Saved items stay in your browser.
+              No tracking, no ads, no paid APIs. Saved items work without an account;{" "}
+              <Link
+                to="/login"
+                className="underline underline-offset-2 transition hover:text-cyan-600 dark:hover:text-cyan-300"
+              >
+                sign in
+              </Link>{" "}
+              to keep them across devices.
             </p>
           </div>
 
@@ -112,7 +119,15 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
               all sources healthy
             </span>
           ) : null}
-          <span className="ml-auto">Built with React, Vite and Tailwind CSS</span>
+          <span className="ml-auto flex items-center gap-3">
+            <Link to="/privacy" className="transition hover:text-cyan-600 dark:hover:text-cyan-300">
+              Privacy
+            </Link>
+            <Link to="/terms" className="transition hover:text-cyan-600 dark:hover:text-cyan-300">
+              Terms
+            </Link>
+            <span className="hidden sm:inline">Built with React, Vite and Tailwind CSS</span>
+          </span>
         </div>
       </div>
     </footer>

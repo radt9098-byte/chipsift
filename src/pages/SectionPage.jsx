@@ -10,6 +10,7 @@ import { ItemCard, itemGridClass } from "../components/ItemCard.jsx";
 import { FilterSelect, SearchInput } from "../components/Controls.jsx";
 import { EmptyState, Spinner } from "../components/ui.jsx";
 import { Icon } from "../components/Icon.jsx";
+import { PlayStrip } from "../components/PlayStrip.jsx";
 
 const PAGE_SIZE = 24;
 
@@ -123,6 +124,9 @@ export function SectionPage({ sectionId }) {
           </p>
         ) : null}
       </header>
+
+      {/* The arcade lives above the news on the Games page, and only there. */}
+      {section.id === "games" ? <PlayStrip accent={section.accent} /> : null}
 
       {status === "loading" ? (
         <div className="flex flex-col items-center justify-center gap-3 py-24">

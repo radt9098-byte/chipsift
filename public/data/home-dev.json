@@ -1,38 +1,76 @@
 {
-  "generatedAt": "2026-12-04T09:41:49.627Z",
+  "generatedAt": "2026-12-04T20:52:36.315Z",
   "section": "dev",
   "items": [
     {
-      "id": "e8d6ede8c007",
-      "title": "Am I a developer or just a good Googler? (2013)",
-      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "id": "c21f7a77ec39",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "81 points and 35 comments on Hacker News. Source: hanselman.com",
+      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live.",
       "image": "",
-      "publishedAt": "2026-12-04T01:49:01.000Z",
+      "publishedAt": "2026-12-04T16:03:19.000Z",
       "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
+      "categoryConfidence": 1,
+      "categorySignal": 4.05,
       "tags": [
-        "hackernews"
+        "hackernews",
+        "rust"
       ],
-      "author": "bariumbitmap",
+      "author": "deyvium",
       "score": 1.5,
       "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50755297",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50762625",
       "stats": {
-        "points": 81,
-        "comments": 35
+        "points": 151,
+        "comments": 70
       },
-      "rank": 1.341,
+      "rank": 1.412,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.803,
-        "hnPoints": 81,
-        "hn": 0.383,
+        "recency": 0.821,
+        "hnPoints": 151,
+        "hn": 0.436,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "ad7f0dc2ba68",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "136 points and 32 comments on Hacker News. Source: tarides.com",
+      "image": "",
+      "publishedAt": "2026-12-04T15:12:21.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.84,
+      "categorySignal": 3,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "theanonymousone",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50761885",
+      "stats": {
+        "points": 136,
+        "comments": 32
+      },
+      "rank": 1.398,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.816,
+        "hnPoints": 136,
+        "hn": 0.427,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -58,14 +96,14 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "hnPoints": 88,
-      "rank": 1.238,
+      "hnPoints": 143,
+      "rank": 1.22,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.768,
-        "hnPoints": 88,
-        "hn": 0.39,
+        "recency": 0.708,
+        "hnPoints": 143,
+        "hn": 0.432,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
@@ -73,106 +111,78 @@
       "section": "dev"
     },
     {
-      "id": "9100841be350",
-      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-      "url": "https://arktype.io/docs/blog/3.0",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time.",
-      "image": "",
-      "publishedAt": "2026-12-03T17:15:40.000Z",
+      "id": "3debfdaa9719",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zowkp519ezbk0dyanqi.png",
+      "publishedAt": "2026-12-04T17:14:11Z",
       "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 1.75,
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.95,
       "tags": [
-        "hackernews",
-        "release",
-        "startup"
+        "ai",
+        "womenintech",
+        "arduino",
+        "community",
+        "release"
       ],
-      "author": "ssalbdivad",
-      "score": 1.4410830967993002,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50749041",
+      "author": "Jess Lee",
+      "readingTime": 2,
+      "score": 1.134595029349656,
+      "site": "https://dev.to",
       "stats": {
-        "points": 41,
-        "comments": 13
+        "reactions": 50,
+        "comments": 3
       },
-      "rank": 1.226,
+      "rank": 1.048,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.755,
-        "hnPoints": 41,
-        "hn": 0.325,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.066
-      },
-      "section": "dev"
-    },
-    {
-      "id": "aaaeb5723261",
-      "title": "Presentation: The Hidden Power of Boring Problems",
-      "url": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state...",
-      "image": "https://res.infoq.com/presentations/engineering-career-compounding-fundamentals/en/mediumimage/yinka-omole-medium-1793800767217.jpg",
-      "publishedAt": "2026-12-04T08:20:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0.7,
-      "tags": [],
-      "author": "Yinka Omole",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 1.039,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.842,
+        "recency": 0.828,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": -0.003
+        "editorial": 0.02
       },
       "section": "dev"
     },
     {
-      "id": "9c67feb78afc",
-      "title": "Google releases Android 17 QPR2 source code, unlocking months of updates for custom ROMs",
-      "url": "https://www.androidauthority.com/android-17-qpr2-aosp-source-code-3742851/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
+      "id": "fd88da96fb5d",
+      "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
+      "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+      "source": "Eurogamer",
+      "sourceId": "eurogamer",
       "sourceKind": "rss",
-      "summary": "The next major source code drop isn't expected until mid-2027.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/android-17-logo-hero-8-scaled.jpg",
-      "publishedAt": "2026-12-04T05:21:23.000Z",
+      "summary": "Two years after Paradox Interactive announced an indefinite delay for Prison Architect 2, the publisher has revealed its long-in-the-works management sequel will finally launch in \"spring\" 2027.",
+      "image": "https://assetsio.gnwcdn.com/header-prison-architect-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-04T16:26:50.000Z",
       "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
+      "categoryConfidence": 0.71,
+      "categorySignal": 5.25,
       "tags": [
-        "mobile"
+        "release"
       ],
-      "author": "Hillary Keverenge",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 1.012,
+      "author": "Matt Wales",
+      "score": 1.02,
+      "site": "https://www.eurogamer.net/feed",
+      "rank": 1.026,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.824,
+        "recency": 0.823,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": -0.012
+        "editorial": 0.003
       },
       "section": "dev"
     }
   ],
-  "total": 66
+  "total": 67
 }

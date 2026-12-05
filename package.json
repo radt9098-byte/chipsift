@@ -12,7 +12,8 @@
     "fetch:links": "node scripts/check-course-links.js",
     "update": "npm run fetch && npm run fetch:links && npm run sitemap",
     "sitemap": "node scripts/make-sitemap.js",
-    "deploy": "npm run build && wrangler pages deploy dist --project-name chipsift --branch main --commit-dirty=true"
+    "deploy": "npm run build && wrangler pages deploy dist --project-name chipsift --branch main --commit-dirty=true",
+    "test:ext": "node scripts/ext-tests/run.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",

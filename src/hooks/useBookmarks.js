@@ -2,6 +2,15 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { api } from "../lib/api.js";
 import { checkLinks, normalizeUrl } from "../lib/linkHealth.js";
+import {
+  countByFolder,
+  makeFolder,
+  pruneAssignments,
+  readFolderOwner,
+  readFolders,
+  writeFolderOwner,
+  writeFolders,
+} from "../lib/folders.js";
 
 const STORAGE_KEY = "chipsift:bookmarks";
 const OWNER_KEY = "chipsift:bookmarks-owner";
@@ -235,6 +244,89 @@ export function useBookmarks({ signedIn = false, userId = null } = {}) {
     return out;
   }, [list, health]);
 
+  // ------------------------------------------------------------------ folders
+  //
+  // Kept in the same hook as the bookmarks because the two are useless apart:
+  // a folder list has to be pruned whenever an item is removed, and both follow
+  // the same local-first-then-account rule.
+  const [folderState, setFolderState] = useState(readFolders);
+
+  const commitFolders = useCallback((next) => {
+    writeFolders(next);
+    setFolderState(next);
+  }, []);
+
+  // Drop assignments for items that are no longer saved, so a deleted bookmark
+  // does not leave a phantom count behind.
+  useEffect(() => {
+    const pruned = pruneAssignments(folderState.assignments, list);
+    if (Object.keys(pruned).length !== Object.keys(folderState.assignments).length) {
+      commitFolders({ ...folderState, assignments: pruned });
+    }
+  }, [list, folderState, commitFolders]);
+
+  // A different account signing in on a shared computer must not inherit the
+  // previous person's folders any more than their bookmarks.
+  useEffect(() => {
+    if (!signedIn) return;
+    const owner = readFolderOwner();
+    if (owner && userId && owner !== userId) {
+      commitFolders({ folders: [], assignments: {} });
+    }
+    if (userId) writeFolderOwner(userId);
+  }, [signedIn, userId, commitFolders]);
+
+  const createFolder = useCallback(
+    (name, color = "lime") => {
+      const folder = makeFolder(name, color);
+      commitFolders({ ...folderState, folders: [...folderState.folders, folder] });
+      return folder;
+    },
+    [folderState, commitFolders],
+  );
+
+  const renameFolder = useCallback(
+    (folderId, name) => {
+      commitFolders({
+        ...folderState,
+        folders: folderState.folders.map((folder) =>
+          folder.id === folderId ? { ...folder, name: String(name).trim().slice(0, 40) || folder.name } : folder,
+        ),
+      });
+    },
+    [folderState, commitFolders],
+  );
+
+  const deleteFolder = useCallback(
+    (folderId) => {
+      const assignments = { ...folderState.assignments };
+      for (const [itemId, id] of Object.entries(assignments)) {
+        if (id === folderId) delete assignments[itemId];
+      }
+      commitFolders({
+        folders: folderState.folders.filter((folder) => folder.id !== folderId),
+        assignments,
+      });
+    },
+    [folderState, commitFolders],
+  );
+
+  /** `folderId` of null moves the item back to Unfiled. */
+  const moveToFolder = useCallback(
+    (itemId, folderId) => {
+      const assignments = { ...folderState.assignments };
+      if (folderId) assignments[itemId] = folderId;
+      else delete assignments[itemId];
+      commitFolders({ ...folderState, assignments });
+    },
+    [folderState, commitFolders],
+  );
+
+  const folderCounts = useMemo(
+    () => countByFolder(list, folderState.assignments),
+    [list, folderState.assignments],
+  );
+
   return {
     bookmarks,
     list,
@@ -247,6 +339,13 @@ export function useBookmarks({ signedIn = false, userId = null } = {}) {
     healthByUrl,
     checking,
     recheck,
+    folders: folderState.folders,
+    folderOf: (itemId) => folderState.assignments[itemId] || null,
+    folderCounts,
+    createFolder,
+    renameFolder,
+    deleteFolder,
+    moveToFolder,
   };
 }
 

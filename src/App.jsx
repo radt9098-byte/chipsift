@@ -27,6 +27,11 @@ export default function App() {
     healthByUrl: savedHealth,
     checking: savedChecking,
     recheck: recheckSaved,
+    folders: savedFolders,
+    folderOf: savedFolderOf,
+    folderCounts: savedFolderCounts,
+    createFolder: createSavedFolder,
+    moveToFolder: moveSavedToFolder,
   } = useBookmarks({ signedIn: auth.signedIn, userId: auth.user?.id || null });
 
   const location = useLocation();
@@ -137,6 +142,11 @@ export default function App() {
           healthByUrl={savedHealth}
           checking={savedChecking}
           onRecheck={recheckSaved}
+          folders={savedFolders}
+          folderOf={savedFolderOf}
+          folderCounts={savedFolderCounts}
+          onCreateFolder={createSavedFolder}
+          onMoveToFolder={moveSavedToFolder}
         />
         <SourcesDialog
           open={sourcesOpen}

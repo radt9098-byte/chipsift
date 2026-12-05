@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ChipSift Clips</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">&lt;&gt;</span>
+        <span>ChipSift <strong>Clips</strong></span>
+      </div>
+      <span class="dot" title="Stored on this device"></span>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="clip" class="tab">Clip</button>
+      <button role="tab" aria-selected="false" data-tab="page" class="tab">This page</button>
+      <button role="tab" aria-selected="false" data-tab="shots" class="tab">Shots</button>
+    </nav>
+
+    <!-- Clip -->
+    <section data-panel="clip" class="panel">
+      <p class="hint" id="selectionHint">Select text on the page, then choose a colour.</p>
+
+      <div class="colours" role="group" aria-label="Highlight colour">
+        <button class="swatch" data-colour="yellow" aria-label="Yellow"><span></span>Yellow</button>
+        <button class="swatch" data-colour="green" aria-label="Green"><span></span>Green</button>
+        <button class="swatch" data-colour="blue" aria-label="Blue"><span></span>Blue</button>
+        <button class="swatch" data-colour="pink" aria-label="Pink"><span></span>Pink</button>
+      </div>
+
+      <label class="field">
+        <span>Write a note</span>
+        <textarea id="noteText" rows="3" placeholder="Your thought about this passage…"></textarea>
+      </label>
+      <div class="row">
+        <button id="saveNote" class="primary">Save note</button>
+        <button id="shotVisible" class="ghost">Screenshot</button>
+      </div>
+      <p class="fine" id="clipStatus" role="status"></p>
+    </section>
+
+    <!-- This page -->
+    <section data-panel="page" class="panel" hidden>
+      <div class="pageHead">
+        <div class="min-w-0">
+          <p class="pageTitle" id="pageTitle">—</p>
+          <p class="fine" id="pageUrl"></p>
+        </div>
+        <span class="pill" id="pageCount">0</span>
+      </div>
+      <p class="warn" id="missingWarn" hidden></p>
+      <ul class="list" id="pageList"></ul>
+    </section>
+
+    <!-- Screenshots -->
+    <section data-panel="shots" class="panel" hidden>
+      <div class="row">
+        <button id="shotFull" class="primary">Capture full page</button>
+        <span class="fine" id="shotCount"></span>
+      </div>
+      <p class="fine">Screenshots stay on this device. Download any of them to keep a copy.</p>
+      <ul class="shots" id="shotList"></ul>
+    </section>
+
+    <footer class="foot">
+      <a href="https://chipsift.pages.dev" target="_blank" rel="noopener noreferrer">chipsift.pages.dev</a>
+      <span id="storeNote">Highlights are kept in this browser</span>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

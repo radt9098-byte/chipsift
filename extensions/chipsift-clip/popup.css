@@ -1,0 +1,395 @@
+/* Popup styling. Dark, compact, and consistent with the ChipSift site. */
+
+:root {
+  --bg: #0b0f1a;
+  --panel: #121826;
+  --line: rgba(255, 255, 255, 0.1);
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --lime: #a3e635;
+  --cyan: #22d3ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 340px;
+  max-height: 560px;
+  overflow-y: auto;
+  background: var(--bg);
+  color: var(--text);
+  font: 13px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.brand strong {
+  color: var(--cyan);
+}
+
+.mark {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  background: rgba(34, 211, 238, 0.12);
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--lime);
+}
+
+.tabs {
+  display: flex;
+  gap: 2px;
+  padding: 8px 10px 0;
+}
+
+.tab {
+  flex: 1;
+  padding: 7px 6px;
+  border: 0;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab[aria-selected="true"] {
+  background: var(--panel);
+  color: #fff;
+}
+
+.panel {
+  padding: 12px 14px 14px;
+  background: var(--panel);
+}
+
+.hint,
+.fine {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.colours {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 4px 6px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+  font: inherit;
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.swatch span {
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+}
+
+.swatch[data-colour="yellow"] span { background: #facc15; }
+.swatch[data-colour="green"] span { background: #4ade80; }
+.swatch[data-colour="blue"] span { background: #60a5fa; }
+.swatch[data-colour="pink"] span { background: #f472b6; }
+
+.swatch[data-active="true"] {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: #fff;
+}
+
+.swatch:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.field {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.field span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  padding: 8px 9px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--text);
+  font: inherit;
+  font-size: 12.5px;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: 2px solid rgba(34, 211, 238, 0.4);
+  outline-offset: 1px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.primary,
+.ghost,
+.danger {
+  padding: 7px 12px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.primary {
+  background: var(--lime);
+  color: #0b0f1a;
+}
+
+.ghost {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.danger {
+  background: transparent;
+  border-color: rgba(244, 63, 94, 0.35);
+  color: #fb7185;
+}
+
+.danger.icon {
+  padding: 2px 7px;
+  font-size: 15px;
+  line-height: 1;
+}
+
+#clipStatus {
+  min-height: 15px;
+  margin: 10px 0 0;
+}
+
+#clipStatus[data-tone="warn"] {
+  color: #fbbf24;
+}
+
+#clipStatus[data-tone="ok"] {
+  color: var(--lime);
+}
+
+.pageHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #fff;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.min-w-0 {
+  min-width: 0;
+}
+
+.pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(163, 230, 53, 0.15);
+  color: var(--lime);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.list,
+.shots {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.kind {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--muted);
+  font-size: 9.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.kind[data-kind="note"] {
+  background: rgba(34, 211, 238, 0.15);
+  color: var(--cyan);
+}
+
+.quote {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-style: italic;
+}
+
+/* A saved passage whose text has been edited out of the article. Kept, not
+   deleted, so the styling is a note to the reader rather than an error. */
+.gone {
+  margin: 3px 0 0;
+  color: #fbbf24;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.item[data-gone="true"] {
+  border-color: rgba(251, 191, 36, 0.28);
+  background: rgba(251, 191, 36, 0.04);
+}
+
+.noteText {
+  margin: 0 0 3px;
+  font-size: 12px;
+}
+
+.shot {
+  display: flex;
+  gap: 8px;
+  padding: 7px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.shot img {
+  width: 76px;
+  height: 54px;
+  flex: 0 0 auto;
+  border-radius: 6px;
+  object-fit: cover;
+  background: #000;
+}
+
+.shotBody {
+  min-width: 0;
+  flex: 1;
+}
+
+.shotTitle {
+  margin: 0 0 2px;
+  font-size: 11.5px;
+  font-weight: 600;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.empty {
+  padding: 18px 8px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.warn {
+  margin: 0 0 8px;
+  padding: 7px 9px;
+  border-radius: 8px;
+  background: rgba(251, 191, 36, 0.12);
+  color: #fbbf24;
+  font-size: 11.5px;
+}
+
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 14px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+  font-size: 10.5px;
+  color: var(--muted);
+}
+
+.foot a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.foot a:hover {
+  color: var(--cyan);
+}

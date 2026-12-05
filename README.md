@@ -146,6 +146,7 @@ chipsift/
 │  ├─ config.js                  ← EDIT THIS: feeds, subreddits, GitHub queries
 │  ├─ fetch-data.js              ← main collector
 │  ├─ check-course-links.js      ← course link checker
+│  ├─ ext-tests/                 ← browser tests for the Clips extension
 │  ├─ lib/
 │  │  ├─ http.js                 ← fetch helpers, concurrency limiter
 │  │  ├─ text.js                 ← HTML→text, URL cleanup, dates, hashing
@@ -160,13 +161,15 @@ chipsift/
 │     ├─ reddit.js               ← Reddit RSS, PullPush fallback
 │     ├─ youtube.js              ← channel RSS, filtering and scoring
 │     └─ courses.js              ← course loading and link checks
+├─ extensions/
+│  └─ chipsift-clip/             ← "ChipSift Clips": highlights, notes, screenshots
 ├─ src/                          ← React frontend
 │  ├─ main.jsx                   ← BrowserRouter and the route table
 │  ├─ App.jsx                    ← shared header, footer, panels, bookmark/theme state
 │  ├─ pages/                     ← HomePage, SectionPage, NotFoundPage
 │  ├─ components/                ← Header, Hero, SectionPreview, cards, panels
 │  ├─ hooks/                     ← useData, useTheme, useBookmarks
-│  └─ lib/                       ← section metadata, filtering, formatting
+│  └─ lib/                       ← section metadata, filtering, formatting, extension bridge
 └─ .github/workflows/
    └─ daily-update.yml           ← schedule + build + deploy
 ```
@@ -299,6 +302,53 @@ npm run deploy
 That builds and uploads `dist/` to the `chipsift` Pages project. Nothing else needs
 configuring: Cloudflare already knows to serve `dist/` at the domain root with a
 single-page fallback, so `/videos` and the other paths keep working.
+
+---
+
+## The Clips extension
+
+`extensions/chipsift-clip` is **ChipSift Clips**, an unpacked Manifest V3 extension that
+marks up the web like a newspaper: highlight any page, write a note against the passage,
+and find both again on the next visit. Screenshots taken with it are listed in the site's
+Saved panel, which is how a clipped article still has its picture after the article is gone.
+
+It is not in a store. To load it:
+
+1. Open `chrome://extensions` (Chrome) or `edge://extensions` (Edge)
+2. Turn on **Developer mode**
+3. Choose **Load unpacked** and select `extensions/chipsift-clip`
+4. Pin "ChipSift Clips" to the toolbar
+
+Then select text on any page and pick a colour in the popup, or press `Alt+H` to use the
+last colour. `Screenshot` clips the visible tab; `Shots` downloads or deletes them.
+
+How it holds together:
+
+- Highlights are painted with the CSS Custom Highlight API, so no elements are added to
+  the page and there is nothing to undo.
+- A highlight is remembered by its text plus the ~32 characters either side, not by a
+  character offset, so it lands in the right place after a reload, a late advert or a
+  paragraph moving. If the text is gone the popup says so and **keeps the record**.
+- Screenshots and highlights live in the browser profile (`chrome.storage.local`), never
+  on a server. They are per-device, not per-account.
+- The site reads the screenshot list through `externally_connectable`, which names only
+  `chipsift.pages.dev`. The door is read-only, and other sites are refused.
+
+The extension's id is pinned by the `key` in its `manifest.json`, so it is identical on
+every machine; `src/lib/extensionBridge.js` hardcodes that id. Changing the key would break
+the Saved panel's screenshot list.
+
+Tests run against a real headless browser with the extension loaded:
+
+```bash
+npm run test:ext              # every suite, ~3 minutes
+npm run test:ext -- bridge    # only the suites whose name matches
+```
+
+They need Chrome or Edge installed, and the `bridge` and `saved-panel` suites need the
+deployed site because they use the real origin. Two things cannot be checked headlessly
+and need a manual look in a normal window: the popup opened over a live page, and
+`Capture full page`.
 
 ---
 

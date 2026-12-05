@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T06:30:08.118Z",
+  "generatedAt": "2026-12-05T06:43:14.854Z",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-05T06:30:08.118Z",
+    "generatedAt": "2026-12-05T06:43:14.854Z",
     "day": "2026-12-05",
-    "durationMs": 23596,
+    "durationMs": 23348,
     "homeCount": 5,
     "failures": [],
     "skippedSources": [
@@ -16,12 +16,12 @@
       {
         "id": "reddit-technology",
         "name": "r/technology",
-        "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
       },
       {
         "id": "reddit-hardware",
         "name": "r/hardware",
-        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+        "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
       },
       {
         "id": "reddit-opensource",
@@ -173,7 +173,7 @@
       }
     ],
     "stats": {
-      "fetched": 1234,
+      "fetched": 1235,
       "kept": 734,
       "duplicatesDropped": 0,
       "staleDropped": 110,
@@ -200,11 +200,11 @@
       "author": "Emma Roth",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 1.027,
+      "rank": 1.026,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.805,
+        "recency": 0.804,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -220,7 +220,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "849 points and 587 comments on Hacker News. Source: an.dywa.ng",
+      "summary": "849 points and 589 comments on Hacker News. Source: an.dywa.ng",
       "image": "",
       "publishedAt": "2026-12-04T16:00:11.000Z",
       "category": "news",
@@ -236,13 +236,13 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
       "stats": {
         "points": 849,
-        "comments": 587
+        "comments": 589
       },
-      "rank": 1.506,
+      "rank": 1.505,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.766,
+        "recency": 0.764,
         "hnPoints": 849,
         "hn": 0.586,
         "presentation": 0.08,
@@ -268,11 +268,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 1.048,
+      "rank": 1.046,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.848,
+        "recency": 0.846,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -291,10 +291,10 @@
       "sourceKind": "github",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
       "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-      "publishedAt": "2026-12-05T06:22:53Z",
+      "publishedAt": "2026-12-05T06:38:53Z",
       "createdAt": "2026-04-14T00:51:32Z",
-      "pushedAt": "2026-12-05T06:22:53Z",
-      "updatedAt": "2026-12-05T06:25:16Z",
+      "pushedAt": "2026-12-05T06:38:53Z",
+      "updatedAt": "2026-12-05T06:42:44Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -313,9 +313,9 @@
         "dsh-plugin",
         "html"
       ],
-      "stars": 489779,
-      "forks": 118358,
-      "openIssues": 1212,
+      "stars": 489787,
+      "forks": 118364,
+      "openIssues": 1217,
       "license": "MIT",
       "homepage": "https://rea.tools",
       "isNew": false,
@@ -323,15 +323,15 @@
       "score": 1.24,
       "site": "https://github.com",
       "stats": {
-        "stars": 489779,
-        "forks": 118358
+        "stars": 489787,
+        "forks": 118364
       },
-      "starsGained": 4454,
+      "starsGained": 4462,
       "starsGainedMeasured": true,
       "historyDays": 4,
       "rank": 3.128,
       "rankParts": {
-        "starsGained": 4454,
+        "starsGained": 4462,
         "growth": 1.5,
         "total": 0.948,
         "active": 0.25,
@@ -346,21 +346,21 @@
       "source": "Nintendo Life",
       "sourceId": "nintendolife",
       "sourceKind": "rss",
-      "summary": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from digital storefronts today. The game's online services will also be shut down on 31st December 2026.",
+      "summary": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game's online services will also be shut down on 31st December 2026.",
       "image": "https://images.nintendolife.com/9de88e194254e/large.jpg",
-      "publishedAt": "2026-12-05T06:08:00.000Z",
+      "publishedAt": "2026-12-05T06:05:00.000Z",
       "category": "games",
       "categoryConfidence": 1,
-      "categorySignal": 0.7,
+      "categorySignal": 1,
       "tags": [],
       "author": "",
       "score": 0.9,
       "site": "https://www.nintendolife.com/feeds/latest",
-      "rank": 1.033,
+      "rank": 1.031,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.848,
+        "recency": 0.846,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -372,10 +372,10 @@
   ],
   "totals": {
     "kept": 734,
-    "collected": 1234,
+    "collected": 1235,
     "staleDropped": 110,
     "duplicatesDropped": 0,
-    "cappedDropped": 390,
+    "cappedDropped": 391,
     "buzzMatches": 2,
     "sections": {
       "devices": 110,
@@ -437,7 +437,7 @@
       "items": 9,
       "ok": true,
       "error": null,
-      "ms": 178
+      "ms": 225
     },
     {
       "id": "ars",
@@ -445,7 +445,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 197
+      "ms": 177
     },
     {
       "id": "techcrunch",
@@ -453,7 +453,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 226
+      "ms": 251
     },
     {
       "id": "wired",
@@ -461,7 +461,7 @@
       "items": 29,
       "ok": true,
       "error": null,
-      "ms": 283
+      "ms": 291
     },
     {
       "id": "ieee",
@@ -469,7 +469,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 372
+      "ms": 356
     },
     {
       "id": "theregister",
@@ -477,7 +477,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 707
+      "ms": 751
     },
     {
       "id": "cnx-software",
@@ -485,7 +485,7 @@
       "items": 0,
       "ok": false,
       "error": "HTTP 403",
-      "ms": 260
+      "ms": 268
     },
     {
       "id": "eejournal",
@@ -493,7 +493,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 1998
+      "ms": 529
     },
     {
       "id": "semidigest",
@@ -501,7 +501,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 1869
+      "ms": 1640
     },
     {
       "id": "toms",
@@ -509,7 +509,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 363
+      "ms": 395
     },
     {
       "id": "techpowerup",
@@ -517,7 +517,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 193
+      "ms": 239
     },
     {
       "id": "gsmarena",
@@ -525,7 +525,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 792
+      "ms": 879
     },
     {
       "id": "androidauthority",
@@ -533,7 +533,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 207
+      "ms": 120
     },
     {
       "id": "9to5mac",
@@ -541,7 +541,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 97
+      "ms": 102
     },
     {
       "id": "hackaday",
@@ -549,7 +549,7 @@
       "items": 7,
       "ok": true,
       "error": null,
-      "ms": 94
+      "ms": 91
     },
     {
       "id": "servethehome",
@@ -557,7 +557,7 @@
       "items": 6,
       "ok": true,
       "error": null,
-      "ms": 387
+      "ms": 395
     },
     {
       "id": "semieng",
@@ -565,7 +565,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 964
+      "ms": 1074
     },
     {
       "id": "eetimes",
@@ -573,7 +573,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 243
+      "ms": 188
     },
     {
       "id": "phoronix",
@@ -581,7 +581,7 @@
       "items": 32,
       "ok": true,
       "error": null,
-      "ms": 77
+      "ms": 105
     },
     {
       "id": "lwn",
@@ -589,7 +589,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 147
+      "ms": 89
     },
     {
       "id": "github-blog",
@@ -597,7 +597,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 43
+      "ms": 263
     },
     {
       "id": "infoq",
@@ -605,7 +605,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 642
+      "ms": 466
     },
     {
       "id": "sdtimes",
@@ -613,7 +613,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 526
+      "ms": 521
     },
     {
       "id": "changelog",
@@ -621,7 +621,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 205
+      "ms": 186
     },
     {
       "id": "eurogamer",
@@ -629,7 +629,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 144
+      "ms": 208
     },
     {
       "id": "pcgamer",
@@ -637,7 +637,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 156
+      "ms": 152
     },
     {
       "id": "rps",
@@ -645,7 +645,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 166
+      "ms": 197
     },
     {
       "id": "gamesindustry",
@@ -653,7 +653,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 316
+      "ms": 106
     },
     {
       "id": "gamedeveloper",
@@ -661,7 +661,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 472
+      "ms": 345
     },
     {
       "id": "vg247",
@@ -669,7 +669,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 213
+      "ms": 181
     },
     {
       "id": "polygon",
@@ -677,7 +677,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 368
+      "ms": 255
     },
     {
       "id": "nintendolife",
@@ -685,7 +685,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 263
+      "ms": 247
     },
     {
       "id": "pushsquare",
@@ -693,7 +693,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 252
+      "ms": 346
     },
     {
       "id": "arxiv-ai",
@@ -701,7 +701,7 @@
       "items": 0,
       "ok": true,
       "error": null,
-      "ms": 219
+      "ms": 96
     },
     {
       "id": "arxiv-ar",
@@ -709,19 +709,19 @@
       "items": 0,
       "ok": true,
       "error": null,
-      "ms": 121
+      "ms": 47
     },
     {
       "id": "hackernews",
       "name": "Hacker News",
-      "items": 31,
+      "items": 33,
       "ok": true,
       "error": null
     },
     {
       "id": "github",
       "name": "GitHub",
-      "items": 266,
+      "items": 265,
       "ok": true,
       "error": null,
       "authenticated": true,
@@ -740,14 +740,14 @@
       "name": "r/technology",
       "items": 0,
       "ok": false,
-      "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-hardware",
       "name": "r/hardware",
       "items": 0,
       "ok": false,
-      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+      "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-opensource",
@@ -909,7 +909,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "849 points and 587 comments on Hacker News. Source: an.dywa.ng",
+        "summary": "849 points and 589 comments on Hacker News. Source: an.dywa.ng",
         "image": "",
         "publishedAt": "2026-12-04T16:00:11.000Z",
         "category": "news",
@@ -925,13 +925,13 @@
         "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
         "stats": {
           "points": 849,
-          "comments": 587
+          "comments": 589
         },
-        "rank": 1.506,
+        "rank": 1.505,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.766,
+          "recency": 0.764,
           "hnPoints": 849,
           "hn": 0.586,
           "presentation": 0.08,
@@ -947,7 +947,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "586 points and 325 comments on Hacker News. Source: reddit.com",
+        "summary": "587 points and 326 comments on Hacker News. Source: reddit.com",
         "image": "",
         "publishedAt": "2026-12-04T13:35:38.000Z",
         "category": "news",
@@ -962,15 +962,15 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
         "stats": {
-          "points": 586,
-          "comments": 325
+          "points": 587,
+          "comments": 326
         },
-        "rank": 1.461,
+        "rank": 1.46,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.752,
-          "hnPoints": 586,
+          "recency": 0.751,
+          "hnPoints": 587,
           "hn": 0.554,
           "presentation": 0.08,
           "preprint": 0,
@@ -995,11 +995,11 @@
         "author": "Ryan Epps",
         "score": 0.98,
         "site": "https://www.polygon.com ",
-        "rank": 1.038,
+        "rank": 1.037,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.841,
+          "recency": 0.84,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1025,11 +1025,11 @@
         "author": "Elizabeth Lopatto",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.027,
+        "rank": 1.026,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.805,
+          "recency": 0.804,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1055,11 +1055,11 @@
         "author": "Michael McWhertor",
         "score": 0.98,
         "site": "https://www.polygon.com ",
-        "rank": 1.026,
+        "rank": 1.024,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.829,
+          "recency": 0.827,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1094,11 +1094,11 @@
           "points": 404,
           "comments": 105
         },
-        "rank": 1.342,
+        "rank": 1.34,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.665,
+          "recency": 0.664,
           "hnPoints": 404,
           "hn": 0.521,
           "presentation": 0.08,
@@ -1131,11 +1131,11 @@
           "points": 257,
           "comments": 68
         },
-        "rank": 1.2,
+        "rank": 1.199,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.562,
+          "recency": 0.561,
           "hnPoints": 257,
           "hn": 0.482,
           "presentation": 0.08,
@@ -1161,11 +1161,11 @@
         "author": "",
         "score": 1,
         "site": "https://www.gsmarena.com/",
-        "rank": 1.048,
+        "rank": 1.046,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.848,
+          "recency": 0.846,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1193,11 +1193,11 @@
         "author": "Jenny List",
         "score": 0.88,
         "site": "https://hackaday.com",
-        "rank": 1.029,
+        "rank": 1.028,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.847,
+          "recency": 0.846,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1223,11 +1223,11 @@
         "author": "",
         "score": 1,
         "site": "https://www.gsmarena.com/",
-        "rank": 1.029,
+        "rank": 1.028,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.829,
+          "recency": 0.828,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1263,11 +1263,11 @@
           "points": 97,
           "comments": 20
         },
-        "rank": 1.113,
+        "rank": 1.112,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.64,
+          "recency": 0.639,
           "hnPoints": 97,
           "hn": 0.398,
           "presentation": 0,
@@ -1295,11 +1295,11 @@
         "author": "Emma Roth",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.027,
+        "rank": 1.026,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.805,
+          "recency": 0.804,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1328,11 +1328,11 @@
         "author": "",
         "score": 1,
         "site": "https://www.gsmarena.com/",
-        "rank": 0.993,
+        "rank": 0.992,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.793,
+          "recency": 0.792,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1360,11 +1360,11 @@
         "author": "Marcus Mendes",
         "score": 0.9,
         "site": "https://9to5mac.com/",
-        "rank": 0.983,
+        "rank": 0.982,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.798,
+          "recency": 0.797,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1392,11 +1392,11 @@
         "author": "Anton Shilov",
         "score": 1.05,
         "site": "https://www.tomshardware.com/feeds.xml",
-        "rank": 0.97,
+        "rank": 0.969,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.763,
+          "recency": 0.762,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1414,21 +1414,21 @@
         "source": "Nintendo Life",
         "sourceId": "nintendolife",
         "sourceKind": "rss",
-        "summary": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from digital storefronts today. The game's online services will also be shut down on 31st December 2026.",
+        "summary": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game's online services will also be shut down on 31st December 2026.",
         "image": "https://images.nintendolife.com/9de88e194254e/large.jpg",
-        "publishedAt": "2026-12-05T06:08:00.000Z",
+        "publishedAt": "2026-12-05T06:05:00.000Z",
         "category": "games",
         "categoryConfidence": 1,
-        "categorySignal": 0.7,
+        "categorySignal": 1,
         "tags": [],
         "author": "",
         "score": 0.9,
         "site": "https://www.nintendolife.com/feeds/latest",
-        "rank": 1.033,
+        "rank": 1.031,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.848,
+          "recency": 0.846,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1454,11 +1454,11 @@
         "author": "Tyler Wilde",
         "score": 1,
         "site": "https://www.pcgamer.com/rss/",
-        "rank": 1.015,
+        "rank": 1.014,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.815,
+          "recency": 0.814,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1484,11 +1484,11 @@
         "author": "",
         "score": 0.9,
         "site": "https://www.nintendolife.com/feeds/latest",
-        "rank": 1.011,
+        "rank": 1.009,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.826,
+          "recency": 0.824,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1514,11 +1514,11 @@
         "author": "Andy Chalk",
         "score": 1,
         "site": "https://www.pcgamer.com/rss/",
-        "rank": 1.009,
+        "rank": 1.008,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.809,
+          "recency": 0.808,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1544,11 +1544,11 @@
         "author": "Michael McWhertor",
         "score": 0.98,
         "site": "https://www.polygon.com ",
-        "rank": 1.004,
+        "rank": 1.003,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.807,
+          "recency": 0.806,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1569,10 +1569,10 @@
         "sourceKind": "github",
         "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
         "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-        "publishedAt": "2026-12-05T06:22:53Z",
+        "publishedAt": "2026-12-05T06:38:53Z",
         "createdAt": "2026-04-14T00:51:32Z",
-        "pushedAt": "2026-12-05T06:22:53Z",
-        "updatedAt": "2026-12-05T06:25:16Z",
+        "pushedAt": "2026-12-05T06:38:53Z",
+        "updatedAt": "2026-12-05T06:42:44Z",
         "category": "opensource",
         "tags": [
           "ai",
@@ -1591,9 +1591,9 @@
           "dsh-plugin",
           "html"
         ],
-        "stars": 489779,
-        "forks": 118358,
-        "openIssues": 1212,
+        "stars": 489787,
+        "forks": 118364,
+        "openIssues": 1217,
         "license": "MIT",
         "homepage": "https://rea.tools",
         "isNew": false,
@@ -1601,15 +1601,15 @@
         "score": 1.24,
         "site": "https://github.com",
         "stats": {
-          "stars": 489779,
-          "forks": 118358
+          "stars": 489787,
+          "forks": 118364
         },
-        "starsGained": 4454,
+        "starsGained": 4462,
         "starsGainedMeasured": true,
         "historyDays": 4,
         "rank": 3.128,
         "rankParts": {
-          "starsGained": 4454,
+          "starsGained": 4462,
           "growth": 1.5,
           "total": 0.948,
           "active": 0.25,
@@ -1627,10 +1627,10 @@
         "sourceKind": "github",
         "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "image": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "publishedAt": "2026-12-05T06:29:36Z",
+        "publishedAt": "2026-12-05T06:42:27Z",
         "createdAt": "2026-03-17T03:28:57Z",
-        "pushedAt": "2026-12-05T06:29:36Z",
-        "updatedAt": "2026-12-05T06:29:57Z",
+        "pushedAt": "2026-12-05T06:42:27Z",
+        "updatedAt": "2026-12-05T06:43:11Z",
         "category": "opensource",
         "tags": [],
         "language": "TypeScript",
@@ -1644,9 +1644,9 @@
           "ghostty",
           "grok-bot"
         ],
-        "stars": 156910,
-        "forks": 10084,
-        "openIssues": 10930,
+        "stars": 156934,
+        "forks": 10088,
+        "openIssues": 10937,
         "license": "MIT",
         "homepage": "https://orca.dev",
         "isNew": false,
@@ -1654,15 +1654,15 @@
         "score": 1.14,
         "site": "https://github.com",
         "stats": {
-          "stars": 156910,
-          "forks": 10084
+          "stars": 156934,
+          "forks": 10088
         },
-        "starsGained": 8644,
+        "starsGained": 8668,
         "starsGainedMeasured": true,
         "historyDays": 4,
         "rank": 3.054,
         "rankParts": {
-          "starsGained": 8644,
+          "starsGained": 8668,
           "growth": 1.5,
           "total": 0.866,
           "active": 0.25,
@@ -1683,15 +1683,15 @@
         "publishedAt": "2026-12-04T20:12:35Z",
         "createdAt": "2026-02-03T11:15:53Z",
         "pushedAt": "2026-12-04T20:12:35Z",
-        "updatedAt": "2026-12-05T06:28:40Z",
+        "updatedAt": "2026-12-05T06:41:26Z",
         "category": "opensource",
         "tags": [
           "active-popular"
         ],
         "language": "Shell",
         "topics": [],
-        "stars": 339766,
-        "forks": 28746,
+        "stars": 339773,
+        "forks": 28748,
         "openIssues": 248,
         "license": "MIT",
         "homepage": "https://aihero.dev/skills",
@@ -1700,15 +1700,15 @@
         "score": 1.21,
         "site": "https://github.com",
         "stats": {
-          "stars": 339766,
-          "forks": 28746
+          "stars": 339773,
+          "forks": 28748
         },
-        "starsGained": 3096,
+        "starsGained": 3103,
         "starsGainedMeasured": true,
         "historyDays": 4,
         "rank": 3.036,
         "rankParts": {
-          "starsGained": 3096,
+          "starsGained": 3103,
           "growth": 1.455,
           "total": 0.922,
           "active": 0.243,
@@ -1726,10 +1726,10 @@
         "sourceKind": "github",
         "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
         "image": "https://avatars.githubusercontent.com/u/89191727?v=4",
-        "publishedAt": "2026-12-05T06:30:05Z",
+        "publishedAt": "2026-12-05T06:39:55Z",
         "createdAt": "2026-02-08T23:46:22Z",
-        "pushedAt": "2026-12-05T06:30:05Z",
-        "updatedAt": "2026-12-05T06:29:40Z",
+        "pushedAt": "2026-12-05T06:39:55Z",
+        "updatedAt": "2026-12-05T06:43:06Z",
         "category": "opensource",
         "tags": [
           "ai"
@@ -1745,9 +1745,9 @@
           "code",
           "vibe-coding"
         ],
-        "stars": 89681,
+        "stars": 89686,
         "forks": 15473,
-        "openIssues": 4302,
+        "openIssues": 4303,
         "license": "MIT",
         "homepage": "https://t3.codes",
         "isNew": false,
@@ -1755,15 +1755,15 @@
         "score": 1.09,
         "site": "https://github.com",
         "stats": {
-          "stars": 89681,
+          "stars": 89686,
           "forks": 15473
         },
-        "starsGained": 4239,
+        "starsGained": 4244,
         "starsGainedMeasured": true,
         "historyDays": 4,
         "rank": 3.018,
         "rankParts": {
-          "starsGained": 4239,
+          "starsGained": 4244,
           "growth": 1.5,
           "total": 0.825,
           "active": 0.25,
@@ -1784,7 +1784,7 @@
         "publishedAt": "2026-12-05T03:03:06Z",
         "createdAt": "2024-04-15T21:02:29Z",
         "pushedAt": "2026-12-05T03:03:06Z",
-        "updatedAt": "2026-12-05T06:21:25Z",
+        "updatedAt": "2026-12-05T06:40:49Z",
         "category": "opensource",
         "tags": [
           "ai",
@@ -1801,9 +1801,9 @@
           "data-extraction",
           "html-to-markdown"
         ],
-        "stars": 216926,
-        "forks": 11630,
-        "openIssues": 878,
+        "stars": 216928,
+        "forks": 11631,
+        "openIssues": 879,
         "license": "AGPL-3.0",
         "homepage": "https://firecrawl.dev",
         "isNew": false,
@@ -1811,18 +1811,18 @@
         "score": 1.17,
         "site": "https://github.com",
         "stats": {
-          "stars": 216926,
-          "forks": 11630
+          "stars": 216928,
+          "forks": 11631
         },
-        "starsGained": 2891,
+        "starsGained": 2893,
         "starsGainedMeasured": true,
         "historyDays": 4,
         "rank": 2.995,
         "rankParts": {
-          "starsGained": 2891,
+          "starsGained": 2893,
           "growth": 1.442,
           "total": 0.889,
-          "active": 0.248,
+          "active": 0.247,
           "isNew": 0
         },
         "section": "opensource"
@@ -1849,7 +1849,7 @@
           "video",
           "semiconductors"
         ],
-        "views": 132792,
+        "views": 133514,
         "embedUrl": "https://www.youtube-nocookie.com/embed/6TW3BTOsS3U",
         "channelUrl": "https://www.youtube.com/channel/UC1LpsuAUaKoMzzJSEt5WImw",
         "weight": 1.2,
@@ -1858,7 +1858,7 @@
         "rank": 0.959,
         "rankParts": {
           "videoScore": 0.959,
-          "views": 132792
+          "views": 133514
         },
         "section": "videos"
       },
@@ -1882,7 +1882,7 @@
           "video",
           "dev"
         ],
-        "views": 749891,
+        "views": 756947,
         "embedUrl": "https://www.youtube-nocookie.com/embed/jB7dhzsucMs",
         "channelUrl": "https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA",
         "weight": 1,
@@ -1891,7 +1891,7 @@
         "rank": 0.87,
         "rankParts": {
           "videoScore": 0.87,
-          "views": 749891
+          "views": 756947
         },
         "section": "videos"
       },
@@ -1917,7 +1917,7 @@
           "devices",
           "hardware"
         ],
-        "views": 1348834,
+        "views": 1350234,
         "embedUrl": "https://www.youtube-nocookie.com/embed/Q8l1KqWsaMU",
         "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
         "weight": 1,
@@ -1926,7 +1926,7 @@
         "rank": 0.835,
         "rankParts": {
           "videoScore": 0.835,
-          "views": 1348834
+          "views": 1350234
         },
         "section": "videos"
       },
@@ -1952,7 +1952,7 @@
           "devices",
           "hardware"
         ],
-        "views": 306864,
+        "views": 306978,
         "embedUrl": "https://www.youtube-nocookie.com/embed/mFbO8RIJNWQ",
         "channelUrl": "https://www.youtube.com/channel/UCI8iQa1hv7oV_Z8D35vVuSg",
         "weight": 1.1,
@@ -1961,7 +1961,7 @@
         "rank": 0.824,
         "rankParts": {
           "videoScore": 0.824,
-          "views": 306864
+          "views": 306978
         },
         "section": "videos"
       },
@@ -1985,7 +1985,7 @@
           "video",
           "ai"
         ],
-        "views": 192684,
+        "views": 192779,
         "embedUrl": "https://www.youtube-nocookie.com/embed/rQktQuQajV0",
         "channelUrl": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
         "weight": 1.05,
@@ -1994,7 +1994,7 @@
         "rank": 0.821,
         "rankParts": {
           "videoScore": 0.821,
-          "views": 192684
+          "views": 192779
         },
         "section": "videos"
       }
@@ -2022,15 +2022,15 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50762625",
         "stats": {
-          "points": 259,
-          "comments": 119
+          "points": 260,
+          "comments": 121
         },
-        "rank": 1.404,
+        "rank": 1.403,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.766,
-          "hnPoints": 259,
+          "recency": 0.765,
+          "hnPoints": 260,
           "hn": 0.483,
           "presentation": 0.08,
           "preprint": 0,
@@ -2045,7 +2045,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "197 points and 46 comments on Hacker News. Source: tarides.com",
+        "summary": "198 points and 46 comments on Hacker News. Source: tarides.com",
         "image": "",
         "publishedAt": "2026-12-04T15:12:21.000Z",
         "category": "dev",
@@ -2059,16 +2059,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50761885",
         "stats": {
-          "points": 197,
+          "points": 198,
           "comments": 46
         },
         "rank": 1.375,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.761,
-          "hnPoints": 197,
-          "hn": 0.459,
+          "recency": 0.76,
+          "hnPoints": 198,
+          "hn": 0.46,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -2095,11 +2095,11 @@
         "score": 1,
         "site": "https://www.phoronix.com/",
         "hnPoints": 150,
-        "rank": 1.176,
+        "rank": 1.175,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.661,
+          "recency": 0.66,
           "hnPoints": 150,
           "hn": 0.436,
           "presentation": 0.08,
@@ -2125,11 +2125,11 @@
         "author": "Renato Losio",
         "score": 0.98,
         "site": "https://www.infoq.com",
-        "rank": 1.042,
+        "rank": 1.041,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.845,
+          "recency": 0.844,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -2166,11 +2166,11 @@
           "reactions": 65,
           "comments": 3
         },
-        "rank": 0.995,
+        "rank": 0.994,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.772,
+          "recency": 0.771,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -2190,9 +2190,9 @@
         "sourceKind": "course",
         "summary": "The shell, editors, version control, debugging and profiling - the practical skills CS degrees skip.",
         "image": "",
-        "publishedAt": "2026-12-05T04:53:47.454Z",
+        "publishedAt": "2026-12-05T06:30:09.792Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-05T04:53:47.454Z",
+        "lastCheckedAt": "2026-12-05T06:30:09.792Z",
         "category": "courses",
         "tags": [
           "cs",
@@ -2231,9 +2231,9 @@
         "sourceKind": "course",
         "summary": "Harvard's flagship introduction to programming and computer science, covering C, Python, SQL and web.",
         "image": "",
-        "publishedAt": "2026-12-05T04:53:46.795Z",
+        "publishedAt": "2026-12-05T06:30:08.992Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-05T04:53:46.795Z",
+        "lastCheckedAt": "2026-12-05T06:30:08.992Z",
         "category": "courses",
         "tags": [
           "cs",
@@ -2276,9 +2276,9 @@
         "sourceKind": "course",
         "summary": "Google's fast-paced introduction with interactive Colab exercises, covering regression through neural networks.",
         "image": "",
-        "publishedAt": "2026-12-05T04:53:46.558Z",
+        "publishedAt": "2026-12-05T06:30:08.933Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-05T04:53:46.558Z",
+        "lastCheckedAt": "2026-12-05T06:30:08.933Z",
         "category": "courses",
         "tags": [
           "ml",
@@ -2317,9 +2317,9 @@
         "sourceKind": "course",
         "summary": "A 12-week, 24-lesson curriculum on GitHub covering symbolic AI through neural networks and ethics.",
         "image": "",
-        "publishedAt": "2026-12-05T04:53:46.260Z",
+        "publishedAt": "2026-12-05T06:30:08.759Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-05T04:53:46.260Z",
+        "lastCheckedAt": "2026-12-05T06:30:08.759Z",
         "category": "courses",
         "tags": [
           "ai",
@@ -2358,9 +2358,9 @@
         "sourceKind": "course",
         "summary": "Build a working computer, from NAND gates to an assembler, OS and a running game. Free course material.",
         "image": "",
-        "publishedAt": "2026-12-05T04:53:47.389Z",
+        "publishedAt": "2026-12-05T06:30:09.872Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-05T04:53:47.389Z",
+        "lastCheckedAt": "2026-12-05T06:30:09.872Z",
         "category": "courses",
         "tags": [
           "cs",

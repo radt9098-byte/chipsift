@@ -24,12 +24,25 @@ export default function App() {
     clear: clearSaved,
     syncing: savedSyncing,
     syncError: savedSyncError,
+    healthByUrl: savedHealth,
+    checking: savedChecking,
+    recheck: recheckSaved,
   } = useBookmarks({ signedIn: auth.signedIn, userId: auth.user?.id || null });
 
   const location = useLocation();
   const [searchOpen, setSearchOpen] = useState(false);
   const [savedOpen, setSavedOpen] = useState(false);
   const [sourcesOpen, setSourcesOpen] = useState(false);
+
+  // Checking saved links happens when the panel is first opened, not on page
+  // load: it is a nicety, and no visitor should pay for it before asking.
+  useEffect(() => {
+    if (!savedOpen) return;
+    recheckSaved(savedList);
+    // Intentionally only on open: re-running as the list changes would probe
+    // again every time a story is saved or removed.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [savedOpen]);
 
   // Global shortcuts: "/" or Cmd/Ctrl+K opens search.
   useEffect(() => {
@@ -121,6 +134,9 @@ export default function App() {
           auth={auth}
           syncing={savedSyncing}
           syncError={savedSyncError}
+          healthByUrl={savedHealth}
+          checking={savedChecking}
+          onRecheck={recheckSaved}
         />
         <SourcesDialog
           open={sourcesOpen}

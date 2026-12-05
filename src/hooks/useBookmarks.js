@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { api } from "../lib/api.js";
+import { checkLinks, normalizeUrl } from "../lib/linkHealth.js";
 
 const STORAGE_KEY = "chipsift:bookmarks";
 const OWNER_KEY = "chipsift:bookmarks-owner";
@@ -201,7 +202,52 @@ export function useBookmarks({ signedIn = false, userId = null } = {}) {
 
   const has = useCallback((id) => Boolean(bookmarks[id]), [bookmarks]);
 
-  return { bookmarks, list, count: list.length, toggle, clear, has, syncing, syncError };
+  // ---------------------------------------------------------------- link health
+  //
+  // Whether each saved page still exists. Deliberately separate from the
+  // bookmarks themselves: this only ever decorates the list, so a failed or
+  // ambiguous check can never remove something the visitor saved.
+  const [health, setHealth] = useState({});
+  const [checking, setChecking] = useState(false);
+  const checkingRef = useRef(false);
+
+  const recheck = useCallback(async (items) => {
+    if (checkingRef.current || !items?.length) return;
+    checkingRef.current = true;
+    setChecking(true);
+    try {
+      const result = await checkLinks(items);
+      setHealth(result);
+    } catch {
+      // A check is a nicety; failing it must not disturb the list.
+    } finally {
+      checkingRef.current = false;
+      setChecking(false);
+    }
+  }, []);
+
+  const healthByUrl = useMemo(() => {
+    const out = {};
+    for (const item of list) {
+      const url = normalizeUrl(item.url);
+      if (url && health[url]) out[item.id] = health[url].state;
+    }
+    return out;
+  }, [list, health]);
+
+  return {
+    bookmarks,
+    list,
+    count: list.length,
+    toggle,
+    clear,
+    has,
+    syncing,
+    syncError,
+    healthByUrl,
+    checking,
+    recheck,
+  };
 }
 
 export function useLocalStorageState(key, initialValue) {

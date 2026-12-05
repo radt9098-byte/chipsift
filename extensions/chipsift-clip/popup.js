@@ -78,6 +78,8 @@ document.querySelectorAll("[data-colour]").forEach((button) => {
     if (!activeTabId) return;
     const color = button.dataset.colour;
     await chrome.storage.local.set({ palette: color });
+    // Keep the page's copy in step so the Alt+H shortcut uses this colour too.
+    await send(activeTabId, { type: "set-palette", color });
     document.querySelectorAll("[data-colour]").forEach((other) => {
       other.dataset.active = String(other === button);
     });

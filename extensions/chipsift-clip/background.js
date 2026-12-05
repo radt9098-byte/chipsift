@@ -144,7 +144,10 @@ chrome.commands.onCommand.addListener(async (command) => {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   if (!tab?.id) return;
   try {
-    await chrome.tabs.sendMessage(tab.id, { type: "add-highlight" });
+    // Read the colour at the moment of use, not from the page's memory: the page
+    // may have loaded before the visitor picked a colour in the popup.
+    const { palette = "yellow" } = await chrome.storage.local.get("palette");
+    await chrome.tabs.sendMessage(tab.id, { type: "add-highlight", color: palette });
   } catch {
     /* not a normal page; nothing to do */
   }

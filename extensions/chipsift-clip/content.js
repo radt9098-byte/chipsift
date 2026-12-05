@@ -77,9 +77,12 @@ function anchorReport() {
 
 async function load() {
   try {
-    const data = await chrome.storage.local.get(PAGE_KEY());
+    const data = await chrome.storage.local.get([PAGE_KEY(), "palette"]);
     const page = data[PAGE_KEY()] || {};
     store = { highlights: page.highlights || [], notes: page.notes || [] };
+    // The popup saves the last colour used here. Without reading it the Alt+H
+    // shortcut would always paint yellow, whatever was picked.
+    palette = data.palette || "yellow";
   } catch {
     store = { highlights: [], notes: [] };
   }

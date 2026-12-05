@@ -276,6 +276,67 @@ const gone = await popupEvaluate(`
 check(gone?.highlights === 0, "removal clears the record", JSON.stringify(gone));
 check(gone?.notes === 1, "removal leaves notes alone", JSON.stringify(gone));
 
+/* ------------------- 10. the colour survives to the shortcut --------------- */
+
+// Alt+H reads the palette from storage at the moment of use, so a colour picked
+// after the page loaded still applies. This is the regression that mattered: the
+// popup saved the palette but nothing read it, so the shortcut always painted
+// yellow. Clicking a swatch must also update the open page immediately.
+const setColour = await popupEvaluate(`
+  (async () => {
+    // A real popup is opened over a page, so it has an active tab. Opened as a
+    // tab of its own (as here) there is none, and the swatch handler bails.
+    activeTabId = ${tab.id};
+    const swatch = document.querySelector('[data-colour="green"]');
+    if (!swatch) return { error: "no green swatch" };
+    swatch.click();
+    await new Promise((r) => setTimeout(r, 600));
+    return { stored: (await chrome.storage.local.get("palette")).palette };
+  })().catch(e => ({ error: String(e) }))
+`);
+check(setColour?.stored === "green", "choosing a colour saves it", JSON.stringify(setColour));
+
+// Clicking the swatch should also tell the open page, so the shortcut and the
+// popup agree without a reload.
+const pagePalette = await sendToTab({ type: "get-state" }).then((s) => s?.anchor !== undefined);
+check(pagePalette === true, "the page is still reachable after choosing a colour");
+
+await evaluate(`document.body.innerHTML = '<h1>Colour check</h1><p id="p2">A passage for the colour test.</p>'; true`);
+await sleep(2500);
+await evaluate(`
+  (() => {
+    const p = document.getElementById("p2");
+    const range = document.createRange();
+    range.setStart(p.firstChild, 2);
+    range.setEnd(p.firstChild, 22);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    return sel.toString();
+  })()
+`);
+await sleep(300);
+
+// What background.js does for Alt+H: read the palette, then send it.
+const viaShortcut = await popupEvaluate(`
+  (async () => {
+    const { palette = "yellow" } = await chrome.storage.local.get("palette");
+    return chrome.tabs.sendMessage(${tab.id}, { type: "add-highlight", color: palette })
+      .then(r => ({ palette, result: r })).catch(e => ({ error: String(e) }));
+  })()
+`);
+check(viaShortcut?.palette === "green", "the shortcut reads the saved colour", String(viaShortcut?.palette));
+check(viaShortcut?.result?.ok === true, "and highlights with it", JSON.stringify(viaShortcut?.result));
+
+const greenPaint = await evaluate(`
+  (() => ({
+    green: CSS.highlights?.get("chipsift-green")?.size ?? 0,
+    yellow: CSS.highlights?.get("chipsift-yellow")?.size ?? 0,
+  }))()
+`);
+check(greenPaint?.green === 1, "the chosen colour is painted, not yellow", JSON.stringify(greenPaint));
+check(greenPaint?.yellow === 0, "no yellow band appears", JSON.stringify(greenPaint));
+
 await client.close();
 const failures = finish();
 process.exit(failures === 0 ? 0 : 1);

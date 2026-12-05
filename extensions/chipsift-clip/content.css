@@ -48,3 +48,169 @@
 [data-chipsift-ui="toast"][data-tone="warn"] {
   background: #fbbf24;
 }
+
+/* The toast and the toolbar both sit at the bottom. While the toolbar is open the
+   toast has to clear it, or it hides the very buttons being used. */
+html:has(> [data-chipsift-ui="toolbar"]:not([hidden])) [data-chipsift-ui="toast"] {
+  bottom: 78px;
+}
+
+/* ------------------------------ the markup layer ----------------------------- */
+
+/*
+ * One overlay for every drawing on the page. It is click-through by default, so
+ * old marks never block reading or clicking; the overlay library captures the
+ * pointer at window level only while a tool is chosen.
+ */
+[data-chipsift-ui="marks"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2147483000;
+  pointer-events: none;
+  overflow: visible;
+}
+
+[data-chipsift-ui="marks"] > svg {
+  display: block;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* A mark whose anchor block has gone: still shown, never deleted. */
+[data-chipsift-ui="marks"] [data-lost="true"] {
+  opacity: 0.45;
+}
+
+[data-chipsift-notes] {
+  position: absolute;
+  inset: 0;
+}
+
+[data-chipsift-ui="note"] {
+  position: absolute;
+  max-width: 260px;
+  min-width: 60px;
+  padding: 6px 9px;
+  border-radius: 3px;
+  border: 1px solid var(--pen, #ef4444);
+  border-left-width: 3px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #111827;
+  font: 500 13px/1.45 ui-sans-serif, system-ui, -apple-system, sans-serif;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  box-shadow: 0 4px 14px rgba(2, 6, 23, 0.18);
+  pointer-events: none;
+}
+
+/* A saved note becomes draggable only while the text tool is selected, so a
+   page full of notes still behaves like a page. */
+[data-chipsift-ui="marks"][data-tool="text"] [data-chipsift-ui="note"]:not([data-draft="true"]) {
+  pointer-events: auto;
+  cursor: grab;
+}
+
+[data-chipsift-ui="note"][data-dragging="true"] {
+  cursor: grabbing;
+  box-shadow: 0 8px 26px rgba(2, 6, 23, 0.3);
+}
+
+/* Only the note currently being typed in takes the pointer. */
+[data-chipsift-ui="note"][data-draft="true"] {
+  outline: none;
+  cursor: text;
+  min-width: 120px;
+  min-height: 26px;
+  border-style: dashed;
+  pointer-events: auto;
+  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.22);
+}
+
+/* --------------------------------- toolbar --------------------------------- */
+
+[data-chipsift-ui="toolbar"] {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 12px;
+  background: #0b0f1a;
+  box-shadow: 0 12px 34px rgba(2, 6, 23, 0.42);
+  font: 600 12.5px/1 ui-sans-serif, system-ui, -apple-system, sans-serif;
+  color: #e2e8f0;
+  pointer-events: auto;
+}
+
+[data-chipsift-ui="toolbar"][hidden] {
+  display: none;
+}
+
+[data-chipsift-ui="toolbar"] .cs-title {
+  padding: 0 8px 0 6px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+[data-chipsift-ui="toolbar"] button {
+  all: unset;
+  box-sizing: border-box;
+  padding: 7px 9px;
+  border-radius: 7px;
+  color: #cbd5e1;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+[data-chipsift-ui="toolbar"] button:hover {
+  background: #1e293b;
+  color: #f8fafc;
+}
+
+[data-chipsift-ui="toolbar"] button[data-active="true"] {
+  background: #a3e635;
+  color: #0b0f1a;
+}
+
+[data-chipsift-ui="toolbar"] button:focus-visible {
+  outline: 2px solid #a3e635;
+  outline-offset: 1px;
+}
+
+[data-chipsift-ui="toolbar"] .cs-pen {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  margin: 0 1px;
+  border-radius: 999px;
+  background: var(--pen);
+  border: 2px solid transparent;
+  /* The black pen would otherwise disappear against the dark toolbar. */
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+[data-chipsift-ui="toolbar"] .cs-pen[data-active="true"] {
+  border-color: #f8fafc;
+  outline: 1px solid var(--pen);
+  outline-offset: 1px;
+}
+
+[data-chipsift-ui="toolbar"] .cs-sep {
+  width: 1px;
+  height: 20px;
+  margin: 0 3px;
+  background: #334155;
+}
+
+[data-chipsift-ui="toolbar"] .cs-close {
+  color: #a3e635;
+}
+

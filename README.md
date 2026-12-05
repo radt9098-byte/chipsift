@@ -162,7 +162,7 @@ chipsift/
 │     ├─ youtube.js              ← channel RSS, filtering and scoring
 │     └─ courses.js              ← course loading and link checks
 ├─ extensions/
-│  └─ chipsift-clip/             ← "ChipSift Clips": highlights, notes, screenshots
+│  └─ chipsift-clip/             ← "ChipSift Clips": highlights, notes, drawing, screenshots
 ├─ src/                          ← React frontend
 │  ├─ main.jsx                   ← BrowserRouter and the route table
 │  ├─ App.jsx                    ← shared header, footer, panels, bookmark/theme state
@@ -309,8 +309,9 @@ single-page fallback, so `/videos` and the other paths keep working.
 
 `extensions/chipsift-clip` is **ChipSift Clips**, an unpacked Manifest V3 extension that
 marks up the web like a newspaper: highlight any page, write a note against the passage,
-and find both again on the next visit. Screenshots taken with it are listed in the site's
-Saved panel, which is how a clipped article still has its picture after the article is gone.
+draw on it with a pencil, and find all of it again on the next visit. Screenshots taken
+with it are listed in the site's Saved panel, which is how a clipped article still has its
+picture after the article is gone.
 
 It is not in a store. To load it:
 
@@ -320,7 +321,9 @@ It is not in a store. To load it:
 4. Pin "ChipSift Clips" to the toolbar
 
 Then select text on any page and pick a colour in the popup, or press `Alt+H` to use the
-last colour. `Screenshot` clips the visible tab; `Shots` downloads or deletes them.
+last colour. `Mark up this page` puts a toolbar on the page: pencil, arrow, box, text box
+and eraser, in four colours, with undo. `Screenshot` clips the visible tab; `Shots`
+downloads or deletes them.
 
 How it holds together:
 
@@ -329,8 +332,13 @@ How it holds together:
 - A highlight is remembered by its text plus the ~32 characters either side, not by a
   character offset, so it lands in the right place after a reload, a late advert or a
   paragraph moving. If the text is gone the popup says so and **keeps the record**.
-- Screenshots and highlights live in the browser profile (`chrome.storage.local`), never
-  on a server. They are per-device, not per-account.
+- Drawings live in one overlay element that is click-through unless a tool is picked, so
+  old marks never block reading. Each is tied to the paragraph under it by path, rectangle
+  and the start of its text, so it moves with that paragraph when the article shifts. A
+  paragraph that disappears leaves its marks drawn and dimmed, reported as lost, not
+  deleted.
+- Screenshots, highlights and drawings live in the browser profile (`chrome.storage.local`),
+  never on a server. They are per-device, not per-account.
 - The site reads the screenshot list through `externally_connectable`, which names only
   `chipsift.pages.dev`. The door is read-only, and other sites are refused.
 
@@ -346,9 +354,10 @@ npm run test:ext -- bridge    # only the suites whose name matches
 ```
 
 They need Chrome or Edge installed, and the `bridge` and `saved-panel` suites need the
-deployed site because they use the real origin. Two things cannot be checked headlessly
-and need a manual look in a normal window: the popup opened over a live page, and
-`Capture full page`.
+deployed site because they use the real origin. `marks` drives the drawing layer with real
+mouse input, so it covers strokes, text boxes, the eraser, undo, reload and drift - but not
+whether drawing *feels* right, which needs a look in a normal window. One known defect:
+`Capture full page` throws, because the manifest never declares `debugger`.
 
 ---
 

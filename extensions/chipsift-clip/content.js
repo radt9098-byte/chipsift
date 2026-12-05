@@ -19,13 +19,13 @@
 // browser throws "Identifier 'describeSelection' has already been declared" and
 // the whole script silently fails to run.
 (() => {
-const { describeSelection, locateHighlight } = window.ChipSiftAnchors;
+const { describeSelection, locateHighlight, blockAnchorAt, blockDrift } = window.ChipSiftAnchors;
 
 const PAGE_KEY = () => `page:${location.href.split("#")[0]}`;
 const SUPPORTS_HIGHLIGHT =
   typeof CSS !== "undefined" && CSS.highlights && typeof Highlight === "function";
 
-let store = { highlights: [], notes: [] };
+let store = { highlights: [], notes: [], marks: [] };
 let palette = "yellow";
 // How many records could not be placed on this visit; reported to the popup.
 let missingCount = 0;
@@ -33,6 +33,7 @@ let missingCount = 0;
 // selection, so without this a note written straight after highlighting would
 // have no quote to attach itself to.
 let lastAnchor = null;
+let overlay = null;
 
 /* ------------------------------- highlighting ------------------------------ */
 
@@ -72,21 +73,74 @@ function anchorReport() {
     missing: missingCount,
     total: store.highlights.length,
     goneIds: store.highlights.filter((record) => !locateHighlight(record)).map((record) => record.id),
+    marksTotal: store.marks.length,
+    marksLost: store.marks.filter((mark) => mark.anchor && blockDrift(mark.anchor).lost).length,
   };
+}
+
+/* -------------------------------- page marks ------------------------------- */
+
+function markOverlay() {
+  if (!overlay) {
+    // If the overlay script did not load there is nothing to draw with. Say so
+    // instead of throwing an error the popup would read as a silent failure.
+    if (!window.ChipSiftOverlay) return null;
+    overlay = window.ChipSiftOverlay.create({
+      anchorAt: blockAnchorAt,
+      deltaFor: blockDrift,
+      async onMark(mark) {
+        store.marks.push(mark);
+        overlay.setMarks(store.marks, blockDrift);
+        await persist();
+        toast(`Mark saved · ${store.marks.length} on this page`);
+      },
+      async onDelete(id) {
+        store.marks = store.marks.filter((mark) => mark.id !== id);
+        overlay.setMarks(store.marks, blockDrift);
+        await persist();
+      },
+      async onUndo() {
+        const last = store.marks[store.marks.length - 1];
+        if (!last) return toast("Nothing to undo.", "warn");
+        store.marks = store.marks.slice(0, -1);
+        overlay.setMarks(store.marks, blockDrift);
+        await persist();
+        toast("Removed the last mark.");
+      },
+      async onMove(moved) {
+        store.marks = store.marks.map((mark) => (mark.id === moved.id ? moved : mark));
+        await persist();
+      },
+    });
+  }
+  overlay.setMarks(store.marks, blockDrift);
+  return overlay;
+}
+
+async function removeMark(id) {
+  store.marks = store.marks.filter((mark) => mark.id !== id);
+  overlay?.removeMark(id);
+  await persist();
+  return { ok: true };
 }
 
 async function load() {
   try {
     const data = await chrome.storage.local.get([PAGE_KEY(), "palette"]);
     const page = data[PAGE_KEY()] || {};
-    store = { highlights: page.highlights || [], notes: page.notes || [] };
+    store = {
+      highlights: page.highlights || [],
+      notes: page.notes || [],
+      marks: page.marks || [],
+    };
     // The popup saves the last colour used here. Without reading it the Alt+H
     // shortcut would always paint yellow, whatever was picked.
     palette = data.palette || "yellow";
   } catch {
-    store = { highlights: [], notes: [] };
+    store = { highlights: [], notes: [], marks: [] };
   }
   paint();
+  if (store.marks.length) markOverlay();
 }
 
 async function persist() {
@@ -96,6 +150,7 @@ async function persist() {
     title: document.title,
     highlights: store.highlights,
     notes: store.notes,
+    marks: store.marks,
     updatedAt: new Date().toISOString(),
   };
   await chrome.storage.local.set({ [key]: payload });
@@ -105,7 +160,7 @@ async function persist() {
   pages[key] = {
     url: location.href,
     title: document.title,
-    count: store.highlights.length + store.notes.length,
+    count: store.highlights.length + store.notes.length + store.marks.length,
     updatedAt: payload.updatedAt,
   };
   await chrome.storage.local.set({ pages });
@@ -216,10 +271,36 @@ chrome.runtime.onMessage.addListener((message, _sender, respond) => {
         title: document.title,
         highlights: store.highlights,
         notes: store.notes,
+        marks: store.marks,
         supported: SUPPORTS_HIGHLIGHT,
+        drawing: Boolean(overlay?.isEnabled()),
         hasSelection: Boolean(window.getSelection() && !window.getSelection().isCollapsed),
         anchor: anchorReport(),
       });
+      return true;
+
+    case "toggle-markup": {
+      const api = markOverlay();
+      if (!api) {
+        respond({ ok: false, reason: "The drawing layer did not load. Reload the page and try again." });
+        return true;
+      }
+      respond(api.enable(message.enabled));
+      return true;
+    }
+
+    case "set-tool":
+      markOverlay()?.setTool(message.tool);
+      respond({ ok: true });
+      return true;
+
+    case "set-pen":
+      markOverlay()?.setColor(message.color);
+      respond({ ok: true });
+      return true;
+
+    case "remove-mark":
+      removeMark(message.id).then(respond);
       return true;
 
     case "set-palette":
@@ -233,11 +314,15 @@ chrome.runtime.onMessage.addListener((message, _sender, respond) => {
 });
 
 // A page that changes after load (infinite scroll, a route change) needs its
-// highlights repainted, otherwise they vanish mid-session.
+// highlights repainted, otherwise they vanish mid-session. Saved drawings are
+// re-placed too, because the block they are anchored to may have moved.
 let repaintTimer = null;
 const observer = new MutationObserver(() => {
   clearTimeout(repaintTimer);
-  repaintTimer = setTimeout(paint, 600);
+  repaintTimer = setTimeout(() => {
+    paint();
+    if (store.marks.length) overlay?.redraw();
+  }, 600);
 });
 
 function start() {

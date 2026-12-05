@@ -114,6 +114,19 @@ document.getElementById("saveNote").addEventListener("click", async () => {
   await refreshPageState();
 });
 
+document.getElementById("drawOnPage").addEventListener("click", async () => {
+  if (!activeTabId) return;
+  const result = await send(activeTabId, { type: "toggle-markup", enabled: true });
+  if (!result?.ok) {
+    say("This page cannot be marked up. Try a normal web page.", "warn");
+    return;
+  }
+  // The popup closes when the user clicks the page, which is exactly what
+  // happens next. Say what to do before that.
+  say("Toolbar is on the page. Pick a tool, then draw. Done closes it.");
+  window.close();
+});
+
 /* ------------------------------ screenshots -------------------------------- */
 
 async function saveScreenshot(dataUrl, mode) {
@@ -288,6 +301,7 @@ function renderPage() {
   const items = [
     ...(pageState.highlights || []).map((record) => ({ ...record, kind: "highlight" })),
     ...(pageState.notes || []).map((record) => ({ ...record, kind: "note" })),
+    ...(pageState.marks || []).map((record) => ({ ...record, kind: "mark" })),
   ].sort((a, b) => String(a.createdAt).localeCompare(String(b.createdAt)));
 
   document.getElementById("pageCount").textContent = String(items.length);
@@ -297,25 +311,42 @@ function renderPage() {
     return;
   }
 
+  const markLabel = { ink: "Drawing", arrow: "Arrow", box: "Box", text: "Text box" };
+
   list.innerHTML = items
     .map((item) => {
       const gone = Boolean(item.id && goneIds.has(item.id));
+      const label =
+        item.kind === "note"
+          ? "Note"
+          : item.kind === "mark"
+            ? markLabel[item.tool] || "Drawing"
+            : item.color || "Highlight";
+      const quote =
+        item.kind === "note"
+          ? item.exact || ""
+          : item.kind === "mark"
+            ? item.text || "Drawn on the page"
+            : item.exact || "";
       return `
       <li class="item"${gone ? ' data-gone="true"' : ""}>
-        <span class="kind" data-kind="${item.kind}">${item.kind === "note" ? "Note" : item.color || "Highlight"}</span>
+        <span class="kind" data-kind="${item.kind}">${escapeHtml(label)}</span>
         <div class="min-w-0">
           ${item.kind === "note" ? `<p class="noteText">${escapeHtml(item.text)}</p>` : ""}
-          <p class="quote">${escapeHtml((item.exact || "").slice(0, 160) || "Text no longer on this page")}</p>
+          ${item.kind === "mark" && item.tool === "text" ? `<p class="noteText">${escapeHtml(item.text || "")}</p>` : ""}
+          ${item.kind === "mark" ? "" : `<p class="quote">${escapeHtml((quote || "").slice(0, 160) || "Text no longer on this page")}</p>`}
+          ${item.kind === "mark" && item.tool !== "text" ? `<p class="quote">${escapeHtml(label)} on this page</p>` : ""}
           ${gone ? `<p class="gone">Not found on this page right now</p>` : ""}
         </div>
-        <button class="danger icon" data-remove="${item.id}" aria-label="Remove">&times;</button>
+        <button class="danger icon" data-remove="${item.id}" data-kind="${item.kind}" aria-label="Remove">&times;</button>
       </li>`;
     })
     .join("");
 
   list.querySelectorAll("[data-remove]").forEach((button) => {
     button.addEventListener("click", async () => {
-      await send(activeTabId, { type: "remove-highlight", id: button.dataset.remove });
+      const type = button.dataset.kind === "mark" ? "remove-mark" : "remove-highlight";
+      await send(activeTabId, { type, id: button.dataset.remove });
       await refreshPageState();
     });
   });

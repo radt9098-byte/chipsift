@@ -300,6 +300,11 @@ button {
   color: var(--cyan);
 }
 
+.kind[data-kind="mark"] {
+  background: rgba(163, 230, 53, 0.15);
+  color: #a3e635;
+}
+
 .quote {
   margin: 0;
   color: var(--muted);

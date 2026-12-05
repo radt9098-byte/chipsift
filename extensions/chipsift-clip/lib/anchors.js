@@ -169,5 +169,135 @@ function rangeText(range) {
   return range.toString().replace(/\s+/g, " ").trim();
 }
 
-window.ChipSiftAnchors = { describeSelection, locateHighlight, rangeText, textNodes };
+/* ------------------------- blocks, for page drawings ------------------------ */
+
+const BLOCK_TAGS = "p, li, blockquote, td, h1, h2, h3, h4, h5, h6, figcaption, article, div";
+
+/** A block's rectangle in page coordinates (document pixels). */
+function pageRect(element) {
+  const rect = element.getBoundingClientRect();
+  return { x: rect.left + window.scrollX, y: rect.top + window.scrollY, w: rect.width, h: rect.height };
+}
+
+/**
+ * An absolute child-index path from <body> down to `element`.
+ *
+ * `blockSelectorFor` stops after four levels, which is fine as a hint for text
+ * matching but cannot be resolved from the root. Drawings need the real path, so
+ * this walks all the way up. The cap of 12 keeps it sane on pathological pages.
+ */
+function pathFromBody(element) {
+  const parts = [];
+  let current = element;
+  let depth = 0;
+  while (current && current !== document.body && depth < 12) {
+    const parent = current.parentElement;
+    if (!parent) return "";
+    parts.unshift(`${current.tagName.toLowerCase()}:${[...parent.children].indexOf(current)}`);
+    current = parent;
+    depth += 1;
+  }
+  return current === document.body ? parts.join(">") : "";
+}
+
+/**
+ * Resolve a stored `blockPath` back to a live element.
+ *
+ * The path is built from child indexes (`p:2>span:0`), which are only a hint:
+ * a page that gained a paragraph shifts them. So the tag is checked at each
+ * step and, if the index no longer holds that tag, a same-tag sibling is used
+ * instead. Null means the block is genuinely gone.
+ */
+function resolveBlockPath(path) {
+  if (!path) return null;
+  const parts = String(path).split(">");
+  let current = document.body;
+  if (!current) return null;
+
+  for (const part of parts) {
+    const [tag, indexText] = part.split(":");
+    const index = Number(indexText);
+    if (!tag || Number.isNaN(index)) return null;
+    const children = [...current.children];
+    const wanted = tag.toLowerCase();
+
+    let next = children[index];
+    if (!next || next.tagName.toLowerCase() !== wanted) {
+      next = children.find((child) => child.tagName.toLowerCase() === wanted);
+    }
+    if (!next) return null;
+    current = next;
+  }
+
+  return current;
+}
+
+/** The start of a block's text, used to tell two paragraphs apart. */
+function blockSample(element) {
+  return String(element.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80);
+}
+
+function sameBlock(element, sample) {
+  if (!element) return false;
+  if (!sample) return true;
+  return String(element.textContent || "").replace(/\s+/g, " ").trim().startsWith(sample);
+}
+
+/**
+ * Anchor a drawing to the block of text underneath it.
+ *
+ * Stores the block path, its rectangle, and the start of its text. The text is
+ * what keeps the anchor honest: if a paragraph is deleted, the path now points
+ * at a different sentence, and moving the mark to that sentence would be worse
+ * than leaving it where it was.
+ */
+function blockAnchorAt(x, y) {
+  const element = document.elementFromPoint(x - window.scrollX, y - window.scrollY);
+  if (!element) return null;
+  if (element.closest("[data-chipsift-ui]")) return null;
+
+  const block = element.closest(BLOCK_TAGS) || document.body;
+  // A point outside the article (a margin, an empty column) lands on <body>.
+  // There is no meaningful block to follow there, so the mark gets no anchor
+  // and stays where it was drawn. Storing body would read as "lost" instead.
+  if (!block || block === document.body) return null;
+
+  const blockPath = pathFromBody(block);
+  if (!blockPath) return null;
+  return { blockPath, rect: pageRect(block), sample: blockSample(block) };
+}
+
+/**
+ * How far a mark anchored to `anchor` has to move now.
+ * `lost` means the block is gone; the mark is left where it was, not deleted.
+ */
+function blockDrift(anchor) {
+  if (!anchor || !anchor.rect) return { dx: 0, dy: 0, lost: false };
+
+  let block = resolveBlockPath(anchor.blockPath);
+  if (!sameBlock(block, anchor.sample)) {
+    // The index moved to a different paragraph. Look for the original text by
+    // tag, which is what happens when a sibling is inserted or removed above it.
+    const tag = String(anchor.blockPath || "").split(">").pop()?.split(":")[0];
+    const candidates = tag ? [...document.body.querySelectorAll(tag)] : [];
+    const matches = candidates.filter((element) => sameBlock(element, anchor.sample));
+    block = matches.length === 1 ? matches[0] : null;
+  }
+
+  if (!block) return { dx: 0, dy: 0, lost: true };
+  const now = pageRect(block);
+  return { dx: now.x - anchor.rect.x, dy: now.y - anchor.rect.y, lost: false };
+}
+
+window.ChipSiftAnchors = {
+  describeSelection,
+  locateHighlight,
+  rangeText,
+  textNodes,
+  blockSelectorFor,
+  pathFromBody,
+  blockAnchorAt,
+  blockDrift,
+  resolveBlockPath,
+};
 })();

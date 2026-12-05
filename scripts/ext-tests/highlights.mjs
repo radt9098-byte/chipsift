@@ -27,8 +27,14 @@ async function attach(targetId) {
 
 /* ------------------------------ 1. the worker ------------------------------ */
 
-const list = await (await fetch(`${client.base}/json/list`)).json();
-const worker = list.find((t) => t.type === "service_worker" && t.url.includes(ID));
+// An MV3 worker is started on demand and suspended when idle, so it may not be
+// running yet at the instant the test looks. Wait for it instead of racing it.
+let worker = null;
+for (let attempt = 0; attempt < 40 && !worker; attempt += 1) {
+  const list = await (await fetch(`${client.base}/json/list`)).json();
+  worker = list.find((t) => t.type === "service_worker" && t.url.includes(ID)) || null;
+  if (!worker) await sleep(250);
+}
 check(Boolean(worker), "the extension's service worker is running", worker?.url || "missing");
 
 const popup = await client.open(`chrome-extension://${ID}/popup.html`);

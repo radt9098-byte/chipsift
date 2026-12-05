@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T11:48:29.073Z",
+  "generatedAt": "2026-12-05T11:58:54.362Z",
   "section": "opensource",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-05T11:48:29.073Z",
+    "generatedAt": "2026-12-05T11:58:54.362Z",
     "day": "2026-12-05"
   },
   "facets": {
@@ -81,16 +81,16 @@
     ],
     "languages": [
       {
+        "value": "TypeScript",
+        "count": 31
+      },
+      {
         "value": "Python",
         "count": 30
       },
       {
-        "value": "TypeScript",
-        "count": 29
-      },
-      {
         "value": "Rust",
-        "count": 19
+        "count": 18
       },
       {
         "value": "Go",
@@ -125,15 +125,11 @@
         "count": 3
       },
       {
-        "value": "Swift",
+        "value": "Dart",
         "count": 1
       },
       {
         "value": "COBOL",
-        "count": 1
-      },
-      {
-        "value": "C#",
         "count": 1
       },
       {
@@ -199,11 +195,7 @@
         "count": 1
       },
       {
-        "value": "University of Michigan",
-        "count": 1
-      },
-      {
-        "value": "Raspberry Pi Foundation",
+        "value": "Google Cloud Skills Boost",
         "count": 1
       },
       {
@@ -211,7 +203,11 @@
         "count": 1
       },
       {
-        "value": "Google Cloud Skills Boost",
+        "value": "Raspberry Pi Foundation",
+        "count": 1
+      },
+      {
+        "value": "University of Michigan",
         "count": 1
       },
       {
@@ -230,7 +226,7 @@
     "tags": [
       {
         "value": "ai",
-        "count": 138
+        "count": 139
       },
       {
         "value": "new",
@@ -409,7 +405,7 @@
       "publishedAt": "2026-12-05T11:48:07Z",
       "createdAt": "2026-04-14T00:51:32Z",
       "pushedAt": "2026-12-05T11:48:07Z",
-      "updatedAt": "2026-12-05T11:47:46Z",
+      "updatedAt": "2026-12-05T11:58:09Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -428,7 +424,7 @@
         "dsh-plugin",
         "html"
       ],
-      "stars": 490002,
+      "stars": 490008,
       "forks": 118403,
       "openIssues": 1227,
       "license": "MIT",
@@ -438,15 +434,15 @@
       "score": 1.24,
       "site": "https://github.com",
       "stats": {
-        "stars": 490002,
+        "stars": 490008,
         "forks": 118403
       },
-      "starsGained": 4677,
+      "starsGained": 4683,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 3.129,
+      "rank": 3.128,
       "rankParts": {
-        "starsGained": 4677,
+        "starsGained": 4683,
         "growth": 1.5,
         "total": 0.948,
         "active": 0.25,
@@ -467,14 +463,14 @@
       "publishedAt": "2026-12-05T07:40:49Z",
       "createdAt": "2026-02-03T11:15:53Z",
       "pushedAt": "2026-12-05T07:40:49Z",
-      "updatedAt": "2026-12-05T11:44:29Z",
+      "updatedAt": "2026-12-05T11:58:13Z",
       "category": "opensource",
       "tags": [
         "active-popular"
       ],
       "language": "Shell",
       "topics": [],
-      "stars": 339987,
+      "stars": 339994,
       "forks": 28799,
       "openIssues": 247,
       "license": "MIT",
@@ -484,18 +480,73 @@
       "score": 1.21,
       "site": "https://github.com",
       "stats": {
-        "stars": 339987,
+        "stars": 339994,
         "forks": 28799
       },
-      "starsGained": 3317,
+      "starsGained": 3324,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 3.057,
+      "rank": 3.058,
       "rankParts": {
-        "starsGained": 3317,
+        "starsGained": 3324,
         "growth": 1.467,
         "total": 0.922,
         "active": 0.247,
+        "isNew": 0
+      },
+      "section": "opensource"
+    },
+    {
+      "id": "938a4ccfcef9",
+      "fullName": "pingdotgg/t3code",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "image": "https://avatars.githubusercontent.com/u/89191727?v=4",
+      "publishedAt": "2026-12-05T11:58:35Z",
+      "createdAt": "2026-02-08T23:46:22Z",
+      "pushedAt": "2026-12-05T11:58:35Z",
+      "updatedAt": "2026-12-05T11:58:41Z",
+      "category": "opensource",
+      "tags": [
+        "ai"
+      ],
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "stars": 89868,
+      "forks": 15500,
+      "openIssues": 4271,
+      "license": "MIT",
+      "homepage": "https://t3.codes",
+      "isNew": false,
+      "ageDays": 300,
+      "score": 1.09,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 89868,
+        "forks": 15500
+      },
+      "starsGained": 4426,
+      "starsGainedMeasured": true,
+      "historyDays": 4,
+      "rank": 3.018,
+      "rankParts": {
+        "starsGained": 4426,
+        "growth": 1.5,
+        "total": 0.826,
+        "active": 0.25,
         "isNew": 0
       },
       "section": "opensource"
@@ -513,7 +564,7 @@
       "publishedAt": "2026-12-05T11:29:11Z",
       "createdAt": "2024-04-15T21:02:29Z",
       "pushedAt": "2026-12-05T11:29:11Z",
-      "updatedAt": "2026-12-05T11:45:45Z",
+      "updatedAt": "2026-12-05T11:58:30Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -530,7 +581,7 @@
         "data-extraction",
         "html-to-markdown"
       ],
-      "stars": 216993,
+      "stars": 216996,
       "forks": 11632,
       "openIssues": 881,
       "license": "AGPL-3.0",
@@ -540,15 +591,15 @@
       "score": 1.17,
       "site": "https://github.com",
       "stats": {
-        "stars": 216993,
+        "stars": 216996,
         "forks": 11632
       },
-      "starsGained": 2958,
+      "starsGained": 2961,
       "starsGainedMeasured": true,
       "historyDays": 4,
       "rank": 3.003,
       "rankParts": {
-        "starsGained": 2958,
+        "starsGained": 2961,
         "growth": 1.446,
         "total": 0.889,
         "active": 0.25,
@@ -569,7 +620,7 @@
       "publishedAt": "2026-12-04T18:39:30Z",
       "createdAt": "2026-12-02T18:09:07Z",
       "pushedAt": "2026-12-04T18:39:30Z",
-      "updatedAt": "2026-12-05T11:48:04Z",
+      "updatedAt": "2026-12-05T11:58:23Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -586,8 +637,8 @@
         "rust",
         "step"
       ],
-      "stars": 8560,
-      "forks": 688,
+      "stars": 8578,
+      "forks": 690,
       "openIssues": 102,
       "license": "GPL-3.0",
       "homepage": "",
@@ -596,17 +647,17 @@
       "score": 1.29,
       "site": "https://github.com",
       "stats": {
-        "stars": 8560,
-        "forks": 688
+        "stars": 8578,
+        "forks": 690
       },
-      "starsGained": 4478,
+      "starsGained": 4496,
       "starsGainedMeasured": true,
       "historyDays": 2,
       "rank": 2.973,
       "rankParts": {
-        "starsGained": 4478,
+        "starsGained": 4496,
         "growth": 1.5,
-        "total": 0.655,
+        "total": 0.656,
         "active": 0.238,
         "isNew": 0.12
       },
@@ -625,7 +676,7 @@
       "publishedAt": "2026-12-01T22:33:12Z",
       "createdAt": "2026-01-18T00:51:51Z",
       "pushedAt": "2026-12-01T22:33:12Z",
-      "updatedAt": "2026-12-05T11:44:35Z",
+      "updatedAt": "2026-12-05T11:57:58Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -641,8 +692,8 @@
         "mcp",
         "productivity"
       ],
-      "stars": 316790,
-      "forks": 46388,
+      "stars": 316789,
+      "forks": 46389,
       "openIssues": 287,
       "license": "MIT",
       "homepage": "https://ecc.tools",
@@ -651,15 +702,15 @@
       "score": 1.2,
       "site": "https://github.com",
       "stats": {
-        "stars": 316790,
-        "forks": 46388
+        "stars": 316789,
+        "forks": 46389
       },
-      "starsGained": 2845,
+      "starsGained": 2844,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.964,
+      "rank": 2.963,
       "rankParts": {
-        "starsGained": 2845,
+        "starsGained": 2844,
         "growth": 1.439,
         "total": 0.917,
         "active": 0.195,
@@ -680,7 +731,7 @@
       "publishedAt": "2026-12-04T15:47:57Z",
       "createdAt": "2026-12-02T08:36:55Z",
       "pushedAt": "2026-12-04T15:47:57Z",
-      "updatedAt": "2026-12-05T11:46:54Z",
+      "updatedAt": "2026-12-05T11:52:10Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -688,7 +739,7 @@
       ],
       "language": "C++",
       "topics": [],
-      "stars": 3485,
+      "stars": 3487,
       "forks": 216,
       "openIssues": 39,
       "license": "",
@@ -698,16 +749,16 @@
       "score": 1.21,
       "site": "https://github.com",
       "stats": {
-        "stars": 3485,
+        "stars": 3487,
         "forks": 216
       },
-      "starsGained": 3269,
+      "starsGained": 3271,
       "starsGainedMeasured": true,
       "historyDays": 3,
       "rank": 2.864,
       "rankParts": {
-        "starsGained": 3269,
-        "growth": 1.464,
+        "starsGained": 3271,
+        "growth": 1.465,
         "total": 0.59,
         "active": 0.236,
         "isNew": 0.12
@@ -727,7 +778,7 @@
       "publishedAt": "2026-11-28T05:13:56Z",
       "createdAt": "2025-10-09T19:45:18Z",
       "pushedAt": "2026-11-28T05:13:56Z",
-      "updatedAt": "2026-12-05T11:43:51Z",
+      "updatedAt": "2026-12-05T11:58:49Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -744,7 +795,7 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "stars": 333058,
+      "stars": 333063,
       "forks": 29852,
       "openIssues": 389,
       "license": "MIT",
@@ -754,18 +805,73 @@
       "score": 1.2,
       "site": "https://github.com",
       "stats": {
-        "stars": 333058,
+        "stars": 333063,
         "forks": 29852
       },
-      "starsGained": 1909,
+      "starsGained": 1914,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.825,
+      "rank": 2.826,
       "rankParts": {
-        "starsGained": 1909,
-        "growth": 1.367,
+        "starsGained": 1914,
+        "growth": 1.368,
         "total": 0.92,
         "active": 0.151,
+        "isNew": 0
+      },
+      "section": "opensource"
+    },
+    {
+      "id": "1466022052ea",
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "image": "https://avatars.githubusercontent.com/u/268149062?v=4",
+      "publishedAt": "2026-12-05T11:58:50Z",
+      "createdAt": "2026-10-25T08:09:52Z",
+      "pushedAt": "2026-12-05T11:58:50Z",
+      "updatedAt": "2026-12-05T11:58:28Z",
+      "category": "opensource",
+      "tags": [
+        "mobile"
+      ],
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "stars": 38574,
+      "forks": 1828,
+      "openIssues": 1259,
+      "license": "AGPL-3.0",
+      "homepage": "",
+      "isNew": false,
+      "ageDays": 41,
+      "score": 1.02,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 38574,
+        "forks": 1828
+      },
+      "starsGained": 2215,
+      "starsGainedMeasured": true,
+      "historyDays": 3,
+      "rank": 2.82,
+      "rankParts": {
+        "starsGained": 2215,
+        "growth": 1.394,
+        "total": 0.764,
+        "active": 0.25,
         "isNew": 0
       },
       "section": "opensource"
@@ -783,7 +889,7 @@
       "publishedAt": "2026-12-05T10:22:28Z",
       "createdAt": "2015-06-01T02:33:17Z",
       "pushedAt": "2026-12-05T10:22:28Z",
-      "updatedAt": "2026-12-05T11:47:12Z",
+      "updatedAt": "2026-12-05T11:54:37Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -799,8 +905,8 @@
         "self-hosted",
         "selfhosted"
       ],
-      "stars": 343329,
-      "forks": 16048,
+      "stars": 343332,
+      "forks": 16049,
       "openIssues": 0,
       "license": "NOASSERTION",
       "homepage": "https://awesome-selfhosted.net/",
@@ -809,15 +915,15 @@
       "score": 1.21,
       "site": "https://github.com",
       "stats": {
-        "stars": 343329,
-        "forks": 16048
+        "stars": 343332,
+        "forks": 16049
       },
-      "starsGained": 1196,
+      "starsGained": 1199,
       "starsGainedMeasured": true,
       "historyDays": 4,
       "rank": 2.811,
       "rankParts": {
-        "starsGained": 1196,
+        "starsGained": 1199,
         "growth": 1.283,
         "total": 0.923,
         "active": 0.249,
@@ -835,10 +941,10 @@
       "sourceKind": "github",
       "summary": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "image": "https://avatars.githubusercontent.com/u/1206493?v=4",
-      "publishedAt": "2026-12-05T11:47:00Z",
+      "publishedAt": "2026-12-05T11:55:38Z",
       "createdAt": "2026-09-23T16:22:35Z",
-      "pushedAt": "2026-12-05T11:47:00Z",
-      "updatedAt": "2026-12-05T11:48:07Z",
+      "pushedAt": "2026-12-05T11:55:38Z",
+      "updatedAt": "2026-12-05T11:57:55Z",
       "category": "opensource",
       "tags": [],
       "language": "Go",
@@ -852,9 +958,9 @@
         "gemini-cli",
         "github-copilot"
       ],
-      "stars": 45875,
+      "stars": 45877,
       "forks": 4229,
-      "openIssues": 6106,
+      "openIssues": 6107,
       "license": "MIT",
       "homepage": "https://usemagpie.ai",
       "isNew": false,
@@ -862,15 +968,15 @@
       "score": 1.03,
       "site": "https://github.com",
       "stats": {
-        "stars": 45875,
+        "stars": 45877,
         "forks": 4229
       },
-      "starsGained": 1867,
+      "starsGained": 1869,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 2.789,
+      "rank": 2.79,
       "rankParts": {
-        "starsGained": 1867,
+        "starsGained": 1869,
         "growth": 1.363,
         "total": 0.777,
         "active": 0.25,
@@ -888,10 +994,10 @@
       "sourceKind": "github",
       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "image": "https://avatars.githubusercontent.com/u/65394575?v=4",
-      "publishedAt": "2026-12-05T11:46:08Z",
+      "publishedAt": "2026-12-05T11:56:40Z",
       "createdAt": "2026-03-10T01:51:06Z",
-      "pushedAt": "2026-12-05T11:46:08Z",
-      "updatedAt": "2026-12-05T11:47:07Z",
+      "pushedAt": "2026-12-05T11:56:40Z",
+      "updatedAt": "2026-12-05T11:57:55Z",
       "category": "opensource",
       "tags": [
         "ai"
@@ -907,9 +1013,9 @@
         "claude-code",
         "ffmpeg"
       ],
-      "stars": 96050,
-      "forks": 9094,
-      "openIssues": 337,
+      "stars": 96055,
+      "forks": 9098,
+      "openIssues": 339,
       "license": "Apache-2.0",
       "homepage": "https://hyperframes.studio",
       "isNew": false,
@@ -917,15 +1023,15 @@
       "score": 1.1,
       "site": "https://github.com",
       "stats": {
-        "stars": 96050,
-        "forks": 9094
+        "stars": 96055,
+        "forks": 9098
       },
-      "starsGained": 1520,
+      "starsGained": 1525,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 2.787,
+      "rank": 2.788,
       "rankParts": {
-        "starsGained": 1520,
+        "starsGained": 1525,
         "growth": 1.326,
         "total": 0.83,
         "active": 0.25,
@@ -946,7 +1052,7 @@
       "publishedAt": "2026-11-28T12:36:09Z",
       "createdAt": "2026-08-13T11:56:32Z",
       "pushedAt": "2026-11-28T12:36:09Z",
-      "updatedAt": "2026-12-05T11:47:31Z",
+      "updatedAt": "2026-12-05T11:55:32Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -958,8 +1064,8 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 291121,
-      "forks": 36535,
+      "stars": 291126,
+      "forks": 36536,
       "openIssues": 0,
       "license": "MIT",
       "homepage": "https://deepseek.com/harness",
@@ -968,16 +1074,16 @@
       "score": 1.19,
       "site": "https://github.com",
       "stats": {
-        "stars": 291121,
-        "forks": 36535
+        "stars": 291126,
+        "forks": 36536
       },
-      "starsGained": 1644,
+      "starsGained": 1649,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.783,
+      "rank": 2.784,
       "rankParts": {
-        "starsGained": 1644,
-        "growth": 1.34,
+        "starsGained": 1649,
+        "growth": 1.341,
         "total": 0.911,
         "active": 0.154,
         "isNew": 0
@@ -994,10 +1100,10 @@
       "sourceKind": "github",
       "summary": "The agent that grows with you",
       "image": "https://avatars.githubusercontent.com/u/134168893?v=4",
-      "publishedAt": "2026-12-05T11:43:15Z",
+      "publishedAt": "2026-12-05T11:57:19Z",
       "createdAt": "2025-07-22T22:22:28Z",
-      "pushedAt": "2026-12-05T11:43:15Z",
-      "updatedAt": "2026-12-05T11:46:18Z",
+      "pushedAt": "2026-12-05T11:57:19Z",
+      "updatedAt": "2026-12-05T11:48:35Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -1014,9 +1120,9 @@
         "claude-code",
         "codex"
       ],
-      "stars": 268448,
+      "stars": 268447,
       "forks": 61172,
-      "openIssues": 54359,
+      "openIssues": 54360,
       "license": "MIT",
       "homepage": "https://hermes-agent.nousresearch.com",
       "isNew": false,
@@ -1024,15 +1130,15 @@
       "score": 1.19,
       "site": "https://github.com",
       "stats": {
-        "stars": 268448,
+        "stars": 268447,
         "forks": 61172
       },
-      "starsGained": 1060,
+      "starsGained": 1059,
       "starsGainedMeasured": true,
       "historyDays": 4,
       "rank": 2.766,
       "rankParts": {
-        "starsGained": 1060,
+        "starsGained": 1059,
         "growth": 1.261,
         "total": 0.905,
         "active": 0.25,
@@ -1053,7 +1159,7 @@
       "publishedAt": "2026-12-05T06:51:48Z",
       "createdAt": "2020-10-26T04:22:55Z",
       "pushedAt": "2026-12-05T06:51:48Z",
-      "updatedAt": "2026-12-05T11:46:30Z",
+      "updatedAt": "2026-12-05T11:56:45Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -1068,7 +1174,7 @@
         "youtube-downloader",
         "yt-dlp"
       ],
-      "stars": 213026,
+      "stars": 213029,
       "forks": 18914,
       "openIssues": 2768,
       "license": "Unlicense",
@@ -1078,15 +1184,15 @@
       "score": 1.17,
       "site": "https://github.com",
       "stats": {
-        "stars": 213026,
+        "stars": 213029,
         "forks": 18914
       },
-      "starsGained": 1025,
+      "starsGained": 1028,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.739,
+      "rank": 2.74,
       "rankParts": {
-        "starsGained": 1025,
+        "starsGained": 1028,
         "growth": 1.255,
         "total": 0.888,
         "active": 0.246,
@@ -1107,7 +1213,7 @@
       "publishedAt": "2026-12-04T17:29:03Z",
       "createdAt": "2025-09-22T15:53:31Z",
       "pushedAt": "2026-12-04T17:29:03Z",
-      "updatedAt": "2026-12-05T11:40:42Z",
+      "updatedAt": "2026-12-05T11:53:41Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -1116,8 +1222,8 @@
       "topics": [
         "agent-skills"
       ],
-      "stars": 204554,
-      "forks": 23973,
+      "stars": 204559,
+      "forks": 23976,
       "openIssues": 1603,
       "license": "",
       "homepage": "",
@@ -1126,16 +1232,16 @@
       "score": 1.16,
       "site": "https://github.com",
       "stats": {
-        "stars": 204554,
-        "forks": 23973
+        "stars": 204559,
+        "forks": 23976
       },
-      "starsGained": 1025,
+      "starsGained": 1030,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 2.728,
+      "rank": 2.729,
       "rankParts": {
-        "starsGained": 1025,
-        "growth": 1.255,
+        "starsGained": 1030,
+        "growth": 1.256,
         "total": 0.885,
         "active": 0.237,
         "isNew": 0
@@ -1155,7 +1261,7 @@
       "publishedAt": "2026-12-04T22:04:24Z",
       "createdAt": "2016-03-20T23:49:42Z",
       "pushedAt": "2026-12-04T22:04:24Z",
-      "updatedAt": "2026-12-05T11:37:44Z",
+      "updatedAt": "2026-12-05T11:54:22Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -1171,26 +1277,26 @@
         "lists",
         "open-source"
       ],
-      "stars": 503030,
-      "forks": 56838,
-      "openIssues": 3237,
+      "stars": 503031,
+      "forks": 56839,
+      "openIssues": 3238,
       "license": "MIT",
       "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
       "isNew": false,
-      "ageDays": 3911,
+      "ageDays": 3912,
       "score": 1.24,
       "site": "https://github.com",
       "stats": {
-        "stars": 503030,
-        "forks": 56838
+        "stars": 503031,
+        "forks": 56839
       },
-      "starsGained": 695,
+      "starsGained": 696,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.694,
+      "rank": 2.695,
       "rankParts": {
-        "starsGained": 695,
-        "growth": 1.184,
+        "starsGained": 696,
+        "growth": 1.185,
         "total": 0.95,
         "active": 0.24,
         "isNew": 0
@@ -1207,19 +1313,19 @@
       "sourceKind": "github",
       "summary": "The open source coding agent.",
       "image": "https://avatars.githubusercontent.com/u/66570915?v=4",
-      "publishedAt": "2026-12-05T11:15:54Z",
+      "publishedAt": "2026-12-05T11:54:31Z",
       "createdAt": "2025-04-30T20:08:00Z",
-      "pushedAt": "2026-12-05T11:15:54Z",
-      "updatedAt": "2026-12-05T11:48:14Z",
+      "pushedAt": "2026-12-05T11:54:31Z",
+      "updatedAt": "2026-12-05T11:54:52Z",
       "category": "opensource",
       "tags": [
         "active-popular"
       ],
       "language": "TypeScript",
       "topics": [],
-      "stars": 231163,
-      "forks": 31594,
-      "openIssues": 4152,
+      "stars": 231164,
+      "forks": 31595,
+      "openIssues": 4155,
       "license": "MIT",
       "homepage": "https://opencode.ai",
       "isNew": false,
@@ -1227,16 +1333,16 @@
       "score": 1.17,
       "site": "https://github.com",
       "stats": {
-        "stars": 231163,
-        "forks": 31594
+        "stars": 231164,
+        "forks": 31595
       },
-      "starsGained": 811,
+      "starsGained": 812,
       "starsGainedMeasured": true,
       "historyDays": 4,
       "rank": 2.691,
       "rankParts": {
-        "starsGained": 811,
-        "growth": 1.212,
+        "starsGained": 812,
+        "growth": 1.213,
         "total": 0.894,
         "active": 0.25,
         "isNew": 0
@@ -1256,7 +1362,7 @@
       "publishedAt": "2026-12-04T12:39:21Z",
       "createdAt": "2014-07-06T13:42:15Z",
       "pushedAt": "2026-12-04T12:39:21Z",
-      "updatedAt": "2026-12-05T11:47:16Z",
+      "updatedAt": "2026-12-05T11:50:19Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -1270,7 +1376,7 @@
         "golang-library",
         "hacktoberfest"
       ],
-      "stars": 197649,
+      "stars": 197652,
       "forks": 13818,
       "openIssues": 96,
       "license": "MIT",
@@ -1280,16 +1386,16 @@
       "score": 1.16,
       "site": "https://github.com",
       "stats": {
-        "stars": 197649,
+        "stars": 197652,
         "forks": 13818
       },
-      "starsGained": 680,
+      "starsGained": 683,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.622,
+      "rank": 2.623,
       "rankParts": {
-        "starsGained": 680,
-        "growth": 1.18,
+        "starsGained": 683,
+        "growth": 1.181,
         "total": 0.883,
         "active": 0.234,
         "isNew": 0
@@ -1317,8 +1423,8 @@
       "language": "Rust",
       "topics": [],
       "stars": 2168,
-      "forks": 516,
-      "openIssues": 300,
+      "forks": 517,
+      "openIssues": 303,
       "license": "GPL-3.0",
       "homepage": "",
       "isNew": false,
@@ -1327,7 +1433,7 @@
       "site": "https://github.com",
       "stats": {
         "stars": 2168,
-        "forks": 516
+        "forks": 517
       },
       "starsGained": 1880,
       "starsGainedMeasured": true,
@@ -1390,6 +1496,50 @@
       "section": "opensource"
     },
     {
+      "id": "727a70785856",
+      "fullName": "meta/astryx",
+      "title": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "An open source design system that's fully customizable and agent ready",
+      "image": "https://avatars.githubusercontent.com/u/69631?v=4",
+      "publishedAt": "2026-12-05T11:58:33Z",
+      "createdAt": "2026-01-09T16:20:32Z",
+      "pushedAt": "2026-12-05T11:58:33Z",
+      "updatedAt": "2026-12-05T11:57:43Z",
+      "category": "opensource",
+      "tags": [],
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 34978,
+      "forks": 2732,
+      "openIssues": 831,
+      "license": "MIT",
+      "homepage": "http://astryx.atmeta.com",
+      "isNew": false,
+      "ageDays": 330,
+      "score": 1.01,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 34978,
+        "forks": 2732
+      },
+      "starsGained": 793,
+      "starsGainedMeasured": true,
+      "historyDays": 3,
+      "rank": 2.563,
+      "rankParts": {
+        "starsGained": 793,
+        "growth": 1.208,
+        "total": 0.757,
+        "active": 0.25,
+        "isNew": 0
+      },
+      "section": "opensource"
+    },
+    {
       "id": "638c6b7519cd",
       "fullName": "EbookFoundation/free-programming-books",
       "title": "EbookFoundation/free-programming-books",
@@ -1431,7 +1581,7 @@
       "starsGained": 453,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.557,
+      "rank": 2.556,
       "rankParts": {
         "starsGained": 453,
         "growth": 1.107,
@@ -1454,7 +1604,7 @@
       "publishedAt": "2026-12-05T11:32:50Z",
       "createdAt": "2019-06-22T09:24:21Z",
       "pushedAt": "2026-12-05T11:32:50Z",
-      "updatedAt": "2026-12-05T11:37:32Z",
+      "updatedAt": "2026-12-05T11:55:37Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -1471,7 +1621,7 @@
         "integration-framework",
         "integrations"
       ],
-      "stars": 213158,
+      "stars": 213159,
       "forks": 61755,
       "openIssues": 1321,
       "license": "NOASSERTION",
@@ -1481,15 +1631,15 @@
       "score": 1.17,
       "site": "https://github.com",
       "stats": {
-        "stars": 213158,
+        "stars": 213159,
         "forks": 61755
       },
-      "starsGained": 470,
+      "starsGained": 471,
       "starsGainedMeasured": true,
       "historyDays": 4,
       "rank": 2.553,
       "rankParts": {
-        "starsGained": 470,
+        "starsGained": 471,
         "growth": 1.114,
         "total": 0.888,
         "active": 0.25,
@@ -1507,10 +1657,10 @@
       "sourceKind": "github",
       "summary": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "image": "https://avatars.githubusercontent.com/u/105714958?v=4",
-      "publishedAt": "2026-12-05T11:48:11Z",
+      "publishedAt": "2026-12-05T11:55:45Z",
       "createdAt": "2026-11-28T10:38:22Z",
-      "pushedAt": "2026-12-05T11:48:11Z",
-      "updatedAt": "2026-12-05T11:46:30Z",
+      "pushedAt": "2026-12-05T11:55:45Z",
+      "updatedAt": "2026-12-05T11:57:30Z",
       "category": "opensource",
       "tags": [
         "new-all"
@@ -1526,7 +1676,7 @@
         "vulkan",
         "wails"
       ],
-      "stars": 2452,
+      "stars": 2457,
       "forks": 211,
       "openIssues": 40,
       "license": "Apache-2.0",
@@ -1536,16 +1686,16 @@
       "score": 0.78,
       "site": "https://github.com",
       "stats": {
-        "stars": 2452,
+        "stars": 2457,
         "forks": 211
       },
-      "starsGained": 1221,
+      "starsGained": 1226,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.495,
+      "rank": 2.496,
       "rankParts": {
-        "starsGained": 1221,
-        "growth": 1.286,
+        "starsGained": 1226,
+        "growth": 1.287,
         "total": 0.565,
         "active": 0.25,
         "isNew": 0
@@ -1565,7 +1715,7 @@
       "publishedAt": "2026-12-03T04:59:30Z",
       "createdAt": "2024-11-13T19:56:40Z",
       "pushedAt": "2026-12-03T04:59:30Z",
-      "updatedAt": "2026-12-05T11:48:14Z",
+      "updatedAt": "2026-12-05T11:58:39Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -1580,7 +1730,7 @@
         "openai",
         "pdf"
       ],
-      "stars": 199861,
+      "stars": 199860,
       "forks": 15230,
       "openIssues": 866,
       "license": "MIT",
@@ -1590,71 +1740,18 @@
       "score": 1.16,
       "site": "https://github.com",
       "stats": {
-        "stars": 199861,
+        "stars": 199860,
         "forks": 15230
       },
-      "starsGained": 426,
+      "starsGained": 425,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 2.488,
+      "rank": 2.487,
       "rankParts": {
-        "starsGained": 426,
+        "starsGained": 425,
         "growth": 1.096,
         "total": 0.883,
         "active": 0.213,
-        "isNew": 0
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "51cd2d2c9e6b",
-      "fullName": "tangency-labs/solidcraft",
-      "title": "tangency-labs/solidcraft",
-      "url": "https://github.com/tangency-labs/solidcraft",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-      "image": "https://avatars.githubusercontent.com/u/343519248?v=4",
-      "publishedAt": "2026-12-05T11:47:32Z",
-      "createdAt": "2026-10-07T18:57:48Z",
-      "pushedAt": "2026-12-05T11:47:32Z",
-      "updatedAt": "2026-12-05T11:45:40Z",
-      "category": "opensource",
-      "tags": [],
-      "language": "Rust",
-      "topics": [
-        "3d-modeling",
-        "brep",
-        "cad",
-        "egui",
-        "mcp",
-        "parametric-cad",
-        "rust",
-        "step"
-      ],
-      "stars": 19945,
-      "forks": 2866,
-      "openIssues": 5512,
-      "license": "Apache-2.0",
-      "homepage": "https://solidcraft.io",
-      "isNew": false,
-      "ageDays": 59,
-      "score": 0.96,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 19945,
-        "forks": 2866
-      },
-      "starsGained": 561,
-      "starsGainedMeasured": true,
-      "historyDays": 4,
-      "rank": 2.442,
-      "rankParts": {
-        "starsGained": 561,
-        "growth": 1.146,
-        "total": 0.717,
-        "active": 0.25,
         "isNew": 0
       },
       "section": "opensource"
@@ -1672,7 +1769,7 @@
       "publishedAt": "2026-12-05T04:00:20Z",
       "createdAt": "2026-11-30T11:52:19Z",
       "pushedAt": "2026-12-05T04:00:20Z",
-      "updatedAt": "2026-12-05T11:45:41Z",
+      "updatedAt": "2026-12-05T11:55:11Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -1687,7 +1784,7 @@
         "baidunetdisk",
         "baidupan"
       ],
-      "stars": 1027,
+      "stars": 1029,
       "forks": 277,
       "openIssues": 1,
       "license": "NOASSERTION",
@@ -1697,15 +1794,15 @@
       "score": 1.1,
       "site": "https://github.com",
       "stats": {
-        "stars": 1027,
+        "stars": 1029,
         "forks": 277
       },
-      "starsGained": 766,
+      "starsGained": 768,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 2.439,
+      "rank": 2.44,
       "rankParts": {
-        "starsGained": 766,
+        "starsGained": 768,
         "growth": 1.202,
         "total": 0.502,
         "active": 0.244,
@@ -1743,7 +1840,7 @@
         "frontend-roadmap"
       ],
       "stars": 373335,
-      "forks": 45646,
+      "forks": 45649,
       "openIssues": 3,
       "license": "NOASSERTION",
       "homepage": "https://roadmap.sh",
@@ -1753,7 +1850,7 @@
       "site": "https://github.com",
       "stats": {
         "stars": 373335,
-        "forks": 45646
+        "forks": 45649
       },
       "starsGained": 206,
       "starsGainedMeasured": true,
@@ -1778,10 +1875,10 @@
       "sourceKind": "github",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "image": "https://avatars.githubusercontent.com/u/252820863?v=4",
-      "publishedAt": "2026-12-05T11:47:15Z",
+      "publishedAt": "2026-12-05T11:58:05Z",
       "createdAt": "2025-11-24T10:16:47Z",
-      "pushedAt": "2026-12-05T11:47:15Z",
-      "updatedAt": "2026-12-05T11:43:59Z",
+      "pushedAt": "2026-12-05T11:58:05Z",
+      "updatedAt": "2026-12-05T11:52:42Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -1797,9 +1894,9 @@
         "own-your-data",
         "personal"
       ],
-      "stars": 395664,
+      "stars": 395665,
       "forks": 83085,
-      "openIssues": 9782,
+      "openIssues": 9783,
       "license": "MIT",
       "homepage": "https://openclaw.ai",
       "isNew": false,
@@ -1807,16 +1904,16 @@
       "score": 1.22,
       "site": "https://github.com",
       "stats": {
-        "stars": 395664,
+        "stars": 395665,
         "forks": 83085
       },
-      "starsGained": 177,
+      "starsGained": 178,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.355,
+      "rank": 2.357,
       "rankParts": {
-        "starsGained": 177,
-        "growth": 0.938,
+        "starsGained": 178,
+        "growth": 0.939,
         "total": 0.933,
         "active": 0.25,
         "isNew": 0
@@ -1836,7 +1933,7 @@
       "publishedAt": "2026-11-30T06:42:34Z",
       "createdAt": "2017-04-12T05:07:46Z",
       "pushedAt": "2026-11-30T06:42:34Z",
-      "updatedAt": "2026-12-05T11:45:56Z",
+      "updatedAt": "2026-12-05T11:56:48Z",
       "category": "opensource",
       "tags": [
         "active-popular"
@@ -1853,7 +1950,7 @@
         "webdevelopment"
       ],
       "stars": 291053,
-      "forks": 36912,
+      "forks": 36913,
       "openIssues": 218,
       "license": "MIT",
       "homepage": "",
@@ -1863,7 +1960,7 @@
       "site": "https://github.com",
       "stats": {
         "stars": 291053,
-        "forks": 36912
+        "forks": 36913
       },
       "starsGained": 261,
       "starsGainedMeasured": true,
@@ -1874,59 +1971,6 @@
         "growth": 1.008,
         "total": 0.911,
         "active": 0.174,
-        "isNew": 0
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "e86a67da29c4",
-      "fullName": "jaywcjlove/awesome-mac",
-      "title": "jaywcjlove/awesome-mac",
-      "url": "https://github.com/jaywcjlove/awesome-mac",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "image": "https://avatars.githubusercontent.com/u/1680273?v=4",
-      "publishedAt": "2026-12-05T11:46:51Z",
-      "createdAt": "2016-07-17T15:33:47Z",
-      "pushedAt": "2026-12-05T11:46:51Z",
-      "updatedAt": "2026-12-05T11:28:10Z",
-      "category": "opensource",
-      "tags": [],
-      "language": "Swift",
-      "topics": [
-        "app",
-        "apple",
-        "application",
-        "apps",
-        "awesome",
-        "awesome-list",
-        "awesome-mac",
-        "desktop-app"
-      ],
-      "stars": 120252,
-      "forks": 10970,
-      "openIssues": 2687,
-      "license": "CC0-1.0",
-      "homepage": "https://git.io/macx",
-      "isNew": false,
-      "ageDays": 3793,
-      "score": 1.12,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 120252,
-        "forks": 10970
-      },
-      "starsGained": 230,
-      "starsGainedMeasured": true,
-      "historyDays": 2,
-      "rank": 2.342,
-      "rankParts": {
-        "starsGained": 230,
-        "growth": 0.985,
-        "total": 0.847,
-        "active": 0.25,
         "isNew": 0
       },
       "section": "opensource"
@@ -1944,7 +1988,7 @@
       "publishedAt": "2026-12-04T15:15:39Z",
       "createdAt": "2026-12-04T15:01:52Z",
       "pushedAt": "2026-12-04T15:15:39Z",
-      "updatedAt": "2026-12-05T11:45:30Z",
+      "updatedAt": "2026-12-05T11:58:28Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -1961,8 +2005,8 @@
         "developer-tools",
         "free-ai"
       ],
-      "stars": 586,
-      "forks": 13,
+      "stars": 592,
+      "forks": 14,
       "openIssues": 17,
       "license": "MIT",
       "homepage": "",
@@ -1971,18 +2015,18 @@
       "score": 1.05,
       "site": "https://github.com",
       "stats": {
-        "stars": 586,
-        "forks": 13
+        "stars": 592,
+        "forks": 14
       },
-      "starsGained": 586,
+      "starsGained": 592,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 2.328,
+      "rank": 2.331,
       "rankParts": {
-        "starsGained": 586,
-        "growth": 1.154,
-        "total": 0.461,
-        "active": 0.236,
+        "starsGained": 592,
+        "growth": 1.155,
+        "total": 0.462,
+        "active": 0.235,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -2024,7 +2068,7 @@
       "starsGained": 518,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.323,
+      "rank": 2.322,
       "rankParts": {
         "starsGained": 518,
         "growth": 1.131,
@@ -2094,7 +2138,7 @@
       "publishedAt": "2026-12-01T22:52:24Z",
       "createdAt": "2026-12-01T22:52:12Z",
       "pushedAt": "2026-12-01T22:52:24Z",
-      "updatedAt": "2026-12-05T11:47:38Z",
+      "updatedAt": "2026-12-05T11:55:26Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -2102,7 +2146,7 @@
       ],
       "language": "Rust",
       "topics": [],
-      "stars": 629,
+      "stars": 632,
       "forks": 34,
       "openIssues": 1,
       "license": "Apache-2.0",
@@ -2112,19 +2156,73 @@
       "score": 1.06,
       "site": "https://github.com",
       "stats": {
-        "stars": 629,
+        "stars": 632,
         "forks": 34
       },
-      "starsGained": 629,
+      "starsGained": 632,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 2.31,
+      "rank": 2.312,
       "rankParts": {
-        "starsGained": 629,
-        "growth": 1.166,
+        "starsGained": 632,
+        "growth": 1.167,
         "total": 0.467,
         "active": 0.196,
         "isNew": 0.12
+      },
+      "section": "opensource"
+    },
+    {
+      "id": "67996c19d173",
+      "fullName": "DEEIX-AI/cpui",
+      "title": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "Native desktop apps in Rust, rendered on the CPU.",
+      "image": "https://avatars.githubusercontent.com/u/282221413?v=4",
+      "publishedAt": "2026-12-05T11:55:18Z",
+      "createdAt": "2026-11-28T09:44:59Z",
+      "pushedAt": "2026-12-05T11:55:18Z",
+      "updatedAt": "2026-12-05T11:58:50Z",
+      "category": "opensource",
+      "tags": [
+        "new-all"
+      ],
+      "language": "Rust",
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust",
+        "ui"
+      ],
+      "stars": 1137,
+      "forks": 61,
+      "openIssues": 13,
+      "license": "Apache-2.0",
+      "homepage": "https://cpui.io",
+      "isNew": false,
+      "ageDays": 7,
+      "score": 0.71,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 1137,
+        "forks": 61
+      },
+      "starsGained": 676,
+      "starsGainedMeasured": true,
+      "historyDays": 3,
+      "rank": 2.301,
+      "rankParts": {
+        "starsGained": 676,
+        "growth": 1.179,
+        "total": 0.509,
+        "active": 0.25,
+        "isNew": 0
       },
       "section": "opensource"
     },
@@ -2158,7 +2256,7 @@
         "javascript"
       ],
       "stars": 459938,
-      "forks": 47375,
+      "forks": 47374,
       "openIssues": 140,
       "license": "BSD-3-Clause",
       "homepage": "https://contribute.freecodecamp.org",
@@ -2168,7 +2266,7 @@
       "site": "https://github.com",
       "stats": {
         "stars": 459938,
-        "forks": 47375
+        "forks": 47374
       },
       "starsGained": 141,
       "starsGainedMeasured": true,
@@ -2179,60 +2277,6 @@
         "growth": 0.897,
         "total": 0.944,
         "active": 0.24,
-        "isNew": 0
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "67996c19d173",
-      "fullName": "DEEIX-AI/cpui",
-      "title": "DEEIX-AI/cpui",
-      "url": "https://github.com/DEEIX-AI/cpui",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "Native desktop apps in Rust, rendered on the CPU.",
-      "image": "https://avatars.githubusercontent.com/u/282221413?v=4",
-      "publishedAt": "2026-12-05T11:11:16Z",
-      "createdAt": "2026-11-28T09:44:59Z",
-      "pushedAt": "2026-12-05T11:11:16Z",
-      "updatedAt": "2026-12-05T11:47:24Z",
-      "category": "opensource",
-      "tags": [
-        "new-all"
-      ],
-      "language": "Rust",
-      "topics": [
-        "cpui",
-        "framework",
-        "gui",
-        "icons",
-        "immediate-mode",
-        "rust",
-        "ui"
-      ],
-      "stars": 1135,
-      "forks": 61,
-      "openIssues": 15,
-      "license": "Apache-2.0",
-      "homepage": "https://cpui.io",
-      "isNew": false,
-      "ageDays": 7,
-      "score": 0.71,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 1135,
-        "forks": 61
-      },
-      "starsGained": 674,
-      "starsGainedMeasured": true,
-      "historyDays": 3,
-      "rank": 2.299,
-      "rankParts": {
-        "starsGained": 674,
-        "growth": 1.179,
-        "total": 0.509,
-        "active": 0.25,
         "isNew": 0
       },
       "section": "opensource"
@@ -2250,7 +2294,7 @@
       "publishedAt": "2026-12-05T11:43:10Z",
       "createdAt": "2026-12-01T19:40:17Z",
       "pushedAt": "2026-12-05T11:43:10Z",
-      "updatedAt": "2026-12-05T11:47:17Z",
+      "updatedAt": "2026-12-05T11:57:05Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -2267,7 +2311,7 @@
         "ollama",
         "onvif"
       ],
-      "stars": 895,
+      "stars": 897,
       "forks": 102,
       "openIssues": 37,
       "license": "Apache-2.0",
@@ -2277,16 +2321,16 @@
       "score": 1.09,
       "site": "https://github.com",
       "stats": {
-        "stars": 895,
+        "stars": 897,
         "forks": 102
       },
-      "starsGained": 390,
+      "starsGained": 392,
       "starsGainedMeasured": true,
       "historyDays": 1,
-      "rank": 2.271,
+      "rank": 2.272,
       "rankParts": {
-        "starsGained": 390,
-        "growth": 1.08,
+        "starsGained": 392,
+        "growth": 1.081,
         "total": 0.492,
         "active": 0.25,
         "isNew": 0.12
@@ -2353,14 +2397,14 @@
       "publishedAt": "2026-12-04T07:41:45Z",
       "createdAt": "2026-12-04T07:40:42Z",
       "pushedAt": "2026-12-04T07:41:45Z",
-      "updatedAt": "2026-12-05T11:38:48Z",
+      "updatedAt": "2026-12-05T11:56:23Z",
       "category": "opensource",
       "tags": [
         "new"
       ],
       "language": "Rust",
       "topics": [],
-      "stars": 452,
+      "stars": 456,
       "forks": 51,
       "openIssues": 1,
       "license": "MIT",
@@ -2370,18 +2414,18 @@
       "score": 1.03,
       "site": "https://github.com",
       "stats": {
-        "stars": 452,
+        "stars": 456,
         "forks": 51
       },
-      "starsGained": 452,
+      "starsGained": 456,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 2.243,
+      "rank": 2.246,
       "rankParts": {
-        "starsGained": 452,
-        "growth": 1.107,
+        "starsGained": 456,
+        "growth": 1.108,
         "total": 0.443,
-        "active": 0.231,
+        "active": 0.23,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -2493,15 +2537,15 @@
       "publishedAt": "2026-12-05T08:09:22Z",
       "createdAt": "2026-12-04T16:13:10Z",
       "pushedAt": "2026-12-05T08:09:22Z",
-      "updatedAt": "2026-12-05T11:47:25Z",
+      "updatedAt": "2026-12-05T11:56:49Z",
       "category": "opensource",
       "tags": [
         "new"
       ],
       "language": "Python",
       "topics": [],
-      "stars": 335,
-      "forks": 261,
+      "stars": 341,
+      "forks": 266,
       "openIssues": 0,
       "license": "",
       "homepage": "",
@@ -2510,17 +2554,17 @@
       "score": 1.01,
       "site": "https://github.com",
       "stats": {
-        "stars": 335,
-        "forks": 261
+        "stars": 341,
+        "forks": 266
       },
-      "starsGained": 335,
+      "starsGained": 341,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 2.167,
+      "rank": 2.173,
       "rankParts": {
-        "starsGained": 335,
-        "growth": 1.053,
-        "total": 0.421,
+        "starsGained": 341,
+        "growth": 1.056,
+        "total": 0.422,
         "active": 0.247,
         "isNew": 0.12
       },
@@ -2539,7 +2583,7 @@
       "publishedAt": "2026-12-05T05:18:37Z",
       "createdAt": "2026-11-28T18:09:03Z",
       "pushedAt": "2026-12-05T05:18:37Z",
-      "updatedAt": "2026-12-05T11:48:08Z",
+      "updatedAt": "2026-12-05T11:57:28Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -2556,8 +2600,8 @@
         "tauri",
         "xbox"
       ],
-      "stars": 722,
-      "forks": 79,
+      "stars": 723,
+      "forks": 80,
       "openIssues": 10,
       "license": "GPL-3.0",
       "homepage": "https://discord.gg/5TTPDJ26z",
@@ -2566,16 +2610,16 @@
       "score": 1.07,
       "site": "https://github.com",
       "stats": {
-        "stars": 722,
-        "forks": 79
+        "stars": 723,
+        "forks": 80
       },
-      "starsGained": 274,
+      "starsGained": 275,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 2.166,
+      "rank": 2.167,
       "rankParts": {
-        "starsGained": 274,
-        "growth": 1.016,
+        "starsGained": 275,
+        "growth": 1.017,
         "total": 0.477,
         "active": 0.245,
         "isNew": 0.12
@@ -2595,7 +2639,7 @@
       "publishedAt": "2026-11-30T16:38:51Z",
       "createdAt": "2026-11-30T16:18:53Z",
       "pushedAt": "2026-11-30T16:38:51Z",
-      "updatedAt": "2026-12-05T11:47:22Z",
+      "updatedAt": "2026-12-05T11:48:46Z",
       "category": "opensource",
       "tags": [
         "new"
@@ -2611,8 +2655,8 @@
         "valve-games",
         "vpk"
       ],
-      "stars": 570,
-      "forks": 259,
+      "stars": 571,
+      "forks": 260,
       "openIssues": 4,
       "license": "",
       "homepage": "https://thinkwithportals.com",
@@ -2621,17 +2665,17 @@
       "score": 1.05,
       "site": "https://github.com",
       "stats": {
-        "stars": 570,
-        "forks": 259
+        "stars": 571,
+        "forks": 260
       },
-      "starsGained": 289,
+      "starsGained": 290,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 2.098,
+      "rank": 2.099,
       "rankParts": {
-        "starsGained": 289,
-        "growth": 1.026,
-        "total": 0.459,
+        "starsGained": 290,
+        "growth": 1.027,
+        "total": 0.46,
         "active": 0.179,
         "isNew": 0.12
       },
@@ -2650,16 +2694,16 @@
       "publishedAt": "2026-12-05T02:44:51Z",
       "createdAt": "2026-11-29T15:07:54Z",
       "pushedAt": "2026-12-05T02:44:51Z",
-      "updatedAt": "2026-12-05T11:30:58Z",
+      "updatedAt": "2026-12-05T11:57:40Z",
       "category": "opensource",
       "tags": [
         "new"
       ],
       "language": "C",
       "topics": [],
-      "stars": 524,
+      "stars": 526,
       "forks": 62,
-      "openIssues": 48,
+      "openIssues": 47,
       "license": "GPL-3.0",
       "homepage": "",
       "isNew": true,
@@ -2667,18 +2711,18 @@
       "score": 1.04,
       "site": "https://github.com",
       "stats": {
-        "stars": 524,
+        "stars": 526,
         "forks": 62
       },
-      "starsGained": 218,
+      "starsGained": 220,
       "starsGainedMeasured": true,
       "historyDays": 4,
-      "rank": 2.088,
+      "rank": 2.09,
       "rankParts": {
-        "starsGained": 218,
-        "growth": 0.975,
-        "total": 0.453,
-        "active": 0.244,
+        "starsGained": 220,
+        "growth": 0.977,
+        "total": 0.454,
+        "active": 0.243,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -2805,7 +2849,7 @@
       "publishedAt": "2026-12-01T11:52:53Z",
       "createdAt": "2026-11-30T09:07:21Z",
       "pushedAt": "2026-12-01T11:52:53Z",
-      "updatedAt": "2026-12-05T11:36:36Z",
+      "updatedAt": "2026-12-05T11:55:00Z",
       "category": "opensource",
       "tags": [
         "new"
@@ -2821,7 +2865,7 @@
         "push-notification",
         "pushplus"
       ],
-      "stars": 493,
+      "stars": 494,
       "forks": 62,
       "openIssues": 0,
       "license": "MIT",
@@ -2831,18 +2875,18 @@
       "score": 1.04,
       "site": "https://github.com",
       "stats": {
-        "stars": 493,
+        "stars": 494,
         "forks": 62
       },
-      "starsGained": 235,
+      "starsGained": 236,
       "starsGainedMeasured": true,
       "historyDays": 2,
-      "rank": 2.048,
+      "rank": 2.049,
       "rankParts": {
-        "starsGained": 235,
+        "starsGained": 236,
         "growth": 0.989,
         "total": 0.449,
-        "active": 0.19,
+        "active": 0.189,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -2889,7 +2933,7 @@
         "starsGained": 192,
         "growth": 0.952,
         "total": 0.495,
-        "active": 0.188,
+        "active": 0.187,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -3074,14 +3118,14 @@
       "publishedAt": "2026-12-05T09:34:33Z",
       "createdAt": "2026-12-05T01:34:25Z",
       "pushedAt": "2026-12-05T09:34:33Z",
-      "updatedAt": "2026-12-05T11:47:36Z",
+      "updatedAt": "2026-12-05T11:51:21Z",
       "category": "opensource",
       "tags": [
         "new"
       ],
       "language": "TypeScript",
       "topics": [],
-      "stars": 194,
+      "stars": 197,
       "forks": 5,
       "openIssues": 7,
       "license": "Apache-2.0",
@@ -3091,17 +3135,17 @@
       "score": 0.96,
       "site": "https://github.com",
       "stats": {
-        "stars": 194,
+        "stars": 197,
         "forks": 5
       },
-      "starsGained": 194,
+      "starsGained": 197,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 2,
+      "rank": 2.005,
       "rankParts": {
-        "starsGained": 194,
-        "growth": 0.954,
-        "total": 0.382,
+        "starsGained": 197,
+        "growth": 0.957,
+        "total": 0.383,
         "active": 0.248,
         "isNew": 0.12
       },
@@ -3120,14 +3164,14 @@
       "publishedAt": "2026-12-04T13:35:07Z",
       "createdAt": "2026-12-01T07:18:00Z",
       "pushedAt": "2026-12-04T13:35:07Z",
-      "updatedAt": "2026-12-05T11:36:49Z",
+      "updatedAt": "2026-12-05T11:48:11Z",
       "category": "opensource",
       "tags": [
         "new"
       ],
       "language": "Python",
       "topics": [],
-      "stars": 198,
+      "stars": 199,
       "forks": 0,
       "openIssues": 0,
       "license": "",
@@ -3137,17 +3181,17 @@
       "score": 0.96,
       "site": "https://github.com",
       "stats": {
-        "stars": 198,
+        "stars": 199,
         "forks": 0
       },
-      "starsGained": 198,
+      "starsGained": 199,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.992,
+      "rank": 1.994,
       "rankParts": {
-        "starsGained": 198,
-        "growth": 0.958,
-        "total": 0.383,
+        "starsGained": 199,
+        "growth": 0.959,
+        "total": 0.384,
         "active": 0.234,
         "isNew": 0.12
       },
@@ -3166,7 +3210,7 @@
       "publishedAt": "2026-12-05T09:48:53Z",
       "createdAt": "2026-11-30T13:16:58Z",
       "pushedAt": "2026-12-05T09:48:53Z",
-      "updatedAt": "2026-12-05T11:41:20Z",
+      "updatedAt": "2026-12-05T11:48:33Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -3174,7 +3218,7 @@
       ],
       "language": "Python",
       "topics": [],
-      "stars": 641,
+      "stars": 642,
       "forks": 68,
       "openIssues": 11,
       "license": "Apache-2.0",
@@ -3184,18 +3228,18 @@
       "score": 1.06,
       "site": "https://github.com",
       "stats": {
-        "stars": 641,
+        "stars": 642,
         "forks": 68
       },
-      "starsGained": 130,
+      "starsGained": 131,
       "starsGainedMeasured": true,
       "historyDays": 2,
-      "rank": 1.981,
+      "rank": 1.982,
       "rankParts": {
-        "starsGained": 130,
-        "growth": 0.882,
+        "starsGained": 131,
+        "growth": 0.884,
         "total": 0.468,
-        "active": 0.249,
+        "active": 0.248,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -3251,7 +3295,7 @@
         "starsGained": 179,
         "growth": 0.94,
         "total": 0.376,
-        "active": 0.247,
+        "active": 0.246,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -3307,7 +3351,7 @@
         "starsGained": 178,
         "growth": 0.939,
         "total": 0.375,
-        "active": 0.247,
+        "active": 0.246,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -3371,7 +3415,7 @@
       "publishedAt": "2026-12-04T07:22:21Z",
       "createdAt": "2026-12-03T07:05:26Z",
       "pushedAt": "2026-12-04T07:22:21Z",
-      "updatedAt": "2026-12-05T11:47:17Z",
+      "updatedAt": "2026-12-05T11:57:43Z",
       "category": "opensource",
       "tags": [
         "new-all",
@@ -3379,7 +3423,7 @@
       ],
       "language": "Unknown",
       "topics": [],
-      "stars": 978,
+      "stars": 979,
       "forks": 37,
       "openIssues": 2,
       "license": "",
@@ -3389,74 +3433,19 @@
       "score": 1.1,
       "site": "https://github.com",
       "stats": {
-        "stars": 978,
+        "stars": 979,
         "forks": 37
       },
-      "starsGained": 105,
+      "starsGained": 106,
       "starsGainedMeasured": true,
       "historyDays": 1,
-      "rank": 1.938,
+      "rank": 1.94,
       "rankParts": {
-        "starsGained": 105,
-        "growth": 0.844,
-        "total": 0.498,
+        "starsGained": 106,
+        "growth": 0.846,
+        "total": 0.499,
         "active": 0.23,
         "isNew": 0.12
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "029493411688",
-      "fullName": "jhaizhou-ops/S2Arm",
-      "title": "jhaizhou-ops/S2Arm",
-      "url": "https://github.com/jhaizhou-ops/S2Arm",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and...",
-      "image": "https://avatars.githubusercontent.com/u/258432107?v=4",
-      "publishedAt": "2026-12-05T11:44:29Z",
-      "createdAt": "2026-11-08T05:49:46Z",
-      "pushedAt": "2026-12-05T11:44:29Z",
-      "updatedAt": "2026-12-05T11:48:10Z",
-      "category": "opensource",
-      "tags": [
-        "mobile"
-      ],
-      "language": "C#",
-      "topics": [
-        "android",
-        "apple-silicon",
-        "arm64",
-        "game-porting",
-        "ios",
-        "ipados",
-        "macos",
-        "metal"
-      ],
-      "stars": 4386,
-      "forks": 712,
-      "openIssues": 915,
-      "license": "Apache-2.0",
-      "homepage": "https://s2arm.com",
-      "isNew": false,
-      "ageDays": 27,
-      "score": 0.83,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 4386,
-        "forks": 712
-      },
-      "starsGained": 101,
-      "starsGainedMeasured": true,
-      "historyDays": 1,
-      "rank": 1.926,
-      "rankParts": {
-        "starsGained": 101,
-        "growth": 0.837,
-        "total": 0.607,
-        "active": 0.25,
-        "isNew": 0
       },
       "section": "opensource"
     },
@@ -3588,7 +3577,7 @@
       ],
       "stars": 220,
       "forks": 57,
-      "openIssues": 13,
+      "openIssues": 14,
       "license": "AGPL-3.0",
       "homepage": "",
       "isNew": true,
@@ -3602,7 +3591,7 @@
       "starsGained": 136,
       "starsGainedMeasured": true,
       "historyDays": 2,
-      "rank": 1.905,
+      "rank": 1.904,
       "rankParts": {
         "starsGained": 136,
         "growth": 0.89,
@@ -3805,12 +3794,12 @@
       "starsGained": 120,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.851,
+      "rank": 1.85,
       "rankParts": {
         "starsGained": 120,
         "growth": 0.868,
         "total": 0.347,
-        "active": 0.247,
+        "active": 0.246,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -3968,7 +3957,7 @@
         "starsGained": 119,
         "growth": 0.866,
         "total": 0.347,
-        "active": 0.245,
+        "active": 0.244,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -4030,6 +4019,53 @@
       "section": "opensource"
     },
     {
+      "id": "2207602215bc",
+      "fullName": "RX-003/g1-multiline-research",
+      "title": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "image": "https://avatars.githubusercontent.com/u/81676535?v=4",
+      "publishedAt": "2026-12-04T09:36:43Z",
+      "createdAt": "2026-12-03T15:07:52Z",
+      "pushedAt": "2026-12-04T09:36:43Z",
+      "updatedAt": "2026-12-05T11:54:47Z",
+      "category": "opensource",
+      "tags": [
+        "new-all",
+        "new"
+      ],
+      "language": "Python",
+      "topics": [],
+      "stars": 798,
+      "forks": 387,
+      "openIssues": 2,
+      "license": "MIT",
+      "homepage": "",
+      "isNew": true,
+      "ageDays": 2,
+      "score": 1.08,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 798,
+        "forks": 387
+      },
+      "starsGained": 70,
+      "starsGainedMeasured": true,
+      "historyDays": 1,
+      "rank": 1.828,
+      "rankParts": {
+        "starsGained": 70,
+        "growth": 0.771,
+        "total": 0.484,
+        "active": 0.232,
+        "isNew": 0.12
+      },
+      "section": "opensource"
+    },
+    {
       "id": "0c20874eeda9",
       "fullName": "nazribenla/jastxmarket",
       "title": "nazribenla/jastxmarket",
@@ -4042,7 +4078,7 @@
       "publishedAt": "2026-12-05T10:37:37Z",
       "createdAt": "2026-12-05T05:08:53Z",
       "pushedAt": "2026-12-05T10:37:37Z",
-      "updatedAt": "2026-12-05T11:37:43Z",
+      "updatedAt": "2026-12-05T11:50:16Z",
       "category": "opensource",
       "tags": [
         "new"
@@ -4058,7 +4094,7 @@
         "nextjs",
         "noki"
       ],
-      "stars": 108,
+      "stars": 110,
       "forks": 0,
       "openIssues": 0,
       "license": "MIT",
@@ -4068,65 +4104,18 @@
       "score": 0.91,
       "site": "https://github.com",
       "stats": {
-        "stars": 108,
+        "stars": 110,
         "forks": 0
       },
-      "starsGained": 108,
+      "starsGained": 110,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.821,
+      "rank": 1.826,
       "rankParts": {
-        "starsGained": 108,
-        "growth": 0.849,
-        "total": 0.34,
+        "starsGained": 110,
+        "growth": 0.852,
+        "total": 0.341,
         "active": 0.249,
-        "isNew": 0.12
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "2207602215bc",
-      "fullName": "RX-003/g1-multiline-research",
-      "title": "RX-003/g1-multiline-research",
-      "url": "https://github.com/RX-003/g1-multiline-research",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-      "image": "https://avatars.githubusercontent.com/u/81676535?v=4",
-      "publishedAt": "2026-12-04T09:36:43Z",
-      "createdAt": "2026-12-03T15:07:52Z",
-      "pushedAt": "2026-12-04T09:36:43Z",
-      "updatedAt": "2026-12-05T11:44:51Z",
-      "category": "opensource",
-      "tags": [
-        "new-all",
-        "new"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 796,
-      "forks": 386,
-      "openIssues": 2,
-      "license": "MIT",
-      "homepage": "",
-      "isNew": true,
-      "ageDays": 2,
-      "score": 1.08,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 796,
-        "forks": 386
-      },
-      "starsGained": 68,
-      "starsGainedMeasured": true,
-      "historyDays": 1,
-      "rank": 1.821,
-      "rankParts": {
-        "starsGained": 68,
-        "growth": 0.766,
-        "total": 0.484,
-        "active": 0.232,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -4269,8 +4258,8 @@
         "macos"
       ],
       "stars": 501,
-      "forks": 50,
-      "openIssues": 113,
+      "forks": 51,
+      "openIssues": 114,
       "license": "NOASSERTION",
       "homepage": "",
       "isNew": true,
@@ -4279,12 +4268,12 @@
       "site": "https://github.com",
       "stats": {
         "stars": 501,
-        "forks": 50
+        "forks": 51
       },
       "starsGained": 67,
       "starsGainedMeasured": true,
       "historyDays": 1,
-      "rank": 1.796,
+      "rank": 1.795,
       "rankParts": {
         "starsGained": 67,
         "growth": 0.764,
@@ -4337,53 +4326,6 @@
         "total": 0.414,
         "active": 0.246,
         "isNew": 0.12
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "1721f5cad8ad",
-      "fullName": "chromium/chromium",
-      "title": "chromium/chromium",
-      "url": "https://github.com/chromium/chromium",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "The official GitHub mirror of the Chromium source",
-      "image": "https://avatars.githubusercontent.com/u/30044?v=4",
-      "publishedAt": "2026-12-05T11:47:40Z",
-      "createdAt": "2018-02-05T20:55:32Z",
-      "pushedAt": "2026-12-05T11:47:40Z",
-      "updatedAt": "2026-12-05T06:53:19Z",
-      "category": "opensource",
-      "tags": [],
-      "language": "Unknown",
-      "topics": [
-        "browser",
-        "chromium"
-      ],
-      "stars": 25512,
-      "forks": 9513,
-      "openIssues": 28,
-      "license": "BSD-3-Clause",
-      "homepage": "https://chromium.googlesource.com/chromium/src/",
-      "isNew": false,
-      "ageDays": 3225,
-      "score": 0.98,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 25512,
-        "forks": 9513
-      },
-      "starsGained": 32,
-      "starsGainedMeasured": true,
-      "historyDays": 4,
-      "rank": 1.765,
-      "rankParts": {
-        "starsGained": 32,
-        "growth": 0.633,
-        "total": 0.734,
-        "active": 0.25,
-        "isNew": 0
       },
       "section": "opensource"
     },
@@ -4638,6 +4580,61 @@
       "section": "opensource"
     },
     {
+      "id": "60f6e4397882",
+      "fullName": "HappyFox001/CleanJepa",
+      "title": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+      "image": "https://avatars.githubusercontent.com/u/170191990?v=4",
+      "publishedAt": "2026-12-04T18:31:34Z",
+      "createdAt": "2026-11-30T16:35:05Z",
+      "pushedAt": "2026-12-04T18:31:34Z",
+      "updatedAt": "2026-12-05T11:54:46Z",
+      "category": "opensource",
+      "tags": [
+        "new"
+      ],
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "i-jepa",
+        "jepa",
+        "model-based-rl",
+        "python",
+        "pytorch",
+        "representation-learning",
+        "self-supervised-learning"
+      ],
+      "stars": 328,
+      "forks": 27,
+      "openIssues": 17,
+      "license": "MIT",
+      "homepage": "",
+      "isNew": true,
+      "ageDays": 5,
+      "score": 1,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 328,
+        "forks": 27
+      },
+      "starsGained": 49,
+      "starsGainedMeasured": true,
+      "historyDays": 1,
+      "rank": 1.691,
+      "rankParts": {
+        "starsGained": 49,
+        "growth": 0.708,
+        "total": 0.42,
+        "active": 0.238,
+        "isNew": 0.12
+      },
+      "section": "opensource"
+    },
+    {
       "id": "a2272e5feaa2",
       "fullName": "jauzin23/MassDesk",
       "title": "jauzin23/MassDesk",
@@ -4682,67 +4679,12 @@
       "starsGained": 77,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.692,
+      "rank": 1.691,
       "rankParts": {
         "starsGained": 77,
         "growth": 0.788,
         "total": 0.315,
         "active": 0.223,
-        "isNew": 0.12
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "60f6e4397882",
-      "fullName": "HappyFox001/CleanJepa",
-      "title": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
-      "image": "https://avatars.githubusercontent.com/u/170191990?v=4",
-      "publishedAt": "2026-12-04T18:31:34Z",
-      "createdAt": "2026-11-30T16:35:05Z",
-      "pushedAt": "2026-12-04T18:31:34Z",
-      "updatedAt": "2026-12-05T10:25:53Z",
-      "category": "opensource",
-      "tags": [
-        "new"
-      ],
-      "language": "Python",
-      "topics": [
-        "deep-learning",
-        "i-jepa",
-        "jepa",
-        "model-based-rl",
-        "python",
-        "pytorch",
-        "representation-learning",
-        "self-supervised-learning"
-      ],
-      "stars": 327,
-      "forks": 27,
-      "openIssues": 17,
-      "license": "MIT",
-      "homepage": "",
-      "isNew": true,
-      "ageDays": 5,
-      "score": 1,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 327,
-        "forks": 27
-      },
-      "starsGained": 48,
-      "starsGainedMeasured": true,
-      "historyDays": 1,
-      "rank": 1.686,
-      "rankParts": {
-        "starsGained": 48,
-        "growth": 0.704,
-        "total": 0.419,
-        "active": 0.238,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -4768,7 +4710,7 @@
       "language": "TypeScript",
       "topics": [],
       "stars": 148,
-      "forks": 6,
+      "forks": 7,
       "openIssues": 3,
       "license": "",
       "homepage": "discord-phoenix-patcher.vendicated.workers.dev",
@@ -4778,7 +4720,7 @@
       "site": "https://github.com",
       "stats": {
         "stars": 148,
-        "forks": 6
+        "forks": 7
       },
       "starsGained": 56,
       "starsGainedMeasured": true,
@@ -4803,9 +4745,9 @@
       "sourceKind": "github",
       "summary": "Rob Run Trainer Cheat, Rob Run Trainer Trainer, Cheat, Trainer, Cheat Menu, Rob Run Trainer, rob run cheat, Rob Run Trainer Windows, Rob Run Trainer x64, Rob Run Trainer 2026, Rob Run Trainer Portable",
       "image": "https://avatars.githubusercontent.com/u/361778612?v=4",
-      "publishedAt": "2026-12-05T10:53:59Z",
+      "publishedAt": "2026-12-05T11:51:23Z",
       "createdAt": "2026-12-03T15:04:07Z",
-      "pushedAt": "2026-12-05T10:53:59Z",
+      "pushedAt": "2026-12-05T11:51:23Z",
       "updatedAt": "2026-12-04T11:40:25Z",
       "category": "opensource",
       "tags": [
@@ -4831,12 +4773,12 @@
       "starsGained": 63,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.656,
+      "rank": 1.657,
       "rankParts": {
         "starsGained": 63,
         "growth": 0.753,
         "total": 0.301,
-        "active": 0.249,
+        "active": 0.25,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -4851,9 +4793,9 @@
       "sourceKind": "github",
       "summary": "Genshin Impact Mod Menu Cheat, Genshin Impact Mod Menu Trainer, Cheat, Trainer, Cheat Menu, Genshin Impact Mod Menu, genshin x64 mod menu, Genshin Impact Mod Menu Windows, Genshin Impact Mod Menu x64, Genshin Impact Mod...",
       "image": "https://avatars.githubusercontent.com/u/362085631?v=4",
-      "publishedAt": "2026-12-05T10:51:26Z",
+      "publishedAt": "2026-12-05T11:48:38Z",
       "createdAt": "2026-12-03T14:49:49Z",
-      "pushedAt": "2026-12-05T10:51:26Z",
+      "pushedAt": "2026-12-05T11:48:38Z",
       "updatedAt": "2026-12-04T11:40:23Z",
       "category": "opensource",
       "tags": [
@@ -4879,12 +4821,60 @@
       "starsGained": 63,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.656,
+      "rank": 1.657,
       "rankParts": {
         "starsGained": 63,
         "growth": 0.753,
         "total": 0.301,
-        "active": 0.249,
+        "active": 0.25,
+        "isNew": 0.12
+      },
+      "section": "opensource"
+    },
+    {
+      "id": "33aaf3de108a",
+      "fullName": "OpenStonemason/melvor-idle-2-cheat-trainer",
+      "title": "OpenStonemason/melvor-idle-2-cheat-trainer",
+      "url": "https://github.com/OpenStonemason/melvor-idle-2-cheat-trainer",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "Melvor Idle 2 Trainer Cheat, Melvor Idle 2 Trainer Trainer, Cheat, Trainer, Cheat Menu, Melvor Idle 2 Trainer, melvor idle 2 cheat trainer, Melvor Idle 2 Trainer Windows, Melvor Idle 2 Trainer x64, Melvor Idle 2 Trainer...",
+      "image": "https://avatars.githubusercontent.com/u/361779655?v=4",
+      "publishedAt": "2026-12-05T11:50:42Z",
+      "createdAt": "2026-12-03T14:59:27Z",
+      "pushedAt": "2026-12-05T11:50:42Z",
+      "updatedAt": "2026-12-04T11:40:24Z",
+      "category": "opensource",
+      "tags": [
+        "new"
+      ],
+      "language": "C++",
+      "topics": [
+        "melvor-idle-2-cheat-trainer"
+      ],
+      "stars": 62,
+      "forks": 0,
+      "openIssues": 0,
+      "license": "MIT",
+      "homepage": "",
+      "isNew": true,
+      "ageDays": 2,
+      "score": 0.86,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 62,
+        "forks": 0
+      },
+      "starsGained": 62,
+      "starsGainedMeasured": true,
+      "historyDays": 0,
+      "rank": 1.652,
+      "rankParts": {
+        "starsGained": 62,
+        "growth": 0.75,
+        "total": 0.3,
+        "active": 0.25,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -4981,54 +4971,6 @@
         "growth": 0.75,
         "total": 0.3,
         "active": 0.25,
-        "isNew": 0.12
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "33aaf3de108a",
-      "fullName": "OpenStonemason/melvor-idle-2-cheat-trainer",
-      "title": "OpenStonemason/melvor-idle-2-cheat-trainer",
-      "url": "https://github.com/OpenStonemason/melvor-idle-2-cheat-trainer",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "Melvor Idle 2 Trainer Cheat, Melvor Idle 2 Trainer Trainer, Cheat, Trainer, Cheat Menu, Melvor Idle 2 Trainer, melvor idle 2 cheat trainer, Melvor Idle 2 Trainer Windows, Melvor Idle 2 Trainer x64, Melvor Idle 2 Trainer...",
-      "image": "https://avatars.githubusercontent.com/u/361779655?v=4",
-      "publishedAt": "2026-12-05T10:54:02Z",
-      "createdAt": "2026-12-03T14:59:27Z",
-      "pushedAt": "2026-12-05T10:54:02Z",
-      "updatedAt": "2026-12-04T11:40:24Z",
-      "category": "opensource",
-      "tags": [
-        "new"
-      ],
-      "language": "C++",
-      "topics": [
-        "melvor-idle-2-cheat-trainer"
-      ],
-      "stars": 62,
-      "forks": 0,
-      "openIssues": 0,
-      "license": "MIT",
-      "homepage": "",
-      "isNew": true,
-      "ageDays": 2,
-      "score": 0.86,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 62,
-        "forks": 0
-      },
-      "starsGained": 62,
-      "starsGainedMeasured": true,
-      "historyDays": 0,
-      "rank": 1.651,
-      "rankParts": {
-        "starsGained": 62,
-        "growth": 0.75,
-        "total": 0.3,
-        "active": 0.249,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -5184,7 +5126,7 @@
       "starsGained": 39,
       "starsGainedMeasured": true,
       "historyDays": 2,
-      "rank": 1.619,
+      "rank": 1.618,
       "rankParts": {
         "starsGained": 39,
         "growth": 0.668,
@@ -5348,7 +5290,7 @@
       "starsGained": 45,
       "starsGainedMeasured": true,
       "historyDays": 2,
-      "rank": 1.608,
+      "rank": 1.607,
       "rankParts": {
         "starsGained": 45,
         "growth": 0.693,
@@ -5394,12 +5336,12 @@
       "starsGained": 56,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.601,
+      "rank": 1.6,
       "rankParts": {
         "starsGained": 56,
         "growth": 0.732,
         "total": 0.293,
-        "active": 0.23,
+        "active": 0.229,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -5598,6 +5540,108 @@
       "section": "opensource"
     },
     {
+      "id": "527ee3b00402",
+      "fullName": "microsoft/winget-pkgs",
+      "title": "microsoft/winget-pkgs",
+      "url": "https://github.com/microsoft/winget-pkgs",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "The Microsoft community Windows Package Manager manifest repository",
+      "image": "https://avatars.githubusercontent.com/u/6154722?v=4",
+      "publishedAt": "2026-12-05T11:58:28Z",
+      "createdAt": "2019-07-16T22:21:48Z",
+      "pushedAt": "2026-12-05T11:58:28Z",
+      "updatedAt": "2026-12-05T08:00:42Z",
+      "category": "opensource",
+      "tags": [],
+      "language": "Unknown",
+      "topics": [
+        "hacktoberfest"
+      ],
+      "stars": 11417,
+      "forks": 13986,
+      "openIssues": 8261,
+      "license": "MIT",
+      "homepage": "",
+      "isNew": false,
+      "ageDays": 2699,
+      "score": 0.91,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 11417,
+        "forks": 13986
+      },
+      "starsGained": 18,
+      "starsGainedMeasured": true,
+      "historyDays": 2,
+      "rank": 1.578,
+      "rankParts": {
+        "starsGained": 18,
+        "growth": 0.533,
+        "total": 0.676,
+        "active": 0.25,
+        "isNew": 0
+      },
+      "section": "opensource"
+    },
+    {
+      "id": "2a0b30d8989a",
+      "fullName": "mocasus/unprompted",
+      "title": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "image": "https://avatars.githubusercontent.com/u/137678581?v=4",
+      "publishedAt": "2026-12-05T09:25:45Z",
+      "createdAt": "2026-11-29T15:09:21Z",
+      "pushedAt": "2026-12-05T09:25:45Z",
+      "updatedAt": "2026-12-05T11:58:06Z",
+      "category": "opensource",
+      "tags": [
+        "new-all",
+        "new"
+      ],
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "stars": 668,
+      "forks": 20,
+      "openIssues": 1,
+      "license": "MIT",
+      "homepage": "https://mocasus.github.io/unprompted/",
+      "isNew": true,
+      "ageDays": 6,
+      "score": 1.07,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 668,
+        "forks": 20
+      },
+      "starsGained": 24,
+      "starsGainedMeasured": true,
+      "historyDays": 1,
+      "rank": 1.578,
+      "rankParts": {
+        "starsGained": 24,
+        "growth": 0.582,
+        "total": 0.471,
+        "active": 0.248,
+        "isNew": 0.12
+      },
+      "section": "opensource"
+    },
+    {
       "id": "7c6baa738a17",
       "fullName": "gminustwo/3dnew-world",
       "title": "gminustwo/3dnew-world",
@@ -5639,62 +5683,6 @@
         "growth": 0.685,
         "total": 0.34,
         "active": 0.227,
-        "isNew": 0.12
-      },
-      "section": "opensource"
-    },
-    {
-      "id": "2a0b30d8989a",
-      "fullName": "mocasus/unprompted",
-      "title": "mocasus/unprompted",
-      "url": "https://github.com/mocasus/unprompted",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "image": "https://avatars.githubusercontent.com/u/137678581?v=4",
-      "publishedAt": "2026-12-05T09:25:45Z",
-      "createdAt": "2026-11-29T15:09:21Z",
-      "pushedAt": "2026-12-05T09:25:45Z",
-      "updatedAt": "2026-12-05T11:33:32Z",
-      "category": "opensource",
-      "tags": [
-        "new-all",
-        "new"
-      ],
-      "language": "JavaScript",
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "ai-agents",
-        "anti-slop",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor"
-      ],
-      "stars": 667,
-      "forks": 20,
-      "openIssues": 1,
-      "license": "MIT",
-      "homepage": "https://mocasus.github.io/unprompted/",
-      "isNew": true,
-      "ageDays": 6,
-      "score": 1.06,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 667,
-        "forks": 20
-      },
-      "starsGained": 23,
-      "starsGainedMeasured": true,
-      "historyDays": 1,
-      "rank": 1.568,
-      "rankParts": {
-        "starsGained": 23,
-        "growth": 0.575,
-        "total": 0.471,
-        "active": 0.248,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -5902,7 +5890,7 @@
       "starsGained": 46,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.544,
+      "rank": 1.543,
       "rankParts": {
         "starsGained": 46,
         "growth": 0.697,
@@ -6060,7 +6048,7 @@
       "starsGained": 41,
       "starsGainedMeasured": true,
       "historyDays": 2,
-      "rank": 1.533,
+      "rank": 1.532,
       "rankParts": {
         "starsGained": 41,
         "growth": 0.676,
@@ -6112,7 +6100,7 @@
         "starsGained": 23,
         "growth": 0.575,
         "total": 0.469,
-        "active": 0.191,
+        "active": 0.19,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -6555,7 +6543,7 @@
       "starsGained": 29,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 1.447,
+      "rank": 1.446,
       "rankParts": {
         "starsGained": 29,
         "growth": 0.615,
@@ -6818,7 +6806,7 @@
         "starsGained": 22,
         "growth": 0.567,
         "total": 0.381,
-        "active": 0.199,
+        "active": 0.198,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -7072,7 +7060,7 @@
       "starsGained": 29,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.41,
+      "rank": 1.409,
       "rankParts": {
         "starsGained": 29,
         "growth": 0.615,
@@ -7194,6 +7182,62 @@
       "section": "opensource"
     },
     {
+      "id": "d8e383ea1779",
+      "fullName": "1molchuan/Trizano",
+      "title": "1molchuan/Trizano",
+      "url": "https://github.com/1molchuan/Trizano",
+      "source": "GitHub",
+      "sourceId": "github",
+      "sourceKind": "github",
+      "summary": "Self-hosted multi-machine workbench for coding agents: run Claude Code, Codex, Antigravity, OpenCode and Copilot across all your machines, synced across Web, Desktop and Android.",
+      "image": "https://avatars.githubusercontent.com/u/239785075?v=4",
+      "publishedAt": "2026-12-05T06:28:26Z",
+      "createdAt": "2026-11-29T02:22:10Z",
+      "pushedAt": "2026-12-05T06:28:26Z",
+      "updatedAt": "2026-12-05T11:49:46Z",
+      "category": "opensource",
+      "tags": [
+        "mobile",
+        "new"
+      ],
+      "language": "TypeScript",
+      "topics": [
+        "agent-client-protocol",
+        "ai-agents",
+        "android",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "golang"
+      ],
+      "stars": 27,
+      "forks": 0,
+      "openIssues": 0,
+      "license": "AGPL-3.0",
+      "homepage": "https://github.com/1molchuan/Trizano/wiki",
+      "isNew": true,
+      "ageDays": 6,
+      "score": 0.79,
+      "site": "https://github.com",
+      "stats": {
+        "stars": 27,
+        "forks": 0
+      },
+      "starsGained": 27,
+      "starsGainedMeasured": true,
+      "historyDays": 0,
+      "rank": 1.397,
+      "rankParts": {
+        "starsGained": 27,
+        "growth": 0.603,
+        "total": 0.241,
+        "active": 0.246,
+        "isNew": 0.12
+      },
+      "section": "opensource"
+    },
+    {
       "id": "ca92a21731e7",
       "fullName": "RetroPortLab/ZXNEXT-Amiga",
       "title": "RetroPortLab/ZXNEXT-Amiga",
@@ -7215,7 +7259,7 @@
       "topics": [],
       "stars": 29,
       "forks": 3,
-      "openIssues": 6,
+      "openIssues": 5,
       "license": "GPL-3.0",
       "homepage": "",
       "isNew": true,
@@ -7280,7 +7324,7 @@
         "starsGained": 27,
         "growth": 0.603,
         "total": 0.241,
-        "active": 0.239,
+        "active": 0.238,
         "isNew": 0.12
       },
       "section": "opensource"
@@ -7341,62 +7385,6 @@
       "section": "opensource"
     },
     {
-      "id": "d8e383ea1779",
-      "fullName": "1molchuan/Trizano",
-      "title": "1molchuan/Trizano",
-      "url": "https://github.com/1molchuan/Trizano",
-      "source": "GitHub",
-      "sourceId": "github",
-      "sourceKind": "github",
-      "summary": "Self-hosted multi-machine workbench for coding agents: run Claude Code, Codex, Antigravity, OpenCode and Copilot across all your machines, synced across Web, Desktop and Android.",
-      "image": "https://avatars.githubusercontent.com/u/239785075?v=4",
-      "publishedAt": "2026-12-05T06:28:26Z",
-      "createdAt": "2026-11-29T02:22:10Z",
-      "pushedAt": "2026-12-05T06:28:26Z",
-      "updatedAt": "2026-12-05T11:32:22Z",
-      "category": "opensource",
-      "tags": [
-        "mobile",
-        "new"
-      ],
-      "language": "TypeScript",
-      "topics": [
-        "agent-client-protocol",
-        "ai-agents",
-        "android",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "golang"
-      ],
-      "stars": 26,
-      "forks": 0,
-      "openIssues": 0,
-      "license": "AGPL-3.0",
-      "homepage": "https://github.com/1molchuan/Trizano/wiki",
-      "isNew": true,
-      "ageDays": 6,
-      "score": 0.79,
-      "site": "https://github.com",
-      "stats": {
-        "stars": 26,
-        "forks": 0
-      },
-      "starsGained": 26,
-      "starsGainedMeasured": true,
-      "historyDays": 0,
-      "rank": 1.386,
-      "rankParts": {
-        "starsGained": 26,
-        "growth": 0.596,
-        "total": 0.239,
-        "active": 0.246,
-        "isNew": 0.12
-      },
-      "section": "opensource"
-    },
-    {
       "id": "fe3d9a773d4a",
       "fullName": "bonfiglioalessio/openLauncher",
       "title": "bonfiglioalessio/openLauncher",
@@ -7442,7 +7430,7 @@
       "starsGained": 25,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.365,
+      "rank": 1.364,
       "rankParts": {
         "starsGained": 25,
         "growth": 0.59,
@@ -7616,9 +7604,9 @@
       "sourceKind": "github",
       "summary": "2027 tech & software engineering internships for students — new grad US roles, summer & full-year",
       "image": "https://avatars.githubusercontent.com/u/217731079?v=4",
-      "publishedAt": "2026-12-05T11:45:48Z",
+      "publishedAt": "2026-12-05T11:58:15Z",
       "createdAt": "2018-03-11T02:34:38Z",
-      "pushedAt": "2026-12-05T11:45:48Z",
+      "pushedAt": "2026-12-05T11:58:15Z",
       "updatedAt": "2026-12-05T05:20:36Z",
       "category": "opensource",
       "tags": [],
@@ -7749,7 +7737,7 @@
       "starsGained": 17,
       "starsGainedMeasured": true,
       "historyDays": 2,
-      "rank": 1.288,
+      "rank": 1.287,
       "rankParts": {
         "starsGained": 17,
         "growth": 0.523,
@@ -7858,7 +7846,7 @@
       "starsGained": 13,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 1.272,
+      "rank": 1.271,
       "rankParts": {
         "starsGained": 13,
         "growth": 0.478,
@@ -7910,7 +7898,7 @@
       "starsGained": 12,
       "starsGainedMeasured": true,
       "historyDays": 3,
-      "rank": 1.267,
+      "rank": 1.266,
       "rankParts": {
         "starsGained": 12,
         "growth": 0.464,
@@ -7961,7 +7949,7 @@
       "starsGained": 18,
       "starsGainedMeasured": true,
       "historyDays": 0,
-      "rank": 1.259,
+      "rank": 1.258,
       "rankParts": {
         "starsGained": 18,
         "growth": 0.533,

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T02:22:12.509Z",
+  "generatedAt": "2026-12-06T11:56:44.866Z",
   "section": "semiconductors",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-06T02:22:12.509Z",
+    "generatedAt": "2026-12-06T11:56:44.866Z",
     "day": "2026-12-06"
   },
   "facets": {
@@ -16,6 +16,7 @@
       "Asianometry",
       "Ben Eater",
       "Branch Education",
+      "CNX Software",
       "Coursera (free audit)",
       "DeepLearning.AI",
       "EE Journal",
@@ -80,19 +81,19 @@
     "languages": [
       {
         "value": "Python",
-        "count": 35
+        "count": 34
       },
       {
         "value": "TypeScript",
-        "count": 30
+        "count": 32
       },
       {
         "value": "Rust",
-        "count": 23
+        "count": 22
       },
       {
         "value": "Go",
-        "count": 13
+        "count": 14
       },
       {
         "value": "C++",
@@ -100,19 +101,19 @@
       },
       {
         "value": "C",
-        "count": 10
+        "count": 11
       },
       {
         "value": "Unknown",
-        "count": 8
+        "count": 9
       },
       {
         "value": "Kotlin",
-        "count": 7
+        "count": 4
       },
       {
         "value": "HTML",
-        "count": 4
+        "count": 3
       },
       {
         "value": "Shell",
@@ -123,15 +124,23 @@
         "count": 2
       },
       {
-        "value": "Java",
-        "count": 2
-      },
-      {
-        "value": "Dart",
+        "value": "HLSL",
         "count": 1
       },
       {
-        "value": "HLSL",
+        "value": "Markdown",
+        "count": 1
+      },
+      {
+        "value": "C#",
+        "count": 1
+      },
+      {
+        "value": "PowerShell",
+        "count": 1
+      },
+      {
+        "value": "Java",
         "count": 1
       }
     ],
@@ -185,11 +194,11 @@
         "count": 2
       },
       {
-        "value": "Rust Project",
+        "value": "Nand2Tetris",
         "count": 1
       },
       {
-        "value": "Nand2Tetris",
+        "value": "Rust Project",
         "count": 1
       },
       {
@@ -228,7 +237,7 @@
       },
       {
         "value": "new",
-        "count": 122
+        "count": 121
       },
       {
         "value": "video",
@@ -236,47 +245,51 @@
       },
       {
         "value": "release",
-        "count": 71
+        "count": 66
       },
       {
         "value": "mobile",
-        "count": 40
-      },
-      {
-        "value": "gpu",
-        "count": 30
+        "count": 37
       },
       {
         "value": "chips",
-        "count": 29
+        "count": 33
       },
       {
         "value": "devices",
-        "count": 27
+        "count": 28
       },
       {
         "value": "hackernews",
-        "count": 24
+        "count": 27
+      },
+      {
+        "value": "gpu",
+        "count": 26
       },
       {
         "value": "new-all",
         "count": 24
       },
       {
+        "value": "hardware",
+        "count": 23
+      },
+      {
         "value": "ml",
         "count": 23
       },
       {
-        "value": "hardware",
-        "count": 22
+        "value": "gaming",
+        "count": 21
       },
       {
-        "value": "gaming",
+        "value": "linux",
         "count": 20
       },
       {
         "value": "security",
-        "count": 19
+        "count": 20
       },
       {
         "value": "active-popular",
@@ -287,11 +300,11 @@
         "count": 17
       },
       {
-        "value": "linux",
-        "count": 16
+        "value": "cpu",
+        "count": 13
       },
       {
-        "value": "cpu",
+        "value": "web",
         "count": 13
       },
       {
@@ -303,24 +316,24 @@
         "count": 12
       },
       {
-        "value": "web",
+        "value": "electronics",
         "count": 12
       },
       {
-        "value": "electronics",
-        "count": 12
+        "value": "embedded",
+        "count": 10
       },
       {
         "value": "engineering",
         "count": 10
       },
       {
-        "value": "research",
+        "value": "cs",
         "count": 9
       },
       {
-        "value": "cs",
-        "count": 9
+        "value": "research",
+        "count": 8
       },
       {
         "value": "semiconductors",
@@ -332,6 +345,10 @@
       },
       {
         "value": "maker",
+        "count": 7
+      },
+      {
+        "value": "laptops",
         "count": 6
       },
       {
@@ -343,24 +360,16 @@
         "count": 6
       },
       {
-        "value": "regulation",
-        "count": 5
-      },
-      {
-        "value": "laptops",
-        "count": 5
-      },
-      {
         "value": "llm",
         "count": 5
       },
       {
-        "value": "startup",
-        "count": 3
+        "value": "regulation",
+        "count": 4
       },
       {
         "value": "gamedev",
-        "count": 3
+        "count": 4
       },
       {
         "value": "rust",
@@ -391,6 +400,39 @@
   },
   "items": [
     {
+      "id": "2fd2103cbb1c",
+      "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview.",
+      "image": "https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg",
+      "publishedAt": "2026-12-06T05:30:00.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.47,
+      "categorySignal": 4.65,
+      "tags": [
+        "chips",
+        "datacenter"
+      ],
+      "author": "Steef-Jan Wiggers",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.008,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.811,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "semiconductors"
+    },
+    {
       "id": "7f1db21732e6",
       "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
       "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
@@ -409,11 +451,11 @@
       "author": "Anton Shilov",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.971,
+      "rank": 0.92,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.763,
+        "recency": 0.712,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -442,11 +484,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.887,
+      "rank": 0.841,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.687,
+        "recency": 0.641,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -474,11 +516,11 @@
       "author": "Marcus Mendes",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.877,
+      "rank": 0.831,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.692,
+        "recency": 0.646,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -506,11 +548,11 @@
       "author": "Anton Shilov",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.868,
+      "rank": 0.824,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.661,
+        "recency": 0.617,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -536,11 +578,11 @@
       "author": "News Desk",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.863,
+      "rank": 0.82,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.656,
+        "recency": 0.612,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -568,11 +610,11 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.862,
+      "rank": 0.819,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.655,
+        "recency": 0.611,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -598,11 +640,11 @@
       "author": "Shane Downing",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.856,
+      "rank": 0.813,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.649,
+        "recency": 0.606,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -628,11 +670,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.854,
+      "rank": 0.81,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.654,
+        "recency": 0.61,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -662,11 +704,11 @@
       "author": "The SE Staff",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.841,
+      "rank": 0.799,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.626,
+        "recency": 0.584,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -695,16 +737,50 @@
       "author": "Merck KGaA, Darmstadt, Germany",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.837,
+      "rank": 0.795,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.63,
+        "recency": 0.588,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "b6e726f66421",
+      "title": "Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications",
+      "url": "https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
+      "sourceKind": "rss",
+      "summary": "Allwinner V883 is an industrial vision SoC comprised of five RISC-V cores (four 64-bit application cores at 1.8GHz, one MCU core at 600 MHz). It supports up to 4K video encoding and decoding, and features a 4 TOPS NPU.",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/Allwinner-V883-720x405.jpg",
+      "publishedAt": "2026-12-04T11:00:32.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.66,
+      "categorySignal": 4.65,
+      "tags": [
+        "embedded",
+        "ai",
+        "chips"
+      ],
+      "author": "Jean-Luc Aufranc (CNXSoft)",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 0.776,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.597,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.021
       },
       "section": "semiconductors"
     },
@@ -725,11 +801,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.814,
+      "rank": 0.772,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.621,
+        "recency": 0.58,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -757,11 +833,11 @@
       "author": "Kirsten Korosec",
       "score": 1.05,
       "site": "https://techcrunch.com/",
-      "rank": 0.781,
+      "rank": 0.734,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.693,
+        "recency": 0.647,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -787,11 +863,11 @@
       "author": "Daniel Englisch and Dr. Thomas Wirschem, Radar Product Group, Infineon...",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.757,
+      "rank": 0.72,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.55,
+        "recency": 0.513,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -817,11 +893,11 @@
       "author": "EE Times",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.757,
+      "rank": 0.72,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.549,
+        "recency": 0.512,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -850,16 +926,142 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.753,
+      "rank": 0.707,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.68,
+        "recency": 0.635,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "69202c3aecac",
+      "title": "Securing Ethernet All The Way To The Automotive Edge",
+      "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+      "source": "Semiconductor Engineering",
+      "sourceId": "semieng",
+      "sourceKind": "rss",
+      "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach.",
+      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Rambus_Securing-Ethernet-Automotive-Edge-fig1.webp?resize=1643%2C632&#038;ssl=1",
+      "publishedAt": "2026-12-03T08:05:01.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.52,
+      "categorySignal": 0,
+      "tags": [
+        "security"
+      ],
+      "author": "Vincent van der Leest",
+      "score": 1.1,
+      "site": "https://semiengineering.com/",
+      "rank": 0.707,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.492,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.015
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "c7baee72861c",
+      "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+      "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+      "source": "Semiconductor Engineering",
+      "sourceId": "semieng",
+      "sourceKind": "rss",
+      "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications.",
+      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Siemens_chiplet-innovation-UCIe-4-fig1.webp?resize=1536%2C1024&#038;ssl=1",
+      "publishedAt": "2026-12-03T08:04:06.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.74,
+      "categorySignal": 4,
+      "tags": [
+        "ai"
+      ],
+      "author": "Kartik Sahajpal",
+      "score": 1.1,
+      "site": "https://semiengineering.com/",
+      "rank": 0.706,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.491,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.015
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "ceeb0234a030",
+      "title": "Accelerating High-Reliability PoL Converter Design",
+      "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
+      "source": "Semiconductor Engineering",
+      "sourceId": "semieng",
+      "sourceKind": "rss",
+      "summary": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance.",
+      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Infineon_Accelerating-PoL-Converter-Design-fig1.webp?resize=940%2C640&#038;ssl=1",
+      "publishedAt": "2026-12-03T08:01:32.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.68,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Maya Chou",
+      "score": 1.1,
+      "site": "https://semiengineering.com/",
+      "rank": 0.706,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.491,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.015
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "172d39db54e9",
+      "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
+      "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
+      "source": "Semiconductor Engineering",
+      "sourceId": "semieng",
+      "sourceKind": "rss",
+      "summary": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish.",
+      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/UC-Berkeley-neurotwin.jpeg?resize=1018%2C524&#038;ssl=1",
+      "publishedAt": "2026-12-03T08:01:21.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.63,
+      "categorySignal": 3.75,
+      "tags": [
+        "ai"
+      ],
+      "author": "Liz Allan",
+      "score": 1.1,
+      "site": "https://semiengineering.com/",
+      "rank": 0.706,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.491,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.015
       },
       "section": "semiconductors"
     },
@@ -882,11 +1084,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.751,
+      "rank": 0.705,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.678,
+        "recency": 0.633,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -914,11 +1116,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.751,
+      "rank": 0.705,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.678,
+        "recency": 0.633,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -947,174 +1149,16 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.75,
+      "rank": 0.705,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.678,
+        "recency": 0.632,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "4eb1c4937bb8",
-      "title": "Video: Digital Foundry Delivers Its Tech Review For Rayman Legends Retold",
-      "url": "https://www.nintendolife.com/news/2026/12/video-digital-foundry-delivers-its-tech-review-for-rayman-legends-retold",
-      "source": "Nintendo Life",
-      "sourceId": "nintendolife",
-      "sourceKind": "rss",
-      "summary": "Blurred lines. The tech boffins at Digital Foundry have delivered their review for Rayman Legends Retold, comparing performance across all available platforms. With Switch 2, there's really not a great deal to discuss beyond what we've already mentioned in our review.",
-      "image": "https://images.nintendolife.com/37c1f4e02b064/large.jpg",
-      "publishedAt": "2026-12-03T16:45:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.52,
-      "categorySignal": 4.65,
-      "tags": [
-        "chips"
-      ],
-      "author": "",
-      "score": 0.9,
-      "site": "https://www.nintendolife.com/feeds/latest",
-      "rank": 0.746,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.561,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "69202c3aecac",
-      "title": "Securing Ethernet All The Way To The Automotive Edge",
-      "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-      "source": "Semiconductor Engineering",
-      "sourceId": "semieng",
-      "sourceKind": "rss",
-      "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach.",
-      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Rambus_Securing-Ethernet-Automotive-Edge-fig1.webp?resize=1643%2C632&#038;ssl=1",
-      "publishedAt": "2026-12-03T08:05:01.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.52,
-      "categorySignal": 0,
-      "tags": [
-        "security"
-      ],
-      "author": "Vincent van der Leest",
-      "score": 1.1,
-      "site": "https://semiengineering.com/",
-      "rank": 0.742,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.527,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.015
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "c7baee72861c",
-      "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-      "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-      "source": "Semiconductor Engineering",
-      "sourceId": "semieng",
-      "sourceKind": "rss",
-      "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications.",
-      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Siemens_chiplet-innovation-UCIe-4-fig1.webp?resize=1536%2C1024&#038;ssl=1",
-      "publishedAt": "2026-12-03T08:04:06.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.74,
-      "categorySignal": 4,
-      "tags": [
-        "ai"
-      ],
-      "author": "Kartik Sahajpal",
-      "score": 1.1,
-      "site": "https://semiengineering.com/",
-      "rank": 0.742,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.527,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.015
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "ceeb0234a030",
-      "title": "Accelerating High-Reliability PoL Converter Design",
-      "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
-      "source": "Semiconductor Engineering",
-      "sourceId": "semieng",
-      "sourceKind": "rss",
-      "summary": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance.",
-      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Infineon_Accelerating-PoL-Converter-Design-fig1.webp?resize=940%2C640&#038;ssl=1",
-      "publishedAt": "2026-12-03T08:01:32.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.68,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Maya Chou",
-      "score": 1.1,
-      "site": "https://semiengineering.com/",
-      "rank": 0.741,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.526,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.015
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "172d39db54e9",
-      "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
-      "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
-      "source": "Semiconductor Engineering",
-      "sourceId": "semieng",
-      "sourceKind": "rss",
-      "summary": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish.",
-      "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/UC-Berkeley-neurotwin.jpeg?resize=1018%2C524&#038;ssl=1",
-      "publishedAt": "2026-12-03T08:01:21.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.63,
-      "categorySignal": 3.75,
-      "tags": [
-        "ai"
-      ],
-      "author": "Liz Allan",
-      "score": 1.1,
-      "site": "https://semiengineering.com/",
-      "rank": 0.741,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.526,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.015
       },
       "section": "semiconductors"
     },
@@ -1139,11 +1183,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.66,
+      "rank": 0.621,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.588,
+        "recency": 0.549,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1172,11 +1216,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.66,
+      "rank": 0.621,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.588,
+        "recency": 0.548,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1204,11 +1248,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.66,
+      "rank": 0.62,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.587,
+        "recency": 0.548,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1234,11 +1278,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.658,
+      "rank": 0.619,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.585,
+        "recency": 0.546,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1264,11 +1308,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.658,
+      "rank": 0.618,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.585,
+        "recency": 0.546,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1294,11 +1338,11 @@
       "author": "Daniil Morozov",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.622,
+      "rank": 0.585,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.554,
+        "recency": 0.517,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1324,11 +1368,11 @@
       "author": "Daniil Morozov",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.619,
+      "rank": 0.583,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.551,
+        "recency": 0.515,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1354,11 +1398,11 @@
       "author": "Daniil Morozov",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.619,
+      "rank": 0.582,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.551,
+        "recency": 0.514,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1386,11 +1430,11 @@
       "author": "Daniil Morozov",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.618,
+      "rank": 0.581,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.55,
+        "recency": 0.513,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1419,11 +1463,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.564,
+      "rank": 0.531,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.491,
+        "recency": 0.459,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1451,11 +1495,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.564,
+      "rank": 0.531,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.491,
+        "recency": 0.458,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1483,11 +1527,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.564,
+      "rank": 0.531,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.491,
+        "recency": 0.458,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1513,11 +1557,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.546,
+      "rank": 0.514,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.473,
+        "recency": 0.442,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1545,11 +1589,11 @@
       "author": "Daniil Morozov",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.533,
+      "rank": 0.502,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.465,
+        "recency": 0.434,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1575,11 +1619,11 @@
       "author": "Daniil Morozov",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.533,
+      "rank": 0.502,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.465,
+        "recency": 0.434,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1605,11 +1649,11 @@
       "author": "Daniil Morozov",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.531,
+      "rank": 0.5,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.463,
+        "recency": 0.432,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1637,11 +1681,11 @@
       "author": "Daniil Morozov",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.531,
+      "rank": 0.5,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.463,
+        "recency": 0.432,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1669,11 +1713,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.48,
+      "rank": 0.453,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.407,
+        "recency": 0.38,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1701,11 +1745,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.48,
+      "rank": 0.453,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.407,
+        "recency": 0.38,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1734,11 +1778,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.479,
+      "rank": 0.452,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.407,
+        "recency": 0.38,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1766,11 +1810,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.479,
+      "rank": 0.452,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.407,
+        "recency": 0.38,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1798,11 +1842,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.42,
+      "rank": 0.397,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.348,
+        "recency": 0.324,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1830,11 +1874,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.42,
+      "rank": 0.396,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.347,
+        "recency": 0.324,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1863,11 +1907,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.42,
+      "rank": 0.396,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.347,
+        "recency": 0.324,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1896,16 +1940,119 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.419,
+      "rank": 0.396,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.347,
+        "recency": 0.324,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "c5089beb9f7f",
+      "title": "ShiMetaPi Pico-G1 – A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC",
+      "url": "https://www.cnx-software.com/2026/11/27/shimetapi-pico-g1-a-compact-ai-vision-linux-sbc-powered-by-goke-gk7206-4k-camera-soc/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
+      "sourceKind": "rss",
+      "summary": "ShiMetaPi Pico-G1 is a compact development board with Ethernet and MIPI CSI connectors designed for AI Vision applications and powered by a GOKE GK7206 dual-core Cortex-A7 SoC with 128MB or 256MB on-chip DDR3L memory.",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/11/ShiMetaPi-Pico-G1-720x474.jpg",
+      "publishedAt": "2026-11-27T10:37:36.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.44,
+      "categorySignal": 1.95,
+      "tags": [
+        "embedded",
+        "ai",
+        "chips",
+        "linux"
+      ],
+      "author": "Jean-Luc Aufranc (CNXSoft)",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 0.356,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.177,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.021
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "76bddab37276",
+      "title": "Banana Pi BPI-M2C SBC features UNISOC UIS7885 SoC with 5G cellular connectivity, 8 TOPS NPU",
+      "url": "https://www.cnx-software.com/2026/11/26/banana-pi-bpi-m2c-sbc-features-unisoc-uis7885-soc-with-5g-cellular-connectivity-8-tops-npu/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
+      "sourceKind": "rss",
+      "summary": "I don’t think we’ve ever seen an SBC based on a UNISOC mobile chip, but the Banana Pi BPI-M2C offers exactly that, with a UIS7885 octa-core Arm Cortex-A76/A55 SoC featuring an 8 TOPS NPU and 5G cellular + GNSS connectivity.",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/11/Banana-Pi-BPI-M2C-720x466.jpg",
+      "publishedAt": "2026-11-26T03:29:29.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.82,
+      "categorySignal": 2.65,
+      "tags": [
+        "embedded",
+        "chips"
+      ],
+      "author": "Jean-Luc Aufranc (CNXSoft)",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 0.32,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.141,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.021
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "8f7c9fa960df",
+      "title": "Forlinx FET-MX952x-C SoM features NXP i.MX 952 SoC with 2 TOPS NPU, three CAN FD interfaces",
+      "url": "https://www.cnx-software.com/2026/11/24/forlinx-fet-mx952x-c-som-features-nxp-i-mx-952-soc-with-2-tops-npu-three-can-fd-interfaces/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
+      "sourceKind": "rss",
+      "summary": "Forlinx Embedded FET-MX952x-C SoM and its matching OK-MX952x-C development kit are built around the NXP i.MX 952 Edge AI SoC. Designed for industrial and automotive applications, the processor features four Cortex-A55 cores, a Cortex-M7 real-time core, a Cortex-M33 safety core, and an integrated...",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/11/Forlinx-FET-MX952x-C-SoM-with-the-NXP-i.MX-952-processor-720x480.jpg",
+      "publishedAt": "2026-11-24T00:00:16.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.65,
+      "categorySignal": 1.95,
+      "tags": [
+        "embedded",
+        "ai",
+        "chips",
+        "cpu"
+      ],
+      "author": "Debashis Das",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 0.276,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.097,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.021
       },
       "section": "semiconductors"
     },
@@ -1928,11 +2075,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.217,
+      "rank": 0.207,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.144,
+        "recency": 0.135,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1960,11 +2107,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.137,
+      "rank": 0.127,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.144,
+        "recency": 0.135,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0,

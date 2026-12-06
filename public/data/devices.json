@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T11:56:44.866Z",
+  "generatedAt": "2026-12-06T20:32:57.710Z",
   "section": "devices",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-06T11:56:44.866Z",
+    "generatedAt": "2026-12-06T20:32:57.710Z",
     "day": "2026-12-06"
   },
   "facets": {
@@ -81,23 +81,23 @@
     "languages": [
       {
         "value": "Python",
-        "count": 34
+        "count": 33
       },
       {
         "value": "TypeScript",
-        "count": 32
+        "count": 30
       },
       {
         "value": "Rust",
-        "count": 22
-      },
-      {
-        "value": "Go",
-        "count": 14
+        "count": 23
       },
       {
         "value": "C++",
-        "count": 12
+        "count": 17
+      },
+      {
+        "value": "Go",
+        "count": 13
       },
       {
         "value": "C",
@@ -105,7 +105,11 @@
       },
       {
         "value": "Unknown",
-        "count": 9
+        "count": 5
+      },
+      {
+        "value": "JavaScript",
+        "count": 4
       },
       {
         "value": "Kotlin",
@@ -120,11 +124,11 @@
         "count": 2
       },
       {
-        "value": "JavaScript",
-        "count": 2
+        "value": "HLSL",
+        "count": 1
       },
       {
-        "value": "HLSL",
+        "value": "Dart",
         "count": 1
       },
       {
@@ -132,15 +136,11 @@
         "count": 1
       },
       {
-        "value": "C#",
+        "value": "Lean",
         "count": 1
       },
       {
         "value": "PowerShell",
-        "count": 1
-      },
-      {
-        "value": "Java",
         "count": 1
       }
     ],
@@ -194,11 +194,11 @@
         "count": 2
       },
       {
-        "value": "Nand2Tetris",
+        "value": "Rust Project",
         "count": 1
       },
       {
-        "value": "Rust Project",
+        "value": "Nand2Tetris",
         "count": 1
       },
       {
@@ -210,11 +210,11 @@
         "count": 1
       },
       {
-        "value": "University of Michigan",
+        "value": "NVIDIA DLI",
         "count": 1
       },
       {
-        "value": "NVIDIA DLI",
+        "value": "University of Michigan",
         "count": 1
       },
       {
@@ -233,46 +233,46 @@
     "tags": [
       {
         "value": "ai",
-        "count": 144
+        "count": 154
       },
       {
         "value": "new",
-        "count": 121
+        "count": 120
       },
       {
         "value": "video",
-        "count": 75
+        "count": 76
       },
       {
         "value": "release",
-        "count": 66
+        "count": 60
       },
       {
         "value": "mobile",
-        "count": 37
+        "count": 35
       },
       {
         "value": "chips",
-        "count": 33
+        "count": 35
       },
       {
         "value": "devices",
-        "count": 28
-      },
-      {
-        "value": "hackernews",
-        "count": 27
+        "count": 29
       },
       {
         "value": "gpu",
-        "count": 26
-      },
-      {
-        "value": "new-all",
-        "count": 24
+        "count": 28
       },
       {
         "value": "hardware",
+        "count": 24
+      },
+      {
+        "value": "hackernews",
+        "count": 23
+      },
+      {
+        "value": "new-all",
         "count": 23
       },
       {
@@ -281,7 +281,7 @@
       },
       {
         "value": "gaming",
-        "count": 21
+        "count": 22
       },
       {
         "value": "linux",
@@ -293,11 +293,15 @@
       },
       {
         "value": "active-popular",
-        "count": 19
+        "count": 20
       },
       {
         "value": "python",
         "count": 17
+      },
+      {
+        "value": "electronics",
+        "count": 14
       },
       {
         "value": "cpu",
@@ -309,15 +313,11 @@
       },
       {
         "value": "dev",
-        "count": 13
+        "count": 12
       },
       {
         "value": "datacenter",
-        "count": 12
-      },
-      {
-        "value": "electronics",
-        "count": 12
+        "count": 11
       },
       {
         "value": "embedded",
@@ -344,15 +344,15 @@
         "count": 8
       },
       {
+        "value": "laptops",
+        "count": 7
+      },
+      {
         "value": "maker",
         "count": 7
       },
       {
-        "value": "laptops",
-        "count": 6
-      },
-      {
-        "value": "robotics",
+        "value": "llm",
         "count": 6
       },
       {
@@ -360,7 +360,11 @@
         "count": 6
       },
       {
-        "value": "llm",
+        "value": "robotics",
+        "count": 5
+      },
+      {
+        "value": "gamedev",
         "count": 5
       },
       {
@@ -368,11 +372,15 @@
         "count": 4
       },
       {
-        "value": "gamedev",
+        "value": "webdev",
         "count": 4
       },
       {
         "value": "rust",
+        "count": 3
+      },
+      {
+        "value": "community",
         "count": 3
       },
       {
@@ -381,14 +389,6 @@
       },
       {
         "value": "machinelearning",
-        "count": 3
-      },
-      {
-        "value": "pytorch",
-        "count": 3
-      },
-      {
-        "value": "tutorial",
         "count": 3
       }
     ],
@@ -400,50 +400,13 @@
   },
   "items": [
     {
-      "id": "f7584c872dcf",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "218 points and 75 comments on Hacker News. Source: oleksgorpynich.com",
-      "image": "",
-      "publishedAt": "2026-12-05T23:13:03.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.58,
-      "categorySignal": 1.25,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "oleksg",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
-      "stats": {
-        "points": 218,
-        "comments": 75
-      },
-      "rank": 1.398,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.775,
-        "hnPoints": 218,
-        "hn": 0.468,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.075
-      },
-      "section": "devices"
-    },
-    {
       "id": "45fa0b7a929d",
       "title": "Intel confirms Hyper-Threading flaw in several CPUs",
       "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "116 points and 51 comments on Hacker News. Source: tldrdailynews.com",
+      "summary": "273 points and 128 comments on Hacker News. Source: tldrdailynews.com",
       "image": "",
       "publishedAt": "2026-12-06T07:53:47.000Z",
       "category": "devices",
@@ -457,16 +420,53 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50781892",
       "stats": {
-        "points": 116,
-        "comments": 51
+        "points": 273,
+        "comments": 128
       },
-      "rank": 1.394,
+      "rank": 1.418,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.826,
-        "hnPoints": 116,
-        "hn": 0.414,
+        "recency": 0.776,
+        "hnPoints": 273,
+        "hn": 0.488,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "devices"
+    },
+    {
+      "id": "f7584c872dcf",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "310 points and 118 comments on Hacker News. Source: oleksgorpynich.com",
+      "image": "",
+      "publishedAt": "2026-12-05T23:13:03.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.58,
+      "categorySignal": 1.25,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "oleksg",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
+      "stats": {
+        "points": 310,
+        "comments": 118
+      },
+      "rank": 1.382,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.729,
+        "hnPoints": 310,
+        "hn": 0.499,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -480,7 +480,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "194 points and 75 comments on Hacker News. Source: esa.int",
+      "summary": "310 points and 109 comments on Hacker News. Source: esa.int",
       "image": "",
       "publishedAt": "2026-12-06T02:14:12.000Z",
       "category": "devices",
@@ -494,19 +494,429 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50780204",
       "stats": {
-        "points": 194,
-        "comments": 75
+        "points": 310,
+        "comments": 109
       },
-      "rank": 1.325,
+      "rank": 1.318,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.792,
-        "hnPoints": 194,
-        "hn": 0.458,
+        "recency": 0.745,
+        "hnPoints": 310,
+        "hn": 0.499,
         "presentation": 0,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "devices"
+    },
+    {
+      "id": "38e63583d937",
+      "title": "Vote on your favorite phone of 2026: final round",
+      "url": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
+      "source": "GSMArena",
+      "sourceId": "gsmarena",
+      "sourceKind": "rss",
+      "summary": "Last week, we set out to find the fan-favorite phones of 2026 in three categories: flagship, foldable and compact. Round 1 of voting is complete and we have the Top 3 models for each category – now you have to vote one more time to determine the ultimate winners.",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-results-best-phones-of-2026-user-votes/-184x111/gsmarena_000.jpg",
+      "publishedAt": "2026-12-06T18:21:02.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.93,
+      "categorySignal": 4.05,
+      "tags": [
+        "mobile"
+      ],
+      "author": "",
+      "score": 1,
+      "site": "https://www.gsmarena.com/",
+      "rank": 1.037,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.837,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "0ca2a85e6648",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "sourceKind": "rss",
+      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.52,
+      "categorySignal": 6,
+      "tags": [
+        "laptops",
+        "linux"
+      ],
+      "author": "Antonio G. Di Benedetto",
+      "score": 1.15,
+      "site": "https://www.theverge.com",
+      "rank": 1.033,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.811,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.022
+      },
+      "section": "devices"
+    },
+    {
+      "id": "008a48d5cd18",
+      "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
+      "image": "https://cdn.mos.cms.futurecdn.net/yosPLoq34bH7MmNchxwuse-1920-80.jpg",
+      "publishedAt": "2026-12-06T16:06:54.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.8,
+      "categorySignal": 2,
+      "tags": [
+        "gpu"
+      ],
+      "author": "Jowi Morales",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.031,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.823,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "856c54081339",
+      "title": "Edifier Hecate G5 Max review: Battery for weeks",
+      "url": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "The Edifier Hecate G5 Max offers quality sound and a giant battery at a reasonable price.",
+      "image": "https://cdn.mos.cms.futurecdn.net/WkWPmooVFnjEGPok5jkvLQ-1920-80.jpg",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 1,
+      "tags": [],
+      "author": "Christopher Coke",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.03,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.823,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "ac3cfa266b87",
+      "title": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
+      "url": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "The USAF will use the DJI drones to familiarize its security forces with their RF signature and flight characteristics.",
+      "image": "https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png",
+      "publishedAt": "2026-12-06T15:05:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.83,
+      "categorySignal": 2.7,
+      "tags": [
+        "security"
+      ],
+      "author": "Jowi Morales",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.025,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.817,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "71ea8c5a31f0",
+      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "A new device called the EpiPad allows users to interact with their forearms for device control.",
+      "image": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR-1920-80.jpg",
+      "publishedAt": "2026-12-06T14:40:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Mark Tyson",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.022,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.815,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "207cebcdb521",
+      "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
+      "source": "GSMArena",
+      "sourceId": "gsmarena",
+      "sourceKind": "rss",
+      "summary": "Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed.",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a18-5g-colors/-184x111/gsmarena_000.jpg",
+      "publishedAt": "2026-12-06T15:16:03.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "release"
+      ],
+      "author": "",
+      "score": 1,
+      "site": "https://www.gsmarena.com/",
+      "rank": 1.018,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.818,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "3b601957bb40",
+      "title": "Open Firmware for Miniware Soldering Gear",
+      "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "sourceKind": "rss",
+      "summary": "For the price, Miniware’s range of soldering irons and hot plates are solid enough pieces of hardware. But like so many gadgets today, their capabilities are arbitrarily limited by the …",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/openware_feat.jpg",
+      "publishedAt": "2026-12-06T18:00:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 1.05,
+      "tags": [
+        "maker"
+      ],
+      "author": "Tom Nardi",
+      "score": 0.88,
+      "site": "https://hackaday.com",
+      "rank": 1.016,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.834,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.018
+      },
+      "section": "devices"
+    },
+    {
+      "id": "a61048f3655b",
+      "title": "Enthusiast showcases their lavish 100+ graphics card collection",
+      "url": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing all 100+ of them.",
+      "image": "https://cdn.mos.cms.futurecdn.net/6ePD5z7virDP8TrJLDUyF5-1920-80.jpg",
+      "publishedAt": "2026-12-06T12:44:33.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 5.4,
+      "tags": [
+        "gpu"
+      ],
+      "author": "Mark Tyson",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.011,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.803,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "f1487fb0acca",
+      "title": "Apple developing new fake leather material to replace TechWoven: report",
+      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories. The new fake leather material is based on mycelium; fungal fibers found in mushrooms.",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-TechWoven-iPhone-18-Pro.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-06T15:21:36.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 1.75,
+      "tags": [
+        "mobile"
+      ],
+      "author": "Benjamin Mayo",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 1.004,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.819,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
+      },
+      "section": "devices"
+    },
+    {
+      "id": "55d86436d40c",
+      "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
+      "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "sourceKind": "rss",
+      "summary": "Occasionally someone points the infinite patience of a coding LLM in an interesting direction, and in this case, it was to work around the hardware constraints inherent in retro computing. …",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/promo-screen-big-banner.png",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.53,
+      "categorySignal": 1.25,
+      "tags": [
+        "maker",
+        "ai"
+      ],
+      "author": "Donald Papp",
+      "score": 0.88,
+      "site": "https://hackaday.com",
+      "rank": 0.999,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.817,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.018
+      },
+      "section": "devices"
+    },
+    {
+      "id": "9df3d6ebae72",
+      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
+      "url": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "The holiday shopping season is here, and Apple Watch is always a popular gift. Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12. Here’s how those two Apple Watch models stack up… Apple Watch SE 3 GPS 40mm: from $199 (Reg.",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-watch-holiday-red.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-06T14:17:15.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.83,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Chance Miller",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 0.997,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.812,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
+      },
+      "section": "devices"
+    },
+    {
+      "id": "d521438ae7e6",
+      "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
+      "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "The Black Friday deals on AirPods aren’t slowing down. Today, AirPods Pro 3 have returned to their all-time low pricing at $149, an incredible $100 off their usual price. Meanwhile, after dropping below $100 for the first time ever a few days ago, AirPods 5 are now down to $89.",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/airpods-5-vs-airpods-pro-holiday.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-06T13:47:06.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Justin Kahn",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 0.994,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.809,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
       },
       "section": "devices"
     },
@@ -529,11 +939,11 @@
       "author": "Pete Cottell",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 1.045,
+      "rank": 0.994,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.845,
+        "recency": 0.794,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -561,16 +971,48 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 1.033,
+      "rank": 0.983,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.833,
+        "recency": 0.783,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "4be78b97dc97",
+      "title": "Stop Motion and Modern 3D Printing",
+      "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "sourceKind": "rss",
+      "summary": "Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches. Stop …",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "maker"
+      ],
+      "author": "Ian Bos",
+      "score": 0.88,
+      "site": "https://hackaday.com",
+      "rank": 0.981,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.799,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.018
       },
       "section": "devices"
     },
@@ -594,11 +1036,11 @@
       "author": "TheLostSwede",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 1.031,
+      "rank": 0.981,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.839,
+        "recency": 0.788,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -626,11 +1068,11 @@
       "author": "Harish Jonnalagadda",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 1.026,
+      "rank": 0.976,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.838,
+        "recency": 0.788,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -658,11 +1100,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 1.015,
+      "rank": 0.966,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.815,
+        "recency": 0.766,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -690,16 +1132,46 @@
       "author": "Ian Bos",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 1.014,
+      "rank": 0.964,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.832,
+        "recency": 0.782,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.018
+      },
+      "section": "devices"
+    },
+    {
+      "id": "9b61b8af6de5",
+      "title": "GoDeal24 Unveils Cyber Week Tech Sale: Get Up to 90% Discount on Genuine Software",
+      "url": "https://www.techpowerup.com/355475/godeal24-unveils-cyber-week-tech-sale-get-up-to-90-discount-on-genuine-software",
+      "source": "TechPowerUp",
+      "sourceId": "techpowerup",
+      "sourceKind": "rss",
+      "summary": "Time is running out! Godeal24's Cyber Week Sale has just 2 days left, bringing some of its lowest software prices of 2026. You can get Office 2024 Pro Plus for just $24.46, Windows 11 Pro for $14.09, and save up to 90% on selected software.",
+      "image": "https://www.techpowerup.com/img/5WWGEE2xTKb1ALwc.jpg",
+      "publishedAt": "2026-12-06T05:45:06.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 2,
+      "tags": [],
+      "author": "btarunr",
+      "score": 0.95,
+      "site": "https://www.techpowerup.com",
+      "rank": 0.956,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.764,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.008
       },
       "section": "devices"
     },
@@ -720,11 +1192,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.998,
+      "rank": 0.949,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.798,
+        "recency": 0.749,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -753,11 +1225,11 @@
       "author": "Fenix Guthrie",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 0.996,
+      "rank": 0.947,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.814,
+        "recency": 0.765,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -783,11 +1255,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.981,
+      "rank": 0.934,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.781,
+        "recency": 0.734,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -816,46 +1288,16 @@
       "author": "Maya Posch",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 0.979,
+      "rank": 0.931,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.797,
+        "recency": 0.749,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.018
-      },
-      "section": "devices"
-    },
-    {
-      "id": "9b61b8af6de5",
-      "title": "GoDeal24 Unveils Cyber Week Tech Sale: Get Up to 90% Discount on Genuine Software",
-      "url": "https://www.techpowerup.com/355475/godeal24-unveils-cyber-week-tech-sale-get-up-to-90-discount-on-genuine-software",
-      "source": "TechPowerUp",
-      "sourceId": "techpowerup",
-      "sourceKind": "rss",
-      "summary": "Time is running out! Godeal24's Cyber Week Sale has just 2 days left, bringing some of its lowest software prices of 2026. You can get Office 2024 Pro Plus for just $24.46, Windows 11 Pro for $14.09, and save up to 90% on selected software.",
-      "image": "https://www.techpowerup.com/img/5WWGEE2xTKb1ALwc.jpg",
-      "publishedAt": "2026-12-06T01:09:48.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 2,
-      "tags": [],
-      "author": "btarunr",
-      "score": 0.95,
-      "site": "https://www.techpowerup.com",
-      "rank": 0.979,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.786,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
       },
       "section": "devices"
     },
@@ -878,11 +1320,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.978,
+      "rank": 0.93,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.785,
+        "recency": 0.738,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -911,11 +1353,11 @@
       "author": "Debashis Das",
       "score": 0.86,
       "site": "https://www.cnx-software.com/",
-      "rank": 0.976,
+      "rank": 0.928,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.797,
+        "recency": 0.749,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -944,11 +1386,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.972,
+      "rank": 0.925,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.78,
+        "recency": 0.733,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -976,11 +1418,11 @@
       "author": "Kunal Khullar",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.971,
+      "rank": 0.925,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.763,
+        "recency": 0.717,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1009,11 +1451,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.963,
+      "rank": 0.916,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.77,
+        "recency": 0.724,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1041,11 +1483,11 @@
       "author": "Maya Posch",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 0.962,
+      "rank": 0.915,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.78,
+        "recency": 0.733,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1071,11 +1513,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.953,
+      "rank": 0.907,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.761,
+        "recency": 0.715,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1101,11 +1543,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.947,
+      "rank": 0.902,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.747,
+        "recency": 0.702,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1134,48 +1576,16 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.946,
+      "rank": 0.901,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.754,
+        "recency": 0.708,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "dc6696dcb0f0",
-      "title": "Homemade Turbopump Keeps Itself from Melting",
-      "url": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "sourceKind": "rss",
-      "summary": "Although they get less attention than such components as engines, heat shields, and valves, turbopumps are one of the hardest parts of a rocket to design. A turbopump burns a …",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/turbopump.png",
-      "publishedAt": "2026-12-05T21:00:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "maker"
-      ],
-      "author": "Aaron Beckendorf",
-      "score": 0.88,
-      "site": "https://hackaday.com",
-      "rank": 0.945,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.763,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.018
       },
       "section": "devices"
     },
@@ -1198,11 +1608,11 @@
       "author": "Michael Burkhardt",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.945,
+      "rank": 0.9,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.76,
+        "recency": 0.715,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1230,11 +1640,11 @@
       "author": "Michael Burkhardt",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.943,
+      "rank": 0.897,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.758,
+        "recency": 0.712,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1264,11 +1674,41 @@
       "author": "Kunal Khullar",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.939,
+      "rank": 0.895,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.732,
+        "recency": 0.688,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "95fe454795c7",
+      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+      "image": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg",
+      "publishedAt": "2026-12-05T14:47:15.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.52,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Zak Killian",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 0.893,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.686,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1297,46 +1737,16 @@
       "author": "Michael Burkhardt",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.937,
+      "rank": 0.891,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.752,
+        "recency": 0.706,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.015
-      },
-      "section": "devices"
-    },
-    {
-      "id": "95fe454795c7",
-      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
-      "image": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg",
-      "publishedAt": "2026-12-05T14:47:15.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.52,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Zak Killian",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.937,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.73,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -1357,16 +1767,46 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.933,
+      "rank": 0.89,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.726,
+        "recency": 0.682,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "c5aa543d926d",
+      "title": "Microsoft Office 2024 Professional Plus Drops to $39.97",
+      "url": "https://www.techpowerup.com/355357/microsoft-office-2024-professional-plus-drops-to-usd-39-97",
+      "source": "TechPowerUp",
+      "sourceId": "techpowerup",
+      "sourceKind": "rss",
+      "summary": "Need the full Office desktop suite on a Windows machine without signing up for Microsoft 365? Get Microsoft Office 2024 Professional Plus for Windows for $39.97 (reg. $249.99) while the early Black Friday price holds.",
+      "image": "https://www.techpowerup.com/img/vNlVnm0TgnrkXlhR.jpg",
+      "publishedAt": "2026-12-05T16:59:18.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "btarunr",
+      "score": 0.95,
+      "site": "https://www.techpowerup.com",
+      "rank": 0.889,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.697,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.008
       },
       "section": "devices"
     },
@@ -1390,48 +1830,16 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.931,
+      "rank": 0.887,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.731,
+        "recency": 0.687,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "22731ac88d3c",
-      "title": "That’s Not My Forearm, It’s My Trackpad",
-      "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "sourceKind": "rss",
-      "summary": "As personal technology progresses, so too must user interfaces evolve. EpiPad is an example of how unusual and interesting the early steps in experimental new directions can be. EpiPad is …",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/someone-dragging-their-finger-across-their-forearm-while-wearing-a-compact-transceiver-array-on-their-wrist-banner.png",
-      "publishedAt": "2026-12-05T18:00:58.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "maker"
-      ],
-      "author": "Donald Papp",
-      "score": 0.88,
-      "site": "https://hackaday.com",
-      "rank": 0.929,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.747,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.018
       },
       "section": "devices"
     },
@@ -1452,11 +1860,11 @@
       "author": "Ben Stockton",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.928,
+      "rank": 0.884,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.72,
+        "recency": 0.677,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1484,11 +1892,11 @@
       "author": "Sayem Ahmed",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.925,
+      "rank": 0.882,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.718,
+        "recency": 0.674,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1516,11 +1924,11 @@
       "author": "Bruno Ferreira",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.923,
+      "rank": 0.879,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.715,
+        "recency": 0.672,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1549,41 +1957,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.922,
+      "rank": 0.878,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.729,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "c5aa543d926d",
-      "title": "Microsoft Office 2024 Professional Plus Drops to $39.97",
-      "url": "https://www.techpowerup.com/355357/microsoft-office-2024-professional-plus-drops-to-usd-39-97",
-      "source": "TechPowerUp",
-      "sourceId": "techpowerup",
-      "sourceKind": "rss",
-      "summary": "Need the full Office desktop suite on a Windows machine without signing up for Microsoft 365? Get Microsoft Office 2024 Professional Plus for Windows for $39.97 (reg. $249.99) while the early Black Friday price holds.",
-      "image": "https://www.techpowerup.com/img/vNlVnm0TgnrkXlhR.jpg",
-      "publishedAt": "2026-12-05T14:35:02.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "btarunr",
-      "score": 0.95,
-      "site": "https://www.techpowerup.com",
-      "rank": 0.921,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.729,
+        "recency": 0.685,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1611,11 +1989,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.92,
+      "rank": 0.876,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.728,
+        "recency": 0.684,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1643,11 +2021,11 @@
       "author": "Jake Roach",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.917,
+      "rank": 0.875,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.71,
+        "recency": 0.667,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1676,48 +2054,16 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.916,
+      "rank": 0.873,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.716,
+        "recency": 0.673,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "e898f3db920d",
-      "title": "Don’t Forget the Test Points",
-      "url": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "sourceKind": "rss",
-      "summary": "I just spent an hour awkwardly debugging a project before I gave in and hooked up a test harness to it. And of course, once I did so, all of …",
-      "image": "https://hackaday.com/wp-content/uploads/2024/04/PCBdesign.jpg",
-      "publishedAt": "2026-12-05T15:00:27.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.52,
-      "categorySignal": 0,
-      "tags": [
-        "maker"
-      ],
-      "author": "Elliot Williams",
-      "score": 0.88,
-      "site": "https://hackaday.com",
-      "rank": 0.913,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.731,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.018
       },
       "section": "devices"
     },
@@ -1740,11 +2086,11 @@
       "author": "Justin Kahn",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.904,
+      "rank": 0.861,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.719,
+        "recency": 0.676,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1770,11 +2116,11 @@
       "author": "Tushar Mehta",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.903,
+      "rank": 0.86,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.715,
+        "recency": 0.672,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1800,11 +2146,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.9,
+      "rank": 0.858,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.7,
+        "recency": 0.658,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1830,11 +2176,11 @@
       "author": "Dhruv Bhutani",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.898,
+      "rank": 0.855,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.71,
+        "recency": 0.667,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1862,11 +2208,11 @@
       "author": "Adamya Sharma",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.887,
+      "rank": 0.845,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.699,
+        "recency": 0.657,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1892,11 +2238,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.885,
+      "rank": 0.844,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.685,
+        "recency": 0.644,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1922,11 +2268,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.87,
+      "rank": 0.83,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.67,
+        "recency": 0.63,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1952,11 +2298,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.858,
+      "rank": 0.819,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.658,
+        "recency": 0.619,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1984,11 +2330,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.856,
+      "rank": 0.816,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.664,
+        "recency": 0.624,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2016,11 +2362,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.854,
+      "rank": 0.814,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.661,
+        "recency": 0.621,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2048,108 +2394,16 @@
       "author": "Kunal Khullar",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.851,
+      "rank": 0.813,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.644,
+        "recency": 0.605,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "f40e29d83d09",
-      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
-      "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
-      "source": "9to5Mac",
-      "sourceId": "9to5mac",
-      "sourceKind": "rss",
-      "summary": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “Margo’s Got Money Troubles,” “Shrinking,” and “Widow’s Bay” accounting for 10 of its 15 nods. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "publishedAt": "2026-12-05T01:29:02.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Marcus Mendes",
-      "score": 0.9,
-      "site": "https://9to5mac.com/",
-      "rank": 0.848,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.663,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
-      },
-      "section": "devices"
-    },
-    {
-      "id": "e5433b90ae0c",
-      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
-      "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
-      "source": "9to5Mac",
-      "sourceId": "9to5mac",
-      "sourceKind": "rss",
-      "summary": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade. This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3.",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-093.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "publishedAt": "2026-12-05T01:26:27.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.52,
-      "categorySignal": 0,
-      "tags": [
-        "ai"
-      ],
-      "author": "Jeff Benjamin",
-      "score": 0.9,
-      "site": "https://9to5mac.com/",
-      "rank": 0.848,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.663,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
-      },
-      "section": "devices"
-    },
-    {
-      "id": "27cca6af5509",
-      "title": "PC Shipments to Hit Their Lowest Level Since 2005 in 2027",
-      "url": "https://www.techpowerup.com/355499/pc-shipments-to-hit-their-lowest-level-since-2005-in-2027",
-      "source": "TechPowerUp",
-      "sourceId": "techpowerup",
-      "sourceKind": "rss",
-      "summary": "It is well documented that the ongoing global memory crisis has had a negative impact on PC sales, especially in the DIY space. However, the future outlook doesn't look any better.",
-      "image": "https://www.techpowerup.com/img/JBxSwjuSkVWZvIPU.jpg",
-      "publishedAt": "2026-12-04T23:55:53.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "DrUsmanSaleem",
-      "score": 0.95,
-      "site": "https://www.techpowerup.com",
-      "rank": 0.848,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.655,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
       },
       "section": "devices"
     },
@@ -2172,11 +2426,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.848,
+      "rank": 0.809,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.648,
+        "recency": 0.609,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2204,16 +2458,108 @@
       "author": "Shane Downing",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.848,
+      "rank": 0.809,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.64,
+        "recency": 0.602,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "f40e29d83d09",
+      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
+      "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “Margo’s Got Money Troubles,” “Shrinking,” and “Widow’s Bay” accounting for 10 of its 15 nods. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-05T01:29:02.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Marcus Mendes",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 0.808,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.623,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
+      },
+      "section": "devices"
+    },
+    {
+      "id": "e5433b90ae0c",
+      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
+      "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade. This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3.",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-093.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-05T01:26:27.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.52,
+      "categorySignal": 0,
+      "tags": [
+        "ai"
+      ],
+      "author": "Jeff Benjamin",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 0.808,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.623,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
+      },
+      "section": "devices"
+    },
+    {
+      "id": "27cca6af5509",
+      "title": "PC Shipments to Hit Their Lowest Level Since 2005 in 2027",
+      "url": "https://www.techpowerup.com/355499/pc-shipments-to-hit-their-lowest-level-since-2005-in-2027",
+      "source": "TechPowerUp",
+      "sourceId": "techpowerup",
+      "sourceKind": "rss",
+      "summary": "It is well documented that the ongoing global memory crisis has had a negative impact on PC sales, especially in the DIY space. However, the future outlook doesn't look any better.",
+      "image": "https://www.techpowerup.com/img/JBxSwjuSkVWZvIPU.jpg",
+      "publishedAt": "2026-12-04T23:55:53.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "DrUsmanSaleem",
+      "score": 0.95,
+      "site": "https://www.techpowerup.com",
+      "rank": 0.808,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.616,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.008
       },
       "section": "devices"
     },
@@ -2234,11 +2580,11 @@
       "author": "Sponsored Post",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.846,
+      "rank": 0.802,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.741,
+        "recency": 0.697,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
@@ -2266,16 +2612,48 @@
       "author": "Stephen Clark",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.838,
+      "rank": 0.801,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.62,
+        "recency": 0.583,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.018
+      },
+      "section": "devices"
+    },
+    {
+      "id": "dc071658224f",
+      "title": "Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "The Gigabyte MO32U24 delivers speed, color, brightness and value in equal measure. It’s a 32-inch QD-OLED with 4K resolution, 240 Hz, Adaptive-Sync, HDR10, DisplayHDR 500 and wide gamut color.",
+      "image": "https://cdn.mos.cms.futurecdn.net/eWrpHSDidjEoNvSWe5XTyR-1920-80.jpg",
+      "publishedAt": "2026-12-04T18:10:42.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.52,
+      "categorySignal": 3.25,
+      "tags": [
+        "gaming"
+      ],
+      "author": "Christian Eberle",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 0.798,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.591,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -2296,11 +2674,11 @@
       "author": "Seth Kurkowski",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.836,
+      "rank": 0.797,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.651,
+        "recency": 0.612,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2326,11 +2704,11 @@
       "author": "Marcus Mendes",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.836,
+      "rank": 0.796,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.651,
+        "recency": 0.611,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2340,34 +2718,32 @@
       "section": "devices"
     },
     {
-      "id": "dc071658224f",
-      "title": "Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
+      "id": "6900cb979451",
+      "title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback",
+      "url": "https://www.gsmarena.com/deal_the_galaxy_s26_fe_is_240_off_and_samsung_uk_is_offering_150_cashback-news-75785.php",
+      "source": "GSMArena",
+      "sourceId": "gsmarena",
       "sourceKind": "rss",
-      "summary": "The Gigabyte MO32U24 delivers speed, color, brightness and value in equal measure. It’s a 32-inch QD-OLED with 4K resolution, 240 Hz, Adaptive-Sync, HDR10, DisplayHDR 500 and wide gamut color.",
-      "image": "https://cdn.mos.cms.futurecdn.net/eWrpHSDidjEoNvSWe5XTyR-1920-80.jpg",
-      "publishedAt": "2026-12-04T18:10:42.000Z",
+      "summary": "The Samsung Galaxy S26 FE is officially priced at £700 on Samsung UK, which is a rather hefty sum for an FE model – especially one that didn’t upgrade all that much compared to the S25 FE. Finally, we found an offer that makes the S26 FE very easy to recommend if you are looking for a mid-ranger.",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deal-samsung-galaxy-s26-fe-dec-4/-184x111/gsmarena_000.jpg",
+      "publishedAt": "2026-12-04T19:21:02.000Z",
       "category": "devices",
-      "categoryConfidence": 0.52,
-      "categorySignal": 3.25,
-      "tags": [
-        "gaming"
-      ],
-      "author": "Christian Eberle",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.836,
+      "categoryConfidence": 0.95,
+      "categorySignal": 5.4,
+      "tags": [],
+      "author": "",
+      "score": 1,
+      "site": "https://www.gsmarena.com/",
+      "rank": 0.796,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.629,
+        "recency": 0.596,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.008
+        "editorial": 0
       },
       "section": "devices"
     },
@@ -2391,46 +2767,16 @@
       "author": "Cpt.Jank",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.834,
+      "rank": 0.795,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.642,
+        "recency": 0.603,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "6900cb979451",
-      "title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback",
-      "url": "https://www.gsmarena.com/deal_the_galaxy_s26_fe_is_240_off_and_samsung_uk_is_offering_150_cashback-news-75785.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
-      "sourceKind": "rss",
-      "summary": "The Samsung Galaxy S26 FE is officially priced at £700 on Samsung UK, which is a rather hefty sum for an FE model – especially one that didn’t upgrade all that much compared to the S25 FE. Finally, we found an offer that makes the S26 FE very easy to recommend if you are looking for a mid-ranger.",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/deal-samsung-galaxy-s26-fe-dec-4/-184x111/gsmarena_000.jpg",
-      "publishedAt": "2026-12-04T19:21:02.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.95,
-      "categorySignal": 5.4,
-      "tags": [],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 0.834,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.634,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "devices"
     },
@@ -2454,11 +2800,11 @@
       "author": "Nomad76",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.833,
+      "rank": 0.794,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.641,
+        "recency": 0.602,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2487,11 +2833,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.831,
+      "rank": 0.792,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.638,
+        "recency": 0.6,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2519,46 +2865,16 @@
       "author": "Chance Miller",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.83,
+      "rank": 0.791,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.645,
+        "recency": 0.606,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.015
-      },
-      "section": "devices"
-    },
-    {
-      "id": "885cf7c1f716",
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "sourceKind": "rss",
-      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-      "image": "",
-      "publishedAt": "2026-12-05T17:00:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.57,
-      "categorySignal": 0.25,
-      "tags": [],
-      "author": "Aisha Malik",
-      "score": 1.05,
-      "site": "https://techcrunch.com/",
-      "rank": 0.829,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.741,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -2581,46 +2897,16 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.828,
+      "rank": 0.79,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.636,
+        "recency": 0.597,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "2245cfbc06d9",
-      "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
-      "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/",
-      "source": "9to5Mac",
-      "sourceId": "9to5mac",
-      "sourceKind": "rss",
-      "summary": "Apple TV has an exciting lineup of new and returning shows set for 2027, including many that are just a few weeks away. Here’s an overview of Apple TV’s lineup of 2027 shows so far. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-fi-pink-blue.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "publishedAt": "2026-12-04T21:10:39.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Ryan Christoffel",
-      "score": 0.9,
-      "site": "https://9to5mac.com/",
-      "rank": 0.827,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.642,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
       },
       "section": "devices"
     },
@@ -2643,11 +2929,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.827,
+      "rank": 0.79,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.627,
+        "recency": 0.59,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2657,30 +2943,27 @@
       "section": "devices"
     },
     {
-      "id": "33cd5522da80",
-      "title": "Grok Bot adding Apple Health integration in latest update",
-      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+      "id": "2245cfbc06d9",
+      "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
+      "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/",
       "source": "9to5Mac",
       "sourceId": "9to5mac",
       "sourceKind": "rss",
-      "summary": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
-      "publishedAt": "2026-12-04T20:47:51.000Z",
+      "summary": "Apple TV has an exciting lineup of new and returning shows set for 2027, including many that are just a few weeks away. Here’s an overview of Apple TV’s lineup of 2027 shows so far. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-fi-pink-blue.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-04T21:10:39.000Z",
       "category": "devices",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.75,
-      "tags": [
-        "ai",
-        "mobile"
-      ],
-      "author": "Zac Hall",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Ryan Christoffel",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.826,
+      "rank": 0.789,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.641,
+        "recency": 0.604,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2706,16 +2989,49 @@
       "author": "Jhet Borja",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.825,
+      "rank": 0.788,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.618,
+        "recency": 0.581,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "33cd5522da80",
+      "title": "Grok Bot adding Apple Health integration in latest update",
+      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
+      "publishedAt": "2026-12-04T20:47:51.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.75,
+      "tags": [
+        "ai",
+        "mobile"
+      ],
+      "author": "Zac Hall",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 0.787,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.602,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
       },
       "section": "devices"
     },
@@ -2736,11 +3052,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.824,
+      "rank": 0.786,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.639,
+        "recency": 0.601,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2769,11 +3085,11 @@
       "author": "Marcus Mendes",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.823,
+      "rank": 0.785,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.638,
+        "recency": 0.6,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2799,11 +3115,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.823,
+      "rank": 0.785,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.631,
+        "recency": 0.593,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2813,34 +3129,32 @@
       "section": "devices"
     },
     {
-      "id": "3218e59fd5f1",
-      "title": "Here’s a rare look at the prototype Pixel 2 XL HTC made",
-      "url": "https://www.androidauthority.com/htc-made-pixel-2-xl-prototype-3743084/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
+      "id": "885cf7c1f716",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
       "sourceKind": "rss",
-      "summary": "Check out the canceled HTC Pixel 2 XL that never made it to market.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2017/10/google-pixel-2-and-2-xl-review-aa-2-of-19-e1796406952286-500w-260h.jpg",
-      "publishedAt": "2026-12-04T19:01:15.000Z",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "image": "",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
       "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 4.05,
-      "tags": [
-        "mobile"
-      ],
-      "author": "Ryan McNeal",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.821,
+      "categoryConfidence": 0.57,
+      "categorySignal": 0.25,
+      "tags": [],
+      "author": "Aisha Malik",
+      "score": 1.05,
+      "site": "https://techcrunch.com/",
+      "rank": 0.784,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.633,
+        "recency": 0.697,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.2,
+        "presentation": 0.08,
         "preprint": 0,
-        "editorial": -0.012
+        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -2864,11 +3178,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.821,
+      "rank": 0.784,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.621,
+        "recency": 0.584,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2897,46 +3211,14 @@
       "author": "Joel Loynds",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.821,
+      "rank": 0.784,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.613,
+        "recency": 0.576,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "ea07e730b592",
-      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "sourceKind": "rss",
-      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-      "image": "",
-      "publishedAt": "2026-12-05T15:18:36.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.82,
-      "categorySignal": 6,
-      "tags": [
-        "mobile"
-      ],
-      "author": "Sarah Perez",
-      "score": 1.05,
-      "site": "https://techcrunch.com/",
-      "rank": 0.82,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.732,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.008
       },
@@ -2961,16 +3243,48 @@
       "author": "Ryan Christoffel",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.82,
+      "rank": 0.782,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.635,
+        "recency": 0.597,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.015
+      },
+      "section": "devices"
+    },
+    {
+      "id": "3218e59fd5f1",
+      "title": "Here’s a rare look at the prototype Pixel 2 XL HTC made",
+      "url": "https://www.androidauthority.com/htc-made-pixel-2-xl-prototype-3743084/",
+      "source": "Android Authority",
+      "sourceId": "androidauthority",
+      "sourceKind": "rss",
+      "summary": "Check out the canceled HTC Pixel 2 XL that never made it to market.",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2017/10/google-pixel-2-and-2-xl-review-aa-2-of-19-e1796406952286-500w-260h.jpg",
+      "publishedAt": "2026-12-04T19:01:15.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 4.05,
+      "tags": [
+        "mobile"
+      ],
+      "author": "Ryan McNeal",
+      "score": 0.92,
+      "site": "https://www.androidauthority.com/",
+      "rank": 0.782,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.594,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.012
       },
       "section": "devices"
     },
@@ -2994,11 +3308,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.82,
+      "rank": 0.782,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.627,
+        "recency": 0.59,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3024,11 +3338,11 @@
       "author": "Bradley C",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.817,
+      "rank": 0.779,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.632,
+        "recency": 0.594,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3057,16 +3371,48 @@
       "author": "Chance Miller",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.816,
+      "rank": 0.778,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.631,
+        "recency": 0.593,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.015
+      },
+      "section": "devices"
+    },
+    {
+      "id": "ea07e730b592",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "sourceKind": "rss",
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "image": "",
+      "publishedAt": "2026-12-05T15:18:36.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.82,
+      "categorySignal": 6,
+      "tags": [
+        "mobile"
+      ],
+      "author": "Sarah Perez",
+      "score": 1.05,
+      "site": "https://techcrunch.com/",
+      "rank": 0.776,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.688,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -3087,11 +3433,11 @@
       "author": "Anton Shilov",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.809,
+      "rank": 0.773,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.601,
+        "recency": 0.565,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3117,11 +3463,11 @@
       "author": "Ryan Christoffel",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.807,
+      "rank": 0.77,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.622,
+        "recency": 0.585,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3149,48 +3495,16 @@
       "author": "Justin Kahn",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.806,
+      "rank": 0.769,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.621,
+        "recency": 0.584,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.015
-      },
-      "section": "devices"
-    },
-    {
-      "id": "c9cc03f1a879",
-      "title": "vivo S70 series launch date is now official",
-      "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
-      "sourceKind": "rss",
-      "summary": "vivo has confirmed the launch date of its S70 series in China, following the opening of blind pre-orders late last month. The company also shared a short teaser video on its social media channels, but kept the phones' designs under wraps.",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-s70-launch-date/-184x111/gsmarena_00.jpg",
-      "publishedAt": "2026-12-04T13:01:03.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 3.15,
-      "tags": [
-        "release"
-      ],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 0.806,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.606,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "devices"
     },
@@ -3213,11 +3527,11 @@
       "author": "Nomad76",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.805,
+      "rank": 0.768,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.613,
+        "recency": 0.576,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3243,48 +3557,16 @@
       "author": "Ryan Christoffel",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.804,
+      "rank": 0.767,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.619,
+        "recency": 0.582,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.015
-      },
-      "section": "devices"
-    },
-    {
-      "id": "10f14a208a9c",
-      "title": "M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6",
-      "url": "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/",
-      "source": "CNX Software",
-      "sourceId": "cnx-software",
-      "sourceKind": "rss",
-      "summary": "M5Stack has introduced the CoreP4X, an ESP32-P4X IoT controller with a 2.64-inch capacitive touchscreen, 10/100Mbps Ethernet, 16MB flash, and 32MB PSRAM. The device is built around the Stamp-P4X module and supports optional 2.4GHz WiFi 6 connectivity through an ESP32-C6 expansion module.",
-      "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/M5Stack-CoreP4X-ESP32-P4-IoT-controller-720x480.png",
-      "publishedAt": "2026-12-04T17:01:13.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.64,
-      "categorySignal": 0.6,
-      "tags": [
-        "embedded"
-      ],
-      "author": "Debashis Das",
-      "score": 0.86,
-      "site": "https://www.cnx-software.com/",
-      "rank": 0.802,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.623,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.021
       },
       "section": "devices"
     },
@@ -3308,11 +3590,11 @@
       "author": "Ben Stockton",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.802,
+      "rank": 0.767,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.595,
+        "recency": 0.559,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3341,11 +3623,11 @@
       "author": "Anton Shilov",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.802,
+      "rank": 0.766,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.595,
+        "recency": 0.559,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3355,34 +3637,64 @@
       "section": "devices"
     },
     {
-      "id": "7b69a40730cb",
-      "title": "iPhone 20 Pro may get a 3D-printed titanium mid-frame",
-      "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
+      "id": "10f14a208a9c",
+      "title": "M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6",
+      "url": "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
       "sourceKind": "rss",
-      "summary": "We've already heard that Apple may be bringing titanium back for its 20th-anniversary iPhone 20 Pro models, after switching to aluminum for the iPhone 17 Pro and iPhone 18 Pro.",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-20-pro-titanium/-184x111/gsmarena_000.jpg",
-      "publishedAt": "2026-12-04T11:56:02.000Z",
+      "summary": "M5Stack has introduced the CoreP4X, an ESP32-P4X IoT controller with a 2.64-inch capacitive touchscreen, 10/100Mbps Ethernet, 16MB flash, and 32MB PSRAM. The device is built around the Stamp-P4X module and supports optional 2.4GHz WiFi 6 connectivity through an ESP32-C6 expansion module.",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/M5Stack-CoreP4X-ESP32-P4-IoT-controller-720x480.png",
+      "publishedAt": "2026-12-04T17:01:13.000Z",
       "category": "devices",
-      "categoryConfidence": 0.96,
-      "categorySignal": 8.5,
+      "categoryConfidence": 0.64,
+      "categorySignal": 0.6,
       "tags": [
-        "mobile"
+        "embedded"
       ],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 0.801,
+      "author": "Debashis Das",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 0.765,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.601,
+        "recency": 0.586,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0
+        "editorial": -0.021
+      },
+      "section": "devices"
+    },
+    {
+      "id": "b8aef6a29920",
+      "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
+      "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Modder finally overclock his RTX 3050 after three years with Claude's help — automating testing and data collection proved invaluable in locating hidden power limit",
+      "image": "https://cdn.mos.cms.futurecdn.net/zvzatDnWkmuZurZoRJVYaY-1920-80.png",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 4.05,
+      "tags": [],
+      "author": "Bruno Ferreira",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 0.764,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.557,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -3405,46 +3717,16 @@
       "author": "Ryan Christoffel",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.8,
+      "rank": 0.763,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.615,
+        "recency": 0.578,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.015
-      },
-      "section": "devices"
-    },
-    {
-      "id": "b8aef6a29920",
-      "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
-      "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Modder finally overclock his RTX 3050 after three years with Claude's help — automating testing and data collection proved invaluable in locating hidden power limit",
-      "image": "https://cdn.mos.cms.futurecdn.net/zvzatDnWkmuZurZoRJVYaY-1920-80.png",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 4.05,
-      "tags": [],
-      "author": "Bruno Ferreira",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.8,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.593,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -3465,11 +3747,11 @@
       "author": "Ryan Christoffel",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.798,
+      "rank": 0.761,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.613,
+        "recency": 0.576,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3495,11 +3777,11 @@
       "author": "Chris Haslam",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.797,
+      "rank": 0.761,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.597,
+        "recency": 0.561,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3529,11 +3811,11 @@
       "author": "btarunr",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.795,
+      "rank": 0.759,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.602,
+        "recency": 0.566,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3559,11 +3841,11 @@
       "author": "Chance Miller",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.793,
+      "rank": 0.756,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.608,
+        "recency": 0.571,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3591,299 +3873,16 @@
       "author": "btarunr",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.791,
+      "rank": 0.755,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.599,
+        "recency": 0.563,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "7824b02cf111",
-      "title": "AirPods 5 with ANC just dropped to under $100 for the first time",
-      "url": "https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time/",
-      "source": "9to5Mac",
-      "sourceId": "9to5mac",
-      "sourceKind": "rss",
-      "summary": "You can now score the current-generation set of AirPods 5 with ANC at under $100. I seriously love AirPods Pro 3, and they are clearly the best AirPods (earbuds) you can buy, but the new AirPods 5 feature ANC this time around to deliver some serious value, and are now literally half the price...",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/airpods5.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "publishedAt": "2026-12-04T12:16:54.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 1.05,
-      "tags": [],
-      "author": "Justin Kahn",
-      "score": 0.9,
-      "site": "https://9to5mac.com/",
-      "rank": 0.788,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.603,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
-      },
-      "section": "devices"
-    },
-    {
-      "id": "a9f50e0ce01f",
-      "title": "(PR) ESGAMING Introduces FLOAT M360: A Floating-Chassis PC Case with Direct GPU Airflow",
-      "url": "https://www.techpowerup.com/355477/esgaming-introduces-float-m360-a-floating-chassis-pc-case-with-direct-gpu-airflow",
-      "source": "TechPowerUp",
-      "sourceId": "techpowerup",
-      "sourceKind": "rss",
-      "summary": "ESGAMING, a bold innovator in PC gaming hardware, introduces FLOAT M360, a microATX PC case that combines a distinctive floating-chassis design with a direct airflow path for the graphics card.",
-      "image": "https://www.techpowerup.com/img/ClpM3wFHppOYp7BG.jpg",
-      "publishedAt": "2026-12-04T10:36:02.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.75,
-      "categorySignal": 3.4,
-      "tags": [
-        "gpu",
-        "gaming"
-      ],
-      "author": "btarunr",
-      "score": 0.95,
-      "site": "https://www.techpowerup.com",
-      "rank": 0.788,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.595,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "251ab90f52d1",
-      "title": "Chrome will start showing a full-page warning for some websites in March, and here’s why",
-      "url": "https://www.androidauthority.com/google-chrome-block-websites-warning-march-2027-3742972/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "Website operators will need to move fast to ensure they're not blocked in Chrome.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2024/05/Google-Search-on-Chromebook-stock-photo-2.jpg",
-      "publishedAt": "2026-12-04T11:14:59.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Hadlee Simons",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.786,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.598,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "devices"
-    },
-    {
-      "id": "f300cecaacee",
-      "title": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?",
-      "url": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "Let's find out which of the big US brands has the best camera phone this year.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/iPhone-18-Pro-Max-vs-Google-Pixel-11-Pro-XL.jpg",
-      "publishedAt": "2026-12-04T11:00:33.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 9.05,
-      "tags": [
-        "mobile"
-      ],
-      "author": "Robert Triggs",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.785,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.597,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "devices"
-    },
-    {
-      "id": "4c78ebb66857",
-      "title": "Google Phone could soon let you create personalized Calling Cards with Nano Banana",
-      "url": "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "Google could soon let you edit Calling Cards with Nano Banana.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-calling-cards-hero-6-scaled.jpg",
-      "publishedAt": "2026-12-04T09:09:29.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 3,
-      "tags": [
-        "mobile"
-      ],
-      "author": "Hadlee Simons",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.777,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.589,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "devices"
-    },
-    {
-      "id": "87b717f48e0f",
-      "title": "Pixel 11 buyers are receiving empty boxes and struggling to get refunds",
-      "url": "https://www.androidauthority.com/google-pixel-11-empty-box-delivery-issues-3742885/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "Holiday shoppers are facing an unexpected delivery nightmare.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/pixel-11-pro-vip-widget-setup-5.jpg",
-      "publishedAt": "2026-12-04T07:22:46.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 3,
-      "tags": [
-        "mobile"
-      ],
-      "author": "Hillary Keverenge",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.77,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.582,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "devices"
-    },
-    {
-      "id": "a6918e8b0348",
-      "title": "New Samsung leak suggests Galaxy S27 and more could launch in January",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-a18-5g-launch-rumor-3742875/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "Samsung could kick-off 2027 by launching the Galaxy A18 5G before the Galaxy S27 series.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/galaxy-s27-cad-render-ah-2.jpg",
-      "publishedAt": "2026-12-04T06:51:48.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 8.1,
-      "tags": [
-        "release"
-      ],
-      "author": "Tushar Mehta",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.767,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.579,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "devices"
-    },
-    {
-      "id": "d0538b0c09c3",
-      "title": "Spotify won’t introduce you to your Wrapped Audio Twin, so fans are doing it themselves",
-      "url": "https://www.androidauthority.com/spotify-wrapped-2026-audio-twin-find-match-fan-sites-3742856/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "Wrapped 2026 gives you a musical twin, and now fan-made sites claim they can help you get in touch with yours.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2021/12/Spotify-stock-photo-3.jpg",
-      "publishedAt": "2026-12-04T05:22:51.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Adamya Sharma",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.761,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.573,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "devices"
-    },
-    {
-      "id": "3c6df3ad2ffe",
-      "title": "T-Mobile Pixel users are getting their November and December updates at once",
-      "url": "https://www.androidauthority.com/t-mobile-pixel-november-december-update-rollout-3743139/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "Better late than never.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2025/07/google-pixel-update-screen-android-16-scaled.jpg",
-      "publishedAt": "2026-12-04T21:21:28.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 3,
-      "tags": [
-        "mobile"
-      ],
-      "author": "Karandeep Singh Oberoi",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.751,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.643,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.12,
-        "preprint": 0,
-        "editorial": -0.012
       },
       "section": "devices"
     }

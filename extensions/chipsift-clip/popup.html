@@ -17,34 +17,70 @@
     <nav class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-tab="clip" class="tab">Clip</button>
       <button role="tab" aria-selected="false" data-tab="page" class="tab">This page</button>
-      <button role="tab" aria-selected="false" data-tab="shots" class="tab">Shots</button>
+      <button role="tab" aria-selected="false" data-tab="shots" class="tab">Saved</button>
     </nav>
 
-    <!-- Clip -->
+    <!-- Clip: the two things the extension is for -->
     <section data-panel="clip" class="panel">
-      <p class="hint" id="selectionHint">Select text on the page, then choose a colour.</p>
+      <div class="cards">
+        <button class="card" id="snipButton" type="button">
+          <span class="cardIcon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 8V5.5A1.5 1.5 0 015.5 4H8M16 4h2.5A1.5 1.5 0 0120 5.5V8M20 16v2.5a1.5 1.5 0 01-1.5 1.5H16M8 20H5.5A1.5 1.5 0 014 18.5V16" />
+              <path d="M9 9h6v6H9z" />
+            </svg>
+          </span>
+          <span class="cardBody">
+            <span class="cardTitle">Screenshot</span>
+            <span class="cardText">Freeze the page and drag a box, like a snipping tool.</span>
+          </span>
+        </button>
 
-      <div class="colours" role="group" aria-label="Highlight colour">
-        <button class="swatch" data-colour="yellow" aria-label="Yellow"><span></span>Yellow</button>
-        <button class="swatch" data-colour="green" aria-label="Green"><span></span>Green</button>
-        <button class="swatch" data-colour="blue" aria-label="Blue"><span></span>Blue</button>
-        <button class="swatch" data-colour="pink" aria-label="Pink"><span></span>Pink</button>
+        <button class="card" id="markupButton" type="button">
+          <span class="cardIcon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 20l4-1 9-9-3-3-9 9-1 4z" />
+              <path d="M14 6l3 3" />
+            </svg>
+          </span>
+          <span class="cardBody">
+            <span class="cardTitle">Mark up this page</span>
+            <span class="cardText">Pen, pencil, crayon, marker, highlighter, text and eraser.</span>
+          </span>
+        </button>
       </div>
 
-      <label class="field">
-        <span>Write a note</span>
-        <textarea id="noteText" rows="3" placeholder="Your thought about this passage…"></textarea>
-      </label>
-      <div class="row">
-        <button id="saveNote" class="primary">Save note</button>
-        <button id="shotVisible" class="ghost">Screenshot</button>
-      </div>
-
-      <p class="hint">Draw on the page: pencil, arrow, box, or a text box.</p>
-      <div class="row">
-        <button id="drawOnPage" class="primary">Mark up this page</button>
-      </div>
       <p class="fine" id="clipStatus" role="status"></p>
+
+      <div class="row between">
+        <span class="hint" id="toolbarHint">Toolbar sits at the bottom. Drag it anywhere.</span>
+        <button class="ghost small" id="toolbarSettings" type="button">Toolbar</button>
+      </div>
+
+      <!-- Toolbar placement, shown only when asked for -->
+      <div class="settings" id="toolbarSettingsPanel" hidden>
+        <p class="sectionLabel">Position</p>
+        <div class="edges" role="group" aria-label="Toolbar position">
+          <button type="button" data-edge="bottom">Bottom</button>
+          <button type="button" data-edge="top">Top</button>
+          <button type="button" data-edge="left">Left</button>
+          <button type="button" data-edge="right">Right</button>
+        </div>
+        <p class="fine">Left and right stand the bar upright, so the article keeps its width. You can also drag the bar itself.</p>
+        <p class="sectionLabel">Highlight colour</p>
+        <div class="colours" role="group" aria-label="Highlight colour">
+          <button class="swatch" data-colour="yellow" aria-label="Yellow"><span></span></button>
+          <button class="swatch" data-colour="green" aria-label="Green"><span></span></button>
+          <button class="swatch" data-colour="blue" aria-label="Blue"><span></span></button>
+          <button class="swatch" data-colour="pink" aria-label="Pink"><span></span></button>
+          <button class="swatch" data-colour="purple" aria-label="Purple"><span></span></button>
+          <button class="swatch" data-colour="orange" aria-label="Orange"><span></span></button>
+        </div>
+        <label class="check">
+          <input type="checkbox" id="openToolbarOnLoad" />
+          <span>Show the toolbar automatically when a page with marks opens</span>
+        </label>
+      </div>
     </section>
 
     <!-- This page -->
@@ -60,19 +96,15 @@
       <ul class="list" id="pageList"></ul>
     </section>
 
-    <!-- Screenshots -->
+    <!-- Saved: screenshots and everything marked -->
     <section data-panel="shots" class="panel" hidden>
-      <div class="row">
-        <button id="shotFull" class="primary">Capture full page</button>
-        <span class="fine" id="shotCount"></span>
-      </div>
-      <p class="fine">Screenshots stay on this device. Download any of them to keep a copy.</p>
+      <p class="fine" id="shotEmpty">Screenshots you take appear here. They stay on this device.</p>
       <ul class="shots" id="shotList"></ul>
     </section>
 
     <footer class="foot">
       <a href="https://chipsift.pages.dev" target="_blank" rel="noopener noreferrer">chipsift.pages.dev</a>
-      <span id="storeNote">Highlights are kept in this browser</span>
+      <span id="storeNote">Saved in this browser</span>
     </footer>
 
     <script src="popup.js"></script>

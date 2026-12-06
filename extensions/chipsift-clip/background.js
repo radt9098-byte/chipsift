@@ -70,13 +70,29 @@ async function deleteScreenshot(id) {
   return { ok: true };
 }
 
-chrome.runtime.onMessage.addListener((message, _sender, respond) => {
+chrome.runtime.onMessage.addListener((message, sender, respond) => {
   if (message?.type === "save-screenshot") {
     addScreenshot(message).then(respond);
     return true; // async response
   }
   if (message?.type === "delete-screenshot") {
     deleteScreenshot(message.id).then(respond);
+    return true;
+  }
+  // The page asks for the capture itself, after it has taken its own toolbar
+  // off the screen and let a frame paint. `captureVisibleTab` is only available
+  // from the worker or the popup, never from a content script, and the worker
+  // can still reach a tab whose popup has closed.
+  if (message?.type === "capture-visible") {
+    const windowId = sender?.tab?.windowId;
+    if (typeof windowId !== "number") {
+      respond({ ok: false, reason: "No tab to capture." });
+      return true;
+    }
+    chrome.tabs
+      .captureVisibleTab(windowId, { format: "png" })
+      .then((dataUrl) => respond({ ok: true, dataUrl }))
+      .catch(() => respond({ ok: false, reason: "This page cannot be captured." }));
     return true;
   }
   return false;
@@ -137,17 +153,18 @@ chrome.runtime.onMessageExternal.addListener((message, sender, respond) => {
   return false;
 });
 
-// Alt+H highlights the selection without opening the popup. Content scripts
-// cannot register commands, so the worker forwards it to the active tab.
+// Alt+H opens the toolbar with the highlighter already picked.
+//
+// This used to highlight whatever text happened to be selected, but marking up
+// is now done on the page, so the key's job is to get you there in one press
+// instead of two. Content scripts cannot register commands, so the worker
+// forwards it to the active tab.
 chrome.commands.onCommand.addListener(async (command) => {
   if (command !== "highlight-selection") return;
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   if (!tab?.id) return;
   try {
-    // Read the colour at the moment of use, not from the page's memory: the page
-    // may have loaded before the visitor picked a colour in the popup.
-    const { palette = "yellow" } = await chrome.storage.local.get("palette");
-    await chrome.tabs.sendMessage(tab.id, { type: "add-highlight", color: palette });
+    await chrome.tabs.sendMessage(tab.id, { type: "open-toolbar", tool: "highlight" });
   } catch {
     /* not a normal page; nothing to do */
   }

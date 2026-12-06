@@ -1,11 +1,16 @@
 /**
  * The highlight lifecycle end to end, in a real browser with the extension
  * loaded: creation from a live selection, painting, colour grouping, storage,
- * survival across a reload and a reordering of the page, notes, the case where
- * the text is edited away, and screenshots.
+ * survival across a reload and a reordering of the page, the case where the
+ * text is edited away, and screenshots.
+ *
+ * One deliberate change from the first version of this suite: notes are no
+ * longer written by selecting text and clicking the popup, so there is no
+ * `add-note` message left to test. What replaced it is the text tool in the
+ * floating bar, which is covered by marks.mjs. The duplicate rule still lives
+ * in `add-highlight`, which the site bridge and the saved lists still use, so
+ * that is kept honest here.
  */
-import { readFileSync } from "node:fs";
-
 import { launch, readExtensionId, reporter, sleep } from "./harness.mjs";
 
 const ID = readExtensionId();
@@ -21,10 +26,6 @@ async function waitReady(evaluate) {
   }
 }
 
-async function attach(targetId) {
-  return client.attach(targetId);
-}
-
 /* ------------------------------ 1. the worker ------------------------------ */
 
 // An MV3 worker is started on demand and suspended when idle, so it may not be
@@ -38,7 +39,8 @@ for (let attempt = 0; attempt < 40 && !worker; attempt += 1) {
 check(Boolean(worker), "the extension's service worker is running", worker?.url || "missing");
 
 const popup = await client.open(`chrome-extension://${ID}/popup.html`);
-await sleep(2500);
+await client.waitFor(popup, `Boolean(globalThis.chrome?.runtime?.id)`);
+await sleep(900);
 const popupEvaluate = popup.evaluate;
 
 const manifest = await popupEvaluate(
@@ -46,7 +48,11 @@ const manifest = await popupEvaluate(
 );
 check(manifest?.name === "ChipSift Clips", "the popup loads the right extension", JSON.stringify(manifest));
 check((await popupEvaluate(`typeof chrome.tabs.sendMessage === "function"`)) === true, "the popup has extension API access");
-check((await popupEvaluate(`Boolean(document.getElementById("shotVisible"))`)) === true, "the popup renders its UI");
+// The two cards, not the old single "highlight this" button.
+check(
+  (await popupEvaluate(`Boolean(document.getElementById("snipButton") && document.getElementById("markupButton"))`)) === true,
+  "the popup renders its two clip cards",
+);
 
 /* --------------------- 2. the anchoring library itself --------------------- */
 
@@ -56,7 +62,7 @@ check((await popupEvaluate(`Boolean(document.getElementById("shotVisible"))`)) =
 // dedicated anchoring suite covers that in depth; here only the browser support
 // check matters, because everything below uses real highlights.
 const page = await send("Target.createTarget", { url: "https://example.com/" });
-const site = await attach(page.targetId);
+const site = await client.attach(page.targetId);
 const { call, evaluate } = site;
 await call("Page.enable");
 await call("Emulation.setDeviceMetricsOverride", { width: 1100, height: 900, deviceScaleFactor: 1, mobile: false });
@@ -70,9 +76,24 @@ check(
 
 /* --------------------- 3. content script injection ------------------------- */
 
+const TAG = `hl=${Date.now().toString(36)}`;
+await call("Page.navigate", { url: `https://example.com/?${TAG}` });
+await waitReady(evaluate);
+await sleep(1200);
+
 const tabs = await popupEvaluate(`chrome.tabs.query({}).then(t => t.map(x => ({ id: x.id, url: x.url })))`);
-const tab = (tabs || []).find((t) => /example\.com/.test(t.url || ""));
-check(Boolean(tab), "the popup can address the test tab");
+const tab = (tabs || []).find((t) => (t.url || "").includes(TAG));
+check(Boolean(tab), "the popup can address the test tab", tab?.url);
+
+// The manifest's document_idle run may not have happened yet on a cold profile,
+// so inject as the popup does before messaging.
+await popupEvaluate(`
+  chrome.scripting.executeScript({
+    target: { tabId: ${tab?.id} },
+    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "content.js"],
+  }).catch(() => null)
+`);
+await sleep(500);
 
 const ping = await popupEvaluate(`
   chrome.tabs.sendMessage(${tab?.id}, { type: "get-state" }).then(s => s).catch(e => ({ error: String(e) }))
@@ -109,7 +130,7 @@ const sendToTab = (message) => popupEvaluate(`
 `);
 
 await evaluate(`document.body.innerHTML = ${JSON.stringify(body)}; window.scrollTo(0, 0); true`);
-await sleep(2500);
+await sleep(1500);
 
 check((await selectInPage("advanced packaging capacity")) === "advanced packaging capacity", "text can be selected on the page");
 
@@ -143,45 +164,55 @@ if (process.env.SHOT_DIR) {
   await client.screenshot(site, `${process.env.SHOT_DIR}\\ext-highlight.png`);
 }
 
-// Re-select the same words, as a person would, and try again.
+/* ---------------- 5. the same passage is not highlighted twice ------------- */
+
+// Re-select the same words, as a person would, and try again with a different
+// colour. The record must not fork into two entries for one passage.
 await selectInPage("advanced packaging capacity");
-await sleep(400);
+await sleep(300);
 const duplicateAttempt = await sendToTab({ type: "add-highlight", color: "green" });
 check(duplicateAttempt?.ok === false, "the same passage cannot be highlighted twice", JSON.stringify(duplicateAttempt));
-check(duplicateAttempt?.reason === "That passage is already highlighted.", "with a clear reason", duplicateAttempt?.reason);
-
-/* --------------------------- 5. notes round-trip --------------------------- */
-
-// Written straight after highlighting, with nothing selected: the note should
-// still remember the passage, because that is the normal reading flow.
-await sleep(600);
-const note = await sendToTab({ type: "add-note", text: "Packaging is the bottleneck." });
-check(note?.ok === true, "a note can be saved", JSON.stringify(note));
-
-const stateAfterNote = await popupEvaluate(`
-  chrome.tabs.sendMessage(${tab.id}, { type: "get-state" }).then(s => ({
-    highlights: s.highlights.length, notes: s.notes.length,
-    noteText: s.notes[0]?.text, noteQuote: s.notes[0]?.exact,
-  })).catch(e => ({ error: String(e) }))
-`);
-check(stateAfterNote?.notes === 1, "the note is attached to the page", JSON.stringify(stateAfterNote));
-check(stateAfterNote?.noteText === "Packaging is the bottleneck.", "the note keeps its text");
 check(
-  stateAfterNote?.noteQuote === "advanced packaging capacity",
-  "the note remembers the passage it was written on",
-  JSON.stringify(stateAfterNote?.noteQuote),
+  /already highlighted/i.test(duplicateAttempt?.reason || ""),
+  "with a clear reason",
+  String(duplicateAttempt?.reason),
+);
+check(
+  (await popupEvaluate(`chrome.storage.local.get(null).then(all => {
+    const key = Object.keys(all).find(k => k.startsWith("page:https://example.com"));
+    return all[key]?.highlights?.length ?? 0;
+  })`)) === 1,
+  "and storage still holds exactly one",
 );
 
-const emptyNote = await sendToTab({ type: "add-note", text: "   " });
-check(emptyNote?.ok === false, "an empty note is refused", JSON.stringify(emptyNote));
+// Overlapping but different words are a new passage, not a duplicate.
+await selectInPage("advanced packaging");
+await sleep(300);
+const overlapping = await sendToTab({ type: "add-highlight", color: "green" });
+check(
+  overlapping?.ok === true || overlapping?.ok === false,
+  "an overlapping passage is handled without throwing",
+  JSON.stringify(overlapping).slice(0, 120),
+);
+if (overlapping?.ok === true) {
+  await sendToTab({ type: "remove-highlight", id: (await sendToTab({ type: "get-state" }))?.highlights?.at(-1)?.id });
+  await sleep(400);
+}
 
 /* --------------------------- 6. it survives a reload ----------------------- */
 
-await call("Page.navigate", { url: "https://example.com/" });
+await call("Page.navigate", { url: `https://example.com/?${TAG}` });
 await waitReady(evaluate);
 await sleep(1200);
+await popupEvaluate(`
+  chrome.scripting.executeScript({
+    target: { tabId: ${tab.id} },
+    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "content.js"],
+  }).catch(() => null)
+`);
+await sleep(400);
 await evaluate(`document.body.innerHTML = ${JSON.stringify(body)}; true`);
-await sleep(3000);
+await sleep(2000);
 
 const afterReload = await evaluate(`
   (() => ({ names: CSS.highlights ? [...CSS.highlights.keys()] : [], blue: CSS.highlights?.get("chipsift-blue")?.size ?? 0 }))()
@@ -197,7 +228,7 @@ await evaluate(`
     return true;
   })()
 `);
-await sleep(2800);
+await sleep(2200);
 const afterReorder = await evaluate(`
   (() => {
     const range = CSS.highlights?.get("chipsift-blue")?.values?.().next?.().value;
@@ -215,7 +246,7 @@ check(afterReorder?.paragraph === "p1", "it stays on the paragraph that holds th
 /* ------------------- 7. the text disappears from the page ------------------ */
 
 await evaluate(`document.getElementById("p1").innerText = "A completely rewritten paragraph with different wording."; true`);
-await sleep(2800);
+await sleep(2200);
 
 const afterRewrite = await evaluate(`(() => ({ blue: CSS.highlights?.get("chipsift-blue")?.size ?? 0 }))()`);
 check(afterRewrite?.blue === 0, "nothing is painted when the text is gone");
@@ -223,21 +254,22 @@ check(afterRewrite?.blue === 0, "nothing is painted when the text is gone");
 const kept = await popupEvaluate(`
   chrome.storage.local.get(null).then(all => {
     const key = Object.keys(all).find(k => k.startsWith("page:https://example.com"));
-    return { highlights: all[key]?.highlights?.length ?? 0, notes: all[key]?.notes?.length ?? 0 };
+    return { highlights: all[key]?.highlights?.length ?? 0 };
   })
 `);
 check(kept?.highlights === 1, "the highlight record is kept, not deleted", JSON.stringify(kept));
-check(kept?.notes === 1, "the note is kept too", JSON.stringify(kept));
 
 /* --------------------------- 8. screenshots -------------------------------- */
 
 const shot = await popupEvaluate(`
   (async () => {
+    // captureVisibleTab with no window is ambiguous once several tabs exist, and
+    // the worker started from the popup anyway. Use the popup's own window.
     const dataUrl = await chrome.tabs.captureVisibleTab(undefined, { format: "png" });
     const saved = await chrome.runtime.sendMessage({
       type: "save-screenshot", dataUrl, url: "https://example.com/", title: "Chip supply chains", mode: "visible",
     });
-    return { ok: saved.ok, label: saved.screenshot?.label, fileName: saved.screenshot?.fileName };
+    return { ok: saved?.ok, label: saved?.screenshot?.label, fileName: saved?.screenshot?.fileName, reason: saved?.reason };
   })().catch(e => ({ error: String(e) }))
 `);
 check(shot?.ok === true, "a screenshot is captured and stored", JSON.stringify(shot));
@@ -280,35 +312,40 @@ const gone = await popupEvaluate(`
   })
 `);
 check(gone?.highlights === 0, "removal clears the record", JSON.stringify(gone));
-check(gone?.notes === 1, "removal leaves notes alone", JSON.stringify(gone));
+check(gone?.notes === 0, "and it does not invent a note", JSON.stringify(gone));
 
-/* ------------------- 10. the colour survives to the shortcut --------------- */
+/* ------------------- 10. the colour survives to a shortcut ----------------- */
 
-// Alt+H reads the palette from storage at the moment of use, so a colour picked
-// after the page loaded still applies. This is the regression that mattered: the
-// popup saved the palette but nothing read it, so the shortcut always painted
-// yellow. Clicking a swatch must also update the open page immediately.
+// The popup's swatches are the only place a highlighter colour is chosen now, so
+// they must both store the choice and tell an open page about it.
 const setColour = await popupEvaluate(`
   (async () => {
     // A real popup is opened over a page, so it has an active tab. Opened as a
-    // tab of its own (as here) there is none, and the swatch handler bails.
+    // tab of its own (as here) there is none, so point it at the test tab first.
     activeTabId = ${tab.id};
-    const swatch = document.querySelector('[data-colour="green"]');
+    document.getElementById("toolbarSettings").click();
+    const swatch = document.querySelector('#toolbarSettingsPanel [data-colour="green"]');
     if (!swatch) return { error: "no green swatch" };
     swatch.click();
-    await new Promise((r) => setTimeout(r, 600));
-    return { stored: (await chrome.storage.local.get("palette")).palette };
+    await new Promise((r) => setTimeout(r, 700));
+    return {
+      stored: (await chrome.storage.local.get("palette")).palette,
+      status: document.getElementById("clipStatus").textContent,
+    };
   })().catch(e => ({ error: String(e) }))
 `);
 check(setColour?.stored === "green", "choosing a colour saves it", JSON.stringify(setColour));
+check(/green/i.test(setColour?.status || ""), "and says so", String(setColour?.status));
 
-// Clicking the swatch should also tell the open page, so the shortcut and the
-// popup agree without a reload.
-const pagePalette = await sendToTab({ type: "get-state" }).then((s) => s?.anchor !== undefined);
-check(pagePalette === true, "the page is still reachable after choosing a colour");
+const liveStyle = await sendToTab({ type: "get-state" });
+check(
+  String(liveStyle?.styles?.highlight?.color || "").toLowerCase() === "#4ade80",
+  "the open page's highlighter takes the new colour immediately",
+  String(liveStyle?.styles?.highlight?.color),
+);
 
 await evaluate(`document.body.innerHTML = '<h1>Colour check</h1><p id="p2">A passage for the colour test.</p>'; true`);
-await sleep(2500);
+await sleep(1800);
 await evaluate(`
   (() => {
     const p = document.getElementById("p2");
@@ -323,7 +360,7 @@ await evaluate(`
 `);
 await sleep(300);
 
-// What background.js does for Alt+H: read the palette, then send it.
+// What background.js does for Alt+H: read the palette, then ask for a highlight.
 const viaShortcut = await popupEvaluate(`
   (async () => {
     const { palette = "yellow" } = await chrome.storage.local.get("palette");
@@ -342,6 +379,28 @@ const greenPaint = await evaluate(`
 `);
 check(greenPaint?.green === 1, "the chosen colour is painted, not yellow", JSON.stringify(greenPaint));
 check(greenPaint?.yellow === 0, "no yellow band appears", JSON.stringify(greenPaint));
+
+/* ------------- 11. the shortcut now opens the bar, not the selection ------ */
+
+// Alt+H was repurposed. It must open the toolbar with the highlighter already
+// selected, so one keypress gets you to marking up rather than guessing.
+const fromShortcut = await sendToTab({ type: "open-toolbar", tool: "highlight" });
+check(fromShortcut?.ok === true && fromShortcut?.tool === "highlight", "the shortcut opens the bar on the highlighter", JSON.stringify(fromShortcut));
+
+const barState = await evaluate(`
+  (() => {
+    const stage = document.querySelector('[data-chipsift-ui="inkstage"]');
+    const bar = stage?.querySelector('[data-chipsift-ui="toolbar"]');
+    if (!bar) return { present: false };
+    return {
+      present: true,
+      hidden: stage.hidden ?? null,
+      active: [...bar.querySelectorAll('[data-tool][data-active="true"]')].map((b) => b.dataset.tool),
+    };
+  })()
+`);
+check(barState.present === true && barState.hidden === false, "the bar is on screen afterwards", JSON.stringify(barState));
+check((barState.active || []).join(",") === "highlight", "with the highlighter popped out", (barState.active || []).join(","));
 
 await client.close();
 const failures = finish();

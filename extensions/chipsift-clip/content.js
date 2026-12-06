@@ -1,39 +1,56 @@
 /**
  * ChipSift Clips - content script.
  *
- * Draws stored highlights onto the page and lets the visitor make new ones.
+ * Owns the page's saved data and wires the ink engine to the floating toolbar.
  *
- * Two rules shape everything here:
- *   - The page is never modified for storage. Highlights are painted with the
- *     CSS Custom Highlight API, which styles ranges without wrapping them in
- *     elements. Nothing to undo, nothing for the site's own scripts to trip on.
- *   - A highlight is re-found by its text, not by a saved position, so it lands
- *     in the right place after the page updates. If the text is gone the record
- *     is kept and shown in the popup as "text no longer on this page" rather
- *     than silently deleted.
+ * What changed from the first version, and why: marking up used to mean
+ * "select text, then open the extension". That is a strange gesture for a pen,
+ * so now the popup puts a toolbar on the page and everything is done there.
+ * Text highlighting is still available, but as a tool you drag over text, which
+ * is how a highlighter actually behaves.
+ *
+ * Two rules still shape the storage:
+ *   - The page is never modified for storage. Highlights use the CSS Custom
+ *     Highlight API and drawings live in one overlay, so nothing has to be
+ *     undone and the site's own scripts never trip on injected elements.
+ *   - A record is re-found by its text or its paragraph, not by a saved offset.
+ *     If it cannot be placed it is kept, shown dimmed, and reported - never
+ *     silently deleted.
  */
 
 // Content scripts from one extension share a single global scope, so this file
-// is wrapped in a function to keep its names from colliding with anchors.js
-// (which declares `describeSelection` as a global). Without the wrapper the
-// browser throws "Identifier 'describeSelection' has already been declared" and
-// the whole script silently fails to run.
+// is wrapped to keep its names from colliding with the libraries it loads.
 (() => {
+// The popup can inject this file again when a page loaded too recently for the
+// manifest's document_idle run to have happened yet. Re-running the whole file
+// would register a second message listener and paint twice, so a marker in this
+// isolated world short-circuits the second run before it reads anything.
+if (window.__chipsiftContentReady) return;
+window.__chipsiftContentReady = true;
+
 const { describeSelection, locateHighlight, blockAnchorAt, blockDrift } = window.ChipSiftAnchors;
 
 const PAGE_KEY = () => `page:${location.href.split("#")[0]}`;
 const SUPPORTS_HIGHLIGHT =
   typeof CSS !== "undefined" && CSS.highlights && typeof Highlight === "function";
 
+const HIGHLIGHT_COLOURS = {
+  yellow: "#facc15",
+  green: "#4ade80",
+  blue: "#60a5fa",
+  pink: "#f472b6",
+  orange: "#fb923c",
+  purple: "#c084fc",
+};
+
 let store = { highlights: [], notes: [], marks: [] };
-let palette = "yellow";
-// How many records could not be placed on this visit; reported to the popup.
 let missingCount = 0;
-// The last passage that was highlighted. Highlighting clears the browser's
-// selection, so without this a note written straight after highlighting would
-// have no quote to attach itself to.
-let lastAnchor = null;
-let overlay = null;
+let ink = null;
+let toolbar = null;
+// Undo/redo only covers marks (drawings and text boxes), which is what the
+// toolbar's own buttons promise. Highlights have their own remove button in the
+// popup's saved list.
+const history = { undo: [], redo: [] };
 
 /* ------------------------------- highlighting ------------------------------ */
 
@@ -41,7 +58,7 @@ function paint() {
   if (!SUPPORTS_HIGHLIGHT) return;
   CSS.highlights.clear();
 
-  const groups = { yellow: [], green: [], blue: [], pink: [] };
+  const groups = {};
   let missing = 0;
 
   for (const record of store.highlights) {
@@ -50,7 +67,8 @@ function paint() {
       missing += 1;
       continue;
     }
-    (groups[record.color] || groups.yellow).push(range);
+    const group = groups[record.color] || (groups[record.color] = []);
+    group.push(range);
   }
 
   for (const [color, ranges] of Object.entries(groups)) {
@@ -58,16 +76,9 @@ function paint() {
     CSS.highlights.set(`chipsift-${color}`, new Highlight(...ranges));
   }
 
-  // Keep the count on the record so the popup can report it without needing a
-  // message that may arrive before it is listening.
   missingCount = missing;
 }
 
-/**
- * The popup asks for this so it can say "this passage is no longer on the page"
- * for records that could not be placed. Highlighting is advisory: a record whose
- * text has gone is kept, never dropped.
- */
 function anchorReport() {
   return {
     missing: missingCount,
@@ -78,69 +89,22 @@ function anchorReport() {
   };
 }
 
-/* -------------------------------- page marks ------------------------------- */
-
-function markOverlay() {
-  if (!overlay) {
-    // If the overlay script did not load there is nothing to draw with. Say so
-    // instead of throwing an error the popup would read as a silent failure.
-    if (!window.ChipSiftOverlay) return null;
-    overlay = window.ChipSiftOverlay.create({
-      anchorAt: blockAnchorAt,
-      deltaFor: blockDrift,
-      async onMark(mark) {
-        store.marks.push(mark);
-        overlay.setMarks(store.marks, blockDrift);
-        await persist();
-        toast(`Mark saved · ${store.marks.length} on this page`);
-      },
-      async onDelete(id) {
-        store.marks = store.marks.filter((mark) => mark.id !== id);
-        overlay.setMarks(store.marks, blockDrift);
-        await persist();
-      },
-      async onUndo() {
-        const last = store.marks[store.marks.length - 1];
-        if (!last) return toast("Nothing to undo.", "warn");
-        store.marks = store.marks.slice(0, -1);
-        overlay.setMarks(store.marks, blockDrift);
-        await persist();
-        toast("Removed the last mark.");
-      },
-      async onMove(moved) {
-        store.marks = store.marks.map((mark) => (mark.id === moved.id ? moved : mark));
-        await persist();
-      },
-    });
-  }
-  overlay.setMarks(store.marks, blockDrift);
-  return overlay;
-}
-
-async function removeMark(id) {
-  store.marks = store.marks.filter((mark) => mark.id !== id);
-  overlay?.removeMark(id);
-  await persist();
-  return { ok: true };
-}
+/* --------------------------------- storage -------------------------------- */
 
 async function load() {
   try {
-    const data = await chrome.storage.local.get([PAGE_KEY(), "palette"]);
+    const data = await chrome.storage.local.get([PAGE_KEY(), "inkStyles", "toolbarConfig"]);
     const page = data[PAGE_KEY()] || {};
     store = {
       highlights: page.highlights || [],
       notes: page.notes || [],
       marks: page.marks || [],
     };
-    // The popup saves the last colour used here. Without reading it the Alt+H
-    // shortcut would always paint yellow, whatever was picked.
-    palette = data.palette || "yellow";
+    return { styles: data.inkStyles || null, config: data.toolbarConfig || null };
   } catch {
     store = { highlights: [], notes: [], marks: [] };
+    return { styles: null, config: null };
   }
-  paint();
-  if (store.marks.length) markOverlay();
 }
 
 async function persist() {
@@ -154,8 +118,7 @@ async function persist() {
     updatedAt: new Date().toISOString(),
   };
   await chrome.storage.local.set({ [key]: payload });
-  // Mirror into an index so the popup can list every highlighted page without
-  // walking all of storage.
+
   const { pages = {} } = await chrome.storage.local.get("pages");
   pages[key] = {
     url: location.href,
@@ -166,63 +129,193 @@ async function persist() {
   await chrome.storage.local.set({ pages });
 }
 
-function currentSelection() {
-  const selection = window.getSelection();
-  if (!selection || selection.isCollapsed) return null;
-  return selection;
+/* -------------------------------- ink engine ------------------------------- */
+
+function pushHistory(entry) {
+  history.undo.push(entry);
+  // A fresh edit invalidates the redo branch, as in any editor.
+  history.redo.length = 0;
+  if (history.undo.length > 100) history.undo.shift();
+  toolbar?.refresh();
 }
 
-async function addHighlight(color = palette) {
-  const selection = currentSelection();
-  const described = describeSelection(selection);
-  if (!described) return { ok: false, reason: "Select some text first." };
+function ensureInk() {
+  if (ink) return ink;
+  if (!window.ChipSiftInk) return null;
 
-  // Overlapping highlights would fight over the same characters.
-  const duplicate = store.highlights.some((record) => record.exact === described.exact);
-  if (duplicate) return { ok: false, reason: "That passage is already highlighted." };
+  ink = window.ChipSiftInk.create({
+    anchorAt: blockAnchorAt,
+    deltaFor: blockDrift,
 
-  store.highlights.push({
-    id: `hl_${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`,
-    ...described,
-    color,
-    createdAt: new Date().toISOString(),
+    async onMark(mark) {
+      store.marks.push(mark);
+      ink.setMarks(store.marks, blockDrift);
+      pushHistory({ type: "add", mark });
+      await persist();
+    },
+
+    async onDelete(id) {
+      const index = store.marks.findIndex((mark) => mark.id === id);
+      if (index < 0) return;
+      const [removed] = store.marks.splice(index, 1);
+      ink.setMarks(store.marks, blockDrift);
+      pushHistory({ type: "remove", mark: removed, index });
+      await persist();
+    },
+
+    async onMove(moved) {
+      const before = store.marks.find((mark) => mark.id === moved.id);
+      store.marks = store.marks.map((mark) => (mark.id === moved.id ? moved : mark));
+      if (before) pushHistory({ type: "move", before, after: moved });
+      await persist();
+    },
+
+    async onHighlight(range, style) {
+      const selection = window.getSelection();
+      selection?.removeAllRanges();
+      selection?.addRange(range);
+      const described = describeSelection(selection);
+      selection?.removeAllRanges();
+      if (!described) {
+        toast("Drag across some text to highlight it.", "warn");
+        return;
+      }
+      const duplicate = store.highlights.some((record) => record.exact === described.exact);
+      if (duplicate) {
+        toast("That passage is already highlighted.", "warn");
+        return;
+      }
+      store.highlights.push({
+        id: `hl_${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`,
+        ...described,
+        // The highlight palette is named, not hex, because the CSS rules that
+        // paint it are keyed by name.
+        color: colourNameFor(style.color),
+        createdAt: new Date().toISOString(),
+      });
+      paint();
+      await persist();
+      toast(`Highlighted · ${store.highlights.length} on this page`);
+    },
   });
-  lastAnchor = described;
 
-  selection.removeAllRanges();
-  paint();
-  await persist();
-  return { ok: true, count: store.highlights.length };
+  ink.setMarks(store.marks, blockDrift);
+  return ink;
 }
 
-async function addNote(noteText) {
-  const text = String(noteText || "").trim();
-  if (!text) return { ok: false, reason: "Write something first." };
+/** Map an arbitrary picker colour onto one of the painted highlight names. */
+function colourNameFor(hex) {
+  const wanted = String(hex || "").toLowerCase();
+  let best = "yellow";
+  let bestDistance = Infinity;
+  const parse = (value) => {
+    const clean = value.replace("#", "");
+    return [0, 2, 4].map((at) => parseInt(clean.slice(at, at + 2), 16));
+  };
+  const [r, g, b] = parse(wanted.length === 7 ? wanted : "#facc15");
+  for (const [name, value] of Object.entries(HIGHLIGHT_COLOURS)) {
+    const [r2, g2, b2] = parse(value);
+    const distance = (r - r2) ** 2 + (g - g2) ** 2 + (b - b2) ** 2;
+    if (distance < bestDistance) {
+      bestDistance = distance;
+      best = name;
+    }
+  }
+  return best;
+}
 
-  const selection = currentSelection();
-  // Prefer a live selection, but fall back to the passage just highlighted so
-  // the common "highlight, then write about it" flow keeps its quote.
-  const described = describeSelection(selection) || lastAnchor;
+/* ------------------------------- undo / redo ------------------------------- */
 
-  store.notes.push({
-    id: `nt_${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`,
-    ...(described || { exact: "", prefix: "", suffix: "", blockPath: "" }),
-    text,
-    createdAt: new Date().toISOString(),
+async function undo() {
+  const entry = history.undo.pop();
+  if (!entry) {
+    toast("Nothing to undo.", "warn");
+    return;
+  }
+  if (entry.type === "add") {
+    store.marks = store.marks.filter((mark) => mark.id !== entry.mark.id);
+    history.redo.push(entry);
+  } else if (entry.type === "remove") {
+    store.marks.splice(Math.min(entry.index, store.marks.length), 0, entry.mark);
+    history.redo.push(entry);
+  } else if (entry.type === "move") {
+    store.marks = store.marks.map((mark) => (mark.id === entry.before.id ? entry.before : mark));
+    history.redo.push(entry);
+  }
+  ink?.setMarks(store.marks, blockDrift);
+  toolbar?.refresh();
+  await persist();
+}
+
+async function redo() {
+  const entry = history.redo.pop();
+  if (!entry) return;
+  if (entry.type === "add") {
+    store.marks.push(entry.mark);
+    history.undo.push(entry);
+  } else if (entry.type === "remove") {
+    store.marks = store.marks.filter((mark) => mark.id !== entry.mark.id);
+    history.undo.push(entry);
+  } else if (entry.type === "move") {
+    store.marks = store.marks.map((mark) => (mark.id === entry.after.id ? entry.after : mark));
+    history.undo.push(entry);
+  }
+  ink?.setMarks(store.marks, blockDrift);
+  toolbar?.refresh();
+  await persist();
+}
+
+/* -------------------------------- the toolbar ------------------------------ */
+
+function saveStyles() {
+  if (!ink) return;
+  chrome.storage.local.set({ inkStyles: ink.allStyles() }).catch(() => {});
+}
+
+function saveToolbarConfig(config) {
+  chrome.storage.local.set({ toolbarConfig: config }).catch(() => {});
+}
+
+function ensureToolbar(config, styles) {
+  if (toolbar) return toolbar;
+  if (!window.ChipSiftToolbar) return null;
+
+  if (styles) ink?.loadStyles(styles);
+
+  toolbar = window.ChipSiftToolbar.create({
+    ink,
+    initial: {
+      edge: config?.edge || "bottom",
+      offset: typeof config?.offset === "number" ? config.offset : 0.5,
+      tool: config?.tool || "pen",
+    },
+    historyDepth: () => ({ undo: history.undo.length, redo: history.redo.length }),
+    onUndo: undo,
+    onRedo: redo,
+    onStyleChange: saveStyles,
+    onConfigChange: saveToolbarConfig,
+    onClose: () => {
+      // Closing the bar keeps every mark and the page state; it only puts the
+      // tools away.
+      ink?.enable(false);
+      toolbar?.hide();
+      toast("Toolbar closed. Your marks are kept.");
+    },
   });
-
-  window.getSelection()?.removeAllRanges();
-  paint();
-  await persist();
-  return { ok: true, count: store.notes.length };
+  return toolbar;
 }
 
-async function removeHighlight(id) {
-  store.highlights = store.highlights.filter((record) => record.id !== id);
-  store.notes = store.notes.filter((record) => record.id !== id);
-  paint();
-  await persist();
-  return { ok: true };
+async function openToolbar(tool) {
+  const engine = ensureInk();
+  if (!engine) return { ok: false, reason: "The drawing layer did not load. Reload the page and try again." };
+
+  const saved = await chrome.storage.local.get(["toolbarConfig", "inkStyles"]);
+  const bar = ensureToolbar(saved.toolbarConfig, saved.inkStyles);
+  if (!bar) return { ok: false, reason: "The toolbar did not load. Reload the page and try again." };
+
+  engine.enable(true, tool || saved.toolbarConfig?.tool || "pen");
+  bar.show(tool || saved.toolbarConfig?.tool || "pen");
+  return { ok: true, open: true, tool: engine.getTool() };
 }
 
 /* ---------------------------------- toast ---------------------------------- */
@@ -245,27 +338,137 @@ function toast(message, tone = "ok") {
   }, 2600);
 }
 
+/* --------------------------------- capture -------------------------------- */
+
+/**
+ * Ask the worker for a screenshot of this tab.
+ *
+ * The content script cannot call `captureVisibleTab` itself. Going through the
+ * worker also means the capture happens here, at the point where the toolbar is
+ * already off-screen, rather than in the popup before it closes.
+ */
+async function captureViaPopup() {
+  try {
+    const reply = await chrome.runtime.sendMessage({ type: "capture-visible" });
+    return reply?.ok ? reply.dataUrl : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Store a finished image. The worker owns naming, the size cap and the list. */
+async function saveShot(dataUrl) {
+  try {
+    const saved = await chrome.runtime.sendMessage({
+      type: "save-screenshot",
+      dataUrl,
+      url: location.href,
+      title: document.title,
+      mode: "snip",
+    });
+    if (saved?.ok) toast(`Saved · ${saved.screenshot?.label || "screenshot"}`);
+    else toast(saved?.reason || "Could not save the screenshot.", "warn");
+  } catch {
+    toast("Could not save the screenshot.", "warn");
+  }
+}
+
 /* --------------------------------- messages -------------------------------- */
 
 chrome.runtime.onMessage.addListener((message, _sender, respond) => {
   switch (message?.type) {
-    case "add-highlight":
-      addHighlight(message.color).then((result) => {
-        if (result.ok) toast(`Highlighted · ${result.count} on this page`);
-        else toast(result.reason, "warn");
-        respond(result);
-      });
+    case "open-toolbar":
+      openToolbar(message.tool).then(respond);
       return true;
 
-    case "add-note":
-      addNote(message.text).then(respond);
+    case "start-snip": {
+      if (!window.ChipSiftSnip) {
+        respond({ ok: false, reason: "The snip layer did not load. Reload the page and try again." });
+        return true;
+      }
+
+      // Order matters: the bar and its panel must leave the screen *and* the
+      // browser must repaint before the tab is captured, or the frozen image
+      // includes the extension's own chrome. Two animation frames is the
+      // smallest reliable wait for that repaint.
+      ink?.enable(false);
+      toolbar?.hide();
+      const nextPaint = () =>
+        new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+
+      nextPaint()
+        .then(() => captureViaPopup())
+        .then((dataUrl) => {
+          if (!dataUrl) {
+            toast("Could not capture this page. Try a normal web page.", "warn");
+            return;
+          }
+          respond({ ok: true, started: true });
+          window.ChipSiftSnip.create({
+            dataUrl,
+            onDone: (result) => {
+              if (result.cancelled) {
+                toast("Snip cancelled.");
+                return;
+              }
+              saveShot(result.dataUrl);
+            },
+          });
+        })
+        .catch(() => {
+          respond({ ok: false, reason: "Could not capture this page." });
+        });
+      return true;
+    }
+
+    case "set-toolbar-config":
+      if (toolbar) {
+        toolbar.setConfig(message.config || {});
+        saveToolbarConfig(toolbar.getConfig() || {});
+      }
+      respond({ ok: true });
       return true;
 
-    case "remove-highlight":
-      removeHighlight(message.id).then(respond);
+    case "close-toolbar":
+      ink?.enable(false);
+      toolbar?.hide();
+      respond({ ok: true });
       return true;
 
-    case "get-state":
+    case "set-tool":
+      ink?.setTool(message.tool);
+      toolbar?.refresh();
+      respond({ ok: true });
+      return true;
+
+    case "set-ink-style": {
+      const which = message.which || "highlight";
+      const style = message.style || {};
+
+      // The engine only exists once something has been drawn or the bar opened.
+      // A colour chosen in the popup before that must still take effect, so the
+      // style is written to storage as well as applied, and the stored per-tool
+      // styles are what the next page load reads.
+      const engine = ink || ensureInk();
+      if (engine) {
+        engine.setStyle(style, which);
+        saveStyles();
+      } else {
+        chrome.storage.local
+          .get("inkStyles")
+          .then(({ inkStyles }) => {
+            const next = { ...(inkStyles || {}) };
+            next[which] = { ...(next[which] || {}), ...style };
+            return chrome.storage.local.set({ inkStyles: next });
+          })
+          .catch(() => {});
+      }
+      respond({ ok: true });
+      return true;
+    }
+
+    case "get-state": {
+      const active = ink?.getTool() || null;
       respond({
         url: location.href,
         title: document.title,
@@ -273,61 +476,104 @@ chrome.runtime.onMessage.addListener((message, _sender, respond) => {
         notes: store.notes,
         marks: store.marks,
         supported: SUPPORTS_HIGHLIGHT,
-        drawing: Boolean(overlay?.isEnabled()),
-        hasSelection: Boolean(window.getSelection() && !window.getSelection().isCollapsed),
+        toolbarOpen: Boolean(toolbar?.isOpen()),
+        tool: active,
+        styles: ink?.allStyles() || null,
+        config: toolbar?.getConfig() || null,
+        history: { undo: history.undo.length, redo: history.redo.length },
         anchor: anchorReport(),
       });
       return true;
-
-    case "toggle-markup": {
-      const api = markOverlay();
-      if (!api) {
-        respond({ ok: false, reason: "The drawing layer did not load. Reload the page and try again." });
-        return true;
-      }
-      respond(api.enable(message.enabled));
-      return true;
     }
 
-    case "set-tool":
-      markOverlay()?.setTool(message.tool);
-      respond({ ok: true });
-      return true;
-
-    case "set-pen":
-      markOverlay()?.setColor(message.color);
-      respond({ ok: true });
+    case "remove-highlight":
+      store.highlights = store.highlights.filter((record) => record.id !== message.id);
+      store.notes = store.notes.filter((record) => record.id !== message.id);
+      paint();
+      persist().then(() => respond({ ok: true }));
       return true;
 
     case "remove-mark":
-      removeMark(message.id).then(respond);
+      store.marks = store.marks.filter((mark) => mark.id !== message.id);
+      ink?.removeMark(message.id);
+      persist().then(() => respond({ ok: true }));
       return true;
 
-    case "set-palette":
-      palette = message.color || "yellow";
-      respond({ ok: true });
+    // Kept so older popups and the site bridge do not break; highlighting is
+    // now done with the highlighter tool, not by selecting text first.
+    case "add-highlight": {
+      const selection = window.getSelection();
+      const described = describeSelection(selection);
+      if (!described) {
+        respond({ ok: false, reason: "Use the highlighter tool on the page, or drag over text and pick a colour." });
+        return true;
+      }
+
+      // One passage, one record. Re-highlighting the same words in another
+      // colour would stack two bands on top of each other and double the entry
+      // in every saved list, so the second attempt is declined with a reason.
+      if (store.highlights.some((record) => record.exact === described.exact)) {
+        respond({ ok: false, reason: "That passage is already highlighted." });
+        return true;
+      }
+
+      store.highlights.push({
+        id: `hl_${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`,
+        ...described,
+        color: colourNameFor(HIGHLIGHT_COLOURS[message.color] ? HIGHLIGHT_COLOURS[message.color] : message.color),
+        createdAt: new Date().toISOString(),
+      });
+      selection?.removeAllRanges();
+      paint();
+      persist().then(() => respond({ ok: true, count: store.highlights.length }));
       return true;
+    }
 
     default:
       return false;
   }
 });
 
+/* ---------------------------------- boot ---------------------------------- */
+
 // A page that changes after load (infinite scroll, a route change) needs its
-// highlights repainted, otherwise they vanish mid-session. Saved drawings are
-// re-placed too, because the block they are anchored to may have moved.
+// highlights and marks repainted, or they vanish mid-session.
 let repaintTimer = null;
 const observer = new MutationObserver(() => {
   clearTimeout(repaintTimer);
   repaintTimer = setTimeout(() => {
     paint();
-    if (store.marks.length) overlay?.redraw();
+    if (store.marks.length) ink?.redraw();
   }, 600);
 });
 
 function start() {
-  load().then(() => {
+  load().then(async () => {
+    paint();
+    if (store.marks.length) await ensureInk();
+
+    // Restore the saved per-tool styles so the pen remembers its colour and
+    // size between visits, even before the bar is opened.
+    const { inkStyles } = await chrome.storage.local.get("inkStyles");
+    if (inkStyles) ink?.loadStyles(inkStyles);
+
+    // Whether the bar is waiting or only appears on request is the visitor's
+    // choice; both are stored, and the default is "only on request" so a page
+    // with old marks is not covered in chrome.
+    const { openToolbarOnLoad } = await chrome.storage.local.get("openToolbarOnLoad");
+    if (openToolbarOnLoad && store.marks.length) {
+      await openToolbar();
+    }
+
     observer.observe(document.body, { childList: true, subtree: true });
+    // Escape closes the bar, the same as its X button: tools go away, marks and
+    // the page state stay.
+    window.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && toolbar?.isOpen()) {
+        ink?.enable(false);
+        toolbar.hide();
+      }
+    });
   });
 }
 

@@ -1,7 +1,12 @@
 /*
- * Only the popup's own UI is styled from here. Page highlights are painted with
- * the CSS Custom Highlight API, so nothing on the visited site is changed.
+ * Everything the extension puts on a page. Page highlights are painted with the
+ * CSS Custom Highlight API, so only this file's own UI elements are styled here.
+ *
+ * Colours are deliberately a light neutral palette rather than the site's dark
+ * one: a toolbar floats over arbitrary pages, and a light bar reads on both.
  */
+
+/* ------------------------------- highlights ------------------------------- */
 
 ::highlight(chipsift-yellow) {
   background-color: rgba(250, 204, 21, 0.42);
@@ -23,21 +28,35 @@
   color: inherit;
 }
 
+::highlight(chipsift-orange) {
+  background-color: rgba(251, 146, 60, 0.38);
+  color: inherit;
+}
+
+::highlight(chipsift-purple) {
+  background-color: rgba(192, 132, 252, 0.38);
+  color: inherit;
+}
+
+/* ---------------------------------- toast --------------------------------- */
+
 [data-chipsift-ui="toast"] {
   position: fixed;
   left: 50%;
-  bottom: 24px;
+  bottom: 92px;
   transform: translate(-50%, 12px);
   z-index: 2147483647;
-  padding: 8px 14px;
+  max-width: min(420px, calc(100vw - 32px));
+  padding: 9px 15px;
   border-radius: 999px;
   font: 600 12.5px/1.4 ui-sans-serif, system-ui, -apple-system, sans-serif;
   color: #0b0f1a;
   background: #a3e635;
-  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.28);
+  box-shadow: 0 10px 28px rgba(2, 6, 23, 0.26);
   opacity: 0;
   pointer-events: none;
   transition: opacity 160ms ease, transform 160ms ease;
+  text-align: center;
 }
 
 [data-chipsift-ui="toast"][data-show="true"] {
@@ -49,18 +68,12 @@
   background: #fbbf24;
 }
 
-/* The toast and the toolbar both sit at the bottom. While the toolbar is open the
-   toast has to clear it, or it hides the very buttons being used. */
-html:has(> [data-chipsift-ui="toolbar"]:not([hidden])) [data-chipsift-ui="toast"] {
-  bottom: 78px;
-}
-
-/* ------------------------------ the markup layer ----------------------------- */
+/* ------------------------------ the ink layer ----------------------------- */
 
 /*
- * One overlay for every drawing on the page. It is click-through by default, so
- * old marks never block reading or clicking; the overlay library captures the
- * pointer at window level only while a tool is chosen.
+ * One overlay for every mark on the page. Click-through by default, so old ink
+ * never blocks reading or clicking. The engine captures the pointer at window
+ * level only while a tool is picked.
  */
 [data-chipsift-ui="marks"] {
   position: absolute;
@@ -77,9 +90,9 @@ html:has(> [data-chipsift-ui="toolbar"]:not([hidden])) [data-chipsift-ui="toast"
   pointer-events: none;
 }
 
-/* A mark whose anchor block has gone: still shown, never deleted. */
+/* A mark whose anchor paragraph has gone: still shown, never deleted. */
 [data-chipsift-ui="marks"] [data-lost="true"] {
-  opacity: 0.45;
+  opacity: 0.4;
 }
 
 [data-chipsift-notes] {
@@ -89,128 +102,636 @@ html:has(> [data-chipsift-ui="toolbar"]:not([hidden])) [data-chipsift-ui="toast"
 
 [data-chipsift-ui="note"] {
   position: absolute;
-  max-width: 260px;
-  min-width: 60px;
-  padding: 6px 9px;
+  max-width: 320px;
+  min-width: 24px;
+  padding: 3px 6px;
+  border: 1px dashed transparent;
   border-radius: 3px;
-  border: 1px solid var(--pen, #ef4444);
-  border-left-width: 3px;
-  background: rgba(255, 255, 255, 0.96);
   color: #111827;
-  font: 500 13px/1.45 ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font: 500 16px/1.4 ui-sans-serif, system-ui, -apple-system, sans-serif;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  box-shadow: 0 4px 14px rgba(2, 6, 23, 0.18);
   pointer-events: none;
+  /* No background by default: the page shows through, which is the point of
+     writing on a page rather than on a sticky note. A fill is opt-in. */
+  background: transparent;
 }
 
-/* A saved note becomes draggable only while the text tool is selected, so a
-   page full of notes still behaves like a page. */
-[data-chipsift-ui="marks"][data-tool="text"] [data-chipsift-ui="note"]:not([data-draft="true"]) {
-  pointer-events: auto;
-  cursor: grab;
+[data-chipsift-ui="note"][data-bg="none"] {
+  background: transparent;
+  text-shadow: 0 0 3px rgba(255, 255, 255, 0.85), 0 0 6px rgba(255, 255, 255, 0.6);
 }
 
-[data-chipsift-ui="note"][data-dragging="true"] {
-  cursor: grabbing;
-  box-shadow: 0 8px 26px rgba(2, 6, 23, 0.3);
+[data-chipsift-ui="note"]:not([data-bg="none"]) {
+  text-shadow: none;
 }
 
-/* Only the note currently being typed in takes the pointer. */
+[data-chipsift-ui="note"][data-bg="#111827"] {
+  color: #f8fafc !important;
+}
+
+/* The note being typed in is the only one that takes the pointer. */
 [data-chipsift-ui="note"][data-draft="true"] {
   outline: none;
   cursor: text;
   min-width: 120px;
-  min-height: 26px;
+  min-height: 1.5em;
+  border-color: rgba(148, 163, 184, 0.7);
   border-style: dashed;
   pointer-events: auto;
-  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.22);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.16);
 }
 
-/* --------------------------------- toolbar --------------------------------- */
-
-[data-chipsift-ui="toolbar"] {
-  position: fixed;
-  left: 50%;
-  bottom: 18px;
-  transform: translateX(-50%);
-  z-index: 2147483647;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  padding: 6px;
-  border-radius: 12px;
-  background: #0b0f1a;
-  box-shadow: 0 12px 34px rgba(2, 6, 23, 0.42);
-  font: 600 12.5px/1 ui-sans-serif, system-ui, -apple-system, sans-serif;
-  color: #e2e8f0;
+/* Draggable only while the text tool is picked, so a page of notes still
+   behaves like a page. */
+[data-chipsift-ui="marks"][data-tool="text"] [data-chipsift-ui="note"]:not([data-draft="true"]) {
   pointer-events: auto;
+  cursor: grab;
+  border-color: rgba(148, 163, 184, 0.45);
 }
 
-[data-chipsift-ui="toolbar"][hidden] {
+[data-chipsift-ui="note"][data-dragging="true"] {
+  cursor: grabbing;
+  box-shadow: 0 8px 26px rgba(2, 6, 23, 0.28);
+}
+
+/* -------------------------------- ink stage ------------------------------- */
+
+/*
+ * The stage holds the bar and its panel. It is a tiny fixed box so it never
+ * intercepts clicks; the bar and panel opt back in.
+ */
+[data-chipsift-ui="inkstage"] {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  pointer-events: none;
+  font: 500 12.5px/1 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+[data-chipsift-ui="inkstage"][hidden] {
   display: none;
 }
 
-[data-chipsift-ui="toolbar"] .cs-title {
-  padding: 0 8px 0 6px;
-  font-size: 11px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #94a3b8;
-  white-space: nowrap;
+/* --------------------------------- toolbar -------------------------------- */
+
+[data-chipsift-ui="toolbar"] {
+  position: fixed !important;
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 2px !important;
+  padding: 6px !important;
+  margin: 0 !important;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.18), 0 2px 6px rgba(2, 6, 23, 0.08);
+  backdrop-filter: blur(12px) saturate(1.2);
+  -webkit-backdrop-filter: blur(12px) saturate(1.2);
+  pointer-events: auto;
+  color: #0f172a;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+  width: auto !important;
+  height: auto !important;
+  max-width: none !important;
+  box-sizing: content-box !important;
+  font: 500 12.5px/1 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif !important;
+}
+
+[data-chipsift-ui="toolbar"] [data-group="tools"],
+[data-chipsift-ui="toolbar"] [data-group="actions"] {
+  flex-wrap: nowrap !important;
+}
+
+/* Vertical on the sides, horizontal on the top and bottom edge - the shape a
+   parked palette takes in Windows and iPad drawing apps. */
+[data-chipsift-ui="toolbar"][data-edge="left"],
+[data-chipsift-ui="toolbar"][data-edge="right"] {
+  flex-direction: column !important;
+  border-radius: 26px;
+  padding: 8px 6px !important;
+}
+
+[data-chipsift-ui="toolbar"][data-edge="left"] [data-group="tools"],
+[data-chipsift-ui="toolbar"][data-edge="right"] [data-group="tools"],
+[data-chipsift-ui="toolbar"][data-edge="left"] [data-group="actions"],
+[data-chipsift-ui="toolbar"][data-edge="right"] [data-group="actions"] {
+  flex-direction: column !important;
+}
+
+[data-chipsift-ui="toolbar"] [data-group="tools"],
+[data-chipsift-ui="toolbar"] [data-group="actions"] {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+[data-chipsift-ui="toolbar"] [data-grip] {
+  width: 10px;
+  height: 26px;
+  flex: 0 0 auto;
+  cursor: grab;
+  border-radius: 4px;
+  background-image: radial-gradient(circle, rgba(100, 116, 139, 0.55) 1px, transparent 1px);
+  background-size: 5px 5px;
+  background-position: center;
+  opacity: 0.75;
+}
+
+[data-chipsift-ui="toolbar"][data-edge="left"] [data-grip],
+[data-chipsift-ui="toolbar"][data-edge="right"] [data-grip] {
+  width: 26px;
+  height: 10px;
+}
+
+[data-chipsift-ui="toolbar"][data-dragging="true"] {
+  cursor: grabbing;
+  box-shadow: 0 18px 46px rgba(2, 6, 23, 0.28);
+}
+
+[data-chipsift-ui="toolbar"] [data-divider] {
+  flex: 0 0 auto;
+  width: 1px;
+  height: 24px;
+  margin: 0 3px;
+  background: rgba(15, 23, 42, 0.1);
+}
+
+[data-chipsift-ui="toolbar"][data-edge="left"] [data-divider],
+[data-chipsift-ui="toolbar"][data-edge="right"] [data-divider] {
+  width: 24px;
+  height: 1px;
+  margin: 3px 0;
 }
 
 [data-chipsift-ui="toolbar"] button {
   all: unset;
-  box-sizing: border-box;
-  padding: 7px 9px;
-  border-radius: 7px;
-  color: #cbd5e1;
+  box-sizing: border-box !important;
+  display: grid !important;
+  place-items: center !important;
+  width: 34px !important;
+  height: 34px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 50%;
+  color: #475569;
   cursor: pointer;
-  white-space: nowrap;
+  transition: background 120ms ease, color 120ms ease, transform 120ms ease;
+  /* The colour of the tool this button selects, shown as a dot underneath. */
+  position: relative;
+}
+
+/*
+ * The page's stylesheet is not our friend here.
+ *
+ * Sites commonly style `svg` and `button svg` (margins, vertical-align, width),
+ * and a bare `svg` selector inside the toolbar loses to them on specificity -
+ * that shifted every icon out of its button on a real site. These declarations
+ * are `!important` so a page using `!important` on its own buttons cannot
+ * reshape the bar either. The tricks are cheap; a floating palette that breaks
+ * on half the web is not.
+ */
+[data-chipsift-ui="toolbar"] button > svg,
+[data-chipsift-ui="inkpanel"] button > svg {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 auto;
+  vertical-align: middle !important;
+  transform: none !important;
+  position: static !important;
+  float: none !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-width: 0;
+  min-height: 0;
+  overflow: visible;
+  pointer-events: none;
+  box-sizing: content-box !important;
+}
+
+[data-chipsift-ui="inkpanel"] button > svg {
+  width: 18px !important;
+  height: 18px !important;
 }
 
 [data-chipsift-ui="toolbar"] button:hover {
-  background: #1e293b;
-  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.07);
+  color: #0f172a;
 }
 
-[data-chipsift-ui="toolbar"] button[data-active="true"] {
+[data-chipsift-ui="toolbar"] button:active {
+  transform: scale(0.94);
+}
+
+[data-chipsift-ui="toolbar"] button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+}
+
+/*
+ * The selected tool "pops": it lifts a little and grows, like a pen pushed
+ * forward in the tray. It stays inside the bar radius so it does not look
+ * detached.
+ */
+[data-chipsift-ui="toolbar"] button[data-tool][data-active="true"] {
+  background: #0f172a;
+  color: #ffffff;
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.3);
+}
+
+[data-chipsift-ui="toolbar"][data-edge="left"] button[data-tool][data-active="true"],
+[data-chipsift-ui="toolbar"][data-edge="right"] button[data-tool][data-active="true"] {
+  transform: translateX(0) scale(1.08);
+}
+
+[data-chipsift-ui="toolbar"] button[data-tool][data-active="true"]::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  width: 12px;
+  height: 3px;
+  border-radius: 2px;
+  transform: translateX(-50%);
+  background: var(--ink, #a3e635);
+}
+
+[data-chipsift-ui="toolbar"][data-edge="left"] button[data-tool][data-active="true"]::after,
+[data-chipsift-ui="toolbar"][data-edge="right"] button[data-tool][data-active="true"]::after {
+  bottom: auto;
+  left: 3px;
+  top: 50%;
+  width: 3px;
+  height: 12px;
+  transform: translateY(-50%);
+}
+
+[data-chipsift-ui="toolbar"] button[disabled],
+[data-chipsift-ui="toolbar"] button[data-disabled="true"] {
+  opacity: 0.32;
+  cursor: default;
+}
+
+[data-chipsift-ui="toolbar"] button[data-act="close"] {
+  color: #b91c1c;
+}
+
+[data-chipsift-ui="toolbar"] button[data-act="close"]:hover {
+  background: rgba(185, 28, 28, 0.1);
+}
+
+/* --------------------------------- panel ---------------------------------- */
+
+[data-chipsift-ui="inkpanel"] {
+  position: fixed;
+  width: min(280px, calc(100vw - 24px));
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.985);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 18px 48px rgba(2, 6, 23, 0.22);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  pointer-events: auto;
+  color: #0f172a;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+[data-chipsift-ui="inkpanel"][hidden] {
+  display: none;
+}
+
+[data-chipsift-ui="inkpanel"] [data-panel-title] {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-section] {
+  margin-bottom: 12px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-section]:last-child {
+  margin-bottom: 0;
+}
+
+[data-chipsift-ui="inkpanel"] [data-section-label] {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row] {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/*
+ * Nine tools in one panel width. Wrapping left the eraser alone on a second
+ * line, which read like a mistake, so the row is a nine-column grid and the
+ * buttons share the space evenly instead.
+ */
+[data-chipsift-ui="inkpanel"] [data-row="tools"] {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 3px;
+  flex-wrap: nowrap;
+}
+
+[data-chipsift-ui="inkpanel"] button {
+  all: unset;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  border-radius: 8px;
+  color: #475569;
+  transition: background 120ms ease, color 120ms ease, transform 120ms ease;
+}
+
+[data-chipsift-ui="inkpanel"] button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="tools"] button {
+  width: 100%;
+  max-width: 30px;
+  height: 30px;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="tools"] button:hover {
+  background: rgba(15, 23, 42, 0.07);
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="tools"] button[data-active="true"] {
+  background: #0f172a;
+  color: #fff;
+}
+
+/* Size dots: the target is a full 26px, the dot inside scales with the width. */
+[data-chipsift-ui="inkpanel"] [data-row="sizes"] {
+  gap: 2px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="sizes"] button {
+  width: 30px;
+  height: 26px;
+  border-radius: 6px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="sizes"] button span {
+  display: block;
+  border-radius: 50%;
+  background: #334155;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="sizes"] button[data-active="true"] {
+  background: rgba(37, 99, 235, 0.12);
+  box-shadow: inset 0 0 0 1.5px #2563eb;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="sizes"] button[data-active="true"] span {
+  background: #2563eb;
+}
+
+/* Text size buttons carry numbers rather than dots. */
+[data-chipsift-ui="inkpanel"] [data-row="sizes"] button:not(:has(span)) {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Colour swatches. */
+[data-chipsift-ui="inkpanel"] [data-row="swatches"] {
+  gap: 7px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="swatches"] button {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--swatch, #111827);
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.16);
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="swatches"] button[data-active="true"] {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2563eb;
+  transform: scale(1.05);
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="swatches"] .cs-none-bg {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: auto;
+  padding: 0 10px 0 7px;
+  border-radius: 999px;
+  background: #fff;
+  color: #334155;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+/*
+ * The diagonal is the usual "no fill" symbol, but it used to be painted across
+ * the whole pill and so struck through its own label. It belongs on a swatch
+ * of its own, beside the word.
+ */
+[data-chipsift-ui="inkpanel"] [data-row="swatches"] .cs-none-bg::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.24);
+  background-image: linear-gradient(
+    135deg,
+    transparent 44%,
+    rgba(185, 28, 28, 0.8) 44%,
+    rgba(185, 28, 28, 0.8) 56%,
+    transparent 56%
+  );
+}
+
+[data-chipsift-ui="inkpanel"] .cs-add-colour {
+  position: relative;
+  background: #fff;
+  color: #334155;
+  font-size: 16px;
+  font-weight: 400;
+  box-shadow: inset 0 0 0 1.5px rgba(15, 23, 42, 0.22);
+}
+
+[data-chipsift-ui="inkpanel"] .cs-add-colour input[type="color"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Opacity slider. */
+[data-chipsift-ui="inkpanel"] [data-row="opacity"] {
+  gap: 10px;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="opacity"] input[type="range"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+[data-chipsift-ui="inkpanel"] [data-opacity-value] {
+  flex: 0 0 38px;
+  text-align: right;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  color: #64748b;
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="edges"] button {
+  padding: 7px 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+  background: rgba(15, 23, 42, 0.05);
+}
+
+[data-chipsift-ui="inkpanel"] [data-row="edges"] button[data-active="true"] {
+  background: #0f172a;
+  color: #fff;
+}
+
+[data-chipsift-ui="inkpanel"] [data-note] {
+  margin: 8px 0 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #64748b;
+}
+
+/* ---------------------------- the snip overlay ---------------------------- */
+
+/*
+ * Freeze-frame capture: the page is dimmed, the whole visible tab is shown as a
+ * frozen image underneath, and the visitor drags a box over it. The image is
+ * what gets cropped, so the result matches exactly what was on screen.
+ */
+[data-chipsift-ui="snip"] {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  cursor: crosshair;
+  font: 500 12.5px/1 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+[data-chipsift-ui="snip"] canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* The dimmer is drawn with four bands around the selection rather than one
+   full-screen layer, so the selected area is genuinely unobscured. */
+[data-chipsift-ui="snip"] [data-band] {
+  position: absolute;
+  background: rgba(2, 6, 23, 0.55);
+  pointer-events: none;
+}
+
+[data-chipsift-ui="snip"] [data-selection] {
+  position: absolute;
+  border: 1.5px solid #a3e635;
+  box-shadow: 0 0 0 1px rgba(2, 6, 23, 0.5);
+  pointer-events: none;
+}
+
+[data-chipsift-ui="snip"] [data-selection]::after {
+  /* Size readout under the box, like a snip tool. */
+  content: attr(data-size);
+  position: absolute;
+  left: 0;
+  top: 100%;
+  margin-top: 4px;
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: rgba(15, 23, 42, 0.9);
+  color: #f8fafc;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+[data-chipsift-ui="snip"] [data-hint] {
+  position: absolute;
+  left: 50%;
+  top: 22px;
+  transform: translateX(-50%);
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  font-size: 12.5px;
+  font-weight: 600;
+  pointer-events: none;
+  white-space: nowrap;
+  max-width: calc(100vw - 32px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+[data-chipsift-ui="snip"] [data-actions] {
+  position: absolute;
+  display: flex;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+[data-chipsift-ui="snip"] [data-actions] button {
+  all: unset;
+  box-sizing: border-box;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.35);
+}
+
+[data-chipsift-ui="snip"] [data-actions] button[data-primary="true"] {
   background: #a3e635;
   color: #0b0f1a;
 }
 
-[data-chipsift-ui="toolbar"] button:focus-visible {
+[data-chipsift-ui="snip"] [data-actions] button:focus-visible {
   outline: 2px solid #a3e635;
-  outline-offset: 1px;
+  outline-offset: 2px;
 }
-
-[data-chipsift-ui="toolbar"] .cs-pen {
-  width: 20px;
-  height: 20px;
-  padding: 0;
-  margin: 0 1px;
-  border-radius: 999px;
-  background: var(--pen);
-  border: 2px solid transparent;
-  /* The black pen would otherwise disappear against the dark toolbar. */
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
-}
-
-[data-chipsift-ui="toolbar"] .cs-pen[data-active="true"] {
-  border-color: #f8fafc;
-  outline: 1px solid var(--pen);
-  outline-offset: 1px;
-}
-
-[data-chipsift-ui="toolbar"] .cs-sep {
-  width: 1px;
-  height: 20px;
-  margin: 0 3px;
-  background: #334155;
-}
-
-[data-chipsift-ui="toolbar"] .cs-close {
-  color: #a3e635;
-}
-

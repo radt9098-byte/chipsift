@@ -1,10 +1,9 @@
 # ChipSift Clips
 
-A browser extension that marks up the web like a newspaper: highlight any page,
-write a note against the passage, draw on it with a pencil, and find all of it
-again next time you visit. Screenshots taken through it are kept on the device
-and listed in ChipSift's own Saved panel, so a clipped article survives the
-article itself being deleted.
+A browser extension that marks up the web like a whiteboard: put a floating palette on any
+page, draw and write on it, highlight passages, and take a croppable screenshot. Everything
+comes back on the next visit. Screenshots are kept on the device and listed in ChipSift's
+own Saved panel, so a clipped article survives the article itself being deleted.
 
 Loaded unpacked. No store listing, and no paid service behind it.
 
@@ -19,24 +18,42 @@ The extension's id is fixed by the `key` field in `manifest.json`, so it is the
 same on every machine. The site relies on that: `src/lib/extensionBridge.js`
 names this id to read the screenshot list for the Saved panel.
 
+After pulling a change to this folder, press the reload arrow on the extension's
+card in `edge://extensions` (or `chrome://extensions`), then reload the tab you
+were testing. Content scripts are not hot-swapped.
+
 ## What it does
 
-**Highlighting.** Select text, then pick a colour in the popup, or press `Alt+H`
-for the last colour used. Marks are painted with the CSS Custom Highlight API,
-which styles text ranges without wrapping them in elements, so nothing is added
-to the page and nothing has to be undone.
+The popup offers two actions and nothing else.
 
-**Notes.** Write a note while text is selected and it is attached to that
-passage. A note written immediately after highlighting keeps the highlighted
-passage even though highlighting clears the selection.
+**Screenshot.** Freezes the tab, dims it, and lets you drag a box. The crop
+behaves like Snipping Tool: drag any corner, the readout shows the size as you
+go, `Enter` saves, `Esc` cancels, and the Save/Cancel buttons sit clear of the
+selection. The image is stored in `chrome.storage.local` (capped at
+`MAX_SCREENSHOTS`, 60) and listed under **Saved**, with download and delete. It
+never leaves the device.
 
-**Marking up the page.** `Mark up this page` in the popup puts a small toolbar on
-the page with a **pencil** (freehand), **arrow**, **box**, **text** box and
-**eraser**, in four colours, with **Undo** and **Done**. Pick a tool and draw
-straight onto the page; second click on a tool puts it down again, so the page
-goes back to behaving normally without closing the bar. `Enter` finishes a text
-box, `Shift+Enter` starts a new line, `Esc` throws it away, and a placed text box
-can be dragged while the text tool is selected.
+The capture is taken by the page, not by the popup: the page hides its toolbar,
+waits two animation frames for a repaint, and only then asks the worker for
+`captureVisibleTab`. Doing it the other way round froze the extension's own bar
+into every clip, which was a real bug and is now covered by a pixel test.
+
+**Mark up this page.** Puts a floating toolbar on the page. Drag it anywhere, or
+set its edge from the popup's **Toolbar** panel.
+
+- Nine tools: pen, pencil, crayon, marker, highlighter, arrow, box, text, eraser.
+- Parked on the left or right the bar stands upright, so the article keeps its
+  width. On the top or bottom it lies flat.
+- Tapping a tool picks it and pops it out of the row. Tapping it again opens that
+  tool's **size, colour and opacity** panel - the two-step the iPad Markup bar
+  and Microsoft Whiteboard both use, so the bar itself stays uncluttered. The `+`
+  swatch opens the system colour picker.
+- Each tool keeps its own style. Pick a fat red crayon once and it stays that way.
+- Text boxes start with **no background**, so the page shows through. A
+  background colour is offered, not imposed.
+- Undo and redo cover drawings and text boxes. `Esc` or the X puts the bar away;
+  marks stay on the page.
+- `Alt+H` opens the bar with the highlighter already picked.
 
 Drawings are kept in one overlay element that is click-through except while a
 tool is picked, so a page with a hundred old marks still reads and scrolls
@@ -48,22 +65,26 @@ because an advert loaded, the block is found again and every mark on it moves by
 the same amount. If a paragraph is rewritten or removed the mark stays where it
 was, is drawn dimmed, and is reported as lost - never deleted.
 
+**Highlighting** is a tool, not a separate flow. Pick the highlighter and drag
+over text, which is how a highlighter actually behaves. Marks are painted with
+the CSS Custom Highlight API, which styles text ranges without wrapping them in
+elements, so nothing is added to the page and nothing has to be undone. The
+colour is chosen on the page or in the popup's Toolbar panel; both set the same
+stored preference.
+
 **Finding things again.** A highlight is stored as its text plus ~32 characters
 either side and the block it was in, not as a character offset. On return the page
 is searched for the text and the copy whose neighbours match wins. This is why a
 mark survives a reload, an advert loading late, or a paragraph moving.
 
 **When the text goes away.** If a publisher rewrites a paragraph, the popup says
-the passage is no longer on the page and marks that item. The record is kept, not
-deleted, so the highlight returns if the wording comes back.
+the passage is no longer on the page and marks that item, and keeps the record so
+the highlight returns if the wording comes back.
 
-**Screenshots.** The popup's `Screenshot` button captures the visible tab; `Shots`
-holds them with download and delete. They live in `chrome.storage.local` with the
-`unlimitedStorage` permission, capped at `MAX_SCREENSHOTS` (60), and never leave
-the device. ChipSift's Saved panel lists them through a read-only door.
-
-`Capture full page` uses `chrome.debugger`, which is more invasive, so it only
-runs when explicitly asked and needs the page to allow it.
+**What is saved.** The **This page** tab lists everything on the current page -
+highlights and drawings together, oldest first, each with a remove control. The
+**Saved** tab lists screenshots. Both are inside the popup; nothing is added to
+the site.
 
 ## Privacy
 
@@ -77,40 +98,43 @@ anything, and no other site is allowed to ask at all (`externally_connectable`).
 | File | Purpose |
 | --- | --- |
 | `manifest.json` | MV3 manifest, permissions, fixed `key` for a stable id |
-| `background.js` | Screenshot naming, storage and cap; the site's read-only door |
-| `content.js` | Paints highlights and saved drawings, answers the popup, keeps the popup's "This page" list in step |
+| `background.js` | Screenshot naming, storage and cap; `capture-visible`; the site's read-only door; `Alt+H` |
+| `content.js` | Owns the page's saved data: highlights, drawings, history, the message bridge, saving a snip |
 | `lib/anchors.js` | Describing a selection and finding it again; the block anchors drawings follow |
-| `lib/overlay.js` | The markup layer: overlay element, toolbar, pencil/arrow/box/text/eraser, hit-testing |
-| `content.css` | Highlight colours, toast, overlay, toolbar and note styles |
-| `popup.html/.css/.js` | The popup: Clip, This page, Shots |
+| `lib/overlay.js` | The ink engine: tools, per-tool styles, smoothing, hit-testing, text boxes, anchor drift |
+| `lib/toolbar.js` | The floating bar: drag, edge snap, upright-on-the-sides, tool panel, toolbar settings, undo/redo |
+| `lib/snip.js` | The freeze-frame crop: dimmed bands, selection, size readout, Save/Cancel/Esc/Enter |
+| `content.css` | Highlight colours, toast, ink layers, toolbar and panel, snip overlay |
+| `popup.html/.css/.js` | The popup: Clip, This page, Saved |
 
 ## Tests
 
 ```bash
 node scripts/ext-tests/run.mjs        # all suites
-node scripts/ext-tests/run.mjs bridge # one suite
+node scripts/ext-tests/run.mjs snip   # one suite
 ```
 
 Each suite launches its own headless Chromium browser with the extension loaded
-and drives it over the DevTools protocol. They need a deployed site for the
-bridge and Saved-panel suites, because those use the real origin.
+and drives it over the DevTools protocol. They need Chrome or Edge installed. The
+`bridge` and `saved-panel` suites need the deployed site, because those use the
+real origin.
 
 `marks.mjs` drives the drawing layer with real mouse input rather than synthetic
 events, because the thing being tested is whether a capture-phase listener in the
-isolated world receives pointer events at all: pencil stroke, text box, note
-drag, eraser, undo, click-through when idle, coordinates while scrolled, survival
-across a reload, following a paragraph that moves, and reporting one that is gone.
+isolated world receives pointer events at all - and whether it correctly *stops*
+receiving the ones aimed at the toolbar. `snip.mjs` serves a page with four known
+quadrant colours and checks the frozen image and the finished crop pixel by pixel.
 
-Three limits are worth stating plainly:
+Worth stating plainly:
 
-- Headless cannot open a real browser popup over a page, so the `This page` view
-  is rendered by calling the popup's own renderer with real record shapes rather
-  than through a click.
-- `Capture full page` via `chrome.debugger` cannot work at all: `debugger` is not
-  in the manifest, so `chrome.debugger` is `undefined` and the button throws. It
-  is listed as a defect, not a manual check.
-- Whether drawing *feels* right - stroke smoothness, note placement against a
-  paragraph - is a judgement no headless run can make.
+- Headless cannot open a real browser popup over a page, so the **This page** and
+  **Saved** views are rendered by calling the popup's own renderer with real
+  record shapes rather than through a click.
+- Whether drawing *feels* right - stroke smoothness, how the pen tracks a mouse,
+  text box placement against a paragraph - is a judgement no headless run can
+  make. That needs a look in a normal window.
+- Full-page capture is deliberately absent. It would need the `debugger`
+  permission, which is more invasive than a screenshot button should be.
 
 ## Known limitations
 
@@ -127,3 +151,6 @@ Three limits are worth stating plainly:
 - Drawing over a page that hosts its own full-screen overlay (a modal viewer, a
   video player) paints underneath it, because the plate is one fixed layer at the
   bottom of the page's stacking order for content it does not own.
+- Pages that use `!important` rules on `button` or `svg` are defended against -
+  there is a test that serves exactly such a page - but a site that targeted
+  `[data-chipsift-ui]` by name could still override the bar's own styling.

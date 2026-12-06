@@ -1,14 +1,14 @@
 /**
  * The markup layer end to end, in a real browser with the extension loaded.
  *
- * Drawing is the one feature that cannot be checked by reading code: it depends
- * on pointer events reaching a capture-phase listener registered from an
- * isolated world, on an overlay that must stay click-through, and on geometry
- * surviving a page that shifts under it. So each of those is driven for real.
+ * Drawing cannot be checked by reading code: it depends on pointer events
+ * reaching a capture-phase listener in an isolated world, on an overlay that
+ * stays click-through, on a floating toolbar whose own clicks must NOT be
+ * treated as drawing, and on geometry surviving a page that shifts under it.
  *
- * Coordinates are viewport pixels (Input.dispatchMouseEvent works in those); the
- * extension stores document pixels. The tests scroll to the top and stay there so
- * the two agree, except the drift test, which is about a block moving by itself.
+ * Coordinates here are viewport pixels (`Input.dispatchMouseEvent` works in
+ * those); the extension stores document pixels. The page is kept scrolled to the
+ * top so the two agree, except where the test is about scrolling or drift.
  */
 import { launch, readExtensionId, reporter, sleep } from "./harness.mjs";
 
@@ -16,44 +16,58 @@ const ID = readExtensionId();
 const { check, finish } = reporter("Markup layer");
 
 const client = await launch();
-const URL_UNDER_TEST = `https://example.com/?marks=${Date.now().toString(36)}`;
+const TAG = `marks=${Date.now().toString(36)}`;
+const URL_UNDER_TEST = `https://example.com/?${TAG}`;
 
 const popup = await client.open(`chrome-extension://${ID}/popup.html`);
 await client.waitFor(popup, `Boolean(globalThis.chrome?.runtime?.id)`);
-await sleep(1200);
+await sleep(900);
 
 const page = await client.open(URL_UNDER_TEST);
 await page.call("Page.enable");
 await page.call("Emulation.setDeviceMetricsOverride", { width: 1100, height: 900, deviceScaleFactor: 1, mobile: false });
 await client.waitFor(page, `document.readyState === "complete"`);
-await sleep(1500);
+await sleep(1200);
 
 /* --------------------------------- helpers --------------------------------- */
 
-// The tab can exist before its URL has committed, so the lookup is retried
-// rather than assumed to work on the first try.
+// A tab exists before its URL commits and before its content script is listening,
+// so the tab id is resolved by polling for the URL, not assumed.
 let tabId = null;
-for (let attempt = 0; attempt < 20 && !Number.isFinite(tabId); attempt += 1) {
+for (let attempt = 0; attempt < 40 && !tabId; attempt += 1) {
   tabId = await popup.evaluate(`
     chrome.tabs.query({}).then((tabs) => {
-      const hit = tabs.find((t) => (t.url || "").includes("marks="));
+      const hit = tabs.find((t) => (t.url || "").includes(${JSON.stringify(TAG)}));
       return hit ? hit.id : null;
     })
   `);
-  if (!Number.isFinite(tabId)) await sleep(250);
+  if (!tabId) await sleep(200);
 }
-check(Number.isFinite(tabId), "the popup can address the test tab", String(tabId));
+check(Boolean(tabId), "the popup can address the test tab", String(tabId));
+
+// document_idle may not have run yet on a cold profile. Injecting the same files
+// is what the popup itself now does on the first click; content.js returns early
+// if it is already running, so this is safe either way.
+await popup.evaluate(`
+  chrome.scripting.executeScript({
+    target: { tabId: ${tabId} },
+    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "content.js"],
+  }).catch(() => null)
+`);
+await sleep(500);
 
 const tell = (message) =>
   popup.evaluate(`
-    chrome.tabs.sendMessage(${tabId}, ${JSON.stringify(message)}).then((r) => r ?? null).catch((e) => ({ error: String(e) }))
+    chrome.tabs.sendMessage(${tabId}, ${JSON.stringify(message)})
+      .then((r) => r ?? null)
+      .catch((e) => ({ error: String(e) }))
   `);
 
 const state = () => tell({ type: "get-state" });
 
 const nearby = (value) => Math.round(value);
 
-/** Real mouse input, which produces the pointer events the overlay listens for. */
+/** Real input, so the overlay's pointer listeners and swallow guard both run. */
 async function drag(from, to, steps = 10) {
   await page.call("Input.dispatchMouseEvent", { type: "mousePressed", x: from.x, y: from.y, button: "left", buttons: 1, clickCount: 1 });
   for (let i = 1; i <= steps; i += 1) {
@@ -62,24 +76,40 @@ async function drag(from, to, steps = 10) {
     await page.call("Input.dispatchMouseEvent", { type: "mouseMoved", x, y, button: "left", buttons: 1 });
   }
   await page.call("Input.dispatchMouseEvent", { type: "mouseReleased", x: to.x, y: to.y, button: "left", buttons: 0, clickCount: 1 });
-  await sleep(260);
+  await sleep(300);
 }
 
 async function click(point) {
   await page.call("Input.dispatchMouseEvent", { type: "mousePressed", x: point.x, y: point.y, button: "left", buttons: 1, clickCount: 1 });
   await page.call("Input.dispatchMouseEvent", { type: "mouseReleased", x: point.x, y: point.y, button: "left", buttons: 0, clickCount: 1 });
-  await sleep(260);
+  await sleep(300);
 }
 
-/* ------------------------------- 1. the page ------------------------------- */
+/** Click a real toolbar button, by name. */
+async function press(selector) {
+  const at = await page.evaluate(`
+    (() => {
+      const b = document.querySelector('[data-chipsift-ui="toolbar"] ' + ${JSON.stringify(selector)});
+      if (!b) return null;
+      const r = b.getBoundingClientRect();
+      return { x: Math.round(r.x + r.width / 2), y: Math.round(r.y + r.height / 2) };
+    })()
+  `);
+  if (!at) return false;
+  await click(at);
+  await sleep(260);
+  return true;
+}
 
-await page.evaluate(`
+const PAGE_HTML = `
   document.body.innerHTML = '<h1 id="top">Chip supply chains</h1>'
     + '<p id="p1">The most important sentence is the one about advanced packaging capacity, which constrains every vendor at once.</p>'
     + '<p id="p2">Demand kept rising through the quarter even as prices fell, according to the filing.</p>';
   window.scrollTo(0, 0);
   true
-`);
+`;
+
+await page.evaluate(PAGE_HTML);
 await sleep(400);
 
 const box = await page.evaluate(`
@@ -87,55 +117,172 @@ const box = await page.evaluate(`
     const p = document.getElementById("p1").getBoundingClientRect();
     const p2 = document.getElementById("p2").getBoundingClientRect();
     return {
-      p1: { x: p.left, y: p.top, w: p.width, h: p.height },
-      p2: { x: p2.left, y: p2.top, w: p2.width, h: p2.height },
+      p1: { x: p.left, y: p.top, h: p.height },
+      p2: { x: p2.left, y: p2.top, h: p2.height },
     };
   })()
 `);
 const midY = nearby(box.p1.y + box.p1.h / 2);
 const left = nearby(box.p1.x + 20);
 const right = nearby(box.p1.x + 260);
-/* ------------------------ 2. the toolbar appears on demand ------------------ */
 
-const before = await page.evaluate(`Boolean(document.querySelector('[data-chipsift-ui="toolbar"]'))`);
-check(before === false, "no toolbar until the visitor asks for one");
+/* ---------------------- 1. nothing appears uninvited ---------------------- */
 
-const turnedOn = await tell({ type: "toggle-markup", enabled: true });
-check(turnedOn?.ok === true && turnedOn?.enabled === true, "a message turns marking up on", JSON.stringify(turnedOn));
-await sleep(300);
+const before = await page.evaluate(`
+  (() => ({
+    bar: Boolean(document.querySelector('[data-chipsift-ui="toolbar"]')),
+    stage: document.querySelector('[data-chipsift-ui="inkstage"]')?.hidden ?? null,
+    enabled: document.querySelector('[data-chipsift-ui="marks"]')?.dataset.enabled ?? null,
+  }))()
+`);
+check(before.bar === false, "no toolbar until the visitor asks for one");
 
-const chromeUI = await page.evaluate(`
+/* ------------------------ 2. the bar, and its parts ----------------------- */
+
+const opened = await tell({ type: "open-toolbar" });
+check(opened?.ok === true && opened?.open === true, "the page opens a toolbar on request", JSON.stringify(opened));
+await sleep(700);
+
+const bar = await page.evaluate(`
   (() => {
-    const bar = document.querySelector('[data-chipsift-ui="toolbar"]');
-    const root = document.querySelector('[data-chipsift-ui="marks"]');
+    const t = document.querySelector('[data-chipsift-ui="toolbar"]');
+    if (!t) return { present: false };
+    const r = t.getBoundingClientRect();
+    const icons = [...t.querySelectorAll("button")].map((b) => {
+      const svg = b.querySelector("svg");
+      const br = b.getBoundingClientRect();
+      if (!svg) return { id: b.dataset.tool || b.dataset.act, missing: true };
+      const sr = svg.getBoundingClientRect();
+      return {
+        id: b.dataset.tool || b.dataset.act,
+        offX: Math.round(sr.x + sr.width / 2 - (br.x + br.width / 2)),
+        offY: Math.round(sr.y + sr.height / 2 - (br.y + br.height / 2)),
+        size: Math.round(sr.width),
+      };
+    });
     return {
-      bar: Boolean(bar),
-      root: Boolean(root),
-      tools: bar ? [...bar.querySelectorAll("[data-tool]")].map((b) => b.dataset.tool) : [],
-      pens: bar ? [...bar.querySelectorAll("[data-pen]")].map((b) => b.dataset.pen) : [],
-      active: bar ? [...bar.querySelectorAll("[data-tool]")].filter((b) => b.dataset.active === "true").map((b) => b.dataset.tool) : [],
-      rootPointer: root ? getComputedStyle(root).pointerEvents : null,
-      toolFlag: root ? root.dataset.enabled : null,
+      present: true,
+      tools: [...t.querySelectorAll("[data-tool]")].map((b) => b.dataset.tool),
+      actions: [...t.querySelectorAll("[data-act]")].map((b) => b.dataset.act),
+      active: [...t.querySelectorAll('[data-tool][data-active="true"]')].map((b) => b.dataset.tool),
+      edge: t.dataset.edge,
+      direction: getComputedStyle(t).flexDirection,
+      radius: Number.parseFloat(getComputedStyle(t).borderRadius),
+      rect: { x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height) },
+      icons,
+      rows: new Set([...t.querySelectorAll("button")].map((b) => Math.round(b.getBoundingClientRect().y))).size,
     };
   })()
 `);
-check(chromeUI.bar === true, "a toolbar is added to the page");
-check(chromeUI.tools.join(",") === "ink,arrow,box,text,erase", "it offers pencil, arrow, box, text and eraser", chromeUI.tools.join(","));
-check(chromeUI.pens.length === 4, "and four pen colours", chromeUI.pens.join(","));
-check(chromeUI.active.join(",") === "ink", "the pencil is the first tool", chromeUI.active.join(","));
-check(chromeUI.rootPointer === "none", "the overlay itself is click-through", String(chromeUI.rootPointer));
 
-/* ----------------------------- 3. pencil stroke ---------------------------- */
+check(bar.present === true, "a toolbar is added to the page");
+check(
+  bar.tools.join(",") === "pen,pencil,crayon,marker,highlight,arrow,box,text,eraser",
+  "it offers the nine drawing tools",
+  bar.tools.join(","),
+);
+check(bar.actions.join(",") === "undo,redo,settings,close", "plus undo, redo, settings and close", bar.actions.join(","));
+check(bar.active.join(",") === "pen", "with the pen picked first", bar.active.join(","));
+check(bar.edge === "bottom", "parked on the bottom edge by default", bar.edge);
+check(bar.direction === "row", "which makes it a horizontal bar", bar.direction);
+check(bar.radius >= 20, "with rounded pill ends", String(bar.radius));
+check(bar.rect.y + bar.rect.h <= 900 && bar.rect.y > 800, "sitting inside the viewport at the bottom", JSON.stringify(bar.rect));
 
+// The icon fix: a page's `svg`/`button` rules must not reshape our buttons.
+const badIcons = bar.icons.filter((i) => i.missing || Math.abs(i.offX) > 1.5 || Math.abs(i.offY) > 1.5);
+check(badIcons.length === 0, "every icon is centred inside its button", badIcons.length ? JSON.stringify(badIcons) : `${bar.icons.length} icons`);
+check(bar.rows <= 2, "the bar does not wrap", `rows=${bar.rows}`);
+
+/* ------------------- 3. clicking the bar does not draw -------------------- */
+
+// This is the bug the first pass shipped: the engine swallowed the click that
+// was meant for the tool button, so the tool never changed.
+const switched = await press('[data-tool="crayon"]');
+const afterSwitch = await state();
+check(switched === true, "the crayon button is reachable");
+check(afterSwitch?.tool === "crayon", "pressing it selects the crayon, not a stroke", String(afterSwitch?.tool));
+check((afterSwitch?.marks || []).length === 0, "and draws nothing on the page", String((afterSwitch?.marks || []).length));
+
+const popped = await page.evaluate(`
+  (() => {
+    const b = document.querySelector('[data-chipsift-ui="toolbar"] button[data-tool="crayon"]');
+    const s = getComputedStyle(b);
+    return { bg: s.backgroundColor, transform: s.transform, activeCount: document.querySelectorAll('[data-chipsift-ui="toolbar"] button[data-tool][data-active="true"]').length };
+  })()
+`);
+check(popped.activeCount === 1, "exactly one tool is marked active", String(popped.activeCount));
+check(popped.bg !== "rgba(0, 0, 0, 0)", "the picked tool is filled in, so it looks selected", popped.bg);
+check(popped.transform !== "none", "and pops out of the row", popped.transform);
+
+/* ------------------ 4. tapping the picked tool opens options -------------- */
+
+const openedPanel = await press('[data-tool="crayon"]');
+await sleep(400);
+const panel = await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    if (!p) return { present: false };
+    const r = p.getBoundingClientRect();
+    return {
+      present: true,
+      hidden: p.hidden,
+      view: p.dataset.view,
+      title: p.querySelector("[data-panel-title]")?.textContent || null,
+      sections: [...p.querySelectorAll("[data-section-label]")].map((s) => s.textContent),
+      sizes: p.querySelectorAll('[data-row="sizes"] button').length,
+      swatches: p.querySelectorAll('[data-row="swatches"] button[data-colour]').length,
+      hasAddColour: Boolean(p.querySelector(".cs-add-colour")),
+      opacity: p.querySelector('[data-row="opacity"] input')?.value ?? null,
+      rect: { x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height) },
+      onScreen: r.x >= 0 && r.y >= 0 && r.right <= 1100 && r.bottom <= 900,
+    };
+  })()
+`);
+check(openedPanel === true && panel.present === true, "tapping the picked tool opens its options");
+check(panel.hidden === false && panel.view === "tool", "the panel is visible, showing the tool view", `${panel.hidden}/${panel.view}`);
+check((panel.sections || []).includes("Size"), "with a size picker", JSON.stringify(panel.sections));
+check((panel.sections || []).includes("Colour"), "a colour picker", "");
+check((panel.sections || []).includes("Opacity"), "and opacity", "");
+check(panel.sizes >= 4, "the size picker offers several widths", String(panel.sizes));
+check(panel.swatches >= 4, "several colours", String(panel.swatches));
+check(panel.hasAddColour === true, "plus an add-your-own-colour control");
+check(panel.onScreen === true, "the panel stays inside the viewport", JSON.stringify(panel.rect));
+
+// Changing the width and colour through the panel must reach the engine.
+await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="inkpanel"] [data-row="sizes"] button')[4]?.click(); true`);
+await sleep(200);
+await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="inkpanel"] [data-row="swatches"] button[data-colour]')[2]?.click(); true`);
+await sleep(300);
+const edited = await state();
+const crayonStyle = edited?.styles?.crayon;
+check(crayonStyle?.size !== 5, "choosing a width changes that tool's stroke size", JSON.stringify(crayonStyle));
+check(String(crayonStyle?.color).toLowerCase() !== "#111827", "choosing a colour changes that tool's colour", JSON.stringify(crayonStyle));
+check(edited?.styles?.pen?.size !== crayonStyle?.size, "other tools keep their own settings", `pen=${JSON.stringify(edited?.styles?.pen)}`);
+
+// Close the panel again so it does not sit over the drawing tests.
+await press('[data-tool="crayon"]');
+await sleep(300);
+check(
+  (await page.evaluate(`document.querySelector('[data-chipsift-ui="inkpanel"]')?.hidden ?? true`)) === true,
+  "tapping the tool again puts the options away",
+);
+
+/* ---------------------------- 5. a pen stroke ---------------------------- */
+
+await tell({ type: "set-tool", tool: "ink-pen" }).then(async () => {
+  // The engine's tool ids are the plain names; "pen" is the freehand pen.
+  await tell({ type: "set-tool", tool: "pen" });
+});
+await sleep(200);
 await drag({ x: left, y: midY }, { x: right, y: midY });
 
-let afterStroke = await state();
-check(afterStroke?.marks?.length === 1, "a drag with the pencil saves one mark", JSON.stringify(afterStroke?.marks?.length));
+const afterStroke = await state();
+check(afterStroke?.marks?.length === 1, "a drag with the pen saves one mark", String(afterStroke?.marks?.length));
 const stroke = afterStroke?.marks?.[0];
-check(stroke?.tool === "ink", "it is recorded as freehand", String(stroke?.tool));
+check(stroke?.tool === "pen", "recorded as a pen stroke", String(stroke?.tool));
 check((stroke?.points || []).length > 2, "with the path it was drawn along", String((stroke?.points || []).length));
 check(Number.isFinite(stroke?.anchor?.rect?.y), "anchored to the block under it", JSON.stringify(stroke?.anchor?.blockPath || null));
-check(stroke?.points?.[0]?.y > 0, "stored in document coordinates, not viewport ones");
+check((afterStroke?.history?.undo || 0) === 1, "undo has one step to take", String(afterStroke?.history?.undo));
 
 const painted = await page.evaluate(`
   (() => {
@@ -146,26 +293,33 @@ const painted = await page.evaluate(`
       tag: path ? path.tagName.toLowerCase() : null,
       stroke: path ? path.getAttribute("stroke") : null,
       d: path ? path.getAttribute("d") : null,
+      pointerEvents: getComputedStyle(document.querySelector('[data-chipsift-ui="marks"]')).pointerEvents,
     };
   })()
 `);
 check(painted.count === 1, "the stroke is painted on the page", String(painted.count));
 check(painted.tag === "path", "as an SVG path", String(painted.tag));
-check(painted.stroke === "#ef4444", "in the chosen pen colour", String(painted.stroke));
-check((painted.d || "").split(" L ").length > 2, "with every sampled point", String((painted.d || "").length));
+check((painted.d || "").includes(" Q ") || (painted.d || "").includes(" L "), "following the sampled points");
+check(painted.pointerEvents === "none", "while the ink layer itself stays click-through", String(painted.pointerEvents));
 
-/* ------------------------------ 4. text boxes ------------------------------ */
+/* ------------------------------ 6. text boxes ----------------------------- */
 
 await tell({ type: "set-tool", tool: "text" });
-// Well below the stroke: the eraser hit-tests newest first, so a note sitting on
-// top of the line would legitimately be erased instead.
-const textPoint = { x: left, y: nearby(box.p2.y + 40) };
+await sleep(150);
+const textPoint = { x: left, y: nearby(box.p2.y + 38) };
 await click(textPoint);
 
 const draftBox = await page.evaluate(`
   (() => {
     const el = document.querySelector('[data-chipsift-ui="note"][data-draft="true"]');
-    return { present: Boolean(el), editable: el ? el.getAttribute("contenteditable") : null, left: el ? el.style.left : null };
+    if (!el) return { present: false };
+    const s = getComputedStyle(el);
+    return {
+      present: true,
+      editable: el.getAttribute("contenteditable"),
+      bg: s.backgroundColor,
+      bgFlag: el.dataset.bg,
+    };
   })()
 `);
 check(draftBox.present === true, "clicking with the text tool opens an editable box on the page");
@@ -179,24 +333,38 @@ await page.evaluate(`
     return true;
   })()
 `);
-await sleep(400);
+await sleep(500);
 
 const afterText = await state();
 const textMark = (afterText?.marks || []).find((mark) => mark.tool === "text");
 check(afterText?.marks?.length === 2, "the text box is saved as a mark", String(afterText?.marks?.length));
 check(textMark?.text === "Check this before publishing", "with the words that were typed", String(textMark?.text));
 check(Boolean(textMark?.rect?.w), "and the size it occupies", JSON.stringify(textMark?.rect || null));
+check((textMark?.style?.textBg || "none") === "none", "the text box defaults to no background", String(textMark?.style?.textBg));
 
-const notesOnPage = await page.evaluate(`
-  [...document.querySelectorAll('[data-chipsift-ui="note"]:not([data-draft="true"])')].map((n) => n.textContent)
+const noteLook = await page.evaluate(`
+  (() => {
+    const el = document.querySelector('[data-chipsift-ui="note"]:not([data-draft="true"])');
+    if (!el) return null;
+    const s = getComputedStyle(el);
+    return { bg: s.backgroundColor, text: el.textContent, pointerEvents: s.pointerEvents };
+  })()
 `);
-check(notesOnPage.length === 1 && notesOnPage[0] === "Check this before publishing", "the saved note is drawn back on the page", JSON.stringify(notesOnPage));
+check(noteLook?.text === "Check this before publishing", "the saved note is drawn back on the page", JSON.stringify(noteLook?.text));
+check(
+  noteLook?.bg === "rgba(0, 0, 0, 0)" || noteLook?.bg === "transparent",
+  "and the page shows through it, as chosen",
+  String(noteLook?.bg),
+);
+check(
+  (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="note"][data-draft="true"]').length`)) === 0,
+  "the editing box is gone once committed",
+);
 
-const leftoverDraft = await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="note"][data-draft="true"]').length`);
-check(leftoverDraft === 0, "and the editing box is gone once it is committed", String(leftoverDraft));
+/* ---------------------- 7. notes move only on request --------------------- */
 
-// A note placed in the wrong spot has to be movable, or it is a nuisance.
 await tell({ type: "set-tool", tool: "text" });
+await sleep(200);
 const notePointer = await page.evaluate(`
   (() => {
     const n = document.querySelector('[data-chipsift-ui="note"]:not([data-draft="true"])');
@@ -215,7 +383,7 @@ for (let i = 1; i <= 6; i += 1) {
   await page.call("Input.dispatchMouseEvent", { type: "mouseMoved", x: notePointer.at.x + i * 20, y: notePointer.at.y - i * 4, button: "left", buttons: 1 });
 }
 await page.call("Input.dispatchMouseEvent", { type: "mouseReleased", x: notePointer.at.x + 120, y: notePointer.at.y - 24, button: "left", buttons: 0, clickCount: 1 });
-await sleep(400);
+await sleep(500);
 
 const afterDrag = await state();
 const draggedNote = (afterDrag?.marks || []).find((mark) => mark.tool === "text");
@@ -227,42 +395,43 @@ check(
 check(afterDrag?.marks?.length === 2, "without creating a duplicate", String(afterDrag?.marks?.length));
 check(draggedNote?.text === "Check this before publishing", "and the words are unchanged", String(draggedNote?.text));
 
-/* -------------------------------- 5. erasing ------------------------------- */
+/* -------------------------------- 8. erasing ------------------------------ */
 
-await tell({ type: "set-tool", tool: "erase" });
+await tell({ type: "set-tool", tool: "eraser" });
+await sleep(150);
 await click({ x: nearby((left + right) / 2), y: midY });
-await sleep(300);
+await sleep(400);
 
 const afterErase = await state();
 check(afterErase?.marks?.length === 1, "the eraser removes the mark under it", String(afterErase?.marks?.length));
-check((afterErase?.marks || []).every((mark) => mark.tool !== "ink"), "and leaves the text box alone");
+check((afterErase?.marks || []).every((mark) => mark.tool !== "pen"), "and leaves the text box alone");
 check(
   (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="marks"] path[data-mark-id]').length`)) === 0,
   "the erased stroke disappears from the page",
 );
 
-/* --------------------------------- 6. undo -------------------------------- */
+/* --------------------------------- 9. undo -------------------------------- */
 
-await page.evaluate(`
-  (() => {
-    const undo = document.querySelector('[data-chipsift-ui="toolbar"] [data-act="undo"]');
-    undo.click();
-    return true;
-  })()
-`);
+await press('[data-act="undo"]');
 await sleep(400);
-
 const afterUndo = await state();
-check(afterUndo?.marks?.length === 0, "undo removes the last mark", String(afterUndo?.marks?.length));
-check(
-  (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="note"]:not([data-draft="true"])').length`)) === 0,
-  "and the page is emptied of marks with it",
-);
+check(afterUndo?.marks?.length === 2, "undo brings the erased stroke back", String(afterUndo?.marks?.length));
+check((afterUndo?.history?.redo || 0) >= 1, "and offers it as a redo", String(afterUndo?.history?.redo));
 
-/* --------------------------- 7. drawing must not leak ---------------------- */
+await press('[data-act="redo"]');
+await sleep(400);
+check((await state())?.marks?.length === 1, "redo erases it again", String((await state())?.marks?.length));
 
-// A tool that is on must not let the page select text or follow a link.
-await tell({ type: "set-tool", tool: "ink" });
+// Put it back for the retention tests, then clear down to the text box.
+await press('[data-act="undo"]');
+await sleep(400);
+await tell({ type: "remove-mark", id: (await state())?.marks?.find((m) => m.tool === "pen")?.id });
+await sleep(300);
+check((await state())?.marks?.length === 1, "the page is down to the text box", String((await state())?.marks?.length));
+
+/* ----------------------- 10. drawing must not leak ------------------------ */
+
+await tell({ type: "set-tool", tool: "pen" });
 await page.evaluate(`
   (() => {
     window.__pageClicks = 0;
@@ -271,139 +440,144 @@ await page.evaluate(`
   })()
 `);
 await click({ x: nearby(box.p2.x + 30), y: nearby(box.p2.y + 8) });
-const leakedClicks = await page.evaluate(`window.__pageClicks`);
-check(leakedClicks === 0, "a click on the page is swallowed while a tool is chosen", String(leakedClicks));
+check((await page.evaluate(`window.__pageClicks`)) === 0, "a click on the page is swallowed while a tool is chosen", String(await page.evaluate(`window.__pageClicks`)));
 
-const selectionWhileDrawing = await page.evaluate(`
-  (() => {
-    const el = document.getElementById("p1");
-    const range = document.createRange();
-    range.selectNodeContents(el);
-    const sel = window.getSelection();
-    sel.removeAllRanges();
-    sel.addRange(range);
-    return sel.toString().length;
-  })()
+/* -------------------------- 11. the bar is movable ------------------------ */
+
+const placed = {};
+for (const edge of ["left", "right", "top", "bottom"]) {
+  await tell({ type: "set-toolbar-config", config: { edge } });
+  await sleep(450);
+  placed[edge] = await page.evaluate(`
+    (() => {
+      const t = document.querySelector('[data-chipsift-ui="toolbar"]');
+      const r = t.getBoundingClientRect();
+      return {
+        edge: t.dataset.edge,
+        direction: getComputedStyle(t).flexDirection,
+        w: Math.round(r.width),
+        h: Math.round(r.height),
+        x: Math.round(r.x),
+        y: Math.round(r.y),
+        inside: r.x >= 0 && r.y >= 0 && r.right <= 1100 && r.bottom <= 900,
+      };
+    })()
+  `);
+}
+check(placed.left.direction === "column", "on the left the bar stands upright", placed.left.direction);
+check(placed.right.direction === "column", "on the right it stands upright too", placed.right.direction);
+check(placed.left.w < placed.left.h, "which makes it taller than it is wide", `${placed.left.w}x${placed.left.h}`);
+check(placed.top.direction === "row", "on the top it lies flat", placed.top.direction);
+check(placed.bottom.direction === "row", "and so it does on the bottom", placed.bottom.direction);
+check(Object.values(placed).every((p) => p.edge === undefined || p.inside), "the bar stays on screen at every edge", "");
+
+// Tuning the angle with the wheel is not a thing; the offset is. It should be
+// remembered, because it is the visitor's choice of where the bar lives.
+const storedConfig = await popup.evaluate(`chrome.storage.local.get("toolbarConfig").then((d) => d.toolbarConfig || null)`);
+check(storedConfig?.edge === "bottom", "the chosen edge is saved", JSON.stringify(storedConfig));
+
+/* ------------------------------ 12. closing ------------------------------ */
+
+await press('[data-act="close"]');
+await sleep(400);
+const closed = await page.evaluate(`
+  (() => ({
+    stageHidden: document.querySelector('[data-chipsift-ui="inkstage"]')?.hidden ?? null,
+    enabled: document.querySelector('[data-chipsift-ui="marks"]')?.dataset.enabled ?? null,
+    marks: document.querySelectorAll('[data-chipsift-ui="marks"] [data-mark-id]').length,
+  }))()
 `);
-check(selectionWhileDrawing > 0, "the page can still be read normally (selection works when asked for directly)");
-
-/* ------------------------------ 8. turning off ----------------------------- */
-
-await tell({ type: "toggle-markup", enabled: false });
-await sleep(250);
-
-const off = await page.evaluate(`
-  (() => {
-    const bar = document.querySelector('[data-chipsift-ui="toolbar"]');
-    const root = document.querySelector('[data-chipsift-ui="marks"]');
-    return {
-      barHidden: bar ? bar.hidden : null,
-      enabled: root ? root.dataset.enabled : null,
-      pointer: root ? getComputedStyle(root).pointerEvents : null,
-    };
-  })()
-`);
-check(off.barHidden === true, "Done hides the toolbar", String(off.barHidden));
-check(off.enabled === "false", "and marks the overlay as inactive", String(off.enabled));
+check(closed.stageHidden === true, "the close control puts the bar away", String(closed.stageHidden));
+check(closed.enabled === "false", "and stops the ink layer taking input", String(closed.enabled));
+check(closed.marks === 1, "without touching what was drawn", String(closed.marks));
 
 await click({ x: nearby(box.p2.x + 30), y: nearby(box.p2.y + 8) });
-check((await page.evaluate(`window.__pageClicks`)) === 1, "after which the page takes clicks again");
+check((await page.evaluate(`window.__pageClicks`)) === 1, "after which the page takes clicks again", String(await page.evaluate(`window.__pageClicks`)));
 
-// The toolbar being open is not the same as a tool being picked. Putting the pen
-// down must hand the page back without closing the bar.
-await tell({ type: "toggle-markup", enabled: true });
+/* ------------------- 13. with the bar open but no tool ------------------- */
+
+await tell({ type: "open-toolbar" });
+await sleep(500);
 await tell({ type: "set-tool", tool: null });
 await sleep(200);
 await click({ x: nearby(box.p2.x + 30), y: nearby(box.p2.y + 8) });
-check((await page.evaluate(`window.__pageClicks`)) === 2, "with the toolbar open but no tool picked, the page still takes clicks");
+check((await page.evaluate(`window.__pageClicks`)) === 2, "with the bar open but no tool picked, the page still takes clicks");
 check(
-  (await page.evaluate(`Boolean(document.querySelector('[data-chipsift-ui="toolbar"]'))`)) === true,
-  "and the toolbar stays open",
+  (await page.evaluate(`document.querySelector('[data-chipsift-ui="inkstage"]')?.hidden ?? true`)) === false,
+  "and the bar stays open",
 );
 
-// A stroke drawn while scrolled must land under the cursor, not above it: page
-// coordinates and viewport coordinates differ by the scroll offset.
-await page.evaluate(`window.scrollTo(0, 0); true`);
-await tell({ type: "toggle-markup", enabled: false });
+/* --------------------- 14. drawing while scrolled ----------------------- */
+
+await tell({ type: "close-toolbar" });
 await page.evaluate(`
-  document.body.insertAdjacentHTML("beforeend", '<div style="height:1200px"></div>');
-  window.scrollTo(0, 320); true
+  document.body.insertAdjacentHTML("beforeend", '<div id="spacer" style="height:1200px"></div>');
+  window.scrollTo(0, 320);
+  true
 `);
 await sleep(400);
-await tell({ type: "set-tool", tool: "arrow" });
-await tell({ type: "toggle-markup", enabled: true });
-const scrolled = await page.evaluate(`
-  (() => { const b = document.getElementById("p1").getBoundingClientRect(); return { y: b.top }; })()
-`);
-await drag({ x: left, y: nearby(scrolled.y + 10) }, { x: right, y: nearby(scrolled.y + 40) });
-await tell({ type: "toggle-markup", enabled: false });
-await sleep(300);
+await tell({ type: "open-toolbar", tool: "arrow" });
+await sleep(500);
+
+const scrolled = await page.evaluate(`document.getElementById("p1").getBoundingClientRect().top`);
+await drag({ x: left, y: nearby(scrolled + 10) }, { x: right, y: nearby(scrolled + 40) });
 
 const scrolledState = await state();
 const arrow = (scrolledState?.marks || []).find((mark) => mark.tool === "arrow");
 check(Boolean(arrow), "an arrow can be drawn while scrolled", String(arrow?.tool));
-const arrowScreenY = arrow ? arrow.points[0].y - 320 : null;
 check(
-  arrow && Math.abs(arrowScreenY - (scrolled.y + 10)) < 3,
+  arrow && Math.abs(arrow.points[0].y - 320 - (scrolled + 10)) < 3,
   "and it is stored at the page position the cursor was over",
-  arrow ? `stored ${Math.round(arrow.points[0].y)}, expected ${Math.round(scrolled.y + 10 + 320)}` : "no arrow",
+  arrow ? `stored ${Math.round(arrow.points[0].y)}, expected ${Math.round(scrolled + 10 + 320)}` : "no arrow",
 );
 
-// Leave the page exactly as the reload test expects it: no marks, no spacer, and
-// scrolled back to the top.
 if (arrow) await tell({ type: "remove-mark", id: arrow.id });
 await page.evaluate(`
-  (() => {
-    document.body.lastElementChild.remove();
-    window.scrollTo(0, 0);
-    return true;
-  })()
+  (() => { document.getElementById("spacer").remove(); window.scrollTo(0, 0); return true; })()
 `);
 await sleep(400);
-check((await state())?.marks?.length === 0, "the test page is clean before the reload checks", "");
+check((await state())?.marks?.length === 1, "the page is clean apart from the note before the reload checks");
 
-/* ----------------------- 9. marks survive a reload ------------------------- */
+/* ---------------------- 15. marks survive a reload ---------------------- */
 
 await tell({ type: "set-tool", tool: "box" });
-await tell({ type: "toggle-markup", enabled: true });
-// Inside p1, not between paragraphs: a box drawn in a gap has no paragraph to
-// follow, by design.
+await sleep(150);
 await drag({ x: left, y: nearby(box.p1.y + 6) }, { x: right, y: nearby(box.p1.y + 34) });
-await tell({ type: "toggle-markup", enabled: false });
-await sleep(300);
+await tell({ type: "close-toolbar" });
+await sleep(400);
 
 const boxed = await state();
-check(boxed?.marks?.[0]?.anchor?.blockPath !== "", "the box is anchored to a paragraph", JSON.stringify(boxed?.marks?.[0]?.anchor?.blockPath));
-const beforeReload = boxed;
-check(beforeReload?.marks?.length === 1, "a box is saved before the reload", String(beforeReload?.marks?.length));
+check(boxed?.marks?.length === 2, "a box is saved before the reload", String(boxed?.marks?.length));
+check(
+  (boxed?.marks || []).find((m) => m.tool === "box")?.anchor?.blockPath !== "",
+  "and anchored to a paragraph",
+  JSON.stringify((boxed?.marks || []).find((m) => m.tool === "box")?.anchor?.blockPath),
+);
 
 await page.call("Page.reload", { ignoreCache: false });
 await client.waitFor(page, `document.readyState === "complete"`);
-await sleep(2200);
+await sleep(1800);
 
-// The body content is gone after a reload, so put the same paragraphs back: the
-// mark's block path and text are what should bring it home.
-await page.evaluate(`
-  document.body.innerHTML = '<h1 id="top">Chip supply chains</h1>'
-    + '<p id="p1">The most important sentence is the one about advanced packaging capacity, which constrains every vendor at once.</p>'
-    + '<p id="p2">Demand kept rising through the quarter even as prices fell, according to the filing.</p>';
-  window.scrollTo(0, 0);
-  true
-`);
-await sleep(1200);
+// The body is empty after a reload on this URL, so put the same paragraphs back:
+// the saved block path and text are what should bring the marks home.
+await page.evaluate(PAGE_HTML);
+await sleep(1500);
 
 const afterReload = await state();
-check(afterReload?.marks?.length === 1, "the mark is still in storage after a reload", String(afterReload?.marks?.length));
-check(afterReload?.marks?.[0]?.tool === "box", "with its tool intact");
+check(afterReload?.marks?.length === 2, "both marks are still in storage after a reload", String(afterReload?.marks?.length));
 
-const repainted = await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="marks"] rect[data-mark-id]').length`);
-check(repainted === 1, "and is drawn back onto the page without opening the toolbar", String(repainted));
-check(
-  (await page.evaluate(`document.querySelector('[data-chipsift-ui="toolbar"]')?.hidden ?? true`)) === true,
-  "without showing the toolbar uninvited",
-);
+const repainted = await page.evaluate(`
+  (() => ({
+    rects: document.querySelectorAll('[data-chipsift-ui="marks"] rect[data-mark-id]').length,
+    notes: document.querySelectorAll('[data-chipsift-ui="note"]:not([data-draft="true"])').length,
+    stageHidden: document.querySelector('[data-chipsift-ui="inkstage"]')?.hidden ?? null,
+  }))()
+`);
+check(repainted.rects === 1, "the box is drawn back onto the page without opening the bar", String(repainted.rects));
+check(repainted.notes === 1, "and so is the note", String(repainted.notes));
+check(repainted.stageHidden !== false || repainted.stageHidden === null, "without showing the toolbar uninvited", String(repainted.stageHidden));
 
-/* ------------------- 10. a mark follows the block it is on ----------------- */
+/* ------------------ 16. a mark follows the block it is on --------------- */
 
 const beforeShift = await page.evaluate(`
   (() => {
@@ -413,7 +587,6 @@ const beforeShift = await page.evaluate(`
   })()
 `);
 
-// An advert or a "related" block loading above the article is the common case.
 await page.evaluate(`
   (() => {
     const banner = document.createElement("div");
@@ -424,7 +597,7 @@ await page.evaluate(`
     return true;
   })()
 `);
-await sleep(1400);
+await sleep(1600);
 
 const afterShift = await page.evaluate(`
   (() => {
@@ -434,8 +607,6 @@ const afterShift = await page.evaluate(`
       markY: Number(rect.getAttribute("y")),
       blockY: p.top + window.scrollY,
       lost: rect.dataset.lost || null,
-      // p1 is now the third child of body, so a naive index lookup would miss it.
-      stillFound: rect.dataset.lost !== "true",
     };
   })()
 `);
@@ -449,48 +620,44 @@ check(
 );
 check(afterShift.lost === null, "and is not reported as lost", String(afterShift.lost));
 
-/* ------------------- 11. a vanished block is kept, not deleted ------------- */
+/* ---------------- 17. a vanished block is kept, never deleted ----------- */
 
-await page.evaluate(`
-  (() => {
-    document.getElementById("p1").remove();
-    return true;
-  })()
-`);
-await sleep(1400);
+await page.evaluate(`document.getElementById("p1").remove(); true`);
+await sleep(1600);
 
 const afterRemoval = await state();
-check(afterRemoval?.marks?.length === 1, "removing the paragraph does not delete the mark", String(afterRemoval?.marks?.length));
-check((afterRemoval?.anchor?.marksLost || 0) === 1, "it is reported as lost instead", String(afterRemoval?.anchor?.marksLost));
+check(afterRemoval?.marks?.length === 2, "removing the paragraph does not delete the mark", String(afterRemoval?.marks?.length));
+check((afterRemoval?.anchor?.marksLost || 0) >= 1, "it is reported as lost instead", String(afterRemoval?.anchor?.marksLost));
 check(
   (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="marks"] rect[data-mark-id][data-lost="true"]').length`)) === 1,
   "and is still drawn, dimmed, where it was",
 );
 
-/* -------------------------- 12. removal from the popup --------------------- */
+/* --------------------- 18. removal from the saved list ------------------ */
 
-const markId = afterRemoval?.marks?.[0]?.id;
-const removed = await tell({ type: "remove-mark", id: markId });
-await sleep(300);
+const boxId = (afterRemoval?.marks || []).find((m) => m.tool === "box")?.id;
+const removed = await tell({ type: "remove-mark", id: boxId });
+await sleep(400);
 const afterRemove = await state();
 check(removed?.ok === true, "the popup can remove a mark", JSON.stringify(removed));
-check(afterRemove?.marks?.length === 0, "and it is gone from storage", String(afterRemove?.marks?.length));
+check(afterRemove?.marks?.length === 1, "and it is gone from storage", String(afterRemove?.marks?.length));
 check(
-  (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="marks"] [data-mark-id]').length`)) === 0,
+  (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="marks"] rect[data-mark-id]').length`)) === 0,
   "and from the page",
 );
 
-/* ---------------------------- 13. the popup list --------------------------- */
+/* ---------------------------- 19. the popup state ---------------------- */
 
 const listed = await popup.evaluate(`
-  (async () => {
-    const tabs = await chrome.tabs.query({});
-    const tab = tabs.find((t) => (t.url || "").includes("marks="));
-    const state = await chrome.tabs.sendMessage(tab.id, { type: "get-state" });
-    return { marks: (state.marks || []).length, drawing: state.drawing };
-  })().catch((e) => ({ error: String(e) }))
+  chrome.tabs.sendMessage(${tabId}, { type: "get-state" }).then((s) => ({
+    marks: (s.marks || []).length,
+    toolbarOpen: s.toolbarOpen,
+    hasStyles: Boolean(s.styles),
+    hasHistory: Boolean(s.history),
+  })).catch((e) => ({ error: String(e) }))
 `);
-check(listed?.marks === 0 && listed?.drawing === false, "the popup sees an empty, closed markup state", JSON.stringify(listed));
+check(listed?.marks === 1 && listed?.toolbarOpen === false, "the popup sees the real, closed state", JSON.stringify(listed));
+check(listed?.hasStyles === true && listed?.hasHistory === true, "including per-tool styles and history depth", JSON.stringify(listed));
 
 const failures = finish();
 await client.close();

@@ -308,10 +308,10 @@ single-page fallback, so `/videos` and the other paths keep working.
 ## The Clips extension
 
 `extensions/chipsift-clip` is **ChipSift Clips**, an unpacked Manifest V3 extension that
-marks up the web like a newspaper: highlight any page, write a note against the passage,
-draw on it with a pencil, and find all of it again on the next visit. Screenshots taken
-with it are listed in the site's Saved panel, which is how a clipped article still has its
-picture after the article is gone.
+marks up the web like a whiteboard: put a floating palette on any page and draw, write,
+highlight and erase on it, then take a croppable screenshot. Everything survives the next
+visit. Screenshots taken with it are listed in the site's Saved panel, which is how a
+clipped article still has its picture after the article is gone.
 
 It is not in a store. To load it:
 
@@ -320,10 +320,21 @@ It is not in a store. To load it:
 3. Choose **Load unpacked** and select `extensions/chipsift-clip`
 4. Pin "ChipSift Clips" to the toolbar
 
-Then select text on any page and pick a colour in the popup, or press `Alt+H` to use the
-last colour. `Mark up this page` puts a toolbar on the page: pencil, arrow, box, text box
-and eraser, in four colours, with undo. `Screenshot` clips the visible tab; `Shots`
-downloads or deletes them.
+The popup offers two things: **Screenshot** and **Mark up this page**. The first freezes the
+tab, dims it and lets you drag a box - the crop behaves like Snipping Tool, with `Enter` to
+save and `Esc` to cancel. The second puts a floating toolbar on the page: pen, pencil,
+crayon, marker, highlighter, arrow, box, text and eraser. `Alt+H` opens that same toolbar
+with the highlighter already picked.
+
+How the toolbar behaves:
+
+- Drag it anywhere, or set its edge in the popup's **Toolbar** panel. Parked on the left or
+  right it stands upright, so the article keeps its width; top and bottom keep it flat.
+- Tapping a tool picks it and pops it out of the row. Tapping it a second time opens that
+  tool's size, colour and opacity panel, the way the iPad Markup bar does it, so the bar
+  stays uncluttered.
+- Text boxes start with no background, so the page shows through. A background colour is an
+  option, not the default.
 
 How it holds together:
 
@@ -337,6 +348,8 @@ How it holds together:
   and the start of its text, so it moves with that paragraph when the article shifts. A
   paragraph that disappears leaves its marks drawn and dimmed, reported as lost, not
   deleted.
+- The screenshot is taken by the page, not the popup, *after* the toolbar has been hidden
+  and a frame has painted. Otherwise the extension's own bar ends up frozen into every clip.
 - Screenshots, highlights and drawings live in the browser profile (`chrome.storage.local`),
   never on a server. They are per-device, not per-account.
 - The site reads the screenshot list through `externally_connectable`, which names only
@@ -349,15 +362,17 @@ the Saved panel's screenshot list.
 Tests run against a real headless browser with the extension loaded:
 
 ```bash
-npm run test:ext              # every suite, ~3 minutes
+npm run test:ext              # every suite, ~6 minutes
 npm run test:ext -- bridge    # only the suites whose name matches
 ```
 
 They need Chrome or Edge installed, and the `bridge` and `saved-panel` suites need the
 deployed site because they use the real origin. `marks` drives the drawing layer with real
-mouse input, so it covers strokes, text boxes, the eraser, undo, reload and drift - but not
-whether drawing *feels* right, which needs a look in a normal window. One known defect:
-`Capture full page` throws, because the manifest never declares `debugger`.
+mouse input, so it covers strokes, text boxes, the eraser, undo, reload, drift and a
+hostile stylesheet; `snip` checks the frozen image pixel by pixel, including that the
+toolbar is *not* in it. What no headless run can settle is whether drawing *feels* right,
+which needs a look in a normal window. One feature is deliberately absent: full-page
+capture, because it would need the `debugger` permission.
 
 ---
 

@@ -218,9 +218,13 @@ function create(options = {}) {
 
     // The highlighter is not ink: it records a text range so the page keeps a
     // real highlight that moves with its paragraph. The drag is only how the
-    // range is chosen.
+    // range is chosen - but it still has to be tracked, so the same move
+    // listener is installed here. Returning without it left the drag with a
+    // single point, and commitHighlight throws those away: the highlighter did
+    // nothing at all.
     if (tool === "highlight") {
       draft = { tool, point, points: [point] };
+      window.addEventListener("pointermove", onPointerMove, true);
       return;
     }
 

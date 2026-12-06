@@ -400,6 +400,85 @@ check(painted.tag === "path", "as an SVG path", String(painted.tag));
 check((painted.d || "").includes(" Q ") || (painted.d || "").includes(" L "), "following the sampled points");
 check(painted.pointerEvents === "none", "while the ink layer itself stays click-through", String(painted.pointerEvents));
 
+/* --------------------- 5b. the highlighter, dragged by hand --------------- */
+
+/*
+ * The highlighter used to do nothing. Its pointerdown branch returned before
+ * installing the move listener, so a drag never collected a second point and
+ * commitHighlight discarded it - silently. Every existing test called
+ * `add-highlight` directly, which is a different code path, so nothing caught
+ * it. This drives the tool the way a person does.
+ */
+const hiliteBox = await page.evaluate(`
+  (() => {
+    const p = document.getElementById("p1");
+    const node = p.firstChild;
+    const text = node.nodeValue;
+    const make = (from, to) => {
+      const r = document.createRange();
+      r.setStart(node, from);
+      r.setEnd(node, to);
+      const rects = [...r.getClientRects()];
+      const b = rects[0];
+      return { x: Math.round(b.x) + 3, y: Math.round(b.y + b.height / 2) };
+    };
+    // Start inside the first words, end inside later ones, both on the line.
+    const startAt = make(0, 3);
+    const endAt = make(40, 44);
+    return { startAt, endAt, line: text.slice(0, 44) };
+  })()
+`);
+
+await tell({ type: "set-tool", tool: "highlight" });
+await sleep(250);
+const beforeHighlight = await state();
+await drag(hiliteBox.startAt, hiliteBox.endAt, 14);
+await sleep(900);
+
+const afterHighlight = await state();
+const newHighlights = (afterHighlight?.highlights || []).length - (beforeHighlight?.highlights || []).length;
+check(newHighlights === 1, "dragging the highlighter over text saves one highlight", String(newHighlights));
+
+const saved = (afterHighlight?.highlights || [])[0];
+check(Boolean(saved?.exact), "it records the words it covered", JSON.stringify(saved?.exact));
+check(
+  hiliteBox.line.includes(String(saved?.exact || "").slice(0, 12)),
+  "and they are the words that were dragged over",
+  `${saved?.exact} vs ${hiliteBox.line}`,
+);
+check((saved?.exact || "").length > 3, "the range is not clipped to a single character", String((saved?.exact || "").length));
+check(saved?.color === "yellow", "with the highlighter's colour", String(saved?.color));
+check(
+  (afterHighlight?.marks || []).length === (beforeHighlight?.marks || []).length,
+  "and no ink stroke is laid down instead",
+  String((afterHighlight?.marks || []).length),
+);
+
+const paintedHighlight = await page.evaluate(`
+  (() => ({
+    yellow: CSS.highlights?.get("chipsift-yellow")?.size ?? 0,
+    names: CSS.highlights ? [...CSS.highlights.keys()] : [],
+  }))()
+`);
+check(paintedHighlight.yellow === 1, "the page paints it", JSON.stringify(paintedHighlight));
+
+// A range that reaches no text must not invent a record.
+const overBlank = await page.evaluate(`
+  (() => {
+    const p = document.getElementById("p2");
+    const b = p.getBoundingClientRect();
+    return { top: Math.round(b.y + b.height + 40), left: 20, right: 220 };
+  })()
+`);
+await drag({ x: overBlank.left, y: overBlank.top }, { x: overBlank.right, y: overBlank.top }, 8);
+await sleep(600);
+const afterBlank = await state();
+check(
+  (afterBlank?.highlights || []).length === (afterHighlight?.highlights || []).length,
+  "dragging over empty space highlights nothing",
+  String((afterBlank?.highlights || []).length),
+);
+
 /* ------------------------------ 6. text boxes ----------------------------- */
 
 await tell({ type: "set-tool", tool: "text" });

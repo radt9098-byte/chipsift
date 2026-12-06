@@ -68,11 +68,12 @@ the same amount. If a paragraph is rewritten or removed the mark stays where it
 was, is drawn dimmed, and is reported as lost - never deleted.
 
 **Highlighting** is a tool, not a separate flow. Pick the highlighter and drag
-over text, which is how a highlighter actually behaves. Marks are painted with
-the CSS Custom Highlight API, which styles text ranges without wrapping them in
-elements, so nothing is added to the page and nothing has to be undone. The
-colour is chosen on the page or in the popup's Toolbar panel; both set the same
-stored preference.
+over text, which is how a highlighter actually behaves. The drag goes through the
+same pointer handling as a pen stroke - it has to, or there is only a single
+point and no range can be built from it. Marks are painted with the CSS Custom
+Highlight API, which styles text ranges without wrapping them in elements, so
+nothing is added to the page and nothing has to be undone. The colour is chosen
+on the page or in the popup's Toolbar panel; both set the same stored preference.
 
 **Finding things again.** A highlight is stored as its text plus ~32 characters
 either side and the block it was in, not as a character offset. On return the page

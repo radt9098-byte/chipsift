@@ -330,11 +330,11 @@ How the toolbar behaves:
 
 - Drag it anywhere, or set its edge in the popup's **Toolbar** panel. Parked on the left or
   right it stands upright, so the article keeps its width; top and bottom keep it flat.
-- Tapping a tool picks it and pops it out of the row. Tapping it a second time opens that
-  tool's size, colour and opacity panel, the way the iPad Markup bar does it, so the bar
-  stays uncluttered.
-- Text boxes start with no background, so the page shows through. A background colour is an
-  option, not the default.
+- Tap a tool to pick it and pop it out of the row; tap the round colour chip for
+  size, colour and opacity. Tapping the picked tool again opens the same panel,
+  the way the iPad Markup bar does it, so the bar stays uncluttered either way.
+- Text boxes start with no background, so the page shows through. A background
+  colour is an option, not the default.
 
 How it holds together:
 

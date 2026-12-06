@@ -42,12 +42,14 @@ into every clip, which was a real bug and is now covered by a pixel test.
 set its edge from the popup's **Toolbar** panel.
 
 - Nine tools: pen, pencil, crayon, marker, highlighter, arrow, box, text, eraser.
+- The round chip after the tools shows the colour you are drawing with. Click it
+  for size, colour and opacity - the palette is one visible click away, not
+  hidden behind a second tap on a tool. The `+` swatch opens the system colour
+  picker, and each tool keeps its own colour.
 - Parked on the left or right the bar stands upright, so the article keeps its
   width. On the top or bottom it lies flat.
-- Tapping a tool picks it and pops it out of the row. Tapping it again opens that
-  tool's **size, colour and opacity** panel - the two-step the iPad Markup bar
-  and Microsoft Whiteboard both use, so the bar itself stays uncluttered. The `+`
-  swatch opens the system colour picker.
+- Tapping a tool picks it and pops it out of the row. Tapping it again opens the
+  same options panel, so both routes reach the settings.
 - Each tool keeps its own style. Pick a fat red crayon once and it stays that way.
 - Text boxes start with **no background**, so the page shows through. A
   background colour is offered, not imposed.

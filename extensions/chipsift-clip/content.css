@@ -261,6 +261,29 @@
   background: rgba(15, 23, 42, 0.1);
 }
 
+/* The colour chip: a dot of the current ink, ringed so it reads as a control
+   rather than a status light. */
+[data-chipsift-ui="toolbar"] [data-act="colour"] {
+  width: 34px !important;
+  height: 34px !important;
+  flex: 0 0 auto;
+  border-radius: 50% !important;
+  margin: 0 1px;
+}
+
+[data-chipsift-ui="toolbar"] [data-colour-dot] {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--swatch, #111827);
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.18);
+}
+
+[data-chipsift-ui="toolbar"] [data-act="colour"]:hover [data-colour-dot] {
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.28), 0 0 0 2px rgba(15, 23, 42, 0.1);
+}
+
 [data-chipsift-ui="toolbar"][data-edge="left"] [data-divider],
 [data-chipsift-ui="toolbar"][data-edge="right"] [data-divider] {
   width: 24px;
@@ -571,7 +594,12 @@
   );
 }
 
-[data-chipsift-ui="inkpanel"] .cs-add-colour {
+/*
+ * The "+" sits inside the swatch row, so the row's own `button` rule (which
+ * paints `var(--swatch)` with a dark fallback) outranks a bare class selector.
+ * Match its specificity to win, otherwise the "+" renders as another ink dot.
+ */
+[data-chipsift-ui="inkpanel"] [data-row="swatches"] .cs-add-colour {
   position: relative;
   background: #fff;
   color: #334155;

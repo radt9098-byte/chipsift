@@ -141,6 +141,32 @@ function create(options) {
     }
     bar.appendChild(tools);
 
+    /*
+     * A colour chip in the bar itself. The swatches live in the tool panel,
+     * which you only reach by tapping the tool that is already picked - too
+     * well hidden. This shows the colour you are drawing with right now and
+     * opens that panel, so the palette is one obvious click away.
+     */
+    const colour = document.createElement("button");
+    colour.type = "button";
+    colour.dataset.act = "colour";
+    colour.title = "Colour, size and opacity";
+    colour.setAttribute("aria-label", "Colour, size and opacity");
+    const dot = document.createElement("span");
+    dot.setAttribute("data-colour-dot", "true");
+    colour.appendChild(dot);
+    colour.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      const active = ink.getTool();
+      // The eraser has no style of its own; fall back to the pen so the click
+      // still lands somewhere useful rather than doing nothing.
+      if (!active || active === "eraser") ink.setTool("pen");
+      openPanel("tool");
+      sync();
+    });
+    bar.appendChild(colour);
+
     const divider = document.createElement("span");
     divider.setAttribute("data-divider", "true");
     bar.appendChild(divider);
@@ -351,7 +377,7 @@ function create(options) {
         button.appendChild(dot);
         button.addEventListener("click", () => {
           ink.setStyle({ size }, active);
-          onStyleChange?.(ink.getStyle(active), active);
+          styleTouched(active);
           renderPanel("tool");
           persist();
         });
@@ -383,7 +409,7 @@ function create(options) {
       button.title = `${size}px`;
       button.addEventListener("click", () => {
         ink.setStyle({ size }, "text");
-        onStyleChange?.(ink.getStyle("text"), "text");
+        styleTouched("text");
         renderPanel("tool");
         persist();
       });
@@ -410,7 +436,7 @@ function create(options) {
     none.textContent = "None";
     none.addEventListener("click", () => {
       ink.setStyle({ textBg: "none" }, "text");
-      onStyleChange?.(ink.getStyle("text"), "text");
+      styleTouched("text");
       renderPanel("tool");
       persist();
     });
@@ -426,7 +452,7 @@ function create(options) {
       button.setAttribute("aria-label", `Background ${colour}`);
       button.addEventListener("click", () => {
         ink.setStyle({ textBg: colour }, "text");
-        onStyleChange?.(ink.getStyle("text"), "text");
+        styleTouched("text");
         renderPanel("tool");
         persist();
       });
@@ -457,7 +483,7 @@ function create(options) {
       button.setAttribute("aria-label", `Colour ${colour}`);
       button.addEventListener("click", () => {
         ink.setStyle({ color: colour }, active);
-        onStyleChange?.(ink.getStyle(active), active);
+        styleTouched(active);
         renderPanel("tool");
         persist();
       });
@@ -479,7 +505,7 @@ function create(options) {
     input.addEventListener("input", () => {
       customColour = input.value;
       ink.setStyle({ color: input.value }, active);
-      onStyleChange?.(ink.getStyle(active), active);
+      styleTouched(active);
       renderPanel("tool");
       persist();
     });
@@ -507,7 +533,7 @@ function create(options) {
       const opacity = Number(input.value) / 100;
       value.textContent = `${input.value}%`;
       ink.setStyle({ opacity }, active);
-      onStyleChange?.(ink.getStyle(active), active);
+      styleTouched(active);
       persist();
     });
     wrap.appendChild(input);
@@ -631,6 +657,18 @@ function create(options) {
     }
   }
 
+  /**
+   * Report a style change and repaint the bar.
+   *
+   * The colour chip in the bar shows the current ink, so a change made in the
+   * panel has to come back through sync() or the chip would keep claiming the
+   * old colour.
+   */
+  function styleTouched(which) {
+    onStyleChange?.(ink.getStyle(which), which);
+    sync();
+  }
+
   function sync() {
     if (!bar) return;
     const active = ink.getTool();
@@ -652,6 +690,18 @@ function create(options) {
     if (panel && !panel.hidden) {
       positionPanel();
     }
+
+    // Keep the colour chip current: it answers "what colour will I draw with"
+    // without opening anything.
+    const chip = bar.querySelector('[data-act="colour"]');
+    const dot = chip?.querySelector("[data-colour-dot]");
+    if (dot) {
+      const shown = active && active !== "eraser" ? ink.getStyle(active) : ink.getStyle("pen");
+      dot.style.setProperty("--swatch", shown?.color || "#111827");
+      // Highlights are translucent by nature; the chip should say so.
+      dot.style.opacity = String(Math.max(0.35, shown?.opacity ?? 1));
+    }
+
     place();
   }
 

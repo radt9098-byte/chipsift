@@ -151,8 +151,12 @@ const bar = await page.evaluate(`
     const icons = [...t.querySelectorAll("button")].map((b) => {
       const svg = b.querySelector("svg");
       const br = b.getBoundingClientRect();
-      if (!svg) return { id: b.dataset.tool || b.dataset.act, missing: true };
-      const sr = svg.getBoundingClientRect();
+      // The colour chip carries a colour dot rather than an icon, so centre
+      // that instead of calling it a missing icon.
+      const dotNode = b.querySelector("[data-colour-dot]");
+      const node = svg || dotNode;
+      if (!node) return { id: b.dataset.tool || b.dataset.act, missing: true };
+      const sr = node.getBoundingClientRect();
       return {
         id: b.dataset.tool || b.dataset.act,
         offX: Math.round(sr.x + sr.width / 2 - (br.x + br.width / 2)),
@@ -181,7 +185,11 @@ check(
   "it offers the nine drawing tools",
   bar.tools.join(","),
 );
-check(bar.actions.join(",") === "undo,redo,settings,close", "plus undo, redo, settings and close", bar.actions.join(","));
+check(
+  bar.actions.join(",") === "colour,undo,redo,settings,close",
+  "plus a colour chip, undo, redo, settings and close",
+  bar.actions.join(","),
+);
 check(bar.active.join(",") === "pen", "with the pen picked first", bar.active.join(","));
 check(bar.edge === "bottom", "parked on the bottom edge by default", bar.edge);
 check(bar.direction === "row", "which makes it a horizontal bar", bar.direction);
@@ -246,7 +254,97 @@ check((panel.sections || []).includes("Opacity"), "and opacity", "");
 check(panel.sizes >= 4, "the size picker offers several widths", String(panel.sizes));
 check(panel.swatches >= 4, "several colours", String(panel.swatches));
 check(panel.hasAddColour === true, "plus an add-your-own-colour control");
+
+// The "+" lives inside the swatch row, whose `button` rule paints every button
+// with the ink colour. A bare class selector lost to it, so the "+" rendered as
+// one more dark dot and the row looked like it had seven colours.
+const addLook = await page.evaluate(`
+  (() => {
+    const add = document.querySelector('[data-chipsift-ui="inkpanel"] .cs-add-colour');
+    const swatch = document.querySelector('[data-chipsift-ui="inkpanel"] [data-row="swatches"] button[data-colour]');
+    if (!add) return { present: false };
+    const s = getComputedStyle(add);
+    const w = getComputedStyle(swatch);
+    return {
+      present: true,
+      bg: s.backgroundColor,
+      text: add.textContent.trim(),
+      ring: s.boxShadow,
+      differsFromSwatch: s.backgroundColor !== w.backgroundColor,
+    };
+  })()
+`);
+check(addLook.present === true, "the add-colour button is in the swatch row");
+check(addLook.text === "+", "it is a plus, not a colour", addLook.text);
+check(
+  addLook.bg === "rgb(255, 255, 255)",
+  "painted white so it reads as a control, not an ink dot",
+  String(addLook.bg),
+);
+check(addLook.differsFromSwatch === true, "and cannot be mistaken for a colour", `${addLook.bg}`);
 check(panel.onScreen === true, "the panel stays inside the viewport", JSON.stringify(panel.rect));
+
+/* ---------------- 4b. the colour chip on the bar itself ------------------- */
+
+// The palette used to be reachable only by tapping the tool that was already
+// picked, which meant nothing on the bar said "colours are here". The chip in
+// the bar shows the current ink and opens the same panel in one click.
+const chip = await page.evaluate(`
+  (() => {
+    const c = document.querySelector('[data-chipsift-ui="toolbar"] [data-act="colour"]');
+    if (!c) return { present: false };
+    const dot = c.querySelector("[data-colour-dot]");
+    const s = dot ? getComputedStyle(dot) : null;
+    const r = c.getBoundingClientRect();
+    return {
+      present: true,
+      dotBg: s ? s.backgroundColor : null,
+      dotSize: s ? [Math.round(parseFloat(s.width)), Math.round(parseFloat(s.height))] : null,
+      title: c.title,
+      onBar: Math.abs(r.y + r.height / 2 - (c.closest('[data-chipsift-ui="toolbar"]').getBoundingClientRect().y + c.closest('[data-chipsift-ui="toolbar"]').getBoundingClientRect().height / 2)) < 40,
+    };
+  })()
+`);
+check(chip.present === true, "the bar carries a colour chip, not just the panel");
+check(
+  chip.dotBg && chip.dotBg !== "rgba(0, 0, 0, 0)",
+  "the chip is filled with the colour you are drawing with",
+  String(chip.dotBg),
+);
+check(/colou?r/i.test(chip.title || ""), "and says what it is for", String(chip.title));
+
+// Close the panel, then reach the palette through the chip alone.
+await press('[data-tool="crayon"]');
+await sleep(300);
+const panelClosed = await page.evaluate(`document.querySelector('[data-chipsift-ui="inkpanel"]')?.hidden ?? null`);
+check(panelClosed === true, "tapping the picked tool again puts the panel away", String(panelClosed));
+
+await press('[data-act="colour"]');
+await sleep(400);
+const viaChip = await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    return {
+      hidden: p?.hidden ?? null,
+      view: p?.dataset.view ?? null,
+      swatches: p?.querySelectorAll('[data-row="swatches"] button[data-colour]').length ?? 0,
+    };
+  })()
+`);
+check(viaChip.hidden === false && viaChip.view === "tool", "the chip opens the colour and size panel", `${viaChip.hidden}/${viaChip.view}`);
+check(viaChip.swatches >= 4, "with the palette in it", String(viaChip.swatches));
+
+// Picking a colour must repaint the chip, so it never lies about the ink.
+await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="inkpanel"] [data-row="swatches"] button[data-colour]')[1]?.click(); true`);
+await sleep(400);
+const chipAfter = await page.evaluate(`
+  (() => {
+    const dot = document.querySelector('[data-chipsift-ui="toolbar"] [data-act="colour"] [data-colour-dot]');
+    const style = window.getComputedStyle(dot);
+    return { bg: style.backgroundColor, switched: style.backgroundColor !== "rgb(17, 24, 39)" };
+  })()
+`);
+check(chipAfter.switched === true, "and the chip repaints when the colour changes", String(chipAfter.bg));
 
 // Changing the width and colour through the panel must reach the engine.
 await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="inkpanel"] [data-row="sizes"] button')[4]?.click(); true`);

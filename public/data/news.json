@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T20:32:57.710Z",
+  "generatedAt": "2026-12-07T02:34:34.697Z",
   "section": "news",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-06T20:32:57.710Z",
-    "day": "2026-12-06"
+    "generatedAt": "2026-12-07T02:34:34.697Z",
+    "day": "2026-12-07"
   },
   "facets": {
     "sources": [
@@ -81,30 +81,34 @@
     "languages": [
       {
         "value": "Python",
-        "count": 33
+        "count": 36
       },
       {
         "value": "TypeScript",
-        "count": 30
+        "count": 27
       },
       {
         "value": "Rust",
-        "count": 23
-      },
-      {
-        "value": "C++",
-        "count": 17
+        "count": 27
       },
       {
         "value": "Go",
-        "count": 13
+        "count": 16
+      },
+      {
+        "value": "C++",
+        "count": 10
       },
       {
         "value": "C",
-        "count": 11
+        "count": 9
       },
       {
         "value": "Unknown",
+        "count": 7
+      },
+      {
+        "value": "Kotlin",
         "count": 5
       },
       {
@@ -112,16 +116,16 @@
         "count": 4
       },
       {
-        "value": "Kotlin",
-        "count": 4
+        "value": "HTML",
+        "count": 2
       },
       {
-        "value": "HTML",
-        "count": 3
+        "value": "Java",
+        "count": 2
       },
       {
         "value": "Shell",
-        "count": 2
+        "count": 1
       },
       {
         "value": "HLSL",
@@ -137,10 +141,6 @@
       },
       {
         "value": "Lean",
-        "count": 1
-      },
-      {
-        "value": "PowerShell",
         "count": 1
       }
     ],
@@ -210,11 +210,11 @@
         "count": 1
       },
       {
-        "value": "NVIDIA DLI",
+        "value": "University of Michigan",
         "count": 1
       },
       {
-        "value": "University of Michigan",
+        "value": "NVIDIA DLI",
         "count": 1
       },
       {
@@ -233,27 +233,27 @@
     "tags": [
       {
         "value": "ai",
-        "count": 154
+        "count": 152
       },
       {
         "value": "new",
-        "count": 120
+        "count": 118
       },
       {
         "value": "video",
-        "count": 76
+        "count": 77
       },
       {
         "value": "release",
-        "count": 60
-      },
-      {
-        "value": "mobile",
-        "count": 35
+        "count": 57
       },
       {
         "value": "chips",
-        "count": 35
+        "count": 34
+      },
+      {
+        "value": "mobile",
+        "count": 33
       },
       {
         "value": "devices",
@@ -264,36 +264,36 @@
         "count": 28
       },
       {
-        "value": "hardware",
+        "value": "new-all",
         "count": 24
       },
       {
-        "value": "hackernews",
-        "count": 23
-      },
-      {
-        "value": "new-all",
-        "count": 23
+        "value": "hardware",
+        "count": 24
       },
       {
         "value": "ml",
         "count": 23
       },
       {
-        "value": "gaming",
+        "value": "hackernews",
         "count": 22
       },
       {
+        "value": "active-popular",
+        "count": 21
+      },
+      {
         "value": "linux",
-        "count": 20
+        "count": 19
+      },
+      {
+        "value": "gaming",
+        "count": 19
       },
       {
         "value": "security",
-        "count": 20
-      },
-      {
-        "value": "active-popular",
-        "count": 20
+        "count": 18
       },
       {
         "value": "python",
@@ -305,18 +305,18 @@
       },
       {
         "value": "cpu",
-        "count": 13
+        "count": 12
       },
       {
-        "value": "web",
-        "count": 13
+        "value": "datacenter",
+        "count": 12
       },
       {
         "value": "dev",
         "count": 12
       },
       {
-        "value": "datacenter",
+        "value": "web",
         "count": 11
       },
       {
@@ -328,24 +328,24 @@
         "count": 10
       },
       {
+        "value": "semiconductors",
+        "count": 9
+      },
+      {
         "value": "cs",
         "count": 9
+      },
+      {
+        "value": "laptops",
+        "count": 8
       },
       {
         "value": "research",
         "count": 8
       },
       {
-        "value": "semiconductors",
-        "count": 8
-      },
-      {
         "value": "data",
         "count": 8
-      },
-      {
-        "value": "laptops",
-        "count": 7
       },
       {
         "value": "maker",
@@ -364,19 +364,15 @@
         "count": 5
       },
       {
-        "value": "gamedev",
-        "count": 5
-      },
-      {
         "value": "regulation",
         "count": 4
       },
       {
-        "value": "webdev",
+        "value": "gamedev",
         "count": 4
       },
       {
-        "value": "rust",
+        "value": "startup",
         "count": 3
       },
       {
@@ -390,6 +386,10 @@
       {
         "value": "machinelearning",
         "count": 3
+      },
+      {
+        "value": "pytorch",
+        "count": 3
       }
     ],
     "levels": [
@@ -401,12 +401,12 @@
   "items": [
     {
       "id": "679090268ec6",
-      "title": "LLM UI Smells and How to Avoid Them",
+      "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "457 points and 209 comments on Hacker News. Source: gist.github.com",
+      "summary": "766 points and 283 comments on Hacker News. Source: gist.github.com",
       "image": "",
       "publishedAt": "2026-12-06T13:36:11.000Z",
       "category": "news",
@@ -421,16 +421,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
       "stats": {
-        "points": 457,
-        "comments": 209
+        "points": 766,
+        "comments": 283
       },
-      "rank": 1.496,
+      "rank": 1.506,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.808,
-        "hnPoints": 457,
-        "hn": 0.532,
+        "recency": 0.774,
+        "hnPoints": 766,
+        "hn": 0.577,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -444,7 +444,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "425 points and 358 comments on Hacker News. Source: potluria.com",
+      "summary": "529 points and 418 comments on Hacker News. Source: potluria.com",
       "image": "",
       "publishedAt": "2026-12-06T12:32:50.000Z",
       "category": "news",
@@ -458,16 +458,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50783316",
       "stats": {
-        "points": 425,
-        "comments": 358
+        "points": 529,
+        "comments": 418
       },
-      "rank": 1.483,
+      "rank": 1.468,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.802,
-        "hnPoints": 425,
-        "hn": 0.526,
+        "recency": 0.768,
+        "hnPoints": 529,
+        "hn": 0.545,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -495,15 +495,15 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
       "stats": {
-        "points": 1209,
-        "comments": 806
+        "points": 1222,
+        "comments": 816
       },
-      "rank": 1.47,
+      "rank": 1.441,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.699,
-        "hnPoints": 1209,
+        "recency": 0.669,
+        "hnPoints": 1222,
         "hn": 0.617,
         "presentation": 0.08,
         "preprint": 0,
@@ -512,36 +512,36 @@
       "section": "news"
     },
     {
-      "id": "7c4911205a24",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "id": "e0db12eaf03c",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "292 points and 157 comments on Hacker News. Source: twitter.com",
+      "summary": "157 points and 39 comments on Hacker News. Source: twitter.com",
       "image": "",
-      "publishedAt": "2026-12-06T14:46:23.000Z",
+      "publishedAt": "2026-12-06T22:53:09.000Z",
       "category": "news",
-      "categoryConfidence": 0.83,
-      "categorySignal": 2.95,
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.95,
       "tags": [
         "hackernews"
       ],
-      "author": "Noaidi",
+      "author": "bennydog224",
       "score": 1.5,
       "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
       "stats": {
-        "points": 292,
-        "comments": 157
+        "points": 157,
+        "comments": 39
       },
-      "rank": 1.464,
+      "rank": 1.422,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.815,
-        "hnPoints": 292,
-        "hn": 0.493,
+        "recency": 0.828,
+        "hnPoints": 157,
+        "hn": 0.44,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -555,7 +555,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "385 points and 130 comments on Hacker News. Source: github.com",
+      "summary": "412 points and 159 comments on Hacker News. Source: github.com",
       "image": "",
       "publishedAt": "2026-12-06T05:37:18.000Z",
       "category": "news",
@@ -569,16 +569,54 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50781297",
       "stats": {
-        "points": 385,
-        "comments": 130
+        "points": 412,
+        "comments": 159
       },
-      "rank": 1.435,
+      "rank": 1.409,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.763,
-        "hnPoints": 385,
-        "hn": 0.517,
+        "recency": 0.731,
+        "hnPoints": 412,
+        "hn": 0.523,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "news"
+    },
+    {
+      "id": "8140540c9c0a",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "155 points and 126 comments on Hacker News. Source: reuters.com",
+      "image": "",
+      "publishedAt": "2026-12-06T20:29:13.000Z",
+      "category": "news",
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.95,
+      "tags": [
+        "hackernews",
+        "ai"
+      ],
+      "author": "m-hodges",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
+      "stats": {
+        "points": 155,
+        "comments": 126
+      },
+      "rank": 1.407,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.813,
+        "hnPoints": 155,
+        "hn": 0.439,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -592,7 +630,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "387 points and 118 comments on Hacker News. Source: microsoft.ai",
+      "summary": "410 points and 123 comments on Hacker News. Source: microsoft.ai",
       "image": "",
       "publishedAt": "2026-12-06T04:03:56.000Z",
       "category": "news",
@@ -607,16 +645,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50780836",
       "stats": {
-        "points": 387,
-        "comments": 118
+        "points": 410,
+        "comments": 123
       },
-      "rank": 1.427,
+      "rank": 1.4,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.755,
-        "hnPoints": 387,
-        "hn": 0.518,
+        "recency": 0.722,
+        "hnPoints": 410,
+        "hn": 0.523,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -630,7 +668,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "476 points and 161 comments on Hacker News. Source: mistral.ai",
+      "summary": "482 points and 161 comments on Hacker News. Source: mistral.ai",
       "image": "",
       "publishedAt": "2026-12-05T15:38:36.000Z",
       "category": "news",
@@ -645,16 +683,54 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
       "stats": {
-        "points": 476,
+        "points": 482,
         "comments": 161
       },
-      "rank": 1.381,
+      "rank": 1.352,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.69,
-        "hnPoints": 476,
-        "hn": 0.536,
+        "recency": 0.661,
+        "hnPoints": 482,
+        "hn": 0.537,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "news"
+    },
+    {
+      "id": "c4f9259c8279",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "71 points and 12 comments on Hacker News. Source: vectoral.com",
+      "image": "",
+      "publishedAt": "2026-12-06T20:02:17.000Z",
+      "category": "news",
+      "categoryConfidence": 0.83,
+      "categorySignal": 2.95,
+      "tags": [
+        "hackernews",
+        "ai"
+      ],
+      "author": "konnora",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
+      "stats": {
+        "points": 71,
+        "comments": 12
+      },
+      "rank": 1.337,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.811,
+        "hnPoints": 71,
+        "hn": 0.371,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -668,7 +744,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "123 points and 80 comments on Hacker News. Source: ghollbeck.github.io",
+      "summary": "127 points and 83 comments on Hacker News. Source: ghollbeck.github.io",
       "image": "",
       "publishedAt": "2026-12-06T00:06:27.000Z",
       "category": "news",
@@ -683,16 +759,53 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
       "stats": {
-        "points": 123,
-        "comments": 80
+        "points": 127,
+        "comments": 83
       },
-      "rank": 1.307,
+      "rank": 1.279,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.733,
-        "hnPoints": 123,
-        "hn": 0.419,
+        "recency": 0.702,
+        "hnPoints": 127,
+        "hn": 0.421,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "news"
+    },
+    {
+      "id": "98abda0f3ede",
+      "title": "Science fiction for people who hate science fiction",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "151 points and 259 comments on Hacker News. Source: classicsofsciencefiction.com",
+      "image": "",
+      "publishedAt": "2026-12-05T21:10:19.000Z",
+      "category": "news",
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.95,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "rdmuser",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50777858",
+      "stats": {
+        "points": 151,
+        "comments": 259
+      },
+      "rank": 1.279,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.687,
+        "hnPoints": 151,
+        "hn": 0.436,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -706,7 +819,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "105 points and 35 comments on Hacker News. Source: hazyresearch.stanford.edu",
+      "summary": "109 points and 35 comments on Hacker News. Source: hazyresearch.stanford.edu",
       "image": "",
       "publishedAt": "2026-12-06T02:30:00.000Z",
       "category": "news",
@@ -721,16 +834,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
       "stats": {
-        "points": 105,
+        "points": 109,
         "comments": 35
       },
-      "rank": 1.306,
+      "rank": 1.278,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.746,
-        "hnPoints": 105,
-        "hn": 0.405,
+        "recency": 0.714,
+        "hnPoints": 109,
+        "hn": 0.408,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -738,36 +851,37 @@
       "section": "news"
     },
     {
-      "id": "98abda0f3ede",
-      "title": "Science fiction for people who hate science fiction",
-      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "id": "41fb29bdc426",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "143 points and 248 comments on Hacker News. Source: classicsofsciencefiction.com",
+      "summary": "717 points and 485 comments on Hacker News. Source: noemamag.com",
       "image": "",
-      "publishedAt": "2026-12-05T21:10:19.000Z",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
       "category": "news",
       "categoryConfidence": 0.78,
       "categorySignal": 1.95,
       "tags": [
-        "hackernews"
+        "hackernews",
+        "ai"
       ],
-      "author": "rdmuser",
+      "author": "theanonymousone",
       "score": 1.5,
       "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50777858",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
       "stats": {
-        "points": 143,
-        "comments": 248
+        "points": 717,
+        "comments": 485
       },
-      "rank": 1.305,
+      "rank": 1.25,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.718,
-        "hnPoints": 143,
-        "hn": 0.432,
+        "recency": 0.523,
+        "hnPoints": 717,
+        "hn": 0.571,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -781,7 +895,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "148 points and 60 comments on Hacker News. Source: journals.sagepub.com",
+      "summary": "152 points and 69 comments on Hacker News. Source: journals.sagepub.com",
       "image": "",
       "publishedAt": "2026-12-05T14:23:49.000Z",
       "category": "news",
@@ -797,16 +911,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
       "stats": {
-        "points": 148,
-        "comments": 60
+        "points": 152,
+        "comments": 69
       },
-      "rank": 1.273,
+      "rank": 1.247,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.684,
-        "hnPoints": 148,
-        "hn": 0.435,
+        "recency": 0.655,
+        "hnPoints": 152,
+        "hn": 0.437,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -814,77 +928,101 @@
       "section": "news"
     },
     {
-      "id": "41fb29bdc426",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "713 points and 481 comments on Hacker News. Source: noemamag.com",
-      "image": "",
-      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "id": "add65a8bf7dd",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "sourceKind": "rss",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-07T01:05:21.000Z",
       "category": "news",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.95,
-      "tags": [
-        "hackernews",
-        "ai"
-      ],
-      "author": "theanonymousone",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
-      "stats": {
-        "points": 713,
-        "comments": 481
-      },
-      "rank": 1.272,
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Terrence O’Brien",
+      "score": 1.15,
+      "site": "https://www.theverge.com",
+      "rank": 1.063,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.547,
-        "hnPoints": 713,
-        "hn": 0.571,
-        "presentation": 0.08,
+        "recency": 0.841,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.075
+        "editorial": 0.022
       },
       "section": "news"
     },
     {
-      "id": "20603e514075",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
+      "id": "1f2ee533bbd2",
+      "title": "OpenAI trails internal targets in year-end push to increase revenue",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "133 points and 59 comments on Hacker News. Source: github.com",
+      "summary": "https://archive.is/VyJrr Related: OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day - https://news.ycombinator.com/item?id=50784182 - Dec 2026 (175 comments)",
       "image": "",
-      "publishedAt": "2026-12-05T13:06:08.000Z",
+      "publishedAt": "2026-12-04T11:26:34.000Z",
       "category": "news",
-      "categoryConfidence": 0.63,
-      "categorySignal": 2.95,
+      "categoryConfidence": 0.84,
+      "categorySignal": 3.3,
       "tags": [
         "hackernews"
       ],
-      "author": "tosh",
-      "score": 1.5,
+      "author": "vinayakborkar",
+      "score": 1.4878093311876457,
       "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50759372",
       "stats": {
-        "points": 133,
-        "comments": 59
+        "points": 57,
+        "comments": 54
       },
-      "rank": 1.258,
+      "rank": 1.045,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.677,
-        "hnPoints": 133,
-        "hn": 0.425,
+        "recency": 0.539,
+        "hnPoints": 57,
+        "hn": 0.353,
         "presentation": 0.08,
         "preprint": 0,
-        "editorial": 0.075
+        "editorial": 0.073
+      },
+      "section": "news"
+    },
+    {
+      "id": "73df366c7af7",
+      "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+      "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+      "source": "The Register",
+      "sourceId": "theregister",
+      "sourceKind": "rss",
+      "summary": "PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!",
+      "image": "https://image.theregister.com/?imageId=241566&width=800",
+      "publishedAt": "2026-12-07T00:32:33.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 2,
+      "tags": [
+        "ai"
+      ],
+      "author": "Simon Sharwood",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 1.035,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.838,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "news"
     },
@@ -907,11 +1045,11 @@
       "author": "Terrence O’Brien",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 1.064,
+      "rank": 1.028,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.842,
+        "recency": 0.806,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -937,11 +1075,11 @@
       "author": "Terrence O’Brien",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 1.06,
+      "rank": 1.024,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.837,
+        "recency": 0.801,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -967,16 +1105,46 @@
       "author": "Jennifer Ouellette",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 1.049,
+      "rank": 1.014,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.831,
+        "recency": 0.796,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.018
+      },
+      "section": "news"
+    },
+    {
+      "id": "18905641c235",
+      "title": "Apple TV’s Masterclass Satire Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
+      "url": "https://www.polygon.com/apple-the-studio-missing-reel-worst-episode/",
+      "source": "Polygon",
+      "sourceId": "polygon",
+      "sourceKind": "rss",
+      "summary": "The Studio’s “The Missing Reel” turns Hollywood panic into sharp satire, showing why even the Apple TV comedy’s weakest episode is worth revisiting.",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-studio-missing-reel.jpg",
+      "publishedAt": "2026-12-06T21:00:18.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Sam Nelson",
+      "score": 0.98,
+      "site": "https://www.polygon.com ",
+      "rank": 1.013,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.816,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "news"
     },
@@ -999,16 +1167,48 @@
       "author": "Terrence O’Brien",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 1.047,
+      "rank": 1.012,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.825,
+        "recency": 0.79,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
+      },
+      "section": "news"
+    },
+    {
+      "id": "609ec6f75cf9",
+      "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026",
+      "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
+      "source": "TechPowerUp",
+      "sourceId": "techpowerup",
+      "sourceKind": "rss",
+      "summary": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performance visualization to explore emerging...",
+      "image": "https://www.techpowerup.com/img/KqsDvFynQ6RbESIu.jpg",
+      "publishedAt": "2026-12-06T21:04:15.000Z",
+      "category": "news",
+      "categoryConfidence": 0.83,
+      "categorySignal": 2.95,
+      "tags": [
+        "ai"
+      ],
+      "author": "btarunr",
+      "score": 0.95,
+      "site": "https://www.techpowerup.com",
+      "rank": 1.009,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.817,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.008
       },
       "section": "news"
     },
@@ -1031,11 +1231,11 @@
       "author": "Renato Losio",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 1.044,
+      "rank": 1.008,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.847,
+        "recency": 0.811,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1061,11 +1261,11 @@
       "author": "Brian VanHooker",
       "score": 0.98,
       "site": "https://www.polygon.com ",
-      "rank": 1.044,
+      "rank": 1.008,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.847,
+        "recency": 0.811,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1091,11 +1291,11 @@
       "author": "Terry Terrones",
       "score": 0.98,
       "site": "https://www.polygon.com ",
-      "rank": 1.032,
+      "rank": 0.996,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.835,
+        "recency": 0.799,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1121,11 +1321,11 @@
       "author": "Tomas Franzese",
       "score": 0.98,
       "site": "https://www.polygon.com ",
-      "rank": 1.029,
+      "rank": 0.994,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.832,
+        "recency": 0.797,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1151,76 +1351,16 @@
       "author": "Emma Roth",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 1.027,
+      "rank": 0.993,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.805,
+        "recency": 0.771,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
-      },
-      "section": "news"
-    },
-    {
-      "id": "5e8a60c917a2",
-      "title": "Disney's Latest Flop Had A Troubled Final Year Of Production",
-      "url": "https://www.polygon.com/hexed-troubled-production/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "sourceKind": "rss",
-      "summary": "Around 80 percent of Disney's Hexed was reportedly reworked earlier this year",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/queen-celeste-holds-a-sparkling-ball-of-magic-in-hexed.jpg",
-      "publishedAt": "2026-12-06T16:31:38.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Tomas Franzese",
-      "score": 0.98,
-      "site": "https://www.polygon.com ",
-      "rank": 1.023,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.826,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "news"
-    },
-    {
-      "id": "e752a25b060d",
-      "title": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
-      "url": "https://www.polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "sourceKind": "rss",
-      "summary": "Matt Dinniman's hit LitRPG series keeps raising the stakes, but which Dungeon Crawler Carl book ranks highest?",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeon-crawler-carl.jpg",
-      "publishedAt": "2026-12-06T13:08:18.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Ryan Epps",
-      "score": 0.98,
-      "site": "https://www.polygon.com ",
-      "rank": 1.003,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.806,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "news"
     },
@@ -1243,11 +1383,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 1,
+      "rank": 0.966,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.8,
+        "recency": 0.766,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1275,11 +1415,11 @@
       "author": "Reece Rogers",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.999,
+      "rank": 0.965,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.799,
+        "recency": 0.765,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1307,11 +1447,11 @@
       "author": "Rick Lane",
       "score": 1,
       "site": "https://www.pcgamer.com/rss/",
-      "rank": 0.997,
+      "rank": 0.963,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.797,
+        "recency": 0.763,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1337,11 +1477,11 @@
       "author": "Kat Merck",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.996,
+      "rank": 0.962,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.796,
+        "recency": 0.762,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1369,11 +1509,11 @@
       "author": "Liam Proven",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.995,
+      "rank": 0.961,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.798,
+        "recency": 0.764,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1399,11 +1539,11 @@
       "author": "Perri Thaler",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.991,
+      "rank": 0.957,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.791,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1429,11 +1569,11 @@
       "author": "Neel Dhanesha",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.988,
+      "rank": 0.954,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.788,
+        "recency": 0.754,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1459,16 +1599,53 @@
       "author": "Terrence O’Brien",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 0.949,
+      "rank": 0.918,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.726,
+        "recency": 0.695,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
+      },
+      "section": "news"
+    },
+    {
+      "id": "76f41726d912",
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "137 points and 13 comments on Hacker News. Source: github.com",
+      "image": "",
+      "publishedAt": "2026-12-01T16:59:41.000Z",
+      "category": "news",
+      "categoryConfidence": 0.3,
+      "categorySignal": 0.65,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "tingletech",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50717499",
+      "stats": {
+        "points": 137,
+        "comments": 13
+      },
+      "rank": 0.916,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.333,
+        "hnPoints": 137,
+        "hn": 0.428,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
       },
       "section": "news"
     },
@@ -1489,11 +1666,11 @@
       "author": "Terrence O’Brien",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 0.939,
+      "rank": 0.909,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.717,
+        "recency": 0.686,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1503,29 +1680,30 @@
       "section": "news"
     },
     {
-      "id": "fde52b564f7b",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "id": "aac6ce1887e8",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
       "sourceKind": "rss",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "image": "",
-      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
       "category": "news",
       "categoryConfidence": 1,
-      "categorySignal": 0,
+      "categorySignal": 4,
       "tags": [
-        "gpu"
+        "ai",
+        "startup"
       ],
-      "author": "Anthony Ha",
+      "author": "Jagmeet Singh",
       "score": 1.05,
       "site": "https://techcrunch.com/",
-      "rank": 0.937,
+      "rank": 0.908,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.85,
+        "recency": 0.821,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1554,11 +1732,11 @@
       "author": "Terrence O’Brien",
       "score": 1.15,
       "site": "https://www.theverge.com",
-      "rank": 0.934,
+      "rank": 0.903,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.711,
+        "recency": 0.681,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1584,11 +1762,11 @@
       "author": "Stephen Clark",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.932,
+      "rank": 0.902,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.714,
+        "recency": 0.684,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1598,71 +1776,34 @@
       "section": "news"
     },
     {
-      "id": "76f41726d912",
-      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "url": "https://github.com/baidu/Unlimited-SVG/",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "130 points and 11 comments on Hacker News. Source: github.com",
-      "image": "",
-      "publishedAt": "2026-12-01T16:59:41.000Z",
-      "category": "news",
-      "categoryConfidence": 0.3,
-      "categorySignal": 0.65,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "tingletech",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50717499",
-      "stats": {
-        "points": 130,
-        "comments": 11
-      },
-      "rank": 0.927,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.348,
-        "hnPoints": 130,
-        "hn": 0.423,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.075
-      },
-      "section": "news"
-    },
-    {
-      "id": "609ec6f75cf9",
-      "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026",
-      "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
-      "source": "TechPowerUp",
-      "sourceId": "techpowerup",
+      "id": "fde52b564f7b",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
       "sourceKind": "rss",
-      "summary": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local AI computing and high-performance visualization to explore emerging...",
-      "image": "https://www.techpowerup.com/img/KqsDvFynQ6RbESIu.jpg",
-      "publishedAt": "2026-12-05T23:33:59.000Z",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "image": "",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
       "category": "news",
-      "categoryConfidence": 0.83,
-      "categorySignal": 2.95,
+      "categoryConfidence": 1,
+      "categorySignal": 0,
       "tags": [
-        "ai"
+        "gpu"
       ],
-      "author": "btarunr",
-      "score": 0.95,
-      "site": "https://www.techpowerup.com",
-      "rank": 0.923,
+      "author": "Anthony Ha",
+      "score": 1.05,
+      "site": "https://techcrunch.com/",
+      "rank": 0.901,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.731,
+        "recency": 0.813,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.2,
+        "presentation": 0.08,
         "preprint": 0,
-        "editorial": -0.008
+        "editorial": 0.008
       },
       "section": "news"
     },
@@ -1685,46 +1826,16 @@
       "author": "Kirsten Korosec",
       "score": 1.05,
       "site": "https://techcrunch.com/",
-      "rank": 0.916,
+      "rank": 0.881,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.829,
+        "recency": 0.794,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.008
-      },
-      "section": "news"
-    },
-    {
-      "id": "5cb428faf15f",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "sourceKind": "rss",
-      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic...",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Terrence O’Brien",
-      "score": 1.15,
-      "site": "https://www.theverge.com",
-      "rank": 0.914,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.692,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.022
       },
       "section": "news"
     },
@@ -1748,11 +1859,11 @@
       "author": "Anthony Ha",
       "score": 1.05,
       "site": "https://techcrunch.com/",
-      "rank": 0.913,
+      "rank": 0.878,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.826,
+        "recency": 0.791,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1778,11 +1889,11 @@
       "author": "Lauren Forristal",
       "score": 1.05,
       "site": "https://techcrunch.com/",
-      "rank": 0.91,
+      "rank": 0.875,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.823,
+        "recency": 0.788,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1810,11 +1921,11 @@
       "author": "Jason Parham, wired.com",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.89,
+      "rank": 0.861,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.672,
+        "recency": 0.643,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1842,11 +1953,11 @@
       "author": "Arin Waichulis",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.887,
+      "rank": 0.857,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.702,
+        "recency": 0.672,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1875,11 +1986,11 @@
       "author": "Naomi Fitter",
       "score": 1.02,
       "site": "https://spectrum.ieee.org/",
-      "rank": 0.885,
+      "rank": 0.856,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.682,
+        "recency": 0.653,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1907,16 +2018,53 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.883,
+      "rank": 0.854,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.675,
+        "recency": 0.647,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "news"
+    },
+    {
+      "id": "3c9fd8e11f41",
+      "title": "Two-Photon Mesoscope",
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "98 points and 9 comments on Hacker News. Source: github.com",
+      "image": "",
+      "publishedAt": "2026-12-02T10:05:16.000Z",
+      "category": "news",
+      "categoryConfidence": 0.3,
+      "categorySignal": 0.65,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "tobr",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50727227",
+      "stats": {
+        "points": 98,
+        "comments": 9
+      },
+      "rank": 0.851,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.377,
+        "hnPoints": 98,
+        "hn": 0.399,
+        "presentation": 0,
+        "preprint": 0,
+        "editorial": 0.075
       },
       "section": "news"
     },
@@ -1939,11 +2087,11 @@
       "author": "Richard Speed",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.879,
+      "rank": 0.85,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.682,
+        "recency": 0.653,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1971,11 +2119,103 @@
       "author": "Lily Hay Newman",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.877,
+      "rank": 0.848,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.677,
+        "recency": 0.648,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "news"
+    },
+    {
+      "id": "2c9e7211c230",
+      "title": "In-flight entertainment chickens out halfway to Doha",
+      "url": "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332",
+      "source": "The Register",
+      "sourceId": "theregister",
+      "sourceKind": "rss",
+      "summary": "Seatback game has merely 'stopped,' which sounds much better than crashing at 38,000 feet",
+      "image": "https://image.theregister.com/?imageId=5314336&width=800",
+      "publishedAt": "2026-12-05T12:33:00.000Z",
+      "category": "news",
+      "categoryConfidence": 0.52,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Richard Speed",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 0.843,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.646,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "news"
+    },
+    {
+      "id": "d6c4cd5fccf6",
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+      "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+      "source": "Wired",
+      "sourceId": "wired",
+      "sourceKind": "rss",
+      "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+      "image": "https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/master/pass/potm2505a%20(1).jpg",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Jorge Garay",
+      "score": 1,
+      "site": "https://www.wired.com",
+      "rank": 0.843,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.643,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "news"
+    },
+    {
+      "id": "0c44b4022b23",
+      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+      "source": "Wired",
+      "sourceId": "wired",
+      "sourceKind": "rss",
+      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+      "image": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/master/pass/Pump%20and%20tubes.png",
+      "publishedAt": "2026-12-05T11:30:00.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 0.7,
+      "tags": [
+        "ai"
+      ],
+      "author": "Jeremy White",
+      "score": 1,
+      "site": "https://www.wired.com",
+      "rank": 0.841,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.641,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2004,106 +2244,14 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.874,
+      "rank": 0.84,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.794,
+        "recency": 0.76,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "news"
-    },
-    {
-      "id": "2c9e7211c230",
-      "title": "In-flight entertainment chickens out halfway to Doha",
-      "url": "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332",
-      "source": "The Register",
-      "sourceId": "theregister",
-      "sourceKind": "rss",
-      "summary": "Seatback game has merely 'stopped,' which sounds much better than crashing at 38,000 feet",
-      "image": "https://image.theregister.com/?imageId=5314336&width=800",
-      "publishedAt": "2026-12-05T12:33:00.000Z",
-      "category": "news",
-      "categoryConfidence": 0.52,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Richard Speed",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.872,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.675,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "news"
-    },
-    {
-      "id": "d6c4cd5fccf6",
-      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-      "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-      "source": "Wired",
-      "sourceId": "wired",
-      "sourceKind": "rss",
-      "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
-      "image": "https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/master/pass/potm2505a%20(1).jpg",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Jorge Garay",
-      "score": 1,
-      "site": "https://www.wired.com",
-      "rank": 0.872,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.672,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "news"
-    },
-    {
-      "id": "0c44b4022b23",
-      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-      "source": "Wired",
-      "sourceId": "wired",
-      "sourceKind": "rss",
-      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
-      "image": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/master/pass/Pump%20and%20tubes.png",
-      "publishedAt": "2026-12-05T11:30:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0.7,
-      "tags": [
-        "ai"
-      ],
-      "author": "Jeremy White",
-      "score": 1,
-      "site": "https://www.wired.com",
-      "rank": 0.87,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.67,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
       },
@@ -2128,11 +2276,11 @@
       "author": "Bradley C",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.868,
+      "rank": 0.839,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.683,
+        "recency": 0.654,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2160,11 +2308,11 @@
       "author": "Jorge Garay",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.867,
+      "rank": 0.839,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.667,
+        "recency": 0.639,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2190,53 +2338,16 @@
       "author": "David Nield",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.865,
+      "rank": 0.836,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.665,
+        "recency": 0.636,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "news"
-    },
-    {
-      "id": "3c9fd8e11f41",
-      "title": "Two-Photon Mesoscope",
-      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "93 points and 9 comments on Hacker News. Source: github.com",
-      "image": "",
-      "publishedAt": "2026-12-02T10:05:16.000Z",
-      "category": "news",
-      "categoryConfidence": 0.3,
-      "categorySignal": 0.65,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "tobr",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50727227",
-      "stats": {
-        "points": 93,
-        "comments": 9
-      },
-      "rank": 0.864,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.394,
-        "hnPoints": 93,
-        "hn": 0.395,
-        "presentation": 0,
-        "preprint": 0,
-        "editorial": 0.075
       },
       "section": "news"
     },
@@ -2257,11 +2368,11 @@
       "author": "Justin Pot",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.862,
+      "rank": 0.834,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.662,
+        "recency": 0.634,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2289,11 +2400,11 @@
       "author": "Carly Page",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.856,
+      "rank": 0.828,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.659,
+        "recency": 0.631,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2319,16 +2430,46 @@
       "author": "Robert Purchese",
       "score": 1.02,
       "site": "https://www.eurogamer.net/feed",
-      "rank": 0.856,
+      "rank": 0.828,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.653,
+        "recency": 0.625,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.003
+      },
+      "section": "news"
+    },
+    {
+      "id": "488cf1041a37",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "sourceKind": "rss",
+      "summary": "This was probably inevitable.",
+      "image": "",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Anthony Ha",
+      "score": 1.05,
+      "site": "https://techcrunch.com/",
+      "rank": 0.824,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.817,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "news"
     },
@@ -2349,11 +2490,11 @@
       "author": "Karandeep Singh",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.85,
+      "rank": 0.822,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.662,
+        "recency": 0.634,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2379,16 +2520,80 @@
       "author": "Cyrus Farivar",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.829,
+      "rank": 0.803,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.611,
+        "recency": 0.585,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.018
+      },
+      "section": "news"
+    },
+    {
+      "id": "5325dc142c8e",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica",
+      "sourceId": "ars",
+      "sourceKind": "rss",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+      "publishedAt": "2026-12-04T20:37:49.000Z",
+      "category": "news",
+      "categoryConfidence": 0.91,
+      "categorySignal": 2.7,
+      "tags": [
+        "startup"
+      ],
+      "author": "Jeremy Hsu",
+      "score": 1.12,
+      "site": "https://arstechnica.com",
+      "rank": 0.794,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.576,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.018
+      },
+      "section": "news"
+    },
+    {
+      "id": "43cbd8df442f",
+      "title": "Teaching Robots to Read the Room",
+      "url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
+      "source": "EE Times",
+      "sourceId": "eetimes",
+      "sourceKind": "rss",
+      "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools.",
+      "image": "https://www.eetimes.com/wp-content/uploads/SJeong-team1-e1796067020546.jpg",
+      "publishedAt": "2026-12-04T23:00:00.000Z",
+      "category": "news",
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.95,
+      "tags": [
+        "research"
+      ],
+      "author": "Rebecca Pool",
+      "score": 1.05,
+      "site": "https://www.eetimes.com/",
+      "rank": 0.793,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.586,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "news"
     },
@@ -2413,80 +2618,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.823,
+      "rank": 0.791,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.743,
+        "recency": 0.711,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "news"
-    },
-    {
-      "id": "43cbd8df442f",
-      "title": "Teaching Robots to Read the Room",
-      "url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
-      "source": "EE Times",
-      "sourceId": "eetimes",
-      "sourceKind": "rss",
-      "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools.",
-      "image": "https://www.eetimes.com/wp-content/uploads/SJeong-team1-e1796067020546.jpg",
-      "publishedAt": "2026-12-04T23:00:00.000Z",
-      "category": "news",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.95,
-      "tags": [
-        "research"
-      ],
-      "author": "Rebecca Pool",
-      "score": 1.05,
-      "site": "https://www.eetimes.com/",
-      "rank": 0.819,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.612,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
-      },
-      "section": "news"
-    },
-    {
-      "id": "5325dc142c8e",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "source": "Ars Technica",
-      "sourceId": "ars",
-      "sourceKind": "rss",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
-      "publishedAt": "2026-12-04T20:37:49.000Z",
-      "category": "news",
-      "categoryConfidence": 0.91,
-      "categorySignal": 2.7,
-      "tags": [
-        "startup"
-      ],
-      "author": "Jeremy Hsu",
-      "score": 1.12,
-      "site": "https://arstechnica.com",
-      "rank": 0.819,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.601,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.018
       },
       "section": "news"
     },
@@ -2509,11 +2650,11 @@
       "author": "John Timmer",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.816,
+      "rank": 0.79,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.598,
+        "recency": 0.572,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2539,11 +2680,11 @@
       "author": "Beth Mole",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.815,
+      "rank": 0.79,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.597,
+        "recency": 0.572,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2571,11 +2712,11 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.81,
+      "rank": 0.785,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.603,
+        "recency": 0.577,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2601,11 +2742,11 @@
       "author": "Stephen Clark",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.81,
+      "rank": 0.785,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.592,
+        "recency": 0.567,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2633,11 +2774,11 @@
       "author": "Jacek Krywko",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.806,
+      "rank": 0.781,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.588,
+        "recency": 0.563,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2663,49 +2804,16 @@
       "author": "Jennifer Ouellette",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.805,
+      "rank": 0.78,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.587,
+        "recency": 0.562,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.018
-      },
-      "section": "news"
-    },
-    {
-      "id": "b887aaeb25a0",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "sourceKind": "rss",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "image": "",
-      "publishedAt": "2026-12-05T20:22:40.000Z",
-      "category": "news",
-      "categoryConfidence": 0.92,
-      "categorySignal": 7.45,
-      "tags": [
-        "security",
-        "release"
-      ],
-      "author": "Anthony Ha",
-      "score": 1.05,
-      "site": "https://techcrunch.com/",
-      "rank": 0.801,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.714,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "news"
     },
@@ -2729,11 +2837,11 @@
       "author": "Thomas Claburn",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.799,
+      "rank": 0.773,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.602,
+        "recency": 0.576,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2761,16 +2869,49 @@
       "author": "Ryan McNeal",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.798,
+      "rank": 0.772,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.61,
+        "recency": 0.584,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.012
+      },
+      "section": "news"
+    },
+    {
+      "id": "b887aaeb25a0",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "sourceKind": "rss",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "image": "",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "category": "news",
+      "categoryConfidence": 0.92,
+      "categorySignal": 7.45,
+      "tags": [
+        "security",
+        "release"
+      ],
+      "author": "Anthony Ha",
+      "score": 1.05,
+      "site": "https://techcrunch.com/",
+      "rank": 0.771,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.683,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "news"
     },
@@ -2791,16 +2932,46 @@
       "author": "Georgina Gustin, Inside Climate News",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.795,
+      "rank": 0.771,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.577,
+        "recency": 0.553,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.018
+      },
+      "section": "news"
+    },
+    {
+      "id": "c3719625cd41",
+      "title": "FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop",
+      "url": "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728",
+      "source": "The Register",
+      "sourceId": "theregister",
+      "sourceKind": "rss",
+      "summary": "Although the environment is new, some of the components have been in the works for years",
+      "image": "https://image.theregister.com/?imageId=5314755&width=800",
+      "publishedAt": "2026-12-04T18:33:00.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Liam Proven",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 0.764,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.567,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "news"
     },
@@ -2823,46 +2994,16 @@
       "author": "Anthony Ha",
       "score": 1.05,
       "site": "https://techcrunch.com/",
-      "rank": 0.794,
+      "rank": 0.763,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.706,
+        "recency": 0.676,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.008
-      },
-      "section": "news"
-    },
-    {
-      "id": "c3719625cd41",
-      "title": "FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop",
-      "url": "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728",
-      "source": "The Register",
-      "sourceId": "theregister",
-      "sourceKind": "rss",
-      "summary": "Although the environment is new, some of the components have been in the works for years",
-      "image": "https://image.theregister.com/?imageId=5314755&width=800",
-      "publishedAt": "2026-12-04T18:33:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Liam Proven",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.789,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.592,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "news"
     },
@@ -2885,11 +3026,11 @@
       "author": "Brandon Vigliarolo",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.787,
+      "rank": 0.762,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.59,
+        "recency": 0.565,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2917,11 +3058,11 @@
       "author": "David Olsen, Senior Manager, Product Marketing, SiMa.ai",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.785,
+      "rank": 0.76,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.577,
+        "recency": 0.553,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2931,34 +3072,32 @@
       "section": "news"
     },
     {
-      "id": "3433b67e51b8",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
+      "id": "d615f709144f",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "source": "Ars Technica",
+      "sourceId": "ars",
       "sourceKind": "rss",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "image": "",
-      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "summary": "Help yourself to prizes by helping us raise money for good causes.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+      "publishedAt": "2026-12-04T12:00:10.000Z",
       "category": "news",
       "categoryConfidence": 1,
       "categorySignal": 0,
-      "tags": [
-        "gpu"
-      ],
-      "author": "Anthony Ha",
-      "score": 1.05,
-      "site": "https://techcrunch.com/",
-      "rank": 0.783,
+      "tags": [],
+      "author": "Kyle Orland",
+      "score": 1.12,
+      "site": "https://arstechnica.com",
+      "rank": 0.759,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.695,
+        "recency": 0.541,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.08,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.008
+        "editorial": 0.018
       },
       "section": "news"
     },
@@ -2981,46 +3120,16 @@
       "author": "Connor Jones",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.783,
+      "rank": 0.758,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.586,
+        "recency": 0.561,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
-      },
-      "section": "news"
-    },
-    {
-      "id": "d615f709144f",
-      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "source": "Ars Technica",
-      "sourceId": "ars",
-      "sourceKind": "rss",
-      "summary": "Help yourself to prizes by helping us raise money for good causes.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
-      "publishedAt": "2026-12-04T12:00:10.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Kyle Orland",
-      "score": 1.12,
-      "site": "https://arstechnica.com",
-      "rank": 0.783,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.565,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.018
       },
       "section": "news"
     },
@@ -3043,48 +3152,16 @@
       "author": "Steven Levy",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.782,
+      "rank": 0.757,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.582,
+        "recency": 0.557,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "news"
-    },
-    {
-      "id": "b35af38ae3d9",
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "sourceKind": "rss",
-      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-      "image": "",
-      "publishedAt": "2026-12-05T16:15:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "ai"
-      ],
-      "author": "Ivan Mehta",
-      "score": 1.05,
-      "site": "https://techcrunch.com/",
-      "rank": 0.78,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.693,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "news"
     },
@@ -3105,11 +3182,11 @@
       "author": "Richard Speed",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.78,
+      "rank": 0.755,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.583,
+        "recency": 0.558,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3137,11 +3214,11 @@
       "author": "Miles Klee",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.78,
+      "rank": 0.755,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.58,
+        "recency": 0.555,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3169,16 +3246,48 @@
       "author": "Sahil M Bansal",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.779,
+      "rank": 0.754,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.582,
+        "recency": 0.557,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "news"
+    },
+    {
+      "id": "3433b67e51b8",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "sourceKind": "rss",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "image": "",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "gpu"
+      ],
+      "author": "Anthony Ha",
+      "score": 1.05,
+      "site": "https://techcrunch.com/",
+      "rank": 0.753,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.666,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "news"
     },
@@ -3202,16 +3311,48 @@
       "author": "David Kuszmar",
       "score": 1.02,
       "site": "https://spectrum.ieee.org/",
-      "rank": 0.776,
+      "rank": 0.752,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.573,
+        "recency": 0.549,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.003
+      },
+      "section": "news"
+    },
+    {
+      "id": "b35af38ae3d9",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "sourceKind": "rss",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "image": "",
+      "publishedAt": "2026-12-05T16:15:00.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "ai"
+      ],
+      "author": "Ivan Mehta",
+      "score": 1.05,
+      "site": "https://techcrunch.com/",
+      "rank": 0.751,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.663,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "news"
     },
@@ -3234,11 +3375,11 @@
       "author": "Carly Page",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.773,
+      "rank": 0.749,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.576,
+        "recency": 0.552,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3266,11 +3407,11 @@
       "author": "Joel Loynds",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.773,
+      "rank": 0.749,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.566,
+        "recency": 0.542,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3298,11 +3439,11 @@
       "author": "Ryan McNeal",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.771,
+      "rank": 0.746,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.583,
+        "recency": 0.558,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3328,50 +3469,16 @@
       "author": "Carly Page",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.77,
+      "rank": 0.746,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.573,
+        "recency": 0.549,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
-      },
-      "section": "news"
-    },
-    {
-      "id": "329ee36aa851",
-      "title": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster",
-      "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
-      "source": "ServeTheHome",
-      "sourceId": "servethehome",
-      "sourceKind": "rss",
-      "summary": "Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market",
-      "image": "",
-      "publishedAt": "2026-12-05T18:00:01.000Z",
-      "category": "news",
-      "categoryConfidence": 0.56,
-      "categorySignal": 2.7,
-      "tags": [
-        "enterprise",
-        "ai",
-        "gpu"
-      ],
-      "author": "Ryan Smith",
-      "score": 0.9,
-      "site": "https://www.servethehome.com/",
-      "rank": 0.767,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.702,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.015
       },
       "section": "news"
     },
@@ -3394,11 +3501,11 @@
       "author": "Jason Parham",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.765,
+      "rank": 0.741,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.565,
+        "recency": 0.541,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3424,11 +3531,11 @@
       "author": "Connor Jones",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.764,
+      "rank": 0.74,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.567,
+        "recency": 0.543,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3454,11 +3561,11 @@
       "author": "Nena Farrell",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.763,
+      "rank": 0.739,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.563,
+        "recency": 0.539,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3486,16 +3593,50 @@
       "author": "Jacob Ridley",
       "score": 1,
       "site": "https://www.pcgamer.com/rss/",
-      "rank": 0.763,
+      "rank": 0.739,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.563,
+        "recency": 0.539,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
+      },
+      "section": "news"
+    },
+    {
+      "id": "329ee36aa851",
+      "title": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster",
+      "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
+      "source": "ServeTheHome",
+      "sourceId": "servethehome",
+      "sourceKind": "rss",
+      "summary": "Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market",
+      "image": "",
+      "publishedAt": "2026-12-05T18:00:01.000Z",
+      "category": "news",
+      "categoryConfidence": 0.56,
+      "categorySignal": 2.7,
+      "tags": [
+        "enterprise",
+        "ai",
+        "gpu"
+      ],
+      "author": "Ryan Smith",
+      "score": 0.9,
+      "site": "https://www.servethehome.com/",
+      "rank": 0.737,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.672,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.015
       },
       "section": "news"
     },
@@ -3518,11 +3659,11 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.761,
+      "rank": 0.737,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.573,
+        "recency": 0.549,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3550,44 +3691,11 @@
       "author": "Sophie Charara",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.761,
+      "rank": 0.737,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.561,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "news"
-    },
-    {
-      "id": "0d82ba3ade8d",
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "source": "Wired",
-      "sourceId": "wired",
-      "sourceKind": "rss",
-      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg",
-      "publishedAt": "2026-12-04T10:30:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 4.7,
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "author": "Isabella Ward",
-      "score": 1,
-      "site": "https://www.wired.com",
-      "rank": 0.759,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.559,
+        "recency": 0.537,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3615,16 +3723,49 @@
       "author": "Pat Brans",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.759,
+      "rank": 0.736,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.552,
+        "recency": 0.528,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "news"
+    },
+    {
+      "id": "0d82ba3ade8d",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "source": "Wired",
+      "sourceId": "wired",
+      "sourceKind": "rss",
+      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+      "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg",
+      "publishedAt": "2026-12-04T10:30:00.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 4.7,
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "author": "Isabella Ward",
+      "score": 1,
+      "site": "https://www.wired.com",
+      "rank": 0.735,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.535,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "news"
     },
@@ -3645,11 +3786,11 @@
       "author": "Ritsuko Kawai",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.757,
+      "rank": 0.733,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.557,
+        "recency": 0.533,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3677,11 +3818,11 @@
       "author": "Daniel Dominguez",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.756,
+      "rank": 0.732,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.559,
+        "recency": 0.535,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3709,11 +3850,11 @@
       "author": "Lindsay Clark",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.755,
+      "rank": 0.731,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.558,
+        "recency": 0.534,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3742,11 +3883,11 @@
       "author": "Paul Kunert",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.752,
+      "rank": 0.728,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.555,
+        "recency": 0.531,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3774,11 +3915,11 @@
       "author": "Mustafa Isik",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.75,
+      "rank": 0.726,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.553,
+        "recency": 0.529,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3804,11 +3945,11 @@
       "author": "Jessica Lyons",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.749,
+      "rank": 0.725,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.552,
+        "recency": 0.528,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3836,11 +3977,43 @@
       "author": "Steef-Jan Wiggers",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.747,
+      "rank": 0.723,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.55,
+        "recency": 0.526,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "news"
+    },
+    {
+      "id": "ae0e476ca907",
+      "title": "Jensen Huang did not wear a leather jacket for his Senate roasting",
+      "url": "https://www.theregister.com/legal/2026/12/04/jensen-huang-did-not-wear-a-leather-jacket-for-his-senate-roasting/5314486",
+      "source": "The Register",
+      "sourceId": "theregister",
+      "sourceKind": "rss",
+      "summary": "The reinstated Nvidia CEO's amnesia over important details did not sit well with the US government's senior legislative body",
+      "image": "https://image.theregister.com/?imageId=5314518&width=800",
+      "publishedAt": "2026-12-04T08:01:00.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "gpu"
+      ],
+      "author": "Tobias Mann",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 0.723,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.526,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3866,48 +4039,16 @@
       "author": "Nate Anderson",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.746,
+      "rank": 0.721,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.608,
+        "recency": 0.583,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
         "preprint": 0,
         "editorial": 0.018
-      },
-      "section": "news"
-    },
-    {
-      "id": "ae0e476ca907",
-      "title": "Jensen Huang did not wear a leather jacket for his Senate roasting",
-      "url": "https://www.theregister.com/legal/2026/12/04/jensen-huang-did-not-wear-a-leather-jacket-for-his-senate-roasting/5314486",
-      "source": "The Register",
-      "sourceId": "theregister",
-      "sourceKind": "rss",
-      "summary": "The reinstated Nvidia CEO's amnesia over important details did not sit well with the US government's senior legislative body",
-      "image": "https://image.theregister.com/?imageId=5314518&width=800",
-      "publishedAt": "2026-12-04T08:01:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "gpu"
-      ],
-      "author": "Tobias Mann",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.746,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.549,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "news"
     },
@@ -3930,11 +4071,11 @@
       "author": "Karandeep Singh",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.745,
+      "rank": 0.721,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.557,
+        "recency": 0.533,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3960,11 +4101,41 @@
       "author": "Simon Sharwood",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.744,
+      "rank": 0.721,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.547,
+        "recency": 0.524,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "news"
+    },
+    {
+      "id": "6bfca0b43591",
+      "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+      "source": "The Register",
+      "sourceId": "theregister",
+      "sourceKind": "rss",
+      "summary": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
+      "image": "https://image.theregister.com/?imageId=263064&width=800",
+      "publishedAt": "2026-12-04T07:03:00.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Simon Sharwood",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 0.719,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.522,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3992,46 +4163,16 @@
       "author": "Ashley Belanger",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.742,
+      "rank": 0.716,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.604,
+        "recency": 0.578,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
         "preprint": 0,
         "editorial": 0.018
-      },
-      "section": "news"
-    },
-    {
-      "id": "6bfca0b43591",
-      "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
-      "source": "The Register",
-      "sourceId": "theregister",
-      "sourceKind": "rss",
-      "summary": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
-      "image": "https://image.theregister.com/?imageId=263064&width=800",
-      "publishedAt": "2026-12-04T07:03:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Simon Sharwood",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.742,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.545,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "news"
     },
@@ -4052,11 +4193,11 @@
       "author": "Simon Sharwood",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.738,
+      "rank": 0.715,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.541,
+        "recency": 0.518,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4082,50 +4223,16 @@
       "author": "Ryan Whitwam",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.737,
+      "rank": 0.712,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.599,
+        "recency": 0.574,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
         "preprint": 0,
         "editorial": 0.018
-      },
-      "section": "news"
-    },
-    {
-      "id": "b82d3d6b1064",
-      "title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost",
-      "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "The latest Snapdragon chip has tons of AI power, but this coprocessor could bring desktop levels of AI performance.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
-      "publishedAt": "2026-12-04T06:38:44.000Z",
-      "category": "news",
-      "categoryConfidence": 0.41,
-      "categorySignal": 4.65,
-      "tags": [
-        "ai",
-        "chips",
-        "mobile"
-      ],
-      "author": "Hadlee Simons",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.732,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.544,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
       },
       "section": "news"
     },
@@ -4146,11 +4253,11 @@
       "author": "Nick Indge",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.732,
+      "rank": 0.71,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.514,
+        "recency": 0.492,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4178,16 +4285,50 @@
       "author": "Beth Mole",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.73,
+      "rank": 0.709,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.512,
+        "recency": 0.491,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.018
+      },
+      "section": "news"
+    },
+    {
+      "id": "b82d3d6b1064",
+      "title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost",
+      "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
+      "source": "Android Authority",
+      "sourceId": "androidauthority",
+      "sourceKind": "rss",
+      "summary": "The latest Snapdragon chip has tons of AI power, but this coprocessor could bring desktop levels of AI performance.",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Qualcomm-Snapdragon-8-Elite-Extreme-Gen-6-Reference-Device-with-Chip.jpg",
+      "publishedAt": "2026-12-04T06:38:44.000Z",
+      "category": "news",
+      "categoryConfidence": 0.41,
+      "categorySignal": 4.65,
+      "tags": [
+        "ai",
+        "chips",
+        "mobile"
+      ],
+      "author": "Hadlee Simons",
+      "score": 0.92,
+      "site": "https://www.androidauthority.com/",
+      "rank": 0.708,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.52,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.012
       },
       "section": "news"
     },
@@ -4210,11 +4351,11 @@
       "author": "Kyle Orland",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.727,
+      "rank": 0.706,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.509,
+        "recency": 0.488,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4242,11 +4383,11 @@
       "author": "Simon Sharwood",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.716,
+      "rank": 0.694,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.519,
+        "recency": 0.497,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4275,11 +4416,11 @@
       "author": "Nitin Dahad",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.716,
+      "rank": 0.694,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.508,
+        "recency": 0.486,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4307,11 +4448,11 @@
       "author": "Adamya Sharma",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.714,
+      "rank": 0.691,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.526,
+        "recency": 0.503,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4339,11 +4480,11 @@
       "author": "Lauren Goode, Louise Matsakis",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.712,
+      "rank": 0.69,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.512,
+        "recency": 0.49,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4372,48 +4513,16 @@
       "author": "Simon Sharwood",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.711,
+      "rank": 0.689,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.514,
+        "recency": 0.492,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
-      },
-      "section": "news"
-    },
-    {
-      "id": "4c0bda4895d4",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "sourceKind": "rss",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "image": "",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "gpu"
-      ],
-      "author": "Julie Bort",
-      "score": 1.05,
-      "site": "https://techcrunch.com/",
-      "rank": 0.71,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.623,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "news"
     },
@@ -4436,11 +4545,11 @@
       "author": "Brian Barrett, Leah Feiger, Rebecca Greenfield",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.709,
+      "rank": 0.688,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.509,
+        "recency": 0.488,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4468,46 +4577,16 @@
       "author": "Bruno Ferreira",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.708,
+      "rank": 0.687,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.501,
+        "recency": 0.48,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
-      },
-      "section": "news"
-    },
-    {
-      "id": "72c3bcba9f72",
-      "title": "Four Zelda Books \"Inspired By The Live-Action Film\" Have Surfaced Online",
-      "url": "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online",
-      "source": "Nintendo Life",
-      "sourceId": "nintendolife",
-      "sourceKind": "rss",
-      "summary": "Including a \"Little Golden Book\". The Legend of Zelda movie will arrive in cinemas next April, and ahead of this, a range of books \"inspired by the live-action film\" have been listed online.",
-      "image": "https://images.nintendolife.com/1f2694f5ea0e8/large.jpg",
-      "publishedAt": "2026-12-04T00:55:00.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 8.1,
-      "tags": [],
-      "author": "",
-      "score": 0.9,
-      "site": "https://www.nintendolife.com/feeds/latest",
-      "rank": 0.707,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.522,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
       },
       "section": "news"
     },
@@ -4530,11 +4609,11 @@
       "author": "Joab Jackson",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.707,
+      "rank": 0.686,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.51,
+        "recency": 0.489,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4544,32 +4623,64 @@
       "section": "news"
     },
     {
-      "id": "caf500e76cd8",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "id": "4c0bda4895d4",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
       "sourceKind": "rss",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
       "image": "",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
       "category": "news",
       "categoryConfidence": 1,
-      "categorySignal": 3.35,
-      "tags": [],
+      "categorySignal": 0,
+      "tags": [
+        "gpu"
+      ],
       "author": "Julie Bort",
       "score": 1.05,
       "site": "https://techcrunch.com/",
-      "rank": 0.705,
+      "rank": 0.684,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.617,
+        "recency": 0.596,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "news"
+    },
+    {
+      "id": "72c3bcba9f72",
+      "title": "Four Zelda Books \"Inspired By The Live-Action Film\" Have Surfaced Online",
+      "url": "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online",
+      "source": "Nintendo Life",
+      "sourceId": "nintendolife",
+      "sourceKind": "rss",
+      "summary": "Including a \"Little Golden Book\". The Legend of Zelda movie will arrive in cinemas next April, and ahead of this, a range of books \"inspired by the live-action film\" have been listed online.",
+      "image": "https://images.nintendolife.com/1f2694f5ea0e8/large.jpg",
+      "publishedAt": "2026-12-04T00:55:00.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 8.1,
+      "tags": [],
+      "author": "",
+      "score": 0.9,
+      "site": "https://www.nintendolife.com/feeds/latest",
+      "rank": 0.684,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.499,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
       },
       "section": "news"
     },
@@ -4592,16 +4703,46 @@
       "author": "Debra Gulick",
       "score": 1.02,
       "site": "https://spectrum.ieee.org/",
-      "rank": 0.703,
+      "rank": 0.682,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.5,
+        "recency": 0.479,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.003
+      },
+      "section": "news"
+    },
+    {
+      "id": "caf500e76cd8",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "sourceKind": "rss",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "image": "",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "category": "news",
+      "categoryConfidence": 1,
+      "categorySignal": 3.35,
+      "tags": [],
+      "author": "Julie Bort",
+      "score": 1.05,
+      "site": "https://techcrunch.com/",
+      "rank": 0.679,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.591,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "news"
     },
@@ -4625,11 +4766,11 @@
       "author": "Jessica Lyons",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.701,
+      "rank": 0.679,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.504,
+        "recency": 0.482,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4657,11 +4798,11 @@
       "author": "Andy Greenberg, Lily Hay Newman",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.7,
+      "rank": 0.679,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.5,
+        "recency": 0.479,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4690,11 +4831,11 @@
       "author": "Marcus Mendes",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.699,
+      "rank": 0.677,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.514,
+        "recency": 0.492,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -4723,46 +4864,16 @@
       "author": "David Rubinstein",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.697,
+      "rank": 0.675,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.506,
+        "recency": 0.484,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.009
-      },
-      "section": "news"
-    },
-    {
-      "id": "230361598713",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "sourceKind": "rss",
-      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "image": "",
-      "publishedAt": "2026-12-04T22:22:13.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Sarah Perez",
-      "score": 1.05,
-      "site": "https://techcrunch.com/",
-      "rank": 0.696,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.609,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "news"
     },
@@ -4785,108 +4896,16 @@
       "author": "Lindsay Clark",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.696,
+      "rank": 0.675,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.499,
+        "recency": 0.478,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
-      },
-      "section": "news"
-    },
-    {
-      "id": "16ddfd8fbfb7",
-      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
-      "url": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
-      "source": "Wired",
-      "sourceId": "wired",
-      "sourceKind": "rss",
-      "summary": "You just lived through the first month 2 degrees Celsius warmer than preindustrial times. But what’s more concerning is the extreme warming of the past few years.",
-      "image": "https://media.wired.com/photos/6b10dbbdfd99d71bc58f7e1f/master/pass/science_earth_temperature_threshold.jpg",
-      "publishedAt": "2026-12-03T17:43:34.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Molly Taft",
-      "score": 1,
-      "site": "https://www.wired.com",
-      "rank": 0.695,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.495,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "news"
-    },
-    {
-      "id": "b72f6d2c77e5",
-      "title": "For my next party trick, I'll prove I, Qwen, read minds",
-      "url": "https://www.theregister.com/science/2026/12/03/for-my-next-party-trick-ill-prove-i-qwen-read-minds/5314373",
-      "source": "The Register",
-      "sourceId": "theregister",
-      "sourceKind": "rss",
-      "summary": "Untrained AI model can pick out thoughts from brainwaves nearly half the time",
-      "image": "https://image.theregister.com/?imageId=5314380&width=800",
-      "publishedAt": "2026-12-03T17:51:35.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 1.05,
-      "tags": [
-        "ai"
-      ],
-      "author": "Brandon Vigliarolo",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.693,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.496,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "news"
-    },
-    {
-      "id": "b36213770744",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "sourceKind": "rss",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "image": "",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "category": "news",
-      "categoryConfidence": 1,
-      "categorySignal": 4.05,
-      "tags": [],
-      "author": "Tim Fernholz",
-      "score": 1.05,
-      "site": "https://techcrunch.com/",
-      "rank": 0.691,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.603,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "news"
     }

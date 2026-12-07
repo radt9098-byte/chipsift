@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T20:32:57.710Z",
+  "generatedAt": "2026-12-07T02:34:34.697Z",
   "section": "dev",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-06T20:32:57.710Z",
-    "day": "2026-12-06"
+    "generatedAt": "2026-12-07T02:34:34.697Z",
+    "day": "2026-12-07"
   },
   "facets": {
     "sources": [
@@ -81,30 +81,34 @@
     "languages": [
       {
         "value": "Python",
-        "count": 33
+        "count": 36
       },
       {
         "value": "TypeScript",
-        "count": 30
+        "count": 27
       },
       {
         "value": "Rust",
-        "count": 23
-      },
-      {
-        "value": "C++",
-        "count": 17
+        "count": 27
       },
       {
         "value": "Go",
-        "count": 13
+        "count": 16
+      },
+      {
+        "value": "C++",
+        "count": 10
       },
       {
         "value": "C",
-        "count": 11
+        "count": 9
       },
       {
         "value": "Unknown",
+        "count": 7
+      },
+      {
+        "value": "Kotlin",
         "count": 5
       },
       {
@@ -112,16 +116,16 @@
         "count": 4
       },
       {
-        "value": "Kotlin",
-        "count": 4
+        "value": "HTML",
+        "count": 2
       },
       {
-        "value": "HTML",
-        "count": 3
+        "value": "Java",
+        "count": 2
       },
       {
         "value": "Shell",
-        "count": 2
+        "count": 1
       },
       {
         "value": "HLSL",
@@ -137,10 +141,6 @@
       },
       {
         "value": "Lean",
-        "count": 1
-      },
-      {
-        "value": "PowerShell",
         "count": 1
       }
     ],
@@ -210,11 +210,11 @@
         "count": 1
       },
       {
-        "value": "NVIDIA DLI",
+        "value": "University of Michigan",
         "count": 1
       },
       {
-        "value": "University of Michigan",
+        "value": "NVIDIA DLI",
         "count": 1
       },
       {
@@ -233,27 +233,27 @@
     "tags": [
       {
         "value": "ai",
-        "count": 154
+        "count": 152
       },
       {
         "value": "new",
-        "count": 120
+        "count": 118
       },
       {
         "value": "video",
-        "count": 76
+        "count": 77
       },
       {
         "value": "release",
-        "count": 60
-      },
-      {
-        "value": "mobile",
-        "count": 35
+        "count": 57
       },
       {
         "value": "chips",
-        "count": 35
+        "count": 34
+      },
+      {
+        "value": "mobile",
+        "count": 33
       },
       {
         "value": "devices",
@@ -264,36 +264,36 @@
         "count": 28
       },
       {
-        "value": "hardware",
+        "value": "new-all",
         "count": 24
       },
       {
-        "value": "hackernews",
-        "count": 23
-      },
-      {
-        "value": "new-all",
-        "count": 23
+        "value": "hardware",
+        "count": 24
       },
       {
         "value": "ml",
         "count": 23
       },
       {
-        "value": "gaming",
+        "value": "hackernews",
         "count": 22
       },
       {
+        "value": "active-popular",
+        "count": 21
+      },
+      {
         "value": "linux",
-        "count": 20
+        "count": 19
+      },
+      {
+        "value": "gaming",
+        "count": 19
       },
       {
         "value": "security",
-        "count": 20
-      },
-      {
-        "value": "active-popular",
-        "count": 20
+        "count": 18
       },
       {
         "value": "python",
@@ -305,18 +305,18 @@
       },
       {
         "value": "cpu",
-        "count": 13
+        "count": 12
       },
       {
-        "value": "web",
-        "count": 13
+        "value": "datacenter",
+        "count": 12
       },
       {
         "value": "dev",
         "count": 12
       },
       {
-        "value": "datacenter",
+        "value": "web",
         "count": 11
       },
       {
@@ -328,24 +328,24 @@
         "count": 10
       },
       {
+        "value": "semiconductors",
+        "count": 9
+      },
+      {
         "value": "cs",
         "count": 9
+      },
+      {
+        "value": "laptops",
+        "count": 8
       },
       {
         "value": "research",
         "count": 8
       },
       {
-        "value": "semiconductors",
-        "count": 8
-      },
-      {
         "value": "data",
         "count": 8
-      },
-      {
-        "value": "laptops",
-        "count": 7
       },
       {
         "value": "maker",
@@ -364,19 +364,15 @@
         "count": 5
       },
       {
-        "value": "gamedev",
-        "count": 5
-      },
-      {
         "value": "regulation",
         "count": 4
       },
       {
-        "value": "webdev",
+        "value": "gamedev",
         "count": 4
       },
       {
-        "value": "rust",
+        "value": "startup",
         "count": 3
       },
       {
@@ -390,6 +386,10 @@
       {
         "value": "machinelearning",
         "count": 3
+      },
+      {
+        "value": "pytorch",
+        "count": 3
       }
     ],
     "levels": [
@@ -400,13 +400,51 @@
   },
   "items": [
     {
+      "id": "d9121bb89fb8",
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "77 points and 9 comments on Hacker News. Source: hackernoon.com",
+      "image": "",
+      "publishedAt": "2026-12-06T19:50:02.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.8,
+      "categorySignal": 2,
+      "tags": [
+        "hackernews",
+        "release"
+      ],
+      "author": "gok",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50787024",
+      "stats": {
+        "points": 77,
+        "comments": 9
+      },
+      "rank": 1.343,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.81,
+        "hnPoints": 77,
+        "hn": 0.378,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
       "id": "feae997a04b5",
       "title": "Mid-conversation system instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "62 points and 19 comments on Hacker News. Source: blog.google",
+      "summary": "88 points and 27 comments on Hacker News. Source: blog.google",
       "image": "",
       "publishedAt": "2026-12-06T17:08:35.000Z",
       "category": "dev",
@@ -416,96 +454,20 @@
         "hackernews"
       ],
       "author": "gmays",
-      "score": 1.4997801831511939,
+      "score": 1.5,
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50785466",
       "stats": {
-        "points": 62,
-        "comments": 19
+        "points": 88,
+        "comments": 27
       },
-      "rank": 1.344,
+      "rank": 1.339,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.829,
-        "hnPoints": 62,
-        "hn": 0.36,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.075
-      },
-      "section": "dev"
-    },
-    {
-      "id": "90e99e929c4e",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "181 points and 49 comments on Hacker News. Source: github.com",
-      "image": "",
-      "publishedAt": "2026-12-06T00:37:45.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.57,
-      "categorySignal": 2,
-      "tags": [
-        "hackernews",
-        "linux"
-      ],
-      "author": "hochmartinez",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50779630",
-      "stats": {
-        "points": 181,
-        "comments": 49
-      },
-      "rank": 1.343,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.736,
-        "hnPoints": 181,
-        "hn": 0.452,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.075
-      },
-      "section": "dev"
-    },
-    {
-      "id": "c401b93284dc",
-      "title": "Why not rewrite ESLint in Rust?",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "266 points and 255 comments on Hacker News. Source: github.com",
-      "image": "",
-      "publishedAt": "2026-12-05T13:19:55.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.64,
-      "categorySignal": 3,
-      "tags": [
-        "hackernews",
-        "rust"
-      ],
-      "author": "ksec",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50773224",
-      "stats": {
-        "points": 266,
-        "comments": 255
-      },
-      "rank": 1.319,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.678,
-        "hnPoints": 266,
-        "hn": 0.485,
+        "recency": 0.794,
+        "hnPoints": 88,
+        "hn": 0.39,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -529,11 +491,11 @@
       "author": "Kyle Orland",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 1.019,
+      "rank": 0.985,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.801,
+        "recency": 0.767,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -561,11 +523,11 @@
       "author": "Mark Tyson",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 1.013,
+      "rank": 0.979,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.805,
+        "recency": 0.771,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -575,39 +537,101 @@
       "section": "dev"
     },
     {
-      "id": "208c34f6ff19",
-      "title": "Handling dates and times in SQL queries with PostgreSQL",
-      "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "41 points and 37 comments on Hacker News. Source: mon-code.net",
+      "id": "7c755227b6e9",
+      "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc6",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with...",
       "image": "",
-      "publishedAt": "2026-12-03T10:59:21.000Z",
+      "publishedAt": "2026-12-06T23:19:44.000Z",
       "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
+      "categoryConfidence": 0.67,
+      "categorySignal": 6.8,
       "tags": [
-        "hackernews"
+        "ai",
+        "linux",
+        "release"
       ],
-      "author": "metfan",
-      "score": 1.4410830967993002,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50743840",
-      "stats": {
-        "points": 41,
-        "comments": 37
-      },
-      "rank": 0.943,
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.91,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.472,
-        "hnPoints": 41,
-        "hn": 0.325,
+        "recency": 0.83,
+        "hnPoints": 0,
+        "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
-        "editorial": 0.066
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "419b4e0a60f9",
+      "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
+      "url": "https://www.phoronix.com/news/USB4STREAM-Coupling",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Earlier this year Intel introduced USB4STREAM to Linux for transferring raw packets from one host to another via USB4/Thunderbolt. This can allow for some nifty uses of high speed transfers over USB4 between systems.",
+      "image": "",
+      "publishedAt": "2026-12-06T20:32:27.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.894,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.814,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "d92c07699134",
+      "title": "Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26",
+      "url": "https://www.servethehome.com/google-cloud-managed-lustre-10tbps-c4nx-node-on-display-at-sc26/",
+      "source": "ServeTheHome",
+      "sourceId": "servethehome",
+      "sourceKind": "rss",
+      "summary": "At SC26, we saw the nodes powering Google Cloud's wild 10TB/s managed Lustre offering and the C4NX instances",
+      "image": "",
+      "publishedAt": "2026-12-06T22:09:03.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.73,
+      "categorySignal": 1.25,
+      "tags": [
+        "enterprise",
+        "datacenter"
+      ],
+      "author": "Patrick Kennedy",
+      "score": 0.9,
+      "site": "https://www.servethehome.com/",
+      "rank": 0.888,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.823,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.015
       },
       "section": "dev"
     },
@@ -630,11 +654,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.918,
+      "rank": 0.887,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.718,
+        "recency": 0.687,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -662,11 +686,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.904,
+      "rank": 0.869,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.824,
+        "recency": 0.789,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -695,11 +719,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.883,
+      "rank": 0.849,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.803,
+        "recency": 0.769,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -728,11 +752,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.878,
+      "rank": 0.844,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.798,
+        "recency": 0.764,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -762,11 +786,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.876,
+      "rank": 0.842,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.796,
+        "recency": 0.762,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -795,11 +819,41 @@
       "author": "Sergio De Simone",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.869,
+      "rank": 0.84,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.672,
+        "recency": 0.643,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "dcf39d83a415",
+      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Cloudflare has adopted QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and...",
+      "image": "https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg",
+      "publishedAt": "2026-12-05T05:42:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Renato Losio",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.812,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.615,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -828,46 +882,16 @@
       "author": "Adamya Sharma",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.839,
+      "rank": 0.811,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.651,
+        "recency": 0.623,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.012
-      },
-      "section": "dev"
-    },
-    {
-      "id": "dcf39d83a415",
-      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
-      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and...",
-      "image": "https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg",
-      "publishedAt": "2026-12-05T05:42:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Renato Losio",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.839,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.642,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -897,13 +921,13 @@
       "site": "https://dev.to",
       "stats": {
         "reactions": 73,
-        "comments": 4
+        "comments": 5
       },
-      "rank": 0.809,
+      "rank": 0.784,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.587,
+        "recency": 0.562,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -931,11 +955,11 @@
       "author": "Matt Wales",
       "score": 1.02,
       "site": "https://www.eurogamer.net/feed",
-      "rank": 0.786,
+      "rank": 0.762,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.583,
+        "recency": 0.559,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -971,11 +995,11 @@
         "reactions": 23,
         "comments": 10
       },
-      "rank": 0.786,
+      "rank": 0.762,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.574,
+        "recency": 0.55,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1004,11 +1028,11 @@
       "author": "Daniel Curtis",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.777,
+      "rank": 0.753,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.58,
+        "recency": 0.556,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1044,11 +1068,11 @@
         "reactions": 11,
         "comments": 0
       },
-      "rank": 0.777,
+      "rank": 0.752,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.572,
+        "recency": 0.548,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1086,11 +1110,11 @@
         "reactions": 10,
         "comments": 0
       },
-      "rank": 0.776,
+      "rank": 0.751,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.572,
+        "recency": 0.548,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1128,11 +1152,11 @@
         "reactions": 10,
         "comments": 0
       },
-      "rank": 0.775,
+      "rank": 0.751,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.572,
+        "recency": 0.548,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1160,11 +1184,11 @@
       "author": "Leela Kumili",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.773,
+      "rank": 0.748,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.576,
+        "recency": 0.551,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1192,11 +1216,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.77,
+      "rank": 0.741,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.69,
+        "recency": 0.661,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1224,11 +1248,11 @@
       "author": "Craig Risi",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.762,
+      "rank": 0.738,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.565,
+        "recency": 0.541,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1254,11 +1278,11 @@
       "author": "Carly Page",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.761,
+      "rank": 0.737,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.564,
+        "recency": 0.54,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1286,16 +1310,46 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.757,
+      "rank": 0.728,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.677,
+        "recency": 0.648,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "aaaeb5723261",
+      "title": "Presentation: The Hidden Power of Boring Problems",
+      "url": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state...",
+      "image": "https://res.infoq.com/presentations/engineering-career-compounding-fundamentals/en/mediumimage/yinka-omole-medium-1793800767217.jpg",
+      "publishedAt": "2026-12-04T08:20:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0.7,
+      "tags": [],
+      "author": "Yinka Omole",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.724,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.527,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1318,11 +1372,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.75,
+      "rank": 0.721,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.67,
+        "recency": 0.641,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1350,46 +1404,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.747,
+      "rank": 0.719,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.667,
+        "recency": 0.639,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "aaaeb5723261",
-      "title": "Presentation: The Hidden Power of Boring Problems",
-      "url": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state...",
-      "image": "https://res.infoq.com/presentations/engineering-career-compounding-fundamentals/en/mediumimage/yinka-omole-medium-1793800767217.jpg",
-      "publishedAt": "2026-12-04T08:20:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0.7,
-      "tags": [],
-      "author": "Yinka Omole",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.747,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.55,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1412,11 +1436,11 @@
       "author": "Hillary Keverenge",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.727,
+      "rank": 0.704,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.539,
+        "recency": 0.516,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1452,11 +1476,11 @@
         "reactions": 21,
         "comments": 1
       },
-      "rank": 0.714,
+      "rank": 0.692,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.502,
+        "recency": 0.481,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1493,11 +1517,11 @@
         "reactions": 39,
         "comments": 10
       },
-      "rank": 0.705,
+      "rank": 0.685,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.488,
+        "recency": 0.467,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1527,11 +1551,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.704,
+      "rank": 0.677,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.624,
+        "recency": 0.597,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1557,11 +1581,11 @@
       "author": "Daniel Curtis",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.696,
+      "rank": 0.675,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.499,
+        "recency": 0.478,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1589,44 +1613,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.686,
+      "rank": 0.66,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.606,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "6eecfa3b0899",
-      "title": "systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals",
-      "url": "https://www.phoronix.com/news/systemd-263-rc2",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2...",
-      "image": "",
-      "publishedAt": "2026-12-04T19:55:22.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 1.75,
-      "tags": [
-        "rust",
-        "release"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.678,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.598,
+        "recency": 0.58,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1654,16 +1645,49 @@
       "author": "Sergio De Simone",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.676,
+      "rank": 0.655,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.479,
+        "recency": 0.458,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "6eecfa3b0899",
+      "title": "systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals",
+      "url": "https://www.phoronix.com/news/systemd-263-rc2",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2...",
+      "image": "",
+      "publishedAt": "2026-12-04T19:55:22.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 1.75,
+      "tags": [
+        "rust",
+        "release"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.653,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.573,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -1686,11 +1710,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.659,
+      "rank": 0.634,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.579,
+        "recency": 0.554,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1718,11 +1742,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.657,
+      "rank": 0.632,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.577,
+        "recency": 0.552,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1750,11 +1774,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.655,
+      "rank": 0.63,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.575,
+        "recency": 0.55,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1782,41 +1806,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.651,
+      "rank": 0.627,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.571,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "21940e30d056",
-      "title": "Vulkan 1.4.370 Debuts With Some Useful New Extensions",
-      "url": "https://www.phoronix.com/news/Vulkan-1.4.370",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Out today is the Vulkan 1.4.370 API update and with it comes four new extensions worth highlighting...",
-      "image": "",
-      "publishedAt": "2026-12-04T13:07:11.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0.7,
-      "tags": [],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.65,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.57,
+        "recency": 0.547,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1852,11 +1846,11 @@
         "reactions": 32,
         "comments": 9
       },
-      "rank": 0.645,
+      "rank": 0.627,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.43,
+        "recency": 0.411,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1866,92 +1860,27 @@
       "section": "dev"
     },
     {
-      "id": "febd75d648f5",
-      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-      "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-      "source": "Semiconductor Engineering",
-      "sourceId": "semieng",
+      "id": "21940e30d056",
+      "title": "Vulkan 1.4.370 Debuts With Some Useful New Extensions",
+      "url": "https://www.phoronix.com/news/Vulkan-1.4.370",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
       "sourceKind": "rss",
-      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration.",
+      "summary": "Out today is the Vulkan 1.4.370 API update and with it comes four new extensions worth highlighting...",
       "image": "",
-      "publishedAt": "2026-12-04T08:01:51.000Z",
+      "publishedAt": "2026-12-04T13:07:11.000Z",
       "category": "dev",
-      "categoryConfidence": 0.53,
-      "categorySignal": 4.65,
+      "categoryConfidence": 1,
+      "categorySignal": 0.7,
       "tags": [],
-      "author": "Siemens EDA",
-      "score": 1.1,
-      "site": "https://semiengineering.com/",
-      "rank": 0.644,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.549,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.015
-      },
-      "section": "dev"
-    },
-    {
-      "id": "6c7092e6bf2b",
-      "title": "Mir 2.32 Allows Customizing Server-Side Decorations",
-      "url": "https://www.phoronix.com/news/Mir-2.32-Released",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Mir 2.32 released on Thursday for this library maintained by Canonical for developing Wayland shells. The notable feature with this new release is support for customizing server-side decorations...",
-      "image": "",
-      "publishedAt": "2026-12-04T11:11:22.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.45,
-      "tags": [
-        "linux",
-        "release"
-      ],
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.642,
+      "rank": 0.625,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.562,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "1b1740da6790",
-      "title": "The Ur Project Begins Taking Shape For Linux Distro Led By Former Intel Clear Linux Dev",
-      "url": "https://www.phoronix.com/news/The-Ur-Project-Takes-Shape",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Back in August was the announcement of The Ur Project as a new Linux distro being crafted by a former Intel Clear Linux architect. In the few months since the project began, it's beginning to take shape with more functionality being established...",
-      "image": "",
-      "publishedAt": "2026-12-04T10:44:11.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.64,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.56,
+        "recency": 0.545,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1984,19 +1913,82 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 145,
-        "comments": 54
+        "reactions": 146,
+        "comments": 55
       },
-      "rank": 0.639,
+      "rank": 0.622,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.417,
+        "recency": 0.399,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
+      },
+      "section": "dev"
+    },
+    {
+      "id": "febd75d648f5",
+      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+      "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+      "source": "Semiconductor Engineering",
+      "sourceId": "semieng",
+      "sourceKind": "rss",
+      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration.",
+      "image": "",
+      "publishedAt": "2026-12-04T08:01:51.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.53,
+      "categorySignal": 4.65,
+      "tags": [],
+      "author": "Siemens EDA",
+      "score": 1.1,
+      "site": "https://semiengineering.com/",
+      "rank": 0.621,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.526,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.015
+      },
+      "section": "dev"
+    },
+    {
+      "id": "6c7092e6bf2b",
+      "title": "Mir 2.32 Allows Customizing Server-Side Decorations",
+      "url": "https://www.phoronix.com/news/Mir-2.32-Released",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Mir 2.32 released on Thursday for this library maintained by Canonical for developing Wayland shells. The notable feature with this new release is support for customizing server-side decorations...",
+      "image": "",
+      "publishedAt": "2026-12-04T11:11:22.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.45,
+      "tags": [
+        "linux",
+        "release"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.618,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.538,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -2027,57 +2019,16 @@
         "reactions": 22,
         "comments": 1
       },
-      "rank": 0.635,
+      "rank": 0.617,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.423,
+        "recency": 0.405,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.012
-      },
-      "section": "dev"
-    },
-    {
-      "id": "ecfad674b83b",
-      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
-      "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "React state and browser-managed form values do not always have the same owner. That becomes...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuixid7en8alp0awy005a.jpg",
-      "publishedAt": "2026-12-02T14:51:00Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "mcp",
-        "react",
-        "typescript",
-        "webdev",
-        "web"
-      ],
-      "author": "Raju Dandigam",
-      "readingTime": 4,
-      "score": 1.0858288913284697,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 25,
-        "comments": 6
-      },
-      "rank": 0.621,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.408,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.013
       },
       "section": "dev"
     },
@@ -2098,11 +2049,11 @@
       "author": "Don Jackson",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.606,
+      "rank": 0.588,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.415,
+        "recency": 0.397,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2130,11 +2081,11 @@
       "author": "corbet",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.598,
+      "rank": 0.576,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.518,
+        "recency": 0.496,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2160,11 +2111,11 @@
       "author": "Abhilash Rao Mesala",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.571,
+      "rank": 0.55,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.5,
+        "recency": 0.479,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2202,11 +2153,11 @@
         "reactions": 23,
         "comments": 1
       },
-      "rank": 0.521,
+      "rank": 0.508,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.309,
+        "recency": 0.296,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2241,13 +2192,13 @@
       "site": "https://dev.to",
       "stats": {
         "reactions": 111,
-        "comments": 160
+        "comments": 162
       },
-      "rank": 0.518,
+      "rank": 0.505,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.295,
+        "recency": 0.283,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2281,14 +2232,14 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 254,
-        "comments": 162
+        "reactions": 255,
+        "comments": 163
       },
-      "rank": 0.498,
+      "rank": 0.486,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.276,
+        "recency": 0.264,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2316,11 +2267,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.497,
+      "rank": 0.479,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.417,
+        "recency": 0.399,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2348,48 +2299,16 @@
       "author": "Jason Beres",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.485,
+      "rank": 0.473,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.294,
+        "recency": 0.282,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.009
-      },
-      "section": "dev"
-    },
-    {
-      "id": "de213226114f",
-      "title": "SBC OS releases – Armbian 26.11, DietPi v10.9 , and Plaid Pi Plus 7.0",
-      "url": "https://www.cnx-software.com/2026/11/30/sbc-os-releases-armbian-26-11-dietpi-v10-9-and-plaid-pi-plus-7-0/",
-      "source": "CNX Software",
-      "sourceId": "cnx-software",
-      "sourceKind": "rss",
-      "summary": "SBC vendor images are not always up to the task, but there are projects like Armbian, DietPi, or even board-specific images like Plaid Pi Plus that can provide a better experience.",
-      "image": "https://www.cnx-software.com/wp-content/uploads/2026/11/Armbian-26.11-720x474.png",
-      "publishedAt": "2026-11-30T07:49:07.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
-      "tags": [
-        "embedded"
-      ],
-      "author": "Jean-Luc Aufranc (CNXSoft)",
-      "score": 0.86,
-      "site": "https://www.cnx-software.com/",
-      "rank": 0.453,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.274,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.021
       },
       "section": "dev"
     },
@@ -2420,16 +2339,48 @@
         "reactions": 12,
         "comments": 7
       },
-      "rank": 0.452,
+      "rank": 0.442,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.247,
+        "recency": 0.237,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.005
+      },
+      "section": "dev"
+    },
+    {
+      "id": "de213226114f",
+      "title": "SBC OS releases – Armbian 26.11, DietPi v10.9 , and Plaid Pi Plus 7.0",
+      "url": "https://www.cnx-software.com/2026/11/30/sbc-os-releases-armbian-26-11-dietpi-v10-9-and-plaid-pi-plus-7-0/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
+      "sourceKind": "rss",
+      "summary": "SBC vendor images are not always up to the task, but there are projects like Armbian, DietPi, or even board-specific images like Plaid Pi Plus that can provide a better experience.",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/11/Armbian-26.11-720x474.png",
+      "publishedAt": "2026-11-30T07:49:07.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.73,
+      "categorySignal": 1.25,
+      "tags": [
+        "embedded"
+      ],
+      "author": "Jean-Luc Aufranc (CNXSoft)",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 0.441,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.262,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.021
       },
       "section": "dev"
     },
@@ -2453,11 +2404,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.419,
+      "rank": 0.405,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.339,
+        "recency": 0.325,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2486,11 +2437,11 @@
       "author": "David Rubinstein",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.412,
+      "rank": 0.398,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.341,
+        "recency": 0.327,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2519,46 +2470,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.372,
+      "rank": 0.359,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.292,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "700fe7c55e22",
-      "title": "A new approach to Raspberry Pi OS releases",
-      "url": "https://lwn.net/Articles/1110588/",
-      "source": "LWN.net",
-      "sourceId": "lwn",
-      "sourceKind": "rss",
-      "summary": "Raspberry Pi has announced that it will be speeding up its release of installation images and making browser installation a post-installation option due the influx of LLM-discovered security vulnerabilities: We used to update our release images whenever we had made significant changes — usually...",
-      "image": "",
-      "publishedAt": "2026-11-30T15:50:36.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.55,
-      "categorySignal": 2.25,
-      "tags": [
-        "ai",
-        "security",
-        "web",
-        "release"
-      ],
-      "author": "jzb",
-      "score": 1,
-      "site": "https://lwn.net",
-      "rank": 0.37,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.29,
+        "recency": 0.279,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2586,11 +2502,11 @@
       "author": "David Oscar",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.369,
+      "rank": 0.357,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.298,
+        "recency": 0.286,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2616,11 +2532,11 @@
       "author": "Lavinia Sfetcu",
       "score": 0.95,
       "site": "https://blog.github.com/",
-      "rank": 0.295,
+      "rank": 0.291,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.103,
+        "recency": 0.098,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2649,11 +2565,11 @@
       "author": "Rohde & Schwarz",
       "score": 1.02,
       "site": "https://spectrum.ieee.org/",
-      "rank": 0.288,
+      "rank": 0.285,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.085,
+        "recency": 0.082,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2682,11 +2598,11 @@
       "author": "Debashis Das",
       "score": 0.86,
       "site": "https://www.cnx-software.com/",
-      "rank": 0.276,
+      "rank": 0.272,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.097,
+        "recency": 0.093,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,

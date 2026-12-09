@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T05:48:02.160Z",
+  "generatedAt": "2026-12-09T18:29:16.482Z",
   "section": "dev",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-09T05:48:02.160Z",
+    "generatedAt": "2026-12-09T18:29:16.482Z",
     "day": "2026-12-09"
   },
   "facets": {
@@ -20,6 +20,7 @@
       "DeepLearning.AI",
       "EE Journal",
       "EE Times",
+      "EEVblog",
       "ElectroBOOM",
       "Eurogamer",
       "Fireship",
@@ -29,6 +30,7 @@
       "GitHub",
       "Google",
       "Google Cloud Skills Boost",
+      "GreatScott!",
       "Hackaday",
       "Hacker News",
       "Hardware Unboxed",
@@ -41,6 +43,8 @@
       "Linus Tech Tips",
       "MIT",
       "MIT OpenCourseWare",
+      "Mark Rober",
+      "Marques Brownlee",
       "Microsoft",
       "NVIDIA DLI",
       "Nand2Tetris",
@@ -76,32 +80,32 @@
     ],
     "languages": [
       {
-        "value": "Python",
-        "count": 34
-      },
-      {
         "value": "TypeScript",
         "count": 32
       },
       {
+        "value": "Python",
+        "count": 29
+      },
+      {
         "value": "Rust",
-        "count": 23
+        "count": 21
       },
       {
         "value": "C++",
-        "count": 15
-      },
-      {
-        "value": "Go",
-        "count": 12
+        "count": 16
       },
       {
         "value": "Unknown",
-        "count": 9
+        "count": 13
       },
       {
         "value": "C",
-        "count": 9
+        "count": 12
+      },
+      {
+        "value": "Go",
+        "count": 11
       },
       {
         "value": "JavaScript",
@@ -120,15 +124,19 @@
         "count": 1
       },
       {
-        "value": "Lean",
-        "count": 1
-      },
-      {
         "value": "PowerShell",
         "count": 1
       },
       {
+        "value": "Lean",
+        "count": 1
+      },
+      {
         "value": "Typst",
+        "count": 1
+      },
+      {
+        "value": "HTML",
         "count": 1
       },
       {
@@ -137,10 +145,6 @@
       },
       {
         "value": "Java",
-        "count": 1
-      },
-      {
-        "value": "Kotlin",
         "count": 1
       }
     ],
@@ -233,54 +237,54 @@
     "tags": [
       {
         "value": "ai",
-        "count": 149
+        "count": 162
       },
       {
         "value": "new",
-        "count": 120
-      },
-      {
-        "value": "release",
-        "count": 89
+        "count": 119
       },
       {
         "value": "video",
-        "count": 58
+        "count": 74
       },
       {
-        "value": "chips",
-        "count": 41
+        "value": "release",
+        "count": 71
       },
       {
         "value": "mobile",
-        "count": 34
+        "count": 41
+      },
+      {
+        "value": "chips",
+        "count": 39
       },
       {
         "value": "hardware",
-        "count": 32
+        "count": 34
       },
       {
         "value": "security",
-        "count": 27
+        "count": 30
+      },
+      {
+        "value": "devices",
+        "count": 29
       },
       {
         "value": "gaming",
-        "count": 26
-      },
-      {
-        "value": "ml",
-        "count": 24
-      },
-      {
-        "value": "new-all",
-        "count": 24
+        "count": 28
       },
       {
         "value": "hackernews",
-        "count": 23
+        "count": 25
       },
       {
-        "value": "linux",
+        "value": "new-all",
+        "count": 25
+      },
+      {
+        "value": "ml",
         "count": 23
       },
       {
@@ -288,7 +292,11 @@
         "count": 22
       },
       {
-        "value": "devices",
+        "value": "datacenter",
+        "count": 21
+      },
+      {
+        "value": "linux",
         "count": 21
       },
       {
@@ -296,27 +304,23 @@
         "count": 20
       },
       {
-        "value": "datacenter",
-        "count": 18
-      },
-      {
-        "value": "gpu",
-        "count": 17
-      },
-      {
         "value": "web",
-        "count": 16
-      },
-      {
-        "value": "cpu",
-        "count": 15
+        "count": 17
       },
       {
         "value": "python",
         "count": 15
       },
       {
+        "value": "gpu",
+        "count": 13
+      },
+      {
         "value": "paper",
+        "count": 13
+      },
+      {
+        "value": "electronics",
         "count": 13
       },
       {
@@ -324,11 +328,15 @@
         "count": 13
       },
       {
+        "value": "embedded",
+        "count": 9
+      },
+      {
         "value": "cs",
         "count": 9
       },
       {
-        "value": "embedded",
+        "value": "startup",
         "count": 8
       },
       {
@@ -340,11 +348,7 @@
         "count": 7
       },
       {
-        "value": "laptops",
-        "count": 7
-      },
-      {
-        "value": "electronics",
+        "value": "cpu",
         "count": 7
       },
       {
@@ -352,7 +356,11 @@
         "count": 7
       },
       {
-        "value": "startup",
+        "value": "llm",
+        "count": 6
+      },
+      {
+        "value": "regulation",
         "count": 6
       },
       {
@@ -364,31 +372,27 @@
         "count": 6
       },
       {
-        "value": "llm",
+        "value": "engineering",
         "count": 5
       },
       {
-        "value": "gamedev",
+        "value": "rust",
+        "count": 5
+      },
+      {
+        "value": "laptops",
         "count": 4
       },
       {
-        "value": "regulation",
-        "count": 3
-      },
-      {
-        "value": "engineering",
-        "count": 3
-      },
-      {
-        "value": "webdev",
-        "count": 3
-      },
-      {
         "value": "typescript",
+        "count": 4
+      },
+      {
+        "value": "gamepass",
         "count": 3
       },
       {
-        "value": "computervision",
+        "value": "cloud",
         "count": 3
       }
     ],
@@ -406,7 +410,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "141 points and 45 comments on Hacker News. Source: github.com",
+      "summary": "668 points and 195 comments on Hacker News. Source: github.com",
       "image": "",
       "publishedAt": "2026-12-09T03:30:24.000Z",
       "category": "dev",
@@ -421,16 +425,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50818064",
       "stats": {
-        "points": 141,
-        "comments": 45
+        "points": 668,
+        "comments": 195
       },
-      "rank": 1.421,
+      "rank": 1.483,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.836,
-        "hnPoints": 141,
-        "hn": 0.43,
+        "recency": 0.763,
+        "hnPoints": 668,
+        "hn": 0.565,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -444,7 +448,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "340 points and 70 comments on Hacker News. Source: wasmdroid.dev",
+      "summary": "342 points and 71 comments on Hacker News. Source: wasmdroid.dev",
       "image": "",
       "publishedAt": "2026-12-07T09:06:27.000Z",
       "category": "dev",
@@ -461,19 +465,132 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50792971",
       "stats": {
-        "points": 340,
-        "comments": 70
+        "points": 342,
+        "comments": 71
       },
-      "rank": 1.277,
+      "rank": 1.224,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.616,
-        "hnPoints": 340,
+        "recency": 0.562,
+        "hnPoints": 342,
         "hn": 0.507,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "15d420494f2a",
+      "title": "Kodak brings back microfilm as a backup against digital data loss",
+      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "sourceKind": "rss",
+      "summary": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms used to secure data in the...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2302992816.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-09T18:19:40.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.5,
+      "categorySignal": 0.3,
+      "tags": [
+        "security",
+        "release"
+      ],
+      "author": "Stevie Bonifield",
+      "score": 1.15,
+      "site": "https://www.theverge.com",
+      "rank": 1.072,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.849,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.022
+      },
+      "section": "dev"
+    },
+    {
+      "id": "24711ba77705",
+      "title": "Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners",
+      "url": "https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "We're excited to team up with Presage again for round two of the SmartSpectra SDK Challenge!  The...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijnx7q7v68chq76fcrot.png",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 4.05,
+      "tags": [
+        "devchallenge",
+        "presagechallenge",
+        "ai"
+      ],
+      "author": "Jem",
+      "readingTime": 7,
+      "score": 1.1170099985546604,
+      "site": "https://dev.to",
+      "stats": {
+        "reactions": 39,
+        "comments": 4
+      },
+      "rank": 1.04,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.823,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.018
+      },
+      "section": "dev"
+    },
+    {
+      "id": "a8de421db5e4",
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+      "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foz58gkmzoulwbfp8q82v.jpg",
+      "publishedAt": "2026-12-09T14:57:00Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 5.1,
+      "tags": [
+        "mlflow",
+        "typescript",
+        "ai",
+        "observability",
+        "web"
+      ],
+      "author": "Raju Dandigam",
+      "readingTime": 4,
+      "score": 1.0410213392797063,
+      "site": "https://dev.to",
+      "stats": {
+        "reactions": 13,
+        "comments": 4
+      },
+      "rank": 1.035,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.829,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.006
       },
       "section": "dev"
     },
@@ -499,19 +616,172 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50782864",
       "stats": {
-        "points": 89,
-        "comments": 29
+        "points": 96,
+        "comments": 32
       },
-      "rank": 1.071,
+      "rank": 1.031,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.525,
-        "hnPoints": 89,
-        "hn": 0.391,
+        "recency": 0.479,
+        "hnPoints": 96,
+        "hn": 0.397,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "26f92cd44b5a",
+      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+      "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions.",
+      "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+      "publishedAt": "2026-12-09T14:08:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.68,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Leela Kumili",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.021,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.824,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "5296f2fb0b1b",
+      "title": "Developer tracks nearly 250 delivery drone passes in one day with do-it-yourself rooftop tracker, shares map of flights online — developer shares free live heatmap and flight-path replay",
+      "url": "https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Daring developer designs dedicated delivery drone monitoring device for divining aircrafts' density — tracker marked nearly 250 buzzes in a single day",
+      "image": "https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.58,
+      "categorySignal": 3.95,
+      "tags": [],
+      "author": "Bruno Ferreira",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.007,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.799,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "dev"
+    },
+    {
+      "id": "fbc75de4aa72",
+      "title": "How Uber Tests Whether Agent Skills Improve Results",
+      "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Uber Engineering have recently described how it tests whether an agent skill improves results by running the same prompts with and without it in an isolated environment, with a judge picking the better answer without knowing which run used the skill.",
+      "image": "https://res.infoq.com/news/2026/12/uber-agent-skills/en/headerimage/Uber-agent-skills-header-1796813977649.jpeg",
+      "publishedAt": "2026-12-09T11:40:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Eran Stiller",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.006,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.809,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "8b852fc6005a",
+      "title": "Presentation: Evolving Wise Architecture to Power a Global Account",
+      "url": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Andrei Tognolo explains how Wise transformed its monolithic architecture to power a global account with 900+ microservices. He discusses strategies for decoupling domain building blocks, key modularization patterns and red flags, and how engineering leaders navigate the balance between rapid...",
+      "image": "https://res.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/en/mediumimage/AndreiTognolo-medium-1794401917296.jpg",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Andrei Tognolo",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.002,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.805,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "163178e8d75d",
+      "title": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety",
+      "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Laravel released Laravel for Rust in public beta. Built on Axum and Tokio, it offers compile-time checked routing, typed validation, durable workflows and a Rust-based WebSockets server.",
+      "image": "https://res.infoq.com/news/2026/12/laravel-rust-beta/en/headerimage/generatedHeaderImage-1796752030928.jpg",
+      "publishedAt": "2026-12-09T06:44:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 5.8,
+      "tags": [
+        "rust",
+        "release"
+      ],
+      "author": "Daniel Curtis",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.978,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.781,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -534,16 +804,152 @@
       "author": "Hien Luu",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.994,
+      "rank": 0.924,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.797,
+        "recency": 0.727,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "3696a5e47a46",
+      "title": "Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value",
+      "url": "https://www.wired.com/review/lectric-xpedition2/",
+      "source": "Wired",
+      "sourceId": "wired",
+      "sourceKind": "rss",
+      "summary": "Sure, there are many better options, but not for $1,400.",
+      "image": "https://media.wired.com/photos/6b18e1522124ff6bb9f4e3a8/master/pass/Review--Lectric-Xpedition-2.0.jpg",
+      "publishedAt": "2026-12-09T10:34:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.53,
+      "categorySignal": 1.25,
+      "tags": [],
+      "author": "Harry Rabinowitz",
+      "score": 1,
+      "site": "https://www.wired.com",
+      "rank": 0.923,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.803,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.12,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "ea62880223b2",
+      "title": "Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling & System Recovery",
+      "url": "https://www.phoronix.com/news/Redox-OS-November-2026",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Redox OS developers had a busy month of November landing many high profile features into this open-source, Rust-written operating system...",
+      "image": "",
+      "publishedAt": "2026-12-09T16:51:55.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.59,
+      "categorySignal": 1.75,
+      "tags": [
+        "linux",
+        "rust"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.92,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.84,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "d5500e54b4b1",
+      "title": "Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes",
+      "url": "https://www.phoronix.com/news/Mesa-26.3.2-Released",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Coming just under one week late is the Mesa 26.3.2 point release for the collection of stable back-ported fixes to these open-source OpenGL and Vulkan drivers...",
+      "image": "",
+      "publishedAt": "2026-12-09T16:03:55.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.66,
+      "categorySignal": 2.7,
+      "tags": [
+        "release"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.915,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.835,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "692b529f47d1",
+      "title": "Porting a PostgreSQL AI Agent to AlloyDB Express with Zero Code Changes",
+      "url": "https://dev.to/gde/porting-a-postgresql-ai-agent-to-alloydb-express-with-zero-code-changes-1men",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "Testing Row-Level Security, SKIP LOCKED queues, pgvector, and SQL-only ScaNN &amp; Columnar Engine...",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F447v5dqjjjv0enkbd6ed.png",
+      "publishedAt": "2026-12-08T16:22:10Z",
+      "category": "dev",
+      "categoryConfidence": 0.65,
+      "categorySignal": 1.95,
+      "tags": [
+        "ai",
+        "cloud",
+        "database",
+        "sql",
+        "security"
+      ],
+      "author": "Mustapha Adekunle",
+      "readingTime": 8,
+      "score": 1.0631256001588048,
+      "site": "https://dev.to",
+      "stats": {
+        "reactions": 18,
+        "comments": 1
+      },
+      "rank": 0.913,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.704,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.009
       },
       "section": "dev"
     },
@@ -566,16 +972,176 @@
       "author": "Liam Proven",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.979,
+      "rank": 0.911,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.782,
+        "recency": 0.714,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "76d64aa3b156",
+      "title": "Linux 7.5 To Add Option For Easily Selecting Between Nouveau & Nova For NVIDIA GPUs",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Nova-Rust-DRM",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "The Nova DRM kernel driver continues being built out by NVIDIA and Red Hat for this future open-source, in-kernel NVIDIA GPU kernel driver. Along with Nova the Rust DRM infrastructure around it continues being built and integrated with more functionality coming for Linux 7.5...",
+      "image": "",
+      "publishedAt": "2026-12-09T13:20:21.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.48,
+      "categorySignal": 3.35,
+      "tags": [
+        "gpu",
+        "linux",
+        "rust"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.899,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.819,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "e8340f1aa172",
+      "title": "SatVu releases first images from HotSat-3 as demand for thermal intelligence outpaces supply",
+      "url": "https://www.eejournal.com/industry_news/satvu-releases-first-images-from-hotsat-3-as-demand-for-thermal-intelligence-outpaces-supply/",
+      "source": "EE Journal",
+      "sourceId": "eejournal",
+      "sourceKind": "rss",
+      "summary": "HotSat-3 sends its first images and doubles SatVu’s collection capacity, just months after HotSat-2 started commercial operations, with HotSat-4 and HotSat-5 launching together in 2028.",
+      "image": "",
+      "publishedAt": "2026-12-09T14:24:14.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.58,
+      "categorySignal": 1.25,
+      "tags": [],
+      "author": "Daniil Morozov",
+      "score": 0.92,
+      "site": "https://www.eejournal.com",
+      "rank": 0.893,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.825,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.012
+      },
+      "section": "dev"
+    },
+    {
+      "id": "c84a9bfe7cf2",
+      "title": "RAID5/RAID6 Software RAID Can See Better Performance With Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-RAID5-Improvement",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "In addition to MD RAID6 improvements for Linux x86_64 systems coming in Linux 7.5, this next kernel version is separately bringing a nice improvement too for software RAID5/RAID6 usage...",
+      "image": "",
+      "publishedAt": "2026-12-09T11:28:17.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.888,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.808,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "49f3817052d2",
+      "title": "LVFS Serving More Than Three Million Linux Firmware Updates Per Month",
+      "url": "https://www.phoronix.com/news/LVFS-EOY2026",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "With the end of the calendar year fast approaching, Red Hat's Richard Hughes who leads the development of the Linux Vendor Firmware Service (LVFS) and Fwupd has provided some tidbits to recap the year...",
+      "image": "",
+      "publishedAt": "2026-12-09T11:12:22.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.886,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.806,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "04f524839ad5",
+      "title": "Adreno 829 & Adreno 753 Graphics To Be Supported By Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-MSM",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Rob Clark today sent out all of the Qualcomm MSM DRM driver updates intended for the upcoming Linux 7.5 merge window...",
+      "image": "",
+      "publishedAt": "2026-12-09T10:59:38.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.885,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.805,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -603,49 +1169,19 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 108,
-        "comments": 79
+        "reactions": 125,
+        "comments": 143
       },
-      "rank": 0.94,
+      "rank": 0.878,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.718,
+        "recency": 0.655,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
-      },
-      "section": "dev"
-    },
-    {
-      "id": "12d122eda806",
-      "title": "Apple opens first European Developer Center, with research facility to follow",
-      "url": "https://9to5mac.com/2026/12/08/apple-opens-first-european-developer-center-with-research-facility-to-follow/",
-      "source": "9to5Mac",
-      "sourceId": "9to5mac",
-      "sourceKind": "rss",
-      "summary": "Apple has today opened its first European Developer Center following the introduction of others in Cupertino and three other cities. The company has also shown off renders of a new research facility, including a cool-looking building with 600m² of engineering labs (pictured above and below) … more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-opens-first-European-Developer-Center-with-research-facility-to-follow.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "publishedAt": "2026-12-08T12:09:45.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.95,
-      "tags": [],
-      "author": "Ben Lovejoy",
-      "score": 0.9,
-      "site": "https://9to5mac.com/",
-      "rank": 0.933,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.748,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
       },
       "section": "dev"
     },
@@ -668,11 +1204,11 @@
       "author": "Steef-Jan Wiggers",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.93,
+      "rank": 0.866,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.733,
+        "recency": 0.669,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -702,11 +1238,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.906,
+      "rank": 0.834,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.826,
+        "recency": 0.754,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -734,11 +1270,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.892,
+      "rank": 0.821,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.812,
+        "recency": 0.741,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -766,16 +1302,57 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.879,
+      "rank": 0.809,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.799,
+        "recency": 0.729,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "3a66c4fee896",
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
+      "publishedAt": "2026-12-07T14:55:00Z",
+      "category": "dev",
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.95,
+      "tags": [
+        "ai",
+        "webdev",
+        "typescript",
+        "performance",
+        "web"
+      ],
+      "author": "Raju Dandigam",
+      "readingTime": 4,
+      "score": 1.0985602823057121,
+      "site": "https://dev.to",
+      "stats": {
+        "reactions": 30,
+        "comments": 36
+      },
+      "rank": 0.801,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.586,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.015
       },
       "section": "dev"
     },
@@ -799,16 +1376,56 @@
       "author": "daroc",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.867,
+      "rank": 0.799,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.787,
+        "recency": 0.719,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "2d1925155456",
+      "title": "The latent heat of developer tools",
+      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8rrrow81nmaiwjx3gtcm.png",
+      "publishedAt": "2026-12-07T14:11:25Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "devtools",
+        "devrel",
+        "productivity",
+        "programming"
+      ],
+      "author": "Matthew Revell",
+      "readingTime": 5,
+      "score": 1.1030856566463145,
+      "site": "https://dev.to",
+      "stats": {
+        "reactions": 32,
+        "comments": 6
+      },
+      "rank": 0.798,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.583,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.015
       },
       "section": "dev"
     },
@@ -833,11 +1450,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.866,
+      "rank": 0.797,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.786,
+        "recency": 0.717,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -866,48 +1483,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.865,
+      "rank": 0.796,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.785,
+        "recency": 0.716,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "7dbfd29e41f5",
-      "title": "DST Bench 1.0 Preview Released: Real-Time Storage Analyzer and Benchmark",
-      "url": "https://www.techpowerup.com/355559/dst-bench-1-0-preview-released-real-time-storage-analyzer-and-benchmark",
-      "source": "TechPowerUp",
-      "sourceId": "techpowerup",
-      "sourceKind": "rss",
-      "summary": "Spanish developer DBD has released a public preview of DST Bench 1.0, a Windows tool for benchmarking storage devices and monitoring their activity in real time. It measures bandwidth, latency, and IOPS, with live read and write graphs for the whole system or per drive.",
-      "image": "https://www.techpowerup.com/img/D4v7sZQA61F1sLHE.jpg",
-      "publishedAt": "2026-12-07T20:49:14.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.82,
-      "categorySignal": 2.65,
-      "tags": [
-        "release"
-      ],
-      "author": "DrUsmanSaleem",
-      "score": 0.95,
-      "site": "https://www.techpowerup.com",
-      "rank": 0.862,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.67,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
       },
       "section": "dev"
     },
@@ -930,97 +1515,16 @@
       "author": "David Rubinstein",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.859,
+      "rank": 0.79,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.788,
+        "recency": 0.719,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.009
-      },
-      "section": "dev"
-    },
-    {
-      "id": "3a66c4fee896",
-      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
-      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg",
-      "publishedAt": "2026-12-07T14:55:00Z",
-      "category": "dev",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.95,
-      "tags": [
-        "ai",
-        "webdev",
-        "typescript",
-        "performance",
-        "web"
-      ],
-      "author": "Raju Dandigam",
-      "readingTime": 4,
-      "score": 1.091193005223703,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 27,
-        "comments": 32
-      },
-      "rank": 0.856,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.642,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.014
-      },
-      "section": "dev"
-    },
-    {
-      "id": "2d1925155456",
-      "title": "The latent heat of developer tools",
-      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8rrrow81nmaiwjx3gtcm.png",
-      "publishedAt": "2026-12-07T14:11:25Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "devtools",
-        "devrel",
-        "productivity",
-        "programming"
-      ],
-      "author": "Matthew Revell",
-      "readingTime": 5,
-      "score": 1.1008583297199843,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 31,
-        "comments": 5
-      },
-      "rank": 0.854,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.639,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.015
       },
       "section": "dev"
     },
@@ -1044,11 +1548,11 @@
       "author": "Daniel Curtis",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.846,
+      "rank": 0.789,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.649,
+        "recency": 0.592,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1077,80 +1581,16 @@
       "author": "corbet",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.844,
+      "rank": 0.777,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.764,
+        "recency": 0.697,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "7888e32102fd",
-      "title": "JEP 546 Lets ZGC Size its Own Heap in JDK 28, behind an Opt-In Flag",
-      "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28. With -XX:+ZAdaptiveHeapSizing, the collector sizes the heap itself within nearly all of physical memory, tunable via -XX:ZGCIntensity. It supplies the 2 MB initial heap behind JEP 545's startup gains. By A N M Bazlur Rahman",
-      "image": "https://res.infoq.com/news/2026/12/jep-546-jdk-28/en/headerimage/generatedHeaderImage-1796589673429.jpg",
-      "publishedAt": "2026-12-07T15:35:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.71,
-      "categorySignal": 0,
-      "tags": [
-        "startup"
-      ],
-      "author": "A N M Bazlur Rahman",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.842,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.645,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "810ff44032b4",
-      "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
-      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
-      "image": "https://res.infoq.com/news/2026/12/java-news-roundup-nov30-2026/en/headerimage/java-news-roundup-image-1796656908133.jpg",
-      "publishedAt": "2026-12-07T15:30:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 1,
-      "tags": [
-        "release"
-      ],
-      "author": "Michael Redlich",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.842,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.645,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1174,46 +1614,14 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.837,
+      "rank": 0.771,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.757,
+        "recency": 0.691,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "47d3c3c815e8",
-      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
-      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
-      "source": "Wired",
-      "sourceId": "wired",
-      "sourceKind": "rss",
-      "summary": "A collection of 1.5 trillion observations provides an unprecedented view of the galaxy, revealing thousands of new exoplanets, dozens of black holes, and millions of stars.",
-      "image": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg",
-      "publishedAt": "2026-12-07T11:30:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
-      "tags": [
-        "release"
-      ],
-      "author": "Fernanda González",
-      "score": 1,
-      "site": "https://www.wired.com",
-      "rank": 0.826,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.626,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
       },
@@ -1238,11 +1646,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.823,
+      "rank": 0.758,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.743,
+        "recency": 0.678,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1271,11 +1679,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.821,
+      "rank": 0.757,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.741,
+        "recency": 0.677,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1304,78 +1712,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.82,
+      "rank": 0.756,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.74,
+        "recency": 0.676,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "413a8b85970d",
-      "title": "Getting Heard When Reporting Bugs to Make an Impact",
-      "url": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as \"works as designed\", and a user then collapsed. A tester's bug is an opinion; works as designed is a fact.",
-      "image": "https://res.infoq.com/news/2026/12/reporting-bugs-impact/en/headerimage/header-1796381991430.jpg",
-      "publishedAt": "2026-12-07T10:13:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Ben Linders",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.818,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.621,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "3a18517648ec",
-      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
-      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments,...",
-      "image": "https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg",
-      "publishedAt": "2026-12-07T07:51:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 3.7,
-      "tags": [
-        "web"
-      ],
-      "author": "Steef-Jan Wiggers",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.807,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.61,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1400,22 +1746,22 @@
       ],
       "author": "Miguel Moreno",
       "readingTime": 17,
-      "score": 1.0506866637759875,
+      "score": 1.0631256001588048,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 15,
-        "comments": 0
+        "reactions": 18,
+        "comments": 1
       },
-      "rank": 0.805,
+      "rank": 0.754,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.597,
+        "recency": 0.545,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.008
+        "editorial": 0.009
       },
       "section": "dev"
     },
@@ -1439,43 +1785,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.791,
+      "rank": 0.728,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.711,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "a92295a5b33a",
-      "title": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
-      "url": "https://www.phoronix.com/news/Kwi-0.2-Released",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Kwi 0.2 is out today as the newest feature release to this new and very promising terminal emulator for the KDE Plasma desktop...",
-      "image": "",
-      "publishedAt": "2026-12-07T21:09:21.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "release"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.752,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.672,
+        "recency": 0.648,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1505,22 +1819,54 @@
       ],
       "author": "Raju Dandigam",
       "readingTime": 4,
-      "score": 1.0800352069519343,
+      "score": 1.0858288913284697,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 23,
+        "reactions": 25,
         "comments": 7
       },
-      "rank": 0.752,
+      "rank": 0.705,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.54,
+        "recency": 0.492,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.012
+        "editorial": 0.013
+      },
+      "section": "dev"
+    },
+    {
+      "id": "a92295a5b33a",
+      "title": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
+      "url": "https://www.phoronix.com/news/Kwi-0.2-Released",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Kwi 0.2 is out today as the newest feature release to this new and very promising terminal emulator for the KDE Plasma desktop...",
+      "image": "",
+      "publishedAt": "2026-12-07T21:09:21.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "release"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.693,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.613,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -1543,11 +1889,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.741,
+      "rank": 0.683,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.661,
+        "recency": 0.603,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1577,11 +1923,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.721,
+      "rank": 0.665,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.641,
+        "recency": 0.585,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1607,11 +1953,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.718,
+      "rank": 0.662,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.638,
+        "recency": 0.582,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1639,106 +1985,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.715,
+      "rank": 0.659,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.635,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "62a4f0ec3616",
-      "title": "CachyOS Finding Great Success With Profile Guided Optimizations (PGO)",
-      "url": "https://www.phoronix.com/news/CachyOS-More-PGO-EOY2026",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Developers behind the Arch Linux based CachyOS have been recently going through and re-evaluating their packages with the compiler-based Profile Guided Optimizations (PGO). Various packages have been fixed while some packages are newly PGO optimized...",
-      "image": "",
-      "publishedAt": "2026-12-07T11:31:14.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 1.75,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.706,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.626,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "93b5f8d21a70",
-      "title": "Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection",
-      "url": "https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Enhanced SMT Protection \"ESMTP\" is a new feature of newer (Zen 5+) AMD EPYC server processors with SEV-SNP to ensure sibling threads of a CPU core are either in an idle state in host more or executing a vCPU from the same VM.",
-      "image": "",
-      "publishedAt": "2026-12-07T11:23:23.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
-      "tags": [
-        "cpu",
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.706,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.626,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "69764646544a",
-      "title": "Raspberry Pi 5 Finally Sees Suspend To RAM Support",
-      "url": "https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "The Raspberry Pi 5, Raspberry Pi CM5, and Raspberry Pi 500/500+ devices now have preview-level support for Suspend To RAM...",
-      "image": "",
-      "publishedAt": "2026-12-07T10:57:35.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.704,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.624,
+        "recency": 0.579,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1768,88 +2019,22 @@
       ],
       "author": "Raju Dandigam",
       "readingTime": 4,
-      "score": 1.0769546393362655,
+      "score": 1.0829900014453395,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 22,
+        "reactions": 24,
         "comments": 12
       },
-      "rank": 0.665,
+      "rank": 0.627,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.454,
+        "recency": 0.414,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.012
-      },
-      "section": "dev"
-    },
-    {
-      "id": "7c755227b6e9",
-      "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
-      "url": "https://www.phoronix.com/news/Linux-7.4-rc6",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with...",
-      "image": "",
-      "publishedAt": "2026-12-06T23:19:44.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.67,
-      "categorySignal": 6.8,
-      "tags": [
-        "ai",
-        "linux",
-        "release"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.654,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.574,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "419b4e0a60f9",
-      "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
-      "url": "https://www.phoronix.com/news/USB4STREAM-Coupling",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Earlier this year Intel introduced USB4STREAM to Linux for transferring raw packets from one host to another via USB4/Thunderbolt. This can allow for some nifty uses of high speed transfers over USB4 between systems.",
-      "image": "",
-      "publishedAt": "2026-12-06T20:32:27.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.642,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.562,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     },
@@ -1873,81 +2058,16 @@
       "author": "Patrick Kennedy",
       "score": 0.9,
       "site": "https://www.servethehome.com/",
-      "rank": 0.634,
+      "rank": 0.584,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.569,
+        "recency": 0.519,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.015
-      },
-      "section": "dev"
-    },
-    {
-      "id": "6dfb886c2ce1",
-      "title": "First Linux Patch Appears For Intel Wildcat Lake R",
-      "url": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "The first patch surfaced on the Linux kernel mailing list this week for \"Wildcat Lake R\". There have been rumors of a Wildcat Lake Refresh launching in 2027 to provide more performance and on the Intel 18A-P process while \"Panther Lake R\" has also appeared in the Linux kernel in recent months as...",
-      "image": "",
-      "publishedAt": "2026-12-06T16:15:16.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.52,
-      "categorySignal": 0,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.625,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.545,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "46229d1ded3a",
-      "title": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "The Linux kernel's in-tree ZlibDEFLATE code is used by various file-systems like Btrfs and F2FS for offering compression, the Crypto API, crash/panic diagnostics compression, and other areas. Yet that lib/zlib_deflate code within the kernel to now has been based on Zlib version 1.1.3.",
-      "image": "",
-      "publishedAt": "2026-12-06T12:37:16.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 3,
-      "tags": [
-        "linux",
-        "release"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.611,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.531,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     },
@@ -1979,89 +2099,16 @@
         "reactions": 91,
         "comments": 7
       },
-      "rank": 0.611,
+      "rank": 0.577,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.388,
+        "recency": 0.354,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
-      },
-      "section": "dev"
-    },
-    {
-      "id": "8697c14aad96",
-      "title": "Android NDK Finally Supporting ARM64 Linux Hosts",
-      "url": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "A surprisingly long overdue change to Android's Native Development Kit (NDK) for the upcoming r31 version is finally supporting ARM64 Linux hosts alongside x86_64...",
-      "image": "",
-      "publishedAt": "2026-12-06T11:44:41.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "mobile",
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.608,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.528,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "04314c662258",
-      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png",
-      "publishedAt": "2026-12-04T14:10:23Z",
-      "category": "dev",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.95,
-      "tags": [
-        "codenewbie",
-        "ai",
-        "beginners",
-        "database"
-      ],
-      "author": "Lauren Lee👩🏼‍💻",
-      "readingTime": 3,
-      "score": 1.0885606273598312,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 26,
-        "comments": 13
-      },
-      "rank": 0.593,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.38,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.013
       },
       "section": "dev"
     },
@@ -2084,16 +2131,56 @@
       "author": "Matt Wales",
       "score": 1.02,
       "site": "https://www.eurogamer.net/feed",
-      "rank": 0.589,
+      "rank": 0.555,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.386,
+        "recency": 0.352,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "ee07aba86a48",
+      "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+      "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "Hoi hoi!👋  YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐                                 ...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frmlmfin6r8yay1golocn.gif",
+      "publishedAt": "2026-12-02T17:50:13Z",
+      "category": "dev",
+      "categoryConfidence": 0.3,
+      "categorySignal": 0.65,
+      "tags": [
+        "typescript",
+        "opensource",
+        "webdev",
+        "frontend"
+      ],
+      "author": "nyaomaru",
+      "readingTime": 6,
+      "score": 1.15,
+      "site": "https://dev.to",
+      "stats": {
+        "reactions": 170,
+        "comments": 63
+      },
+      "rank": 0.474,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.252,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.022
       },
       "section": "dev"
     },
@@ -2119,11 +2206,11 @@
       "author": "Lucas Zarzeczny",
       "score": 0.8,
       "site": "http://rss.arxiv.org/rss/cs.AI",
-      "rank": 0.545,
+      "rank": 0.471,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.845,
+        "recency": 0.771,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2153,56 +2240,16 @@
       "author": "Stephane Hatgis-Kessell, Serena Booth, W. Bradley Knox, Emma Brunskill",
       "score": 0.8,
       "site": "http://rss.arxiv.org/rss/cs.AI",
-      "rank": 0.545,
+      "rank": 0.471,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.845,
+        "recency": 0.771,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": -0.35,
         "editorial": -0.03
-      },
-      "section": "dev"
-    },
-    {
-      "id": "54ee4cd60324",
-      "title": "Building AI Better and Building Better AI, One Cyberdeck at a Time",
-      "url": "https://dev.to/heraistudio/building-ai-better-and-building-better-ai-one-cyberdeck-at-a-time-1pnc",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Hello, all! Been a while. There's a reason for that...I've been busy standing up a nonprofit! And...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn6s5x8srf2x6dbh5pfca.png",
-      "publishedAt": "2026-12-03T19:44:30Z",
-      "category": "dev",
-      "categoryConfidence": 0.84,
-      "categorySignal": 3.25,
-      "tags": [
-        "ai",
-        "womenintech",
-        "arduino",
-        "community"
-      ],
-      "author": "Jen Looper",
-      "readingTime": 4,
-      "score": 1.0737371134703677,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 21,
-        "comments": 1
-      },
-      "rank": 0.543,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.332,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.011
       },
       "section": "dev"
     },
@@ -2228,118 +2275,16 @@
       "author": "Jebacyril Arockiaraj, Haoyang Fan, Bhavesh Phundkar, Dhruv Parikh, Viktor...",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.542,
+      "rank": 0.468,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.845,
+        "recency": 0.771,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": -0.35,
         "editorial": -0.033
-      },
-      "section": "dev"
-    },
-    {
-      "id": "ee07aba86a48",
-      "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
-      "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Hoi hoi!👋  YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐                                 ...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frmlmfin6r8yay1golocn.gif",
-      "publishedAt": "2026-12-02T17:50:13Z",
-      "category": "dev",
-      "categoryConfidence": 0.3,
-      "categorySignal": 0.65,
-      "tags": [
-        "typescript",
-        "opensource",
-        "webdev",
-        "frontend"
-      ],
-      "author": "nyaomaru",
-      "readingTime": 6,
-      "score": 1.15,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 170,
-        "comments": 62
-      },
-      "rank": 0.498,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.276,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.022
-      },
-      "section": "dev"
-    },
-    {
-      "id": "febd75d648f5",
-      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-      "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-      "source": "Semiconductor Engineering",
-      "sourceId": "semieng",
-      "sourceKind": "rss",
-      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration.",
-      "image": "",
-      "publishedAt": "2026-12-04T08:01:51.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.53,
-      "categorySignal": 4.65,
-      "tags": [],
-      "author": "Siemens EDA",
-      "score": 1.1,
-      "site": "https://semiengineering.com/",
-      "rank": 0.458,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.363,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.015
-      },
-      "section": "dev"
-    },
-    {
-      "id": "464762ea7ae8",
-      "title": "NixOS 26.11 released",
-      "url": "https://lwn.net/Articles/1111447/",
-      "source": "LWN.net",
-      "sourceId": "lwn",
-      "sourceKind": "rss",
-      "summary": "Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME 51 and GCC 16.",
-      "image": "",
-      "publishedAt": "2026-12-03T23:50:04.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.85,
-      "categorySignal": 3.35,
-      "tags": [
-        "release"
-      ],
-      "author": "corbet",
-      "score": 1,
-      "site": "https://lwn.net",
-      "rank": 0.422,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.342,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     },
@@ -2371,16 +2316,48 @@
         "reactions": 113,
         "comments": 165
       },
-      "rank": 0.418,
+      "rank": 0.401,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.195,
+        "recency": 0.178,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
+      },
+      "section": "dev"
+    },
+    {
+      "id": "464762ea7ae8",
+      "title": "NixOS 26.11 released",
+      "url": "https://lwn.net/Articles/1111447/",
+      "source": "LWN.net",
+      "sourceId": "lwn",
+      "sourceKind": "rss",
+      "summary": "Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME 51 and GCC 16.",
+      "image": "",
+      "publishedAt": "2026-12-03T23:50:04.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.85,
+      "categorySignal": 3.35,
+      "tags": [
+        "release"
+      ],
+      "author": "corbet",
+      "score": 1,
+      "site": "https://lwn.net",
+      "rank": 0.392,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.312,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -2410,13 +2387,13 @@
       "site": "https://dev.to",
       "stats": {
         "reactions": 257,
-        "comments": 165
+        "comments": 166
       },
-      "rank": 0.405,
+      "rank": 0.389,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.182,
+        "recency": 0.166,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2442,11 +2419,11 @@
       "author": "Abhilash Rao Mesala",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.402,
+      "rank": 0.373,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.331,
+        "recency": 0.302,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2474,48 +2451,16 @@
       "author": "Jean-Luc Aufranc (CNXSoft)",
       "score": 0.86,
       "site": "https://www.cnx-software.com/",
-      "rank": 0.36,
+      "rank": 0.344,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.181,
+        "recency": 0.165,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.021
-      },
-      "section": "dev"
-    },
-    {
-      "id": "1308f459a99f",
-      "title": "Mastodon 5.0 released",
-      "url": "https://lwn.net/Articles/1111126/",
-      "source": "LWN.net",
-      "sourceId": "lwn",
-      "sourceKind": "rss",
-      "summary": "Version 5.0 of the Mastodon fediverse platform has been released. Notable changes in this release include a number of user-interface changes, moving moderation tools into a single page, a performance fix that reduces the number of notifications sent to other servers when accounts are deleted, and...",
-      "image": "",
-      "publishedAt": "2026-12-02T17:57:49.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.85,
-      "categorySignal": 3.35,
-      "tags": [
-        "release"
-      ],
-      "author": "jzb",
-      "score": 1,
-      "site": "https://lwn.net",
-      "rank": 0.356,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.276,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     }

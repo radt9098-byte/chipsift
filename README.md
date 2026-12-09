@@ -333,6 +333,9 @@ How the toolbar behaves:
 - Tap a tool to pick it and pop it out of the row; tap the round colour chip for
   size, colour and opacity. Tapping the picked tool again opens the same panel,
   the way the iPad Markup bar does it, so the bar stays uncluttered either way.
+- The selection marker slides from the old tool to the new one, and the options
+  panel grows out of the edge the bar sits on. Selection is animated, not redrawn;
+  `prefers-reduced-motion` removes the movement and keeps the states.
 - Text boxes start with no background, so the page shows through. A background
   colour is an option, not the default.
 

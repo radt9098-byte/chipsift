@@ -365,6 +365,261 @@ check(
   "tapping the tool again puts the options away",
 );
 
+/* ------------- 4c. the panel moves instead of snapping into place --------- */
+
+/*
+ * The panel is animated rather than switched on. `hidden` cannot be animated -
+ * it means display:none - so the open path sets a flag and plays a keyframe,
+ * and the close path plays one out before hiding. Both flags matter: without
+ * them the panel pops, which is what "not smooth" looked like.
+ */
+const opening = await page.evaluate(`
+  (() => {
+    const chip = document.querySelector('[data-chipsift-ui="toolbar"] [data-act="colour"]');
+    chip.click();
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    const s = p ? getComputedStyle(p) : null;
+    return {
+      hidden: p?.hidden ?? null,
+      entering: p?.dataset.entering ?? null,
+      opacity: s ? Number(s.opacity) : null,
+      scaled: s ? s.transform !== "none" : null,
+      anchor: p?.dataset.anchor ?? null,
+    };
+  })()
+`);
+check(opening.hidden === false && opening.entering === "true", "the panel starts its entry animation", JSON.stringify(opening));
+check(opening.opacity !== null && opening.opacity < 1, "beginning transparent and growing in", String(opening.opacity));
+check(opening.scaled === true, "and slightly scaled, so it reads as motion", String(opening.scaled));
+check(
+  ["top", "bottom", "left", "right"].includes(String(opening.anchor)),
+  "the animation is anchored to the edge the panel sits on",
+  String(opening.anchor),
+);
+
+await sleep(340);
+const settledPanel = await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    const s = getComputedStyle(p);
+    return { entering: p.dataset.entering ?? null, opacity: Number(s.opacity), transform: s.transform };
+  })()
+`);
+check(settledPanel.entering === null, "the flag clears when the animation ends, not on a guess", String(settledPanel.entering));
+check(settledPanel.opacity === 1 && settledPanel.transform === "none", "and the panel settles fully visible", `${settledPanel.opacity}/${settledPanel.transform}`);
+
+// Moving to another tool while the panel is open fades the new contents in.
+const swapping = await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    p.querySelector('[data-tool="pen"]').click();
+    const sec = p.querySelector("[data-section]");
+    return {
+      swapping: p.dataset.swapping ?? null,
+      sectionOpacity: sec ? Number(getComputedStyle(sec).opacity) : null,
+    };
+  })()
+`);
+check(swapping.swapping === "true", "switching tool fades the panel contents", JSON.stringify(swapping));
+check(swapping.sectionOpacity !== null && swapping.sectionOpacity < 1, "from transparent, not a hard cut", String(swapping.sectionOpacity));
+
+await sleep(340);
+
+// Picking a colour is the same panel answering the same question: no flash.
+const colourPick = await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    p.querySelector('[data-row="swatches"] button[data-colour]').click();
+    return { swapping: p.dataset.swapping ?? null };
+  })()
+`);
+check(colourPick.swapping === null, "choosing a colour does not replay the animation", String(colourPick.swapping));
+
+await sleep(120);
+
+// Closing plays out, then hides. The flag is what makes it a fade, not a blink.
+const closing = await page.evaluate(`
+  (() => {
+    const bar = document.querySelector('[data-chipsift-ui="toolbar"]');
+    const active = bar.querySelector('button[data-tool][data-active="true"]');
+    active.click();
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    return { leaving: p.dataset.leaving ?? null, hidden: p.hidden };
+  })()
+`);
+check(closing.leaving === "true" && closing.hidden === false, "closing animates before it disappears", JSON.stringify(closing));
+
+await sleep(300);
+const gone = await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    return { hidden: p.hidden, leaving: p.dataset.leaving ?? null };
+  })()
+`);
+check(gone.hidden === true && gone.leaving === null, "and then it is really hidden", JSON.stringify(gone));
+
+/* ------------- 4d. the selection marker travels between tools ------------- */
+
+/*
+ * The selection used to be a per-button underline: the old one vanished and a
+ * new one appeared, which reads as a blink, not as movement. The bar now owns a
+ * single marker that slides to whatever was picked. These checks hold that
+ * shape, because it is easy to reintroduce a per-button indicator and lose the
+ * glide without any test noticing.
+ */
+const markerCount = await page.evaluate(
+  `document.querySelectorAll('[data-chipsift-ui="toolbar"] [data-glide]').length`,
+);
+check(markerCount === 1, "the bar has one selection marker, not one per button", String(markerCount));
+
+const oldUnderline = await page.evaluate(`
+  (() => {
+    const b = document.querySelector('[data-chipsift-ui="toolbar"] button[data-tool][data-active="true"]');
+    return b ? getComputedStyle(b, "::after").display : null;
+  })()
+`);
+check(oldUnderline === "none", "the bar no longer draws a separate underline on each button", String(oldUnderline));
+
+const markerOnTool = await page.evaluate(`
+  (() => {
+    const bar = document.querySelector('[data-chipsift-ui="toolbar"]');
+    const active = bar.querySelector('button[data-tool][data-active="true"]');
+    const g = bar.querySelector('[data-glide]');
+    if (!active || !g) return null;
+    const a = active.getBoundingClientRect();
+    const m = g.getBoundingClientRect();
+    const s = getComputedStyle(g);
+    return {
+      tool: active.dataset.tool,
+      dx: Math.round(m.x + m.width / 2 - (a.x + a.width / 2)),
+      opacity: Number(s.opacity),
+      pointerEvents: s.pointerEvents,
+    };
+  })()
+`);
+check(markerOnTool?.opacity === 1, "the marker is showing", JSON.stringify(markerOnTool));
+check(Math.abs(markerOnTool?.dx ?? 99) <= 2, "and is centred on the picked tool", String(markerOnTool?.dx));
+check(markerOnTool?.pointerEvents === "none", "it never gets in the way of a click", String(markerOnTool?.pointerEvents));
+
+// Pick a different tool and watch the marker move: a few samples, then settled.
+const glideMotion = await page.evaluate(`
+  new Promise((resolve) => {
+    const bar = document.querySelector('[data-chipsift-ui="toolbar"]');
+    const g = bar.querySelector('[data-glide]');
+    const target = bar.querySelector('button[data-tool="marker"]');
+    const from = g.getBoundingClientRect().x;
+    const samples = [];
+    const animations = [];
+    const snap = () => {
+      samples.push(g.getBoundingClientRect().x);
+      for (const a of g.getAnimations()) {
+        animations.push({
+          prop: a.transitionProperty ?? a.animationName ?? null,
+          state: a.playState,
+          duration: a.effect?.getTiming().duration ?? null,
+        });
+      }
+    };
+    target.click();
+    setTimeout(() => {
+      snap();
+      setTimeout(() => {
+        snap();
+        setTimeout(() => {
+          snap();
+          setTimeout(() => {
+            const m = g.getBoundingClientRect();
+            const t = target.getBoundingClientRect();
+            resolve({
+              from,
+              samples,
+              animations,
+              settled: m.x,
+              markerCentre: m.x + m.width / 2,
+              buttonCentre: t.x + t.width / 2,
+              transition: getComputedStyle(g).transitionProperty,
+            });
+          }, 360);
+        }, 70);
+      }, 70);
+    }, 40);
+  })
+`);
+check(glideMotion.settled > glideMotion.from + 20, "the marker moves to the newly picked tool", JSON.stringify(glideMotion));
+check(
+  glideMotion.animations.some((a) => a.prop === "transform" && a.state === "running" && a.duration > 0),
+  "the browser animates the move rather than jumping",
+  JSON.stringify(glideMotion.animations),
+);
+check(
+  glideMotion.samples.some((x) => x > glideMotion.from + 5 && x < glideMotion.settled - 5),
+  "and passes between the two tools on the way",
+  `${glideMotion.from} -> ${JSON.stringify(glideMotion.samples)} -> ${glideMotion.settled}`,
+);
+check(
+  Math.abs(glideMotion.markerCentre - glideMotion.buttonCentre) <= 2,
+  "landing square on the new tool",
+  `${glideMotion.markerCentre} vs ${glideMotion.buttonCentre}`,
+);
+check(/transform/.test(glideMotion.transition), "the travel is animated, not immediate", glideMotion.transition);
+
+// Parked on a side, the same marker stands upright and runs down the bar.
+await tell({ type: "set-toolbar-config", config: { edge: "left" } });
+await sleep(600);
+const upright = await page.evaluate(`
+  (() => {
+    const g = document.querySelector('[data-chipsift-ui="toolbar"] [data-glide]');
+    const r = g.getBoundingClientRect();
+    return { w: Math.round(r.width), h: Math.round(r.height), y: Math.round(r.y) };
+  })()
+`);
+await press('[data-tool="crayon"]');
+await sleep(420);
+const slidDown = await page.evaluate(`
+  (() => {
+    const bar = document.querySelector('[data-chipsift-ui="toolbar"]');
+    const g = bar.querySelector('[data-glide]');
+    const b = bar.querySelector('button[data-tool="crayon"]');
+    const r = g.getBoundingClientRect();
+    const t = b.getBoundingClientRect();
+    return {
+      w: Math.round(r.width),
+      h: Math.round(r.height),
+      y: Math.round(r.y),
+      markerCentre: r.y + r.height / 2,
+      buttonCentre: t.y + t.height / 2,
+    };
+  })()
+`);
+check(upright.h > upright.w, "parked on a side, the marker stands upright", JSON.stringify(upright));
+check(
+  Math.abs(slidDown.y - upright.y) > 20,
+  "and slides along the bar with the selection",
+  `${upright.y} -> ${slidDown.y}`,
+);
+check(
+  Math.abs(slidDown.markerCentre - slidDown.buttonCentre) <= 2,
+  "landing centred on the new tool",
+  `${slidDown.markerCentre} vs ${slidDown.buttonCentre}`,
+);
+
+// Asked for less motion, the marker changes place without sliding there.
+await page.call("Emulation.setEmulatedMedia", {
+  features: [{ name: "prefers-reduced-motion", value: "reduce" }],
+});
+const calmMarker = await page.evaluate(
+  `getComputedStyle(document.querySelector('[data-chipsift-ui="toolbar"] [data-glide]')).transitionProperty`,
+);
+await page.call("Emulation.setEmulatedMedia", {
+  features: [{ name: "prefers-reduced-motion", value: "no-preference" }],
+});
+check(calmMarker === "none", "with reduced motion asked for, the marker does not slide", String(calmMarker));
+
+// Back to the bottom for the drawing tests, which aim at page coordinates the
+// bar must not cover.
+await tell({ type: "set-toolbar-config", config: { edge: "bottom" } });
+await sleep(500);
+
 /* ---------------------------- 5. a pen stroke ---------------------------- */
 
 await tell({ type: "set-tool", tool: "ink-pen" }).then(async () => {

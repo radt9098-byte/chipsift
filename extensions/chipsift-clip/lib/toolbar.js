@@ -101,6 +101,7 @@ function create(options) {
   };
   let dragging = null;
   let customColour = null;
+  let glide = null;
 
   /* ------------------------------- structure ------------------------------ */
 
@@ -225,6 +226,14 @@ function create(options) {
     actions.appendChild(close);
 
     bar.appendChild(actions);
+
+    // One indicator for the whole bar, so it can travel from the old tool to the
+    // new one. Per-button underlines would only blink out and back in.
+    glide = document.createElement("i");
+    glide.setAttribute("data-glide", "true");
+    glide.setAttribute("aria-hidden", "true");
+    bar.appendChild(glide);
+
     stage.appendChild(bar);
 
     panel = document.createElement("div");
@@ -264,6 +273,61 @@ function create(options) {
 
   /* -------------------------------- panel --------------------------------- */
 
+  let panelTimer = null;
+
+  /**
+   * Clear a transient animation flag when the animation actually ends.
+   *
+   * A fixed timeout was wrong: it kept `entering` set for longer than the
+   * animation ran, so a tool switch made in that window skipped its fade.
+   * `animationend` fires at the real end, and the timer is only a fallback for
+   * the case where no animation runs at all.
+   */
+  function clearFlagLater(name, fallbackMs) {
+    const el = panel;
+    if (!el) return;
+    let settled = false;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      el.removeEventListener("animationend", finish);
+      delete el.dataset[name];
+    };
+    el.addEventListener("animationend", finish);
+    setTimeout(finish, fallbackMs);
+  }
+
+  /**
+   * Show or hide the panel with a short transition.
+   *
+   * `hidden` cannot be animated: the attribute means `display: none`, which kills
+   * any transition on the way out. So opening flips it immediately and lets a CSS
+   * animation play, while closing plays an exit animation and only then sets
+   * `hidden`. The timer is the guarantee - if the animation never runs, the panel
+   * still ends up hidden.
+   */
+  function setPanelHidden(hide) {
+    if (!panel) return;
+    clearTimeout(panelTimer);
+
+    if (!hide) {
+      // Opening while a close is still animating must not leave it half faded.
+      delete panel.dataset.leaving;
+      panel.hidden = false;
+      panel.dataset.entering = "true";
+      clearFlagLater("entering", 240);
+      return;
+    }
+
+    if (panel.hidden) return;
+    panel.dataset.leaving = "true";
+    panelTimer = setTimeout(() => {
+      if (!panel) return;
+      panel.hidden = true;
+      delete panel.dataset.leaving;
+    }, 150);
+  }
+
   /**
    * Two views share the panel: `tool` (size, colour, opacity for the current
    * tool) and `toolbar` (where the bar lives, and that it can be closed).
@@ -272,7 +336,7 @@ function create(options) {
     if (!panel) return;
     if (!view || (config.panelOpen && panel.dataset.view === view)) {
       config.panelOpen = false;
-      panel.hidden = true;
+      setPanelHidden(true);
       sync();
       persist();
       return;
@@ -286,13 +350,35 @@ function create(options) {
     config.panelOpen = true;
     config.view = view;
     panel.dataset.view = view;
-    panel.hidden = false;
     renderPanel(view);
+    setPanelHidden(false);
     sync();
     persist();
   }
 
+  let lastPanelKey = null;
+
+  /**
+   * Render a panel view, with a short cross-fade when the *view* or the tool
+   * changes.
+   *
+   * Picking a width or a colour re-renders too, and those must not flash - they
+   * are the same panel answering the same question. Only a change of panel or
+   * of tool earns the animation.
+   */
   function renderPanel(view) {
+    const wasOpen = Boolean(panel) && !panel.hidden;
+    paintPanel(view);
+
+    const key = `${view}:${ink.getTool()}`;
+    if (wasOpen && key !== lastPanelKey && !panel.dataset.entering) {
+      panel.dataset.swapping = "true";
+      clearFlagLater("swapping", 240);
+    }
+    lastPanelKey = key;
+  }
+
+  function paintPanel(view) {
     panel.innerHTML = "";
     const title = document.createElement("div");
     title.setAttribute("data-panel-title", "true");
@@ -580,6 +666,49 @@ function create(options) {
     persist();
   }
 
+  /**
+   * Put the selection marker on the current tool.
+   *
+   * The bar is fixed-positioned and the tool buttons sit directly inside it, so
+   * offsetLeft/offsetTop already measure from the bar's padding box - the same
+   * space an absolutely positioned child is placed in. That keeps this right in
+   * both orientations without any border arithmetic.
+   *
+   * The marker is one element for the whole bar, so moving to another tool is a
+   * single glide rather than one underline vanishing and another appearing.
+   */
+  function placeGlide() {
+    if (!glide || !bar) return;
+    const active = ink.getTool();
+    const button = active ? bar.querySelector(`button[data-tool="${active}"]`) : null;
+    if (!button) {
+      glide.style.opacity = "0";
+      return;
+    }
+
+    const vertical = !isHorizontal(config.edge);
+    // A short bar, flat under the tool when the bar is horizontal and upright
+    // beside it when the bar is parked on a side.
+    const width = vertical ? 3 : 12;
+    const height = vertical ? 12 : 3;
+    const x = vertical ? button.offsetLeft + 3 : button.offsetLeft + button.offsetWidth / 2 - width / 2;
+    const y = vertical
+      ? button.offsetTop + button.offsetHeight / 2 - height / 2
+      : button.offsetTop + button.offsetHeight - 6;
+
+    glide.style.width = `${width}px`;
+    glide.style.height = `${height}px`;
+    glide.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
+    glide.style.opacity = "1";
+
+    // The first placement snaps into place instead of flying in from the corner.
+    if (!glide.dataset.ready) {
+      requestAnimationFrame(() => {
+        if (glide) glide.dataset.ready = "true";
+      });
+    }
+  }
+
   function place() {
     if (!bar) return;
     const edge = config.edge;
@@ -620,6 +749,7 @@ function create(options) {
       bar.style.bottom = "auto";
     }
 
+    placeGlide();
     positionPanel();
   }
 
@@ -634,6 +764,9 @@ function create(options) {
     panel.style.maxHeight = `${Math.max(200, viewport.height - 32)}px`;
 
     const edge = config.edge;
+    // The panel should grow out of the edge it sits on, so the animation points
+    // back at the bar rather than floating in from nowhere.
+    panel.dataset.anchor = edge;
     if (edge === "bottom") {
       panel.style.bottom = `${viewport.height - barRect.top + 8}px`;
       panel.style.top = "auto";

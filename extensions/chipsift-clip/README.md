@@ -50,6 +50,10 @@ set its edge from the popup's **Toolbar** panel.
   width. On the top or bottom it lies flat.
 - Tapping a tool picks it and pops it out of the row. Tapping it again opens the
   same options panel, so both routes reach the settings.
+- The picked tool's marker glides to it instead of blinking out in one place and
+  in again in another, and the options panel grows out of the edge the bar is
+  parked on and cross-fades when it changes tool. Reduced-motion settings turn
+  all of that off and leave the states.
 - Each tool keeps its own style. Pick a fat red crayon once and it stays that way.
 - Text boxes start with **no background**, so the page shows through. A
   background colour is offered, not imposed.

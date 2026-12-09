@@ -1,0 +1,859 @@
+/*
+ * The screenshot library.
+ *
+ * It is a page, not the popup: a viewer needs the whole window, keyboard
+ * navigation, and a session that survives a click outside it. The shape follows
+ * Explorer - folders first, then the images inside them - because that is the
+ * mental model the visitor already has.
+ */
+
+:root {
+  --bg: #f4f6f9;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --line: rgba(15, 23, 42, 0.1);
+  --line-strong: rgba(15, 23, 42, 0.16);
+  --accent: #a3e635;
+  --accent-ink: #0b0f1a;
+  --danger: #e11d48;
+  --shadow: 0 1px 2px rgba(2, 6, 23, 0.06), 0 6px 18px rgba(2, 6, 23, 0.07);
+  --radius: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0f1a;
+    --card: #111827;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --line: rgba(255, 255, 255, 0.09);
+    --line-strong: rgba(255, 255, 255, 0.16);
+    --danger: #fb7185;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px rgba(0, 0, 0, 0.35);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/*
+ * `hidden` must win.
+ *
+ * Several elements here are `display: flex` or `grid` so their layout is
+ * predictable, and a class selector beats the user agent's `[hidden] { display:
+ * none }`. Without this, the edit bar and the viewer both stayed on screen when
+ * they were meant to be hidden.
+ */
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+.fine {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* --------------------------------- top bar -------------------------------- */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 22px;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: 0 0 auto;
+}
+
+.brandMark {
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  background: var(--accent);
+  box-shadow: inset 0 0 0 2px rgba(11, 15, 26, 0.85);
+}
+
+.brandText {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.crumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  flex: 1 1 auto;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.crumb {
+  border: 0;
+  background: none;
+  padding: 3px 6px;
+  border-radius: 7px;
+  cursor: pointer;
+  color: inherit;
+  font-size: inherit;
+}
+
+.crumb:hover {
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+  color: var(--text);
+}
+
+.crumb.current {
+  color: var(--text);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.crumbSep {
+  opacity: 0.5;
+}
+
+.topActions {
+  display: flex;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+/* --------------------------------- controls -------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--card);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 130ms ease, border-color 130ms ease, transform 130ms ease, opacity 130ms ease;
+}
+
+.btn:hover {
+  border-color: color-mix(in srgb, var(--text) 35%, transparent);
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+  transform: none;
+}
+
+.btn.primary {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--accent-ink);
+}
+
+.btn.danger {
+  color: var(--danger);
+  border-color: color-mix(in srgb, var(--danger) 40%, transparent);
+}
+
+.btn.danger:hover {
+  background: color-mix(in srgb, var(--danger) 12%, transparent);
+}
+
+/* The one button that both confirms and destroys: solid, so it does not read
+   as an ordinary accent action. */
+.btn.primary.danger {
+  background: var(--danger);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.btn.primary.danger:hover {
+  background: color-mix(in srgb, var(--danger) 88%, #000000);
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--card);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.icon:hover {
+  background: color-mix(in srgb, var(--text) 8%, var(--card));
+}
+
+/* ---------------------------------- view ---------------------------------- */
+
+.view {
+  padding: 26px 22px 8px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.sectionHead {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.sectionHead h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.grid.folders {
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+}
+
+.grid.shots {
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+}
+
+.empty {
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  padding: 60px 20px;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius);
+  text-align: center;
+  color: var(--muted);
+}
+
+.empty strong {
+  color: var(--text);
+  font-size: 15px;
+}
+
+/* -------------------------------- folders --------------------------------- */
+
+.folderCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+}
+
+.folderCard:hover,
+.folderCard:focus-within {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--line));
+}
+
+/* The whole tile opens the folder; the tools below stay separate buttons, so
+   this cannot be one big <button>. */
+.folderOpen {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.folderOpen:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
+/* The tab that makes a rectangle read as a folder. */
+.folderTab {
+  position: relative;
+  height: 92px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--muted) 12%, transparent);
+  overflow: hidden;
+}
+
+.folderTab::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 46%;
+  height: 12px;
+  border-radius: 10px 10px 0 0;
+  background: color-mix(in srgb, var(--muted) 22%, transparent);
+}
+
+.folderThumbs {
+  position: absolute;
+  inset: 12px 8px 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 4px;
+}
+
+.folderThumbs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--muted) 15%, transparent);
+}
+
+.folderThumbs.single {
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+}
+
+/* Two fills the row rather than leaving the second row as empty grey. */
+.folderThumbs.duo {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+}
+
+.folderThumbs.triple img:first-child {
+  grid-row: span 2;
+}
+
+.folderThumbs:empty::after {
+  content: "";
+  display: block;
+  grid-column: 1 / -1;
+  border-radius: 6px;
+  border: 1px dashed color-mix(in srgb, var(--muted) 35%, transparent);
+}
+
+.folderName {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 650;
+  font-size: 13.5px;
+}
+
+.folderName span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.count {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--muted) 16%, transparent);
+  color: var(--muted);
+  font-size: 11.5px;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.folderTools {
+  display: flex;
+  gap: 6px;
+  margin-top: -2px;
+}
+
+.folderTools .linkish {
+  border: 0;
+  background: none;
+  padding: 2px 4px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 11.5px;
+  cursor: pointer;
+}
+
+.folderTools .linkish:hover {
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+  color: var(--text);
+}
+
+.folderTools .linkish.danger:hover {
+  color: var(--danger);
+}
+
+.folderHint {
+  padding: 2px 4px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+/* -------------------------------- shots ----------------------------------- */
+
+.shotCard {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+}
+
+.shotCard:hover,
+.shotCard:focus-visible {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  outline: none;
+}
+
+.shotThumb {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: color-mix(in srgb, var(--muted) 14%, transparent);
+}
+
+.shotThumb img {
+  width: 100%;
+  height: 100%;
+  /* A screenshot's headline is at its top-left, so keep that corner instead of
+     centring the crop and cutting the first word off. */
+  object-fit: cover;
+  object-position: top left;
+  display: block;
+}
+
+.folderThumbs img {
+  object-position: top left;
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(11, 15, 26, 0.72);
+  color: #f8fafc;
+  font-size: 10.5px;
+  font-weight: 650;
+  backdrop-filter: blur(6px);
+}
+
+.shotBody {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px 12px;
+  min-width: 0;
+}
+
+.shotTitle {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 650;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.footNote {
+  max-width: 1240px;
+  margin: 4px auto 30px;
+  padding: 0 22px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+/* -------------------------------- viewer ---------------------------------- */
+
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  /* Almost solid: a lightbox you can read the page through is a lightbox that
+     competes with the image. */
+  background: rgba(4, 7, 14, 0.99);
+  color: #e2e8f0;
+  animation: viewerIn 170ms ease-out;
+}
+
+.viewer[hidden] {
+  display: none;
+}
+
+@keyframes viewerIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.viewerBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+}
+
+.viewerMeta {
+  min-width: 0;
+}
+
+.viewerTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 650;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viewerMeta .fine {
+  color: #94a3b8;
+}
+
+.viewerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.viewer .btn,
+.viewer .icon {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #e2e8f0;
+}
+
+.viewer .btn:hover,
+.viewer .icon:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.viewer .btn.primary {
+  background: var(--accent);
+  border-color: transparent;
+  color: #0b0f1a;
+}
+
+.viewer .btn.danger {
+  color: #fda4af;
+  border-color: rgba(253, 164, 175, 0.35);
+}
+
+.viewerStage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: 8px 76px;
+  touch-action: none;
+}
+
+.viewerStage img,
+.viewerStage canvas {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  background: #0b0f1a;
+}
+
+.viewerStage img[hidden],
+.viewerStage canvas[hidden] {
+  display: none;
+}
+
+.viewerStage.editing {
+  cursor: crosshair;
+}
+
+.nav {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+.nav:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.nav:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.nav.prev {
+  left: 14px;
+}
+
+.nav.next {
+  right: 14px;
+}
+
+.viewerFoot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px 20px;
+}
+
+.viewerFoot .fine {
+  color: #94a3b8;
+}
+
+.editBar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: min(820px, 100%);
+}
+
+.editBar .spacer {
+  flex: 1 1 auto;
+}
+
+/* --------------------------------- dialog --------------------------------- */
+
+.dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(5, 8, 16, 0.55);
+  backdrop-filter: blur(3px);
+  animation: dialogIn 140ms ease-out;
+}
+
+.dialog[hidden] {
+  display: none;
+}
+
+@keyframes dialogIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.dialogCard {
+  width: min(430px, 100%);
+  padding: 18px;
+  border-radius: 16px;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 70px rgba(2, 6, 23, 0.45);
+}
+
+.dialogCard h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.dialogCard .fine {
+  margin-bottom: 12px;
+}
+
+.dialogCard input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: color-mix(in srgb, var(--bg) 70%, var(--card));
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+}
+
+.dialogCard input:focus {
+  outline: 2px solid color-mix(in srgb, var(--accent) 70%, transparent);
+  outline-offset: 1px;
+}
+
+.dialogList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 260px;
+  overflow-y: auto;
+  margin: -4px 0 4px;
+}
+
+.dialogList button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.dialogList button:hover {
+  background: color-mix(in srgb, var(--text) 7%, transparent);
+}
+
+.dialogList button[data-active="true"] {
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.dialogActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+/* ---------------------------------- toast --------------------------------- */
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 26px;
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 11px;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 12.5px;
+  font-weight: 600;
+  box-shadow: 0 14px 40px rgba(2, 6, 23, 0.4);
+  transform: translate(-50%, 14px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.toast[data-show="true"] {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+}
+
+.toastAction {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* --------------------------------- motion --------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .viewer,
+  .dialog,
+  .folderCard,
+  .shotCard,
+  .btn,
+  .toast {
+    animation: none;
+    transition: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .topbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .crumbs {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .viewerStage {
+    padding: 8px 54px;
+  }
+}

@@ -34,7 +34,14 @@ function send(tabId, message) {
   });
 }
 
-const CONTENT_FILES = ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "content.js"];
+const CONTENT_FILES = [
+  "lib/anchors.js",
+  "lib/overlay.js",
+  "lib/toolbar.js",
+  "lib/snip.js",
+  "lib/folderpick.js",
+  "content.js",
+];
 
 /**
  * Send a message, injecting the content script first if the page has not run it
@@ -205,27 +212,18 @@ autoOpen.addEventListener("change", async () => {
 
 /* ------------------------------ screenshots -------------------------------- */
 
-async function saveScreenshot(dataUrl, mode) {
-  const tab = await activeTab();
-  const response = await chrome.runtime.sendMessage({
-    type: "save-screenshot",
-    dataUrl,
-    url: tab?.url || "",
-    title: tab?.title || "",
-    mode,
-  });
-  if (!response?.ok) {
-    say(response?.reason || "Could not save the screenshot.", "warn");
-    return;
-  }
-  say(`Saved · ${response.screenshot.label}`);
-  renderScreenshots();
-}
-
+/**
+ * The popup lists a few recent screenshots; the library is where they are
+ * browsed, viewed and edited. The list exists so the visitor can confirm a clip
+ * landed without leaving the page they are on.
+ */
 async function renderScreenshots() {
   const list = document.getElementById("shotList");
   const empty = document.getElementById("shotEmpty");
-  const { screenshots = [] } = await chrome.storage.local.get("screenshots");
+  const { screenshots = [], shotFolders = [] } = await chrome.storage.local.get([
+    "screenshots",
+    "shotFolders",
+  ]);
 
   if (!screenshots.length) {
     list.innerHTML = "";
@@ -234,23 +232,36 @@ async function renderScreenshots() {
   }
   empty.hidden = true;
 
+  const folderNames = new Map(shotFolders.map((folder) => [folder.id, folder.name]));
   list.innerHTML = screenshots
-    .map(
-      (shot) => `
+    .map((shot) => {
+      const folder = folderNames.get(shot.folderId) || "Screenshots";
+      return `
       <li class="shot">
         <img src="${shot.dataUrl}" alt="Screenshot of ${escapeHtml(shot.title || "page")}" loading="lazy" />
         <div class="shotMeta">
           <p class="shotTitle">${escapeHtml(shot.title || shot.url || "Screenshot")}</p>
-          <p class="fine">${escapeHtml(shot.label || stampLabel(shot.createdAt))} · ${escapeHtml(shot.mode || "visible")}</p>
+          <p class="fine">${escapeHtml(shot.label || stampLabel(shot.createdAt))} · ${escapeHtml(folder)}${
+            shot.editedAt ? " · edited" : ""
+          }</p>
           <div class="shotActions">
             <button class="ghost" data-download="${shot.id}">Download</button>
             <button class="danger" data-delete="${shot.id}">Delete</button>
           </div>
         </div>
-      </li>`,
-    )
+      </li>`;
+    })
     .join("");
 }
+
+document.getElementById("openLibrary").addEventListener("click", async () => {
+  const result = await chrome.runtime.sendMessage({ type: "open-library" });
+  if (!result?.ok) {
+    say(result?.reason || "Could not open the library.", "warn");
+    return;
+  }
+  window.close();
+});
 
 document.addEventListener("click", async (event) => {
   const download = event.target.closest("[data-download]");

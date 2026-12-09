@@ -46,9 +46,12 @@
   bottom: 92px;
   transform: translate(-50%, 12px);
   z-index: 2147483647;
-  max-width: min(420px, calc(100vw - 32px));
-  padding: 9px 15px;
-  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: min(460px, calc(100vw - 32px));
+  padding: 9px 14px;
+  border-radius: 12px;
   font: 600 12.5px/1.4 ui-sans-serif, system-ui, -apple-system, sans-serif;
   color: #0b0f1a;
   background: #a3e635;
@@ -56,7 +59,7 @@
   opacity: 0;
   pointer-events: none;
   transition: opacity 160ms ease, transform 160ms ease;
-  text-align: center;
+  text-align: left;
 }
 
 [data-chipsift-ui="toast"][data-show="true"] {
@@ -64,8 +67,247 @@
   transform: translate(-50%, 0);
 }
 
+/* Only a toast with something to click takes clicks; a plain receipt must
+   never become a dead patch over the page. */
+[data-chipsift-ui="toast"][data-show="true"][data-has-actions="true"] {
+  pointer-events: auto;
+}
+
 [data-chipsift-ui="toast"][data-tone="warn"] {
   background: #fbbf24;
+}
+
+[data-chipsift-ui="toast"] [data-toast-actions] {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 0 0 auto;
+  padding-left: 10px;
+  border-left: 1px solid rgba(11, 15, 26, 0.2);
+}
+
+[data-chipsift-ui="toast"] [data-toast-action] {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: none;
+  padding: 3px 7px;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  color: #0b0f1a;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+[data-chipsift-ui="toast"] [data-toast-action]:hover {
+  background: rgba(11, 15, 26, 0.12);
+}
+
+/* ---------------------------- save-to-folder card -------------------------- */
+
+[data-chipsift-ui="folder-pick"] {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  /* No backdrop blur here. Software rasterising a full-window blur costs
+     seconds on a GPU-less machine, and the card already has a solid fill and a
+     shadow - the dimmer is enough to separate it from the page. */
+  background: rgba(8, 13, 24, 0.62);
+  font: 13px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  animation: chipsift-fade 140ms ease-out;
+}
+
+@keyframes chipsift-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes chipsift-pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+
+[data-chipsift-ui="folder-pick"] .cspCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(400px, 100%);
+  max-height: min(72vh, 560px);
+  padding: 16px;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.42);
+  animation: chipsift-pop 170ms cubic-bezier(0.22, 1.2, 0.4, 1);
+  text-align: left;
+}
+
+[data-chipsift-ui="folder-pick"] .cspTitle {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+[data-chipsift-ui="folder-pick"] .cspHint {
+  margin: -4px 0 2px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+[data-chipsift-ui="folder-pick"] .cspList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  margin: 0 -4px;
+  padding: 0 4px;
+}
+
+[data-chipsift-ui="folder-pick"] .cspRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+[data-chipsift-ui="folder-pick"] .cspRow:hover {
+  background: rgba(15, 23, 42, 0.05);
+}
+
+[data-chipsift-ui="folder-pick"] .cspRow:focus-visible {
+  outline: 2px solid #65a30d;
+  outline-offset: 1px;
+}
+
+[data-chipsift-ui="folder-pick"] .cspRow[data-active="true"] {
+  border-color: #84cc16;
+  background: rgba(163, 230, 53, 0.18);
+}
+
+[data-chipsift-ui="folder-pick"] .cspName {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+[data-chipsift-ui="folder-pick"] .cspCount {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.07);
+  color: #64748b;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+[data-chipsift-ui="folder-pick"] .cspNew {
+  display: flex;
+  gap: 6px;
+}
+
+[data-chipsift-ui="folder-pick"] .cspNew input {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+  font-size: 12.5px;
+}
+
+[data-chipsift-ui="folder-pick"] .cspNew input:focus {
+  outline: 2px solid rgba(163, 230, 53, 0.9);
+  outline-offset: 1px;
+}
+
+[data-chipsift-ui="folder-pick"] .cspBtn {
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+[data-chipsift-ui="folder-pick"] .cspBtn:hover {
+  background: #f1f5f9;
+}
+
+[data-chipsift-ui="folder-pick"] .cspBtn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+[data-chipsift-ui="folder-pick"] .cspPrimary {
+  background: #a3e635;
+  border-color: transparent;
+  color: #0b0f1a;
+  font-weight: 700;
+}
+
+[data-chipsift-ui="folder-pick"] .cspPrimary:hover {
+  background: #bef264;
+}
+
+[data-chipsift-ui="folder-pick"] .cspActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+[data-chipsift-ui="folder-pick"] .cspSpacer {
+  flex: 1 1 auto;
+}
+
+[data-chipsift-ui="folder-pick"] .cspError {
+  margin: 0;
+  font-size: 12px;
+  color: #dc2626;
+}
+
+[data-chipsift-ui="folder-pick"] [hidden] {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-chipsift-ui="folder-pick"],
+  [data-chipsift-ui="folder-pick"] .cspCard {
+    animation: none;
+  }
 }
 
 /* ------------------------------ the ink layer ----------------------------- */

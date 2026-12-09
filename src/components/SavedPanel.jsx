@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 
 import { SECTION_BY_ID, accentFor } from "../lib/sections.js";
 import { relativeTime } from "../lib/format.js";
@@ -211,6 +212,21 @@ export function SavedPanel({
           </div>
         </header>
 
+        <Link
+          to="/saved"
+          onClick={onClose}
+          className="flex items-center justify-between gap-2 border-b border-slate-200 px-3.5 py-2.5 text-[12px] font-semibold text-slate-700 transition hover:bg-slate-50 dark:border-white/10 dark:text-slate-200 dark:hover:bg-white/5"
+        >
+          <span className="flex items-center gap-2">
+            <Icon name="image" className="h-3.5 w-3.5 text-cyan-500" />
+            Screenshot library
+          </span>
+          <span className="flex items-center gap-1 text-[11px] font-medium text-slate-400 dark:text-slate-500">
+            Folders, viewer, backup
+            <Icon name="chevron-right" className="h-2.5 w-2.5" />
+          </span>
+        </Link>
+
         <FolderBar
           folders={folders}
           counts={folderCounts}
@@ -309,10 +325,20 @@ export function SavedPanel({
 
           {shots.length ? (
             <section aria-labelledby="shots-heading" className="mt-5 border-t border-slate-200 pt-3 dark:border-white/10">
-              <h3 id="shots-heading" className="flex items-center gap-1.5 text-[11.5px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                <Icon name="eye" className="h-3.5 w-3.5" />
-                Screenshots <span className="font-normal opacity-70">({shots.length})</span>
-              </h3>
+              <div className="flex items-center justify-between gap-2">
+                <h3 id="shots-heading" className="flex items-center gap-1.5 text-[11.5px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                  <Icon name="eye" className="h-3.5 w-3.5" />
+                  Screenshots <span className="font-normal opacity-70">({shots.length})</span>
+                </h3>
+                <Link
+                  to="/saved"
+                  onClick={onClose}
+                  className="inline-flex items-center gap-1 rounded-full border border-slate-200 px-2 py-0.5 text-[10.5px] font-semibold text-slate-600 transition hover:border-cyan-400 hover:text-cyan-700 dark:border-white/10 dark:text-slate-300 dark:hover:border-cyan-400/60 dark:hover:text-cyan-200"
+                >
+                  Open library
+                  <Icon name="chevron-right" className="h-2.5 w-2.5" />
+                </Link>
+              </div>
               <p className="mt-1 text-[11px] text-slate-400 dark:text-slate-500">
                 Clipped with ChipSift Clips and kept on this device, so a screenshot survives even if the article goes
                 away. Tap one to download it.

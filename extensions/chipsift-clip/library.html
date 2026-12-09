@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Screenshots · ChipSift Clips</title>
+    <link rel="stylesheet" href="library.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brandMark" aria-hidden="true"></span>
+        <span class="brandText">Screenshots</span>
+      </div>
+
+      <nav class="crumbs" id="crumbs" aria-label="Folder path">
+        <button type="button" class="crumb" data-crumb="root">Library</button>
+        <span class="crumbSep" aria-hidden="true">/</span>
+        <span class="crumb current" id="crumbCurrent">All screenshots</span>
+      </nav>
+
+      <div class="topActions">
+        <button type="button" class="btn" id="newFolder">New folder</button>
+      </div>
+    </header>
+
+    <main class="view" id="view" aria-live="polite"></main>
+
+    <p class="footNote">
+      Screenshots stay on this device, inside the extension. Nothing is uploaded.
+    </p>
+
+    <!-- The viewer. A full page rather than the popup, because a popup closes
+         the moment focus leaves it - which would throw away an edit. -->
+    <section class="viewer" id="viewer" hidden aria-label="Screenshot viewer">
+      <div class="viewerBar">
+        <div class="viewerMeta">
+          <p class="viewerTitle" id="viewerTitle"></p>
+          <p class="fine" id="viewerSub"></p>
+        </div>
+        <div class="viewerActions">
+          <button type="button" class="btn" data-act="download">Download</button>
+          <button type="button" class="btn" data-act="edit">Edit</button>
+          <button type="button" class="btn" data-act="move">Move</button>
+          <button type="button" class="btn danger" data-act="delete">Delete</button>
+          <button type="button" class="icon" data-act="close" aria-label="Close the viewer">✕</button>
+        </div>
+      </div>
+
+      <button type="button" class="nav prev" data-act="prev" aria-label="Previous screenshot">‹</button>
+      <div class="viewerStage" id="viewerStage">
+        <img id="viewerImage" alt="" />
+        <canvas id="viewerCanvas" hidden></canvas>
+      </div>
+      <button type="button" class="nav next" data-act="next" aria-label="Next screenshot">›</button>
+
+      <div class="viewerFoot">
+        <div class="editBar" id="editBar" hidden>
+          <button type="button" class="btn" data-act="rotate-left">Rotate left</button>
+          <button type="button" class="btn" data-act="rotate-right">Rotate right</button>
+          <button type="button" class="btn" data-act="crop-apply" disabled>Crop selection</button>
+          <button type="button" class="btn" data-act="reset">Reset</button>
+          <span class="spacer"></span>
+          <button type="button" class="btn" data-act="cancel-edit">Cancel</button>
+          <button type="button" class="btn primary" data-act="save-edit">Save</button>
+        </div>
+        <p class="fine" id="viewerHint"></p>
+      </div>
+    </section>
+
+    <!-- One dialog, used for naming a folder, choosing one, and confirming. -->
+    <div class="dialog" id="dialog" hidden>
+      <div class="dialogCard" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+        <h2 id="dialogTitle"></h2>
+        <p class="fine" id="dialogText"></p>
+        <div id="dialogBody"></div>
+        <div class="dialogActions">
+          <button type="button" class="btn" data-dialog="cancel">Cancel</button>
+          <button type="button" class="btn primary" data-dialog="ok" id="dialogOk">Create</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" data-show="false" role="status" aria-live="polite">
+      <span id="toastText"></span>
+      <button type="button" class="toastAction" id="toastAction" hidden></button>
+    </div>
+
+    <script src="library.js"></script>
+  </body>
+</html>

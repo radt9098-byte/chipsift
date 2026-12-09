@@ -42,6 +42,7 @@ Other things it does:
 - Tells you when a source failed (it never crashes the site)
 - Marks course links that failed the daily reachability check
 - Remembers bookmarks in your browser via `localStorage`
+- Keeps clipped screenshots in a folder library at `/saved`, with a viewer, crop/rotate and a ZIP backup
 - Dark mode by default with a light-mode toggle
 - Search overlay (`/` or `Ctrl`/`Cmd`+`K`) across every section
 - Per-page filters: source, language (repos), channel (videos), level and provider (courses)
@@ -166,10 +167,14 @@ chipsift/
 ├─ src/                          ← React frontend
 │  ├─ main.jsx                   ← BrowserRouter and the route table
 │  ├─ App.jsx                    ← shared header, footer, panels, bookmark/theme state
-│  ├─ pages/                     ← HomePage, SectionPage, NotFoundPage
+│  ├─ pages/                     ← HomePage, SectionPage, LibraryPage, LoginPage, legal pages
 │  ├─ components/                ← Header, Hero, SectionPreview, cards, panels
+│  │  └─ library/                ← screenshot viewer/editor and the backup sheet
 │  ├─ hooks/                     ← useData, useTheme, useBookmarks
 │  └─ lib/                       ← section metadata, filtering, formatting, extension bridge
+│     ├─ siteLibrary.js          ← IndexedDB: screenshot folders, shots, import, restore
+│     ├─ libraryBackup.js        ← one-file ZIP backup and merge-only restore
+│     └─ zip.js                  ← dependency-free ZIP writer/reader
 └─ .github/workflows/
    └─ daily-update.yml           ← schedule + build + deploy
 ```
@@ -310,8 +315,8 @@ single-page fallback, so `/videos` and the other paths keep working.
 `extensions/chipsift-clip` is **ChipSift Clips**, an unpacked Manifest V3 extension that
 marks up the web like a whiteboard: put a floating palette on any page and draw, write,
 highlight and erase on it, then take a croppable screenshot. Everything survives the next
-visit. Screenshots taken with it are listed in the site's Saved panel, which is how a
-clipped article still has its picture after the article is gone.
+visit. Screenshots taken with it are copied into the site's own library at `/saved`, which is
+how a clipped article still has its picture after the article - or the extension - is gone.
 
 It is not in a store. To load it:
 
@@ -360,7 +365,37 @@ How it holds together:
 
 The extension's id is pinned by the `key` in its `manifest.json`, so it is identical on
 every machine; `src/lib/extensionBridge.js` hardcodes that id. Changing the key would break
-the Saved panel's screenshot list.
+the site's screenshot import.
+
+## The screenshot library (`/saved`)
+
+Open **Saved → Screenshot library**, or the account menu's **Screenshot library**, to get a
+folder view rather than a strip of thumbnails:
+
+- **Folders.** A default **Screenshots** folder always exists and cannot be renamed or
+  deleted. **New folder** asks for a name. Deleting a folder moves its screenshots into the
+  default folder; it never deletes an image.
+- **Viewer.** Click a screenshot for a full view with previous/next, the original page link,
+  a download using the extension's filename, moving it between folders, and delete.
+- **Edit.** Rotate in quarter turns, drag a crop rectangle over the picture, then save. The
+  edited PNG replaces the stored copy in place.
+- **Toast.** Every save, move or delete gives a small three-second receipt with **Undo**
+  where undo makes sense.
+- **Backup.** The gear opens **Library settings**, which builds a `.zip` containing
+  `library.json`, the raw PNGs and a `README.txt`, plus your saved stories. Restore accepts
+  that archive - including one re-zipped by Windows or macOS - and **merges**: an item
+  already in the library is kept, so an edited image is never overwritten by an older copy.
+
+Storage is `IndexedDB` (database `chipsift-library`), not `localStorage`, because a library
+of images runs into tens of megabytes and would blow the 5MB limit. Shots are copied from
+the extension on every visit to `/saved`, keyed by the extension's ids, so a reclip is not
+duplicated and the extension's own copy is never modified. Folders come across too, so a
+shot clipped into "Work" lands in "Work" here.
+
+Screenshots are **not** synced to the account. Saved *stories* are - that is a small JSON
+payload - but a D1 database has no object storage and a row limit far below a screenshot,
+so image bytes stay on the device and travel in the `.zip`. Cloudflare R2 or the visitor's
+own Google Drive are the two ways to add image sync later; neither is wired up.
 
 Tests run against a real headless browser with the extension loaded:
 

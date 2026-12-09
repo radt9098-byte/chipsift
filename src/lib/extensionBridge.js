@@ -78,3 +78,25 @@ export async function listScreenshots() {
   }
   return [];
 }
+
+/**
+ * Screenshots *and* the folders they are filed in, for the site's library.
+ *
+ * Keeping the two together means a shot clipped into "Work" arrives in the
+ * site's "Work" folder instead of falling back to the default one.
+ */
+export async function readExtensionLibrary() {
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    const response = await askExtension({ type: "list-screenshots" }, 6000);
+    if (response?.ok) {
+      return {
+        folders: Array.isArray(response.folders) ? response.folders : [],
+        screenshots: (Array.isArray(response.screenshots) ? response.screenshots : []).filter(
+          (shot) => shot?.dataUrl,
+        ),
+      };
+    }
+    if (attempt < 2) await new Promise((resolve) => setTimeout(resolve, 300 * (attempt + 1)));
+  }
+  return { folders: [], screenshots: [] };
+}

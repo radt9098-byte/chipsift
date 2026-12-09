@@ -51,7 +51,7 @@ check(Boolean(tabId), "the popup can address the test tab", String(tabId));
 await popup.evaluate(`
   chrome.scripting.executeScript({
     target: { tabId: ${tabId} },
-    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "content.js"],
+    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "lib/folderpick.js", "content.js"],
   }).catch(() => null)
 `);
 await sleep(500);

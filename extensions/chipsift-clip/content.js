@@ -322,20 +322,60 @@ async function openToolbar(tool) {
 
 let toastTimer = null;
 
-function toast(message, tone = "ok") {
+/**
+ * A short receipt for something that just happened.
+ *
+ * `actions` are the couple of things worth doing about it right now - undo a
+ * save, put it in a different folder. They exist only while the toast is on
+ * screen; after that the message is just a message.
+ */
+function toast(message, options = {}) {
+  // Old callers pass a tone string; keeping that shape avoids rewriting every
+  // "warn" at the call sites.
+  const { tone = "ok", ms = 2600, actions = [] } =
+    typeof options === "string" ? { tone: options } : options || {};
+
   let element = document.querySelector("[data-chipsift-ui='toast']");
   if (!element) {
     element = document.createElement("div");
     element.dataset.chipsiftUi = "toast";
     document.documentElement.appendChild(element);
   }
-  element.textContent = message;
+
+  const body = document.createElement("span");
+  body.textContent = message;
+  element.replaceChildren(body);
+
+  if (actions.length) {
+    const group = document.createElement("span");
+    group.dataset.toastActions = "";
+    for (const action of actions) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.toastAction = "";
+      button.textContent = action.label;
+      button.addEventListener("click", (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        hideToast();
+        action.run();
+      });
+      group.appendChild(button);
+    }
+    element.appendChild(group);
+  }
+
   element.dataset.tone = tone;
+  element.dataset.hasActions = String(actions.length > 0);
   element.dataset.show = "true";
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => {
-    element.dataset.show = "false";
-  }, 2600);
+  toastTimer = setTimeout(hideToast, ms);
+}
+
+function hideToast() {
+  clearTimeout(toastTimer);
+  const element = document.querySelector("[data-chipsift-ui='toast']");
+  if (element) element.dataset.show = "false";
 }
 
 /* --------------------------------- capture -------------------------------- */
@@ -356,21 +396,122 @@ async function captureViaPopup() {
   }
 }
 
+/**
+ * Ask which folder, before saving.
+ *
+ * The popup has closed by the time a snip is cropped, so the question has to be
+ * asked on the page. If the list cannot be read the snip still saves, into the
+ * default folder: losing a capture to a slow worker would be the worse failure.
+ */
+async function chooseFolder({ current, title } = {}) {
+  if (!window.ChipSiftFolderPick) return { id: "default", name: "Screenshots" };
+
+  let folders = [];
+  let lastFolderId = "default";
+  try {
+    const reply = await chrome.runtime.sendMessage({ type: "list-folders" });
+    if (reply?.ok) {
+      folders = reply.folders || [];
+      lastFolderId = reply.lastFolderId || "default";
+    }
+  } catch {
+    /* use the default */
+  }
+
+  return window.ChipSiftFolderPick.open({
+    folders,
+    current: current || lastFolderId,
+    title,
+  });
+}
+
 /** Store a finished image. The worker owns naming, the size cap and the list. */
 async function saveShot(dataUrl) {
   try {
+    const choice = await chooseFolder();
+    if (!choice) {
+      toast("Snip discarded. Nothing was saved.", { tone: "warn" });
+      return;
+    }
+
     const saved = await chrome.runtime.sendMessage({
       type: "save-screenshot",
       dataUrl,
       url: location.href,
       title: document.title,
       mode: "snip",
+      folderId: choice.id,
     });
-    if (saved?.ok) toast(`Saved · ${saved.screenshot?.label || "screenshot"}`);
-    else toast(saved?.reason || "Could not save the screenshot.", "warn");
+
+    if (!saved?.ok) {
+      toast(saved?.reason || "Could not save the screenshot.", { tone: "warn" });
+      return;
+    }
+    offerSaveActions(saved.screenshot, choice.name);
   } catch {
-    toast("Could not save the screenshot.", "warn");
+    toast("Could not save the screenshot.", { tone: "warn" });
   }
+}
+
+/**
+ * For three seconds the save can be undone, or filed somewhere else.
+ *
+ * Undo is offered because a save is the one action here with no visible result
+ * on the page; being able to say "not that" without hunting for the library is
+ * what makes saving into a folder safe to do quickly.
+ */
+function offerSaveActions(shot, folderName) {
+  toast(`Saved to ${folderName}`, {
+    ms: 3000,
+    actions: [
+      {
+        label: "Undo",
+        run: async () => {
+          const result = await chrome.runtime.sendMessage({ type: "delete-screenshot", id: shot.id });
+          toast(result?.ok === false ? "Could not undo the save." : "Screenshot removed.", {
+            tone: result?.ok === false ? "warn" : "ok",
+          });
+        },
+      },
+      { label: "Change", run: () => moveSavedShot(shot, folderName) },
+    ],
+  });
+}
+
+async function moveSavedShot(shot, fromName) {
+  const choice = await chooseFolder({ current: shot.folderId, title: "Move screenshot" });
+  if (!choice) return;
+  if (choice.id === shot.folderId) {
+    toast(`Still in ${choice.name}`);
+    return;
+  }
+
+  const moved = await chrome.runtime.sendMessage({
+    type: "move-screenshot",
+    id: shot.id,
+    folderId: choice.id,
+  });
+  if (!moved?.ok) {
+    toast(moved?.reason || "Could not move the screenshot.", { tone: "warn" });
+    return;
+  }
+
+  toast(`Moved to ${choice.name}`, {
+    ms: 3000,
+    actions: [
+      {
+        label: "Undo",
+        run: async () => {
+          await chrome.runtime.sendMessage({
+            type: "move-screenshot",
+            id: shot.id,
+            folderId: shot.folderId,
+          });
+          toast(`Back in ${fromName}`);
+        },
+      },
+    ],
+  });
 }
 
 /* --------------------------------- messages -------------------------------- */

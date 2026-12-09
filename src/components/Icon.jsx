@@ -220,6 +220,94 @@ export function Icon({ name, className = "h-4 w-4", strokeWidth = 1.8, ...props 
           <path d="M6.5 18a4 4 0 0 1 .3-8 5.5 5.5 0 0 1 10.5 1.4A3.6 3.6 0 0 1 17.5 18h-11Z" />
         </svg>
       );
+    case "folder":
+      return (
+        <svg {...common}>
+          <path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4l2 2.5h7A1.5 1.5 0 0 1 19 10v7.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 3 17.5v-10Z" />
+        </svg>
+      );
+    case "folder-filled":
+      return (
+        <svg {...common} fill="currentColor" stroke="none">
+          <path d="M3 7.5A1.8 1.8 0 0 1 4.8 5.7h3.9c.5 0 .9.2 1.3.6l1.4 1.6h7.8A1.8 1.8 0 0 1 21 9.7v7.6a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.3V7.5Z" />
+          <path d="M3 10.6h18v6.7a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.3v-6.7Z" fill="currentColor" opacity=".55" />
+        </svg>
+      );
+    case "more":
+      return (
+        <svg {...common} fill="currentColor" stroke="none">
+          <circle cx="5.5" cy="12" r="1.6" />
+          <circle cx="12" cy="12" r="1.6" />
+          <circle cx="18.5" cy="12" r="1.6" />
+        </svg>
+      );
+    case "image":
+      return (
+        <svg {...common}>
+          <rect x="3" y="4.5" width="18" height="15" rx="2.5" />
+          <circle cx="8.5" cy="9.5" r="1.4" />
+          <path d="m4 17 4.5-4.5 3 3L15 12l5 5" />
+        </svg>
+      );
+    case "download":
+      return (
+        <svg {...common}>
+          <path d="M12 4v10" />
+          <path d="m8 10.5 4 4 4-4" />
+          <path d="M4.5 18.5h15" />
+        </svg>
+      );
+    case "upload":
+      return (
+        <svg {...common}>
+          <path d="M12 16V6" />
+          <path d="m8 9.5 4-4 4 4" />
+          <path d="M4.5 18.5h15" />
+        </svg>
+      );
+    case "pencil":
+      return (
+        <svg {...common}>
+          <path d="M4 20l.9-3.6L15.4 5.9a2 2 0 0 1 2.8 0l.9.9a2 2 0 0 1 0 2.8L8.6 20H4Z" />
+          <path d="m14.2 7.5 2.3 2.3" />
+        </svg>
+      );
+    case "trash":
+      return (
+        <svg {...common}>
+          <path d="M4.5 7h15" />
+          <path d="M9.5 7V5.5A1.5 1.5 0 0 1 11 4h2a1.5 1.5 0 0 1 1.5 1.5V7" />
+          <path d="M6.5 7l.8 11.2A1.8 1.8 0 0 0 9.1 20h5.8a1.8 1.8 0 0 0 1.8-1.8L17.5 7" />
+        </svg>
+      );
+    case "gear":
+      return (
+        <svg {...common}>
+          <circle cx="12" cy="12" r="3.2" />
+          <path d="M19.4 14.5a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.2a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.2a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.2a1.7 1.7 0 0 0-1.5 1Z" />
+        </svg>
+      );
+    case "undo":
+      return (
+        <svg {...common}>
+          <path d="M4 9h9.5a5.5 5.5 0 0 1 0 11H8" />
+          <path d="m7.5 5.5-4 3.5 4 3.5" />
+        </svg>
+      );
+    case "rotate":
+      return (
+        <svg {...common}>
+          <path d="M20 12a8 8 0 1 1-2.6-5.9" />
+          <path d="M20 4v4.5h-4.5" />
+        </svg>
+      );
+    case "crop":
+      return (
+        <svg {...common}>
+          <path d="M6.5 3v14.5H21" />
+          <path d="M3 6.5h14.5V21" />
+        </svg>
+      );
     default:
       return null;
   }

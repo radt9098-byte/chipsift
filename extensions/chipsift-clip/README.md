@@ -2,8 +2,9 @@
 
 A browser extension that marks up the web like a whiteboard: put a floating palette on any
 page, draw and write on it, highlight passages, and take a croppable screenshot. Everything
-comes back on the next visit. Screenshots are kept on the device and listed in ChipSift's
-own Saved panel, so a clipped article survives the article itself being deleted.
+comes back on the next visit. Screenshots are kept on the device, and ChipSift's site copies
+them into a folder library at `/saved`, so a clipped article survives the article itself
+being deleted - or the extension being uninstalled.
 
 Loaded unpacked. No store listing, and no paid service behind it.
 
@@ -96,21 +97,22 @@ the site.
 ## Privacy
 
 Everything is stored locally in the browser profile. The only network traffic is
-the page load itself. The site may read the screenshot list (titles, dates and
-images) so it can display them in the Saved panel; it cannot delete or alter
-anything, and no other site is allowed to ask at all (`externally_connectable`).
+the page load itself. The site may read the screenshot list and folder names so it
+can copy them into its own library at `/saved`; it cannot delete or alter anything,
+and no other site is allowed to ask at all (`externally_connectable`).
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
 | `manifest.json` | MV3 manifest, permissions, fixed `key` for a stable id |
-| `background.js` | Screenshot naming, storage and cap; `capture-visible`; the site's read-only door; `Alt+H` |
+| `background.js` | Screenshot naming, storage and cap, folders; `capture-visible`; the site's read-only door; `Alt+H` |
 | `content.js` | Owns the page's saved data: highlights, drawings, history, the message bridge, saving a snip |
 | `lib/anchors.js` | Describing a selection and finding it again; the block anchors drawings follow |
 | `lib/overlay.js` | The ink engine: tools, per-tool styles, smoothing, hit-testing, text boxes, anchor drift |
 | `lib/toolbar.js` | The floating bar: drag, edge snap, upright-on-the-sides, tool panel, toolbar settings, undo/redo |
 | `lib/snip.js` | The freeze-frame crop: dimmed bands, selection, size readout, Save/Cancel/Esc/Enter |
+| `lib/folderpick.js` | The save picker: choose or create the folder before the image is stored |
 | `content.css` | Highlight colours, toast, ink layers, toolbar and panel, snip overlay |
 | `popup.html/.css/.js` | The popup: Clip, This page, Saved |
 

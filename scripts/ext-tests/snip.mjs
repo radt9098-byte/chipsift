@@ -63,7 +63,7 @@ check(Boolean(tabId), "the popup can address the test tab", String(tabId));
 await popup.evaluate(`
   chrome.scripting.executeScript({
     target: { tabId: ${tabId} },
-    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "content.js"],
+    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "lib/folderpick.js", "content.js"],
   }).catch(() => null)
 `);
 await sleep(500);
@@ -248,7 +248,41 @@ check(right.x === 460 && right.w === 540, "and on the right", JSON.stringify(rig
 
 const before = await popup.evaluate(`chrome.storage.local.get("screenshots").then((d) => (d.screenshots || []).length)`);
 await page.evaluate(`document.querySelector('[data-chipsift-ui="snip"] [data-actions] button[data-primary="true"]').click(); true`);
-await sleep(1600);
+
+// Save now asks which folder before it writes anything.
+await client.waitFor(page, `Boolean(document.querySelector('[data-chipsift-ui="folder-pick"]'))`);
+await sleep(200);
+
+const picker = await page.evaluate(`
+  (() => {
+    const root = document.querySelector('[data-chipsift-ui="folder-pick"]');
+    if (!root) return { present: false };
+    return {
+      present: true,
+      title: root.querySelector(".cspTitle")?.textContent || null,
+      rows: [...root.querySelectorAll(".cspRow")].map((row) => ({
+        name: row.querySelector(".cspName")?.textContent,
+        count: row.querySelector(".cspCount")?.textContent,
+        active: row.dataset.active === "true",
+      })),
+      saveLabel: root.querySelector(".cspPrimary")?.textContent || null,
+      snipGone: !document.querySelector('[data-chipsift-ui="snip"]'),
+    };
+  })()
+`);
+const stillBefore = await popup.evaluate(`chrome.storage.local.get("screenshots").then((d) => (d.screenshots || []).length)`);
+
+check(picker.present === true, "Save asks which folder before saving");
+check(picker.snipGone === true, "the snip overlay gives way to the question");
+check(picker.rows.length === 1 && picker.rows[0].name === "Screenshots", "the default folder is offered", JSON.stringify(picker.rows));
+check(picker.rows[0]?.active === true, "and is pre-selected");
+check(/save to screenshots/i.test(picker.saveLabel || ""), "the confirm button names the folder", String(picker.saveLabel));
+check(stillBefore === before, "nothing is written until the folder is confirmed", `${before} -> ${stillBefore}`);
+
+await page.evaluate(`document.querySelector('[data-chipsift-ui="folder-pick"] .cspPrimary').click(); true`);
+// The receipt is the signal that the write has landed; polling beats guessing.
+await client.waitFor(page, `Boolean(document.querySelector('[data-chipsift-ui="toast"] [data-toast-action]'))`);
+await sleep(150);
 
 const saved = await popup.evaluate(`
   chrome.storage.local.get("screenshots").then((d) => {
@@ -259,6 +293,7 @@ const saved = await popup.evaluate(`
       mode: shot?.mode,
       label: shot?.label,
       fileName: shot?.fileName,
+      folderId: shot?.folderId,
       // The stored PNG's own header carries the dimensions; read them back.
       dims: (() => {
         const url = shot?.dataUrl || "";
@@ -273,11 +308,49 @@ const saved = await popup.evaluate(`
   })
 `);
 
-check(saved.count === before + 1, "saving adds one screenshot", `${before} -> ${saved.count}`);
+check(saved.count === before + 1, "confirming the folder adds one screenshot", `${before} -> ${saved.count}`);
 check(saved.mode === "snip", "recorded as a snip, not a full-page shot", String(saved.mode));
+check(saved.folderId === "default", "filed in the folder that was chosen", String(saved.folderId));
 check(saved.dims?.[0] === 360 && saved.dims?.[1] === 260, "the stored image is exactly the selection", JSON.stringify(saved.dims));
 check(/\.png$/.test(saved.fileName || ""), "with a download filename", String(saved.fileName));
-check((await page.evaluate(`!document.querySelector('[data-chipsift-ui="snip"]')`)) === true, "the overlay is removed after saving");
+check((await page.evaluate(`!document.querySelector('[data-chipsift-ui="snip"]')`)) === true, "the snip overlay is removed after saving");
+
+/* ------------------------- 4b. the save receipt ------------------------- */
+
+const receipt = await page.evaluate(`
+  (() => {
+    const toast = document.querySelector('[data-chipsift-ui="toast"]');
+    if (!toast) return { present: false };
+    return {
+      present: true,
+      show: toast.dataset.show,
+      text: toast.textContent,
+      actions: [...toast.querySelectorAll('[data-toast-action]')].map((b) => b.textContent),
+      pointer: getComputedStyle(toast).pointerEvents,
+      bottom: Math.round(window.innerHeight - toast.getBoundingClientRect().bottom),
+    };
+  })()
+`);
+check(receipt.present === true && receipt.show === "true", "a receipt pops up when the save lands");
+check(/saved to screenshots/i.test(receipt.text || ""), "it names the folder", String(receipt.text));
+check(
+  receipt.actions?.length === 2 && /undo/i.test(receipt.actions[0]) && /change/i.test(receipt.actions[1]),
+  "with Undo and Change",
+  JSON.stringify(receipt.actions),
+);
+check(receipt.pointer === "auto", "and it is clickable while it is up", String(receipt.pointer));
+
+// Undo takes the just-saved shot away again, leaving no trace.
+await page.evaluate(`[...document.querySelectorAll('[data-chipsift-ui="toast"] [data-toast-action]')].find((b) => /undo/i.test(b.textContent)).click(); true`);
+await sleep(700);
+const afterUndo = await popup.evaluate(`
+  chrome.storage.local.get("screenshots").then((d) => ({ count: (d.screenshots || []).length }))
+`);
+const undoToast = await page.evaluate(`
+  (() => { const t = document.querySelector('[data-chipsift-ui="toast"]'); return t ? t.textContent : null; })()
+`);
+check(afterUndo.count === before, "Undo removes the save it belongs to", `${before + 1} -> ${afterUndo.count}`);
+check(/removed/i.test(undoToast || ""), "and says so", String(undoToast));
 
 /* -------------------------- 5. cancelling twice ------------------------- */
 
@@ -321,26 +394,101 @@ check(/drag a box/i.test(tiny.hint || ""), "the instruction is unchanged", tiny.
 await dragBox({ x: 600, y: 100 }, { x: 800, y: 250 });
 const countBeforeEnter = await popup.evaluate(`chrome.storage.local.get("screenshots").then((d) => (d.screenshots || []).length)`);
 await key("Enter", "Enter", 13);
-await sleep(1600);
 
-const afterEnter = await popup.evaluate(`
-  chrome.storage.local.get("screenshots").then((d) => {
+// Enter opens the same folder question; a folder can be made right there.
+await client.waitFor(page, `Boolean(document.querySelector('[data-chipsift-ui="folder-pick"]'))`);
+await sleep(200);
+await page.evaluate(`document.querySelector('[data-chipsift-ui="folder-pick"] .cspActions .cspBtn').click(); true`);
+await sleep(200);
+await page.evaluate(`
+  (() => {
+    const input = document.querySelector('[data-chipsift-ui="folder-pick"] .cspNew input');
+    input.value = "Snip filing";
+    input.dispatchEvent(new Event("input", { bubbles: true }));
+    return true;
+  })()
+`);
+await page.evaluate(`[...document.querySelectorAll('[data-chipsift-ui="folder-pick"] .cspNew .cspBtn')].find((b) => /create/i.test(b.textContent)).click(); true`);
+await sleep(900);
+
+const made = await page.evaluate(`
+  (() => {
+    const root = document.querySelector('[data-chipsift-ui="folder-pick"]');
+    if (!root) return { present: false };
+    return {
+      present: true,
+      rows: [...root.querySelectorAll(".cspRow")].map((row) => ({ name: row.querySelector(".cspName")?.textContent, active: row.dataset.active === "true" })),
+      saveLabel: root.querySelector(".cspPrimary")?.textContent || null,
+      formHidden: root.querySelector(".cspNew")?.hidden,
+    };
+  })()
+`);
+check(made.present === true, "the folder question stays up after making a folder");
+check(made.rows?.some((row) => row.name === "Snip filing"), "the new folder appears in the list", JSON.stringify(made.rows));
+check(made.rows?.find((row) => row.name === "Snip filing")?.active === true, "and becomes the choice");
+check(/snip filing/i.test(made.saveLabel || ""), "the confirm button follows it", String(made.saveLabel));
+check(made.formHidden === true, "the name form closes once the folder exists", String(made.formHidden));
+
+await page.evaluate(`document.querySelector('[data-chipsift-ui="folder-pick"] .cspPrimary').click(); true`);
+await client.waitFor(page, `Boolean(document.querySelector('[data-chipsift-ui="toast"] [data-toast-action]'))`);
+
+const entered = await popup.evaluate(`
+  chrome.storage.local.get(["screenshots", "shotFolders"]).then((d) => {
     const shot = (d.screenshots || [])[0];
     const url = shot?.dataUrl || "";
     const comma = url.indexOf(",");
     const bin = atob(url.slice(comma + 1, comma + 40));
     return {
       count: (d.screenshots || []).length,
+      folderId: shot?.folderId,
       dims: [(bin.charCodeAt(16) << 24) | (bin.charCodeAt(17) << 16) | (bin.charCodeAt(18) << 8) | bin.charCodeAt(19),
              (bin.charCodeAt(20) << 24) | (bin.charCodeAt(21) << 16) | (bin.charCodeAt(22) << 8) | bin.charCodeAt(23)],
+      newFolderId: (d.shotFolders || []).find((f) => f.name === "Snip filing")?.id || null,
     };
   })
 `);
-check(afterEnter.count === countBeforeEnter + 1, "Enter saves the selection", `${countBeforeEnter} -> ${afterEnter.count}`);
-check(afterEnter.dims?.[0] === 200 && afterEnter.dims?.[1] === 150, "with the dragged size", JSON.stringify(afterEnter.dims));
+check(entered.count === countBeforeEnter + 1, "Enter saves the selection", `${countBeforeEnter} -> ${entered.count}`);
+check(entered.dims?.[0] === 200 && entered.dims?.[1] === 150, "with the dragged size", JSON.stringify(entered.dims));
+check(Boolean(entered.newFolderId) && entered.folderId === entered.newFolderId, "into the folder made during the save", `${entered.folderId} vs ${entered.newFolderId}`);
 check((await page.evaluate(`!document.querySelector('[data-chipsift-ui="snip"]')`)) === true, "and closes the overlay");
 
-// The crop's contents, not just its size: the top-right quadrant is red.
+/* ----------------------- 8. Change moves the save ----------------------- */
+
+await page.evaluate(`[...document.querySelectorAll('[data-chipsift-ui="toast"] [data-toast-action]')].find((b) => /change/i.test(b.textContent)).click(); true`);
+await sleep(400);
+const changepicker = await page.evaluate(`
+  (() => {
+    const root = document.querySelector('[data-chipsift-ui="folder-pick"]');
+    if (!root) return { present: false };
+    return {
+      present: true,
+      title: root.querySelector(".cspTitle")?.textContent || null,
+      active: [...root.querySelectorAll(".cspRow")].filter((r) => r.dataset.active === "true").map((r) => r.querySelector(".cspName")?.textContent),
+    };
+  })()
+`);
+check(changepicker.present === true, "Change reopens the folder question");
+check(changepicker.title === "Move screenshot", "asking where to move it", String(changepicker.title));
+check(changepicker.active?.length === 1 && changepicker.active[0] === "Snip filing", "with the current folder already chosen", JSON.stringify(changepicker.active));
+
+await page.evaluate(`[...document.querySelectorAll('[data-chipsift-ui="folder-pick"] .cspRow')].find((r) => r.querySelector(".cspName").textContent === "Screenshots").click(); true`);
+await sleep(150);
+await page.evaluate(`document.querySelector('[data-chipsift-ui="folder-pick"] .cspPrimary').click(); true`);
+await sleep(900);
+
+const moved = await popup.evaluate(`
+  chrome.storage.local.get("screenshots").then((d) => ({ count: (d.screenshots || []).length, folderId: (d.screenshots || [])[0]?.folderId }))
+`);
+check(moved.folderId === "default", "Change files the screenshot in the chosen folder", String(moved.folderId));
+check(moved.count === entered.count, "without saving a second copy", `${entered.count} -> ${moved.count}`);
+
+const changeToast = await page.evaluate(`
+  (() => { const t = document.querySelector('[data-chipsift-ui="toast"]'); return t ? { text: t.textContent, show: t.dataset.show } : null; })()
+`);
+check(/moved to screenshots/i.test(changeToast?.text || ""), "and says where it went", String(changeToast?.text));
+
+// The crop's contents, not just its size: the top-right quadrant is red. Read
+// after the move to prove a move does not touch the image.
 const cropped = await popup.evaluate(`
   chrome.storage.local.get("screenshots").then((d) => {
     const url = (d.screenshots || [])[0]?.dataUrl || "";
@@ -363,6 +511,18 @@ const nearColour = (a, b, tol = 30) => Array.isArray(a) && a.every((v, i) => Mat
 check(cropped.w === 200 && cropped.h === 150, "the decoded crop has the expected size", JSON.stringify([cropped.w, cropped.h]));
 check(nearColour(cropped.topLeft, [208, 32, 32]), "its top-left pixel is the page's red quadrant", JSON.stringify(cropped.topLeft));
 check(nearColour(cropped.topRight, [208, 32, 32]), "and so is its top-right", JSON.stringify(cropped.topRight));
+
+/* ------------------------- 9. the receipt leaves ------------------------ */
+
+await sleep(3300);
+const later = await page.evaluate(`
+  (() => {
+    const toast = document.querySelector('[data-chipsift-ui="toast"]');
+    return toast ? { show: toast.dataset.show, pointer: getComputedStyle(toast).pointerEvents } : null;
+  })()
+`);
+check(later?.show === "false", "the receipt clears itself after about three seconds", String(later?.show));
+check(later?.pointer === "none", "and stops taking clicks once it is gone", String(later?.pointer));
 
 const failures = finish();
 await client.close();

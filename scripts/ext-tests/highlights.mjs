@@ -90,7 +90,7 @@ check(Boolean(tab), "the popup can address the test tab", tab?.url);
 await popupEvaluate(`
   chrome.scripting.executeScript({
     target: { tabId: ${tab?.id} },
-    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "content.js"],
+    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "lib/folderpick.js", "content.js"],
   }).catch(() => null)
 `);
 await sleep(500);
@@ -207,7 +207,7 @@ await sleep(1200);
 await popupEvaluate(`
   chrome.scripting.executeScript({
     target: { tabId: ${tab.id} },
-    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "content.js"],
+    files: ["lib/anchors.js", "lib/overlay.js", "lib/toolbar.js", "lib/snip.js", "lib/folderpick.js", "content.js"],
   }).catch(() => null)
 `);
 await sleep(400);

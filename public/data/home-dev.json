@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:53:40.065Z",
+  "generatedAt": "2026-12-11T13:34:25.474Z",
   "section": "dev",
   "items": [
     {
@@ -9,7 +9,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "108 points and 23 comments on Hacker News. Source: clickhouse.com",
+      "summary": "111 points and 25 comments on Hacker News. Source: clickhouse.com",
       "image": "",
       "publishedAt": "2026-12-10T10:04:07.000Z",
       "category": "dev",
@@ -23,16 +23,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50835970",
       "stats": {
-        "points": 108,
-        "comments": 23
+        "points": 111,
+        "comments": 25
       },
-      "rank": 1.299,
+      "rank": 1.262,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.737,
-        "hnPoints": 108,
-        "hn": 0.407,
+        "recency": 0.697,
+        "hnPoints": 111,
+        "hn": 0.41,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -46,7 +46,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "180 points and 95 comments on Hacker News. Source: thanosapollo.org",
+      "summary": "250 points and 133 comments on Hacker News. Source: thanosapollo.org",
       "image": "",
       "publishedAt": "2026-12-09T14:48:54.000Z",
       "category": "dev",
@@ -61,19 +61,51 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50823234",
       "stats": {
-        "points": 180,
-        "comments": 95
+        "points": 250,
+        "comments": 133
       },
-      "rank": 1.248,
+      "rank": 1.241,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.641,
-        "hnPoints": 180,
-        "hn": 0.452,
+        "recency": 0.606,
+        "hnPoints": 250,
+        "hn": 0.48,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "826903f3663e",
+      "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
+      "url": "https://www.infoq.com/presentations/async-rust-polars/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-driven parallelism with LIFO task queues...",
+      "image": "https://res.infoq.com/presentations/async-rust-polars/en/mediumimage/OrsonPeters-medium-1794402687707.jpg",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.52,
+      "categorySignal": 0,
+      "tags": [
+        "cpu"
+      ],
+      "author": "Orson Peters",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.031,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.834,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -97,22 +129,22 @@
       ],
       "author": "Jem",
       "readingTime": 5,
-      "score": 1.111366954011166,
+      "score": 1.138732293303828,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 36,
-        "comments": 8
+        "reactions": 53,
+        "comments": 9
       },
-      "rank": 1.006,
+      "rank": 0.968,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.79,
+        "recency": 0.747,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.017
+        "editorial": 0.021
       },
       "section": "dev"
     },
@@ -133,43 +165,11 @@
       "author": "Mark Silvester",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.989,
+      "rank": 0.947,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.792,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "a3c9938758fd",
-      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
-      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks.",
-      "image": "https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg",
-      "publishedAt": "2026-12-10T17:59:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.5,
-      "categorySignal": 2.7,
-      "tags": [
-        "release"
-      ],
-      "author": "Robert Krzaczyński",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.977,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.78,
+        "recency": 0.75,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -179,5 +179,5 @@
       "section": "dev"
     }
   ],
-  "total": 61
+  "total": 60
 }

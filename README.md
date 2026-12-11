@@ -170,10 +170,11 @@ chipsift/
 │  ├─ pages/                     ← HomePage, SectionPage, LibraryPage, LoginPage, legal pages
 │  ├─ components/                ← Header, Hero, SectionPreview, cards, panels
 │  │  └─ library/                ← screenshot viewer/editor and the backup sheet
-│  ├─ hooks/                     ← useData, useTheme, useBookmarks
+│  ├─ hooks/                     ← useData, useTheme, useBookmarks, useDriveSync
 │  └─ lib/                       ← section metadata, filtering, formatting, extension bridge
 │     ├─ siteLibrary.js          ← IndexedDB: screenshot folders, shots, import, restore
 │     ├─ libraryBackup.js        ← one-file ZIP backup and merge-only restore
+│     ├─ driveSync.js            ← browser-only Google Drive upload/download
 │     └─ zip.js                  ← dependency-free ZIP writer/reader
 └─ .github/workflows/
    └─ daily-update.yml           ← schedule + build + deploy
@@ -392,10 +393,33 @@ the extension on every visit to `/saved`, keyed by the extension's ids, so a rec
 duplicated and the extension's own copy is never modified. Folders come across too, so a
 shot clipped into "Work" lands in "Work" here.
 
-Screenshots are **not** synced to the account. Saved *stories* are - that is a small JSON
-payload - but a D1 database has no object storage and a row limit far below a screenshot,
-so image bytes stay on the device and travel in the `.zip`. Cloudflare R2 or the visitor's
-own Google Drive are the two ways to add image sync later; neither is wired up.
+Screenshots are **not** synced to the site database. Saved *stories* are - that is a small
+JSON payload - but a D1 database has no object storage and a row limit far below a
+screenshot, so image bytes stay on the device and travel in the `.zip`.
+
+### Google Drive sync (optional)
+
+With Drive connected, that same archive is uploaded from the browser straight to the
+visitor's own Drive - in a folder called **ChipSift backups**, as a single file named
+`chipsift-library.zip` that is overwritten in place, so Drive never fills with copies. A new
+device offers the waiting backup instead of starting empty.
+
+It is built on Google's browser token flow, so the site never holds a refresh token and cannot
+read anything else in the Drive. The scope is `drive.file`, which is Google's non-sensitive
+per-file scope: the app sees only files it created.
+
+Three things must be true in the Google Cloud project before the Connect button appears:
+
+1. **Google Drive API** is enabled.
+2. The OAuth consent screen lists `https://www.googleapis.com/auth/drive.file`.
+3. The OAuth client (the one `GOOGLE_CLIENT_ID` points at) has
+   `https://chipsift.pages.dev` under **Authorised JavaScript origins** - and
+   `http://localhost:5178` too, if you want it locally.
+
+While the project is in **Testing**, only the accounts listed as test users can connect; that
+is enough for one person, and publishing to everyone needs only basic (non-sensitive) app
+verification. `GET /api/auth/google/config` reports whether the first of those is set up, and
+the settings sheet explains the rest rather than showing a button that cannot work.
 
 Tests run against a real headless browser with the extension loaded:
 

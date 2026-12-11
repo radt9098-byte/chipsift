@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 
 import { buildBackupZip, restoreFromZip } from "../../lib/libraryBackup.js";
+import { BACKUP_NAME, FOLDER_NAME } from "../../lib/driveSync.js";
 import { downloadBlob } from "../../lib/zip.js";
 import { Icon } from "../Icon.jsx";
 
@@ -18,6 +19,136 @@ function Row({ title, children }) {
   );
 }
 
+function when(value) {
+  if (!value) return "";
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return "";
+  return date.toLocaleString(undefined, {
+    month: "short",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  });
+}
+
+function DriveRow({ drive, onToast }) {
+  if (!drive) return <p>Google Drive sync is not available on this page.</p>;
+
+  const { config, connected, settings, busy, message } = drive;
+
+  if (config.loading) return <p className="text-slate-500 dark:text-slate-400">Checking whether Drive sync is set up…</p>;
+
+  if (!config.configured) {
+    return (
+      <div className="space-y-2">
+        <p>
+          Drive sync is built but not switched on for this site yet. It needs the Google Drive API enabled and
+          <span className="font-semibold"> https://chipsift.pages.dev </span>
+          added as an authorised JavaScript origin on the site&apos;s Google OAuth client. Until then, the .zip above is
+          the way to move a library between devices.
+        </p>
+        <p className="text-[11.5px] text-slate-500 dark:text-slate-400">
+          No secret is involved: the browser gets a short-lived token and uploads straight to your Drive, and ChipSift
+          only ever sees files it created itself.
+        </p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="space-y-2.5">
+      <p>
+        Saves a single <span className="font-semibold">{BACKUP_NAME}</span> into a <span className="font-semibold">{FOLDER_NAME}</span>{" "}
+        folder in your own Google Drive, and reads it back on another device. ChipSift can only see files it created;
+        nothing else in your Drive is visible to it.
+      </p>
+
+      {connected ? (
+        <p className="flex flex-wrap items-center gap-1.5 text-[11.5px] font-semibold text-emerald-700 dark:text-emerald-300">
+          <Icon name="cloud-check" className="h-3.5 w-3.5" />
+          Connected
+          {settings.lastUploadAt ? <span className="font-normal text-slate-500 dark:text-slate-400">· last backup {when(settings.lastUploadAt)}</span> : null}
+        </p>
+      ) : (
+        <p className="text-[11.5px] text-slate-500 dark:text-slate-400">
+          {settings.lastUploadAt ? `Last backup ${when(settings.lastUploadAt)}. Reconnect to update it.` : "Not connected yet."}
+        </p>
+      )}
+
+      <div className="flex flex-wrap gap-2">
+        {connected ? (
+          <button
+            type="button"
+            onClick={() => drive.upload()}
+            disabled={Boolean(busy)}
+            className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-3 py-2 text-[12.5px] font-semibold text-white transition hover:bg-slate-800 disabled:opacity-60 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+          >
+            <Icon name="cloud-check" className="h-3.5 w-3.5" />
+            {busy === "upload" ? "Backing up…" : "Back up now"}
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={drive.connect}
+            disabled={Boolean(busy)}
+            className="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-3 py-2 text-[12.5px] font-semibold text-white transition hover:bg-slate-800 disabled:opacity-60 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+          >
+            <Icon name="cloud" className="h-3.5 w-3.5" />
+            {busy === "connect" ? "Connecting…" : "Connect Google Drive"}
+          </button>
+        )}
+
+        <button
+          type="button"
+          onClick={drive.restore}
+          disabled={Boolean(busy)}
+          className="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-3 py-2 text-[12.5px] font-semibold text-slate-700 transition hover:border-slate-400 hover:text-slate-900 disabled:opacity-60 dark:border-white/20 dark:text-slate-200 dark:hover:border-white/35 dark:hover:text-white"
+        >
+          <Icon name="upload" className="h-3.5 w-3.5" />
+          {busy === "restore" ? "Restoring…" : "Restore from Drive"}
+        </button>
+      </div>
+
+      {connected ? (
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-200 px-3 py-2 dark:border-white/10">
+          <label className="flex items-center gap-2 text-[12px] font-medium text-slate-700 dark:text-slate-200">
+            <input
+              type="checkbox"
+              checked={settings.auto}
+              onChange={(event) => {
+                drive.setAuto(event.target.checked);
+                onToast?.(event.target.checked ? "Drive backup after each change is on" : "Drive backup stays manual");
+              }}
+              className="h-3.5 w-3.5 accent-cyan-500"
+            />
+            Back up automatically after each change
+          </label>
+          <button
+            type="button"
+            onClick={drive.disconnect}
+            className="text-[11.5px] font-semibold text-slate-500 underline-offset-2 hover:text-rose-600 hover:underline dark:text-slate-400 dark:hover:text-rose-300"
+          >
+            Disconnect
+          </button>
+        </div>
+      ) : null}
+
+      {message ? (
+        <p
+          role="status"
+          className={`rounded-lg px-3 py-2 text-[11.5px] font-medium ${
+            message.tone === "err"
+              ? "bg-rose-50 text-rose-700 dark:bg-rose-400/10 dark:text-rose-200"
+              : "bg-emerald-50 text-emerald-800 dark:bg-emerald-400/10 dark:text-emerald-200"
+          }`}
+        >
+          {message.text}
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
 /**
  * The gear popup on the library page.
  *
@@ -26,7 +157,7 @@ function Row({ title, children }) {
  * file they can keep. Restore merges, so the worst outcome of pressing it twice
  * is a duplicate-free no-op.
  */
-export function LibrarySettings({ open, onClose, counts, auth, onChanged, onToast }) {
+export function LibrarySettings({ open, onClose, counts, auth, onChanged, onToast, drive }) {
   const [busy, setBusy] = useState(null);
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
@@ -182,6 +313,10 @@ export function LibrarySettings({ open, onClose, counts, auth, onChanged, onToas
             <Icon name="upload" className="h-3.5 w-3.5" />
             {busy === "restore" ? "Restoring…" : "Choose a backup to restore"}
           </button>
+        </Row>
+
+        <Row title="Google Drive">
+          <DriveRow drive={drive} onToast={onToast} />
         </Row>
 
         <Row title="What the backup contains">

@@ -6,6 +6,7 @@ import { LibrarySettings } from "../components/library/LibrarySettings.jsx";
 import { LibraryToast, useToast } from "../components/LibraryToast.jsx";
 import { ShotViewer } from "../components/library/ShotViewer.jsx";
 import { hasExtension, readExtensionLibrary } from "../lib/extensionBridge.js";
+import { useDriveSync } from "../hooks/useDriveSync.js";
 import {
   createFolder,
   deleteFolder,
@@ -370,6 +371,12 @@ export function LibraryPage() {
 
   const counts = { screenshots: library.shots.length, folders: library.folders.length };
 
+  const drive = useDriveSync({
+    libraryEmpty: !loading && library.shots.length === 0,
+    onRestored: reload,
+    onToast: show,
+  });
+
   const openFolder = (id) => {
     setFolderId(id);
     setMenuFor(null);
@@ -382,10 +389,12 @@ export function LibraryPage() {
       if (request?.mode === "rename" && request.folder) {
         await renameFolder(request.folder.id, name);
         await reload();
+        drive.queueSync();
         show(`Renamed to “${name}”`);
       } else {
         const created = await createFolder(name);
         await reload();
+        drive.queueSync();
         show(`Folder “${created.name}” created`);
       }
     } catch (cause) {
@@ -401,6 +410,7 @@ export function LibraryPage() {
       const result = await deleteFolder(target.folder.id);
       if (folderId === target.folder.id) setFolderId(null);
       await reload();
+      drive.queueSync();
       show(
         result.moved
           ? `Folder deleted · ${result.moved} screenshot${result.moved === 1 ? "" : "s"} moved to Screenshots`
@@ -415,11 +425,13 @@ export function LibraryPage() {
     const previous = shot;
     await replaceImage(shot.id, blob, size);
     await reload();
+    drive.queueSync();
     show("Screenshot saved", {
       action: "Undo",
       onAction: async () => {
         await restoreShot(previous);
         await reload();
+        drive.queueSync();
         show("Edit undone");
       },
     });
@@ -429,11 +441,13 @@ export function LibraryPage() {
     try {
       await deleteShot(shot.id);
       await reload();
+      drive.queueSync();
       show("Screenshot deleted", {
         action: "Undo",
         onAction: async () => {
           await restoreShot(shot);
           await reload();
+          drive.queueSync();
           show("Screenshot restored");
         },
       });
@@ -446,6 +460,7 @@ export function LibraryPage() {
     try {
       await moveShot(shot.id, target);
       await reload();
+      drive.queueSync();
       const name = library.folders.find((entry) => entry.id === target)?.name || "folder";
       show(`Moved to ${name}`);
     } catch (cause) {
@@ -526,6 +541,36 @@ export function LibraryPage() {
       {problem ? (
         <div role="alert" className="mt-5 rounded-xl border border-rose-300/60 bg-rose-50 px-4 py-3 text-[12.5px] text-rose-800 dark:border-rose-400/30 dark:bg-rose-400/10 dark:text-rose-200">
           {problem} Screenshots need IndexedDB; a private window or a locked-down browser may block it.
+        </div>
+      ) : null}
+
+      {drive.offer ? (
+        <div
+          role="status"
+          className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-cyan-300/60 bg-cyan-50 px-4 py-3 text-[12.5px] text-cyan-900 dark:border-cyan-400/30 dark:bg-cyan-400/10 dark:text-cyan-100"
+        >
+          <span>
+            <strong className="font-semibold">A backup is waiting in your Google Drive.</strong>{" "}
+            {drive.offer.modifiedTime ? `Last saved ${new Date(drive.offer.modifiedTime).toLocaleDateString()}. ` : ""}
+            Restore it to this browser?
+          </span>
+          <span className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={drive.restore}
+              disabled={Boolean(drive.busy)}
+              className="rounded-lg bg-cyan-700 px-3 py-1.5 text-[12px] font-bold text-white transition hover:bg-cyan-600 disabled:opacity-60 dark:bg-cyan-300 dark:text-slate-900 dark:hover:bg-cyan-200"
+            >
+              {drive.busy === "restore" ? "Restoring…" : "Restore"}
+            </button>
+            <button
+              type="button"
+              onClick={drive.dismissOffer}
+              className="rounded-lg px-2 py-1.5 text-[12px] font-semibold text-cyan-800/80 transition hover:text-cyan-900 dark:text-cyan-100/70 dark:hover:text-white"
+            >
+              Not now
+            </button>
+          </span>
         </div>
       ) : null}
 
@@ -642,6 +687,7 @@ export function LibraryPage() {
         auth={auth}
         onChanged={reload}
         onToast={show}
+        drive={drive}
       />
       {viewer ? (
         <ShotViewer

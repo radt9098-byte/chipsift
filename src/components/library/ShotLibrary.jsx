@@ -1,12 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { useOutletContext } from "react-router-dom";
 
-import { Icon } from "../components/Icon.jsx";
-import { LibrarySettings } from "../components/library/LibrarySettings.jsx";
-import { LibraryToast, useToast } from "../components/LibraryToast.jsx";
-import { ShotViewer } from "../components/library/ShotViewer.jsx";
-import { hasExtension, readExtensionLibrary } from "../lib/extensionBridge.js";
-import { useDriveSync } from "../hooks/useDriveSync.js";
+import { hasExtension, readExtensionLibrary } from "../../lib/extensionBridge.js";
+import { useDriveSync } from "../../hooks/useDriveSync.js";
 import {
   createFolder,
   deleteFolder,
@@ -17,7 +12,11 @@ import {
   renameFolder,
   replaceImage,
   restoreShot,
-} from "../lib/siteLibrary.js";
+} from "../../lib/siteLibrary.js";
+import { Icon } from "../Icon.jsx";
+import { LibraryToast, useToast } from "../LibraryToast.jsx";
+import { LibrarySettings } from "./LibrarySettings.jsx";
+import { ShotViewer } from "./ShotViewer.jsx";
 
 const EMPTY = { folders: [{ id: "default", name: "Screenshots", system: true, count: 0 }], shots: [] };
 
@@ -61,15 +60,15 @@ function ShotTile({ shot, onOpen }) {
           </span>
         )}
         {shot.editedAt ? (
-          <span className="absolute right-1.5 top-1.5 rounded-full bg-slate-900/80 px-1.5 py-0.5 text-[9.5px] font-bold uppercase tracking-wide text-lime-300">
+          <span className="absolute right-1.5 top-1.5 rounded-full bg-slate-900/80 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-lime-300">
             Edited
           </span>
         ) : null}
       </span>
-      <span className="mt-1.5 block truncate text-[12.5px] font-semibold text-slate-800 dark:text-slate-100">
+      <span className="mt-1 block truncate text-[12px] font-semibold text-slate-800 dark:text-slate-100">
         {shot.title || "Screenshot"}
       </span>
-      <span className="block truncate text-[11px] text-slate-500 dark:text-slate-400">
+      <span className="block truncate text-[10.5px] text-slate-500 dark:text-slate-400">
         {shortDate(shot.editedAt || shot.createdAt)}
         {shot.url ? ` · ${shot.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]}` : ""}
       </span>
@@ -83,11 +82,11 @@ function FolderTile({ folder, onOpen, onRename, onDelete, menuOpen, onMenu }) {
       <button
         type="button"
         onClick={onOpen}
-        className="flex w-full flex-col items-center gap-2 rounded-2xl border border-slate-200 bg-white/60 px-3 py-5 text-center shadow-sm transition hover:-translate-y-0.5 hover:border-amber-300 hover:shadow-md dark:border-white/10 dark:bg-white/[0.04] dark:hover:border-amber-300/60"
+        className="flex w-full flex-col items-center gap-1.5 rounded-2xl border border-slate-200 bg-white/60 px-2 py-4 text-center shadow-sm transition hover:-translate-y-0.5 hover:border-amber-300 hover:shadow-md dark:border-white/10 dark:bg-white/[0.04] dark:hover:border-amber-300/60"
       >
-        <Icon name="folder-filled" className="h-14 w-14 text-amber-400 drop-shadow-sm" />
-        <span className="w-full truncate text-[13px] font-semibold text-slate-900 dark:text-white">{folder.name}</span>
-        <span className="text-[11px] text-slate-500 dark:text-slate-400">
+        <Icon name="folder-filled" className="h-11 w-11 text-amber-400 drop-shadow-sm" />
+        <span className="w-full truncate text-[12.5px] font-semibold text-slate-900 dark:text-white">{folder.name}</span>
+        <span className="text-[10.5px] text-slate-500 dark:text-slate-400">
           {folder.count} item{folder.count === 1 ? "" : "s"}
         </span>
       </button>
@@ -102,12 +101,12 @@ function FolderTile({ folder, onOpen, onRename, onDelete, menuOpen, onMenu }) {
             }}
             aria-label={`More options for ${folder.name}`}
             aria-expanded={menuOpen}
-            className="absolute right-1.5 top-1.5 flex h-7 w-7 items-center justify-center rounded-full text-slate-400 opacity-0 transition hover:bg-slate-100 hover:text-slate-900 focus:opacity-100 group-hover:opacity-100 dark:hover:bg-white/10 dark:hover:text-white"
+            className="absolute right-1 top-1 flex h-7 w-7 items-center justify-center rounded-full text-slate-400 opacity-0 transition hover:bg-slate-100 hover:text-slate-900 focus:opacity-100 group-hover:opacity-100 dark:hover:bg-white/10 dark:hover:text-white"
           >
             <Icon name="more" className="h-4 w-4" />
           </button>
           {menuOpen ? (
-            <div className="absolute right-1.5 top-9 z-20 w-36 overflow-hidden rounded-lg border border-slate-200 bg-white py-1 text-left shadow-xl dark:border-white/10 dark:bg-slate-800">
+            <div className="absolute right-1 top-8 z-20 w-32 overflow-hidden rounded-lg border border-slate-200 bg-white py-1 text-left shadow-xl dark:border-white/10 dark:bg-slate-800">
               <button
                 type="button"
                 onClick={() => {
@@ -263,8 +262,15 @@ function ConfirmDialog({ request, onCancel, onConfirm }) {
   );
 }
 
-export function LibraryPage() {
-  const { auth } = useOutletContext() || {};
+/**
+ * The screenshot library, as a body inside the Saved panel.
+ *
+ * Folders, the viewer, the editor, the settings popup and the save receipt all
+ * live here, so opening Saved is enough: nothing needs a page of its own.
+ * The panel owns width and scrolling around this; everything inside is the
+ * library's own bookkeeping.
+ */
+export function ShotLibrary({ auth }) {
   const [library, setLibrary] = useState(EMPTY);
   const [loading, setLoading] = useState(true);
   const [problem, setProblem] = useState("");
@@ -330,7 +336,7 @@ export function LibraryPage() {
   }, [reload, pullFromExtension]);
 
   // New clips arrive while the tab is in the background; catching focus is what
-  // makes them appear without a reload. Throttled so alt-tabbing is cheap.
+  // makes them appear without a reopen. Throttled so alt-tabbing is cheap.
   useEffect(() => {
     if (!hasExtension()) return undefined;
     const onFocus = () => {
@@ -369,18 +375,11 @@ export function LibraryPage() {
     [viewerIds, library.shots],
   );
 
-  const counts = { screenshots: library.shots.length, folders: library.folders.length };
-
   const drive = useDriveSync({
     libraryEmpty: !loading && library.shots.length === 0,
     onRestored: reload,
     onToast: show,
   });
-
-  const openFolder = (id) => {
-    setFolderId(id);
-    setMenuFor(null);
-  };
 
   const submitName = async (name) => {
     const request = nameRequest;
@@ -477,206 +476,187 @@ export function LibraryPage() {
     }
   };
 
-  const title = folder ? folder.name : "Saved screenshots";
-  const subtitle = folder
-    ? `${shotsInFolder.length} screenshot${shotsInFolder.length === 1 ? "" : "s"} in this folder`
-    : `${library.folders.length} folder${library.folders.length === 1 ? "" : "s"} · ${library.shots.length} screenshot${library.shots.length === 1 ? "" : "s"}`;
+  const counts = { screenshots: library.shots.length, folders: library.folders.length };
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-4 pb-16 pt-8 sm:px-6">
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div className="min-w-0">
-          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-[12px] text-slate-500 dark:text-slate-400">
-            <button
-              type="button"
-              onClick={() => setFolderId(null)}
-              className={folder ? "rounded px-1 py-0.5 font-medium transition hover:text-slate-900 dark:hover:text-white" : "rounded px-1 py-0.5 font-semibold text-slate-800 dark:text-slate-100"}
-            >
-              All folders
-            </button>
-            {folder ? (
-              <>
-                <Icon name="chevron-right" className="h-3 w-3 opacity-60" />
-                <span className="truncate px-1 font-semibold text-slate-800 dark:text-slate-100">{folder.name}</span>
-              </>
-            ) : null}
-          </nav>
-          <h1 className="mt-1.5 truncate font-display text-[26px] font-bold leading-tight text-slate-900 dark:text-white sm:text-[30px]">
-            {title}
-          </h1>
-          <p className="mt-0.5 text-[12.5px] text-slate-500 dark:text-slate-400">{subtitle}</p>
-        </div>
+    <div className="flex min-h-0 flex-1 flex-col">
+      <div className="flex flex-wrap items-center gap-1.5 border-b border-slate-200 px-3 py-2 dark:border-white/10">
+        {folder ? (
+          <button
+            type="button"
+            onClick={() => setFolderId(null)}
+            className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-1 text-[11.5px] font-semibold text-slate-600 transition hover:bg-slate-200 dark:bg-white/5 dark:text-slate-300 dark:hover:bg-white/10"
+            aria-label="Back to all folders"
+          >
+            <Icon name="chevron-left" className="h-3 w-3" />
+            Folders
+          </button>
+        ) : null}
+        <span className="min-w-0 flex-1 truncate text-[12px] font-semibold text-slate-700 dark:text-slate-200">
+          {folder ? folder.name : `${library.shots.length} screenshot${library.shots.length === 1 ? "" : "s"} · ${library.folders.length} folder${library.folders.length === 1 ? "" : "s"}`}
+        </span>
 
-        <div className="flex items-center gap-2">
-          {hasExtension() ? (
-            <button
-              type="button"
-              onClick={importNow}
-              title="Check the extension for new screenshots"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-500 transition hover:text-slate-900 dark:border-white/10 dark:bg-white/5 dark:text-slate-300 dark:hover:text-white"
-              aria-label="Import new screenshots from the extension"
-            >
-              <Icon name="refresh" className="h-4 w-4" />
-            </button>
-          ) : null}
+        {hasExtension() ? (
           <button
             type="button"
-            onClick={() => setNameRequest({ mode: "create" })}
-            className="inline-flex h-9 items-center gap-1.5 rounded-full bg-slate-900 px-3.5 text-[12.5px] font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+            onClick={importNow}
+            title="Check the extension for new screenshots"
+            className="flex h-7 w-7 items-center justify-center rounded-full text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/10 dark:hover:text-white"
+            aria-label="Import new screenshots from the extension"
           >
-            <Icon name="folder" className="h-3.5 w-3.5" />
-            New folder
+            <Icon name="refresh" className="h-3.5 w-3.5" />
           </button>
-          <button
-            type="button"
-            onClick={() => setSettingsOpen(true)}
-            aria-label="Library settings"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-500 transition hover:text-slate-900 dark:border-white/10 dark:bg-white/5 dark:text-slate-300 dark:hover:text-white"
-          >
-            <Icon name="gear" className="h-4 w-4" />
-          </button>
-        </div>
+        ) : null}
+        <button
+          type="button"
+          onClick={() => setNameRequest({ mode: "create" })}
+          className="inline-flex h-7 items-center gap-1 rounded-full bg-slate-900 px-2.5 text-[11.5px] font-semibold text-white transition hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+        >
+          <Icon name="folder" className="h-3 w-3" />
+          New folder
+        </button>
+        <button
+          type="button"
+          onClick={() => setSettingsOpen(true)}
+          aria-label="Library settings"
+          className="flex h-7 w-7 items-center justify-center rounded-full text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/10 dark:hover:text-white"
+        >
+          <Icon name="gear" className="h-3.5 w-3.5" />
+        </button>
       </div>
 
-      {problem ? (
-        <div role="alert" className="mt-5 rounded-xl border border-rose-300/60 bg-rose-50 px-4 py-3 text-[12.5px] text-rose-800 dark:border-rose-400/30 dark:bg-rose-400/10 dark:text-rose-200">
-          {problem} Screenshots need IndexedDB; a private window or a locked-down browser may block it.
-        </div>
-      ) : null}
+      <div className="min-h-0 flex-1 overflow-y-auto p-3">
+        {problem ? (
+          <div role="alert" className="mb-3 rounded-xl border border-rose-300/60 bg-rose-50 px-3 py-2 text-[12px] text-rose-800 dark:border-rose-400/30 dark:bg-rose-400/10 dark:text-rose-200">
+            {problem} Screenshots need IndexedDB; a private window may block it.
+          </div>
+        ) : null}
 
-      {drive.offer ? (
-        <div
-          role="status"
-          className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-cyan-300/60 bg-cyan-50 px-4 py-3 text-[12.5px] text-cyan-900 dark:border-cyan-400/30 dark:bg-cyan-400/10 dark:text-cyan-100"
-        >
-          <span>
-            <strong className="font-semibold">A backup is waiting in your Google Drive.</strong>{" "}
-            {drive.offer.modifiedTime ? `Last saved ${new Date(drive.offer.modifiedTime).toLocaleDateString()}. ` : ""}
-            Restore it to this browser?
-          </span>
-          <span className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={drive.restore}
-              disabled={Boolean(drive.busy)}
-              className="rounded-lg bg-cyan-700 px-3 py-1.5 text-[12px] font-bold text-white transition hover:bg-cyan-600 disabled:opacity-60 dark:bg-cyan-300 dark:text-slate-900 dark:hover:bg-cyan-200"
-            >
-              {drive.busy === "restore" ? "Restoring…" : "Restore"}
-            </button>
-            <button
-              type="button"
-              onClick={drive.dismissOffer}
-              className="rounded-lg px-2 py-1.5 text-[12px] font-semibold text-cyan-800/80 transition hover:text-cyan-900 dark:text-cyan-100/70 dark:hover:text-white"
-            >
-              Not now
-            </button>
-          </span>
-        </div>
-      ) : null}
-
-      {loading ? (
-        <p className="mt-10 text-center text-[13px] text-slate-500 dark:text-slate-400">Opening your library…</p>
-      ) : folder ? (
-        <>
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2 dark:border-white/10">
-            <p className="text-[12px] text-slate-500 dark:text-slate-400">
-              Double-click or tap a screenshot to open it, download it, or edit it.
+        {drive.offer ? (
+          <div
+            role="status"
+            className="mb-3 rounded-xl border border-cyan-300/60 bg-cyan-50 px-3 py-2 text-[11.5px] text-cyan-900 dark:border-cyan-400/30 dark:bg-cyan-400/10 dark:text-cyan-100"
+          >
+            <p>
+              <strong className="font-semibold">A backup is waiting in your Google Drive.</strong>{" "}
+              {drive.offer.modifiedTime ? `Last saved ${new Date(drive.offer.modifiedTime).toLocaleDateString()}. ` : ""}
+              Restore it to this browser?
             </p>
-            {!folder.system ? (
-              <div className="flex items-center gap-1">
-                <button
-                  type="button"
-                  onClick={() => setNameRequest({ mode: "rename", folder })}
-                  className="rounded-lg px-2 py-1 text-[11.5px] font-semibold text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-white"
-                >
-                  Rename
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setConfirmFolder({ folder })}
-                  className="rounded-lg px-2 py-1 text-[11.5px] font-semibold text-slate-500 transition hover:bg-rose-50 hover:text-rose-600 dark:text-slate-400 dark:hover:bg-rose-400/10 dark:hover:text-rose-300"
-                >
-                  Delete
-                </button>
-              </div>
-            ) : (
-              <span className="text-[11px] font-medium uppercase tracking-wide text-slate-400 dark:text-slate-500">
-                Default folder
-              </span>
-            )}
-          </div>
-
-          {shotsInFolder.length ? (
-            <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-5 sm:grid-cols-3 lg:grid-cols-4">
-              {shotsInFolder.map((shot) => (
-                <li key={shot.id} className="min-w-0">
-                  <ShotTile shot={shot} onOpen={() => setViewer({ ids: shotsInFolder.map((entry) => entry.id), startId: shot.id })} />
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <div className="mt-10 flex flex-col items-center gap-2 text-center">
-              <Icon name="image" className="h-9 w-9 text-slate-300 dark:text-slate-600" />
-              <p className="text-[13.5px] font-semibold text-slate-800 dark:text-slate-100">This folder is empty</p>
-              <p className="max-w-sm text-[12.5px] text-slate-500 dark:text-slate-400">
-                Screenshots you clip with ChipSift Clips can be moved into it from the viewer, or from the extension
-                before you save them.
-              </p>
-            </div>
-          )}
-        </>
-      ) : (
-        <>
-          <div className="mt-5 flex items-center justify-between border-b border-slate-200 pb-2 dark:border-white/10">
-            <h2 className="text-[11.5px] font-bold uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">
-              Folders
-            </h2>
-            <span className="text-[11px] text-slate-400 dark:text-slate-500">
-              {library.shots.length ? `${library.shots.length} screenshot${library.shots.length === 1 ? "" : "s"} in total` : "No screenshots yet"}
-            </span>
-          </div>
-
-          <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-            {library.folders.map((entry) => (
-              <li key={entry.id} className="min-w-0">
-                <FolderTile
-                  folder={entry}
-                  menuOpen={menuFor === entry.id}
-                  onMenu={setMenuFor}
-                  onOpen={() => openFolder(entry.id)}
-                  onRename={() => setNameRequest({ mode: "rename", folder: entry })}
-                  onDelete={() => setConfirmFolder({ folder: entry })}
-                />
-              </li>
-            ))}
-            <li className="min-w-0">
+            <span className="mt-1.5 flex items-center gap-2">
               <button
                 type="button"
-                onClick={() => setNameRequest({ mode: "create" })}
-                className="flex h-full min-h-[9.5rem] w-full flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-slate-300 px-3 py-5 text-center text-slate-500 transition hover:border-slate-400 hover:text-slate-700 dark:border-white/15 dark:text-slate-400 dark:hover:border-white/30 dark:hover:text-slate-200"
+                onClick={drive.restore}
+                disabled={Boolean(drive.busy)}
+                className="rounded-lg bg-cyan-700 px-2.5 py-1 text-[11.5px] font-bold text-white transition hover:bg-cyan-600 disabled:opacity-60 dark:bg-cyan-300 dark:text-slate-900 dark:hover:bg-cyan-200"
               >
-                <Icon name="folder" className="h-7 w-7" />
-                <span className="text-[12.5px] font-semibold">New folder</span>
+                {drive.busy === "restore" ? "Restoring…" : "Restore"}
               </button>
-            </li>
-          </ul>
+              <button
+                type="button"
+                onClick={drive.dismissOffer}
+                className="text-[11.5px] font-semibold text-cyan-800/80 transition hover:text-cyan-900 dark:text-cyan-100/70 dark:hover:text-white"
+              >
+                Not now
+              </button>
+            </span>
+          </div>
+        ) : null}
 
-          {!hasExtension() && library.shots.length === 0 ? (
-            <div className="mt-8 rounded-xl border border-slate-200 bg-white/60 px-4 py-3 text-[12.5px] leading-relaxed text-slate-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-300">
-              <strong className="font-semibold text-slate-900 dark:text-white">Nothing here yet.</strong> Screenshots
-              clipped with the ChipSift Clips extension are copied into this library automatically, so they survive even
-              if the extension or this browser is uninstalled. Until then, everything you keep here can be backed up
-              from the gear icon.
+        {loading ? (
+          <p className="mt-8 text-center text-[12.5px] text-slate-500 dark:text-slate-400">Opening your library…</p>
+        ) : folder ? (
+          <>
+            <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+              <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                Tap a screenshot to open, download, or edit it.
+              </p>
+              {!folder.system ? (
+                <div className="flex items-center gap-0.5">
+                  <button
+                    type="button"
+                    onClick={() => setNameRequest({ mode: "rename", folder })}
+                    className="rounded-lg px-2 py-1 text-[11px] font-semibold text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-white"
+                  >
+                    Rename
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setConfirmFolder({ folder })}
+                    className="rounded-lg px-2 py-1 text-[11px] font-semibold text-slate-500 transition hover:bg-rose-50 hover:text-rose-600 dark:text-slate-400 dark:hover:bg-rose-400/10 dark:hover:text-rose-300"
+                  >
+                    Delete
+                  </button>
+                </div>
+              ) : null}
             </div>
-          ) : null}
-        </>
-      )}
+
+            {shotsInFolder.length ? (
+              <ul className="grid grid-cols-2 gap-x-3 gap-y-4 sm:grid-cols-3">
+                {shotsInFolder.map((shot) => (
+                  <li key={shot.id} className="min-w-0">
+                    <ShotTile
+                      shot={shot}
+                      onOpen={() => setViewer({ ids: shotsInFolder.map((entry) => entry.id), startId: shot.id })}
+                    />
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <div className="mt-10 flex flex-col items-center gap-2 text-center">
+                <Icon name="image" className="h-8 w-8 text-slate-300 dark:text-slate-600" />
+                <p className="text-[12.5px] font-semibold text-slate-800 dark:text-slate-100">This folder is empty</p>
+                <p className="max-w-[16rem] text-[11.5px] text-slate-500 dark:text-slate-400">
+                  Move a screenshot here from the viewer, or pick it in the extension before saving.
+                </p>
+              </div>
+            )}
+          </>
+        ) : (
+          <>
+            <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+              {library.folders.map((entry) => (
+                <li key={entry.id} className="min-w-0">
+                  <FolderTile
+                    folder={entry}
+                    menuOpen={menuFor === entry.id}
+                    onMenu={setMenuFor}
+                    onOpen={() => {
+                      setFolderId(entry.id);
+                      setMenuFor(null);
+                    }}
+                    onRename={() => setNameRequest({ mode: "rename", folder: entry })}
+                    onDelete={() => setConfirmFolder({ folder: entry })}
+                  />
+                </li>
+              ))}
+              <li className="min-w-0">
+                <button
+                  type="button"
+                  onClick={() => setNameRequest({ mode: "create" })}
+                  className="flex h-full min-h-[7.5rem] w-full flex-col items-center justify-center gap-1.5 rounded-2xl border border-dashed border-slate-300 px-2 py-4 text-center text-slate-500 transition hover:border-slate-400 hover:text-slate-700 dark:border-white/15 dark:text-slate-400 dark:hover:border-white/30 dark:hover:text-slate-200"
+                >
+                  <Icon name="folder" className="h-6 w-6" />
+                  <span className="text-[12px] font-semibold">New folder</span>
+                </button>
+              </li>
+            </ul>
+
+            {library.shots.length === 0 ? (
+              <p className="mt-4 rounded-xl border border-slate-200 bg-white/60 px-3 py-2.5 text-[11.5px] leading-relaxed text-slate-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-300">
+                {hasExtension()
+                  ? "Clip a page with ChipSift Clips and it lands here, in this browser, even if the article disappears."
+                  : "Screenshots clipped with the ChipSift Clips extension are copied here automatically. Until then, the gear icon backs up and restores everything."}
+              </p>
+            ) : null}
+          </>
+        )}
+      </div>
+
+      <p className="border-t border-slate-200 px-3 py-2 text-center text-[10px] text-slate-400 dark:border-white/10 dark:text-slate-500">
+        Screenshots stay in this browser. Gear → backup or restore.
+      </p>
 
       {menuFor ? <div className="fixed inset-0 z-10" onClick={() => setMenuFor(null)} aria-hidden="true" /> : null}
-
-      <p className="mt-10 text-center text-[10.5px] text-slate-400 dark:text-slate-600">
-        Screenshots stay in this browser. Use the gear icon to download a backup or restore one.
-      </p>
 
       <NameDialog request={nameRequest} onCancel={() => setNameRequest(null)} onSubmit={submitName} />
       <ConfirmDialog request={confirmFolder} onCancel={() => setConfirmFolder(null)} onConfirm={removeFolder} />

@@ -308,6 +308,33 @@ export function Icon({ name, className = "h-4 w-4", strokeWidth = 1.8, ...props 
           <path d="M3 6.5h14.5V21" />
         </svg>
       );
+    case "pen":
+      return (
+        <svg {...common}>
+          <path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16l-1 4Z" />
+          <path d="M13.5 6.5 17.5 10.5" />
+        </svg>
+      );
+    case "marker":
+      return (
+        <svg {...common}>
+          <path d="M4 17.5 15 6.5a2 2 0 0 1 2.8 0l.7.7a2 2 0 0 1 0 2.8L7.5 21H4v-3.5Z" />
+          <path d="M3 22h18" />
+        </svg>
+      );
+    case "rect":
+      return (
+        <svg {...common}>
+          <rect x="3.5" y="5.5" width="17" height="13" rx="2" />
+        </svg>
+      );
+    case "arrow":
+      return (
+        <svg {...common}>
+          <path d="M4 18 20 6" />
+          <path d="M14 5.2h6v5.5" />
+        </svg>
+      );
     default:
       return null;
   }

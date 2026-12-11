@@ -42,7 +42,7 @@ Other things it does:
 - Tells you when a source failed (it never crashes the site)
 - Marks course links that failed the daily reachability check
 - Remembers bookmarks in your browser via `localStorage`
-- Keeps clipped screenshots in a folder library at `/saved`, with a viewer, crop/rotate and a ZIP backup
+- Keeps clipped screenshots in the Saved panel's folder library, with a viewer, crop/rotate/ink editing and a ZIP backup
 - Dark mode by default with a light-mode toggle
 - Search overlay (`/` or `Ctrl`/`Cmd`+`K`) across every section
 - Per-page filters: source, language (repos), channel (videos), level and provider (courses)
@@ -316,7 +316,7 @@ single-page fallback, so `/videos` and the other paths keep working.
 `extensions/chipsift-clip` is **ChipSift Clips**, an unpacked Manifest V3 extension that
 marks up the web like a whiteboard: put a floating palette on any page and draw, write,
 highlight and erase on it, then take a croppable screenshot. Everything survives the next
-visit. Screenshots taken with it are copied into the site's own library at `/saved`, which is
+visit. Screenshots taken with it are copied into the site's own library inside the Saved panel, which is
 how a clipped article still has its picture after the article - or the extension - is gone.
 
 It is not in a store. To load it:
@@ -368,18 +368,20 @@ The extension's id is pinned by the `key` in its `manifest.json`, so it is ident
 every machine; `src/lib/extensionBridge.js` hardcodes that id. Changing the key would break
 the site's screenshot import.
 
-## The screenshot library (`/saved`)
+## The screenshot library (in the Saved panel)
 
-Open **Saved → Screenshot library**, or the account menu's **Screenshot library**, to get a
-folder view rather than a strip of thumbnails:
+Open **Saved** and choose the **Screenshots** tab - the account menu's **Screenshot library**
+opens the same panel. There is no separate page: folders, viewer, editor and settings all
+live where the saved stories already are.
 
 - **Folders.** A default **Screenshots** folder always exists and cannot be renamed or
   deleted. **New folder** asks for a name. Deleting a folder moves its screenshots into the
   default folder; it never deletes an image.
 - **Viewer.** Click a screenshot for a full view with previous/next, the original page link,
   a download using the extension's filename, moving it between folders, and delete.
-- **Edit.** Rotate in quarter turns, drag a crop rectangle over the picture, then save. The
-  edited PNG replaces the stored copy in place.
+- **Edit.** Crop by dragging a rectangle, rotate in quarter turns, and draw on the picture
+  with pen, highlighter, box and arrow - six colours, three widths, undo per mark. Save
+  bakes the ink and the crop into one PNG and replaces the stored copy in place.
 - **Toast.** Every save, move or delete gives a small three-second receipt with **Undo**
   where undo makes sense.
 - **Backup.** The gear opens **Library settings**, which builds a `.zip` containing
@@ -389,7 +391,7 @@ folder view rather than a strip of thumbnails:
 
 Storage is `IndexedDB` (database `chipsift-library`), not `localStorage`, because a library
 of images runs into tens of megabytes and would blow the 5MB limit. Shots are copied from
-the extension on every visit to `/saved`, keyed by the extension's ids, so a reclip is not
+the extension whenever the panel opens, keyed by the extension's ids, so a reclip is not
 duplicated and the extension's own copy is never modified. Folders come across too, so a
 shot clipped into "Work" lands in "Work" here.
 

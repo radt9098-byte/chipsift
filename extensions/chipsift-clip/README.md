@@ -3,8 +3,8 @@
 A browser extension that marks up the web like a whiteboard: put a floating palette on any
 page, draw and write on it, highlight passages, and take a croppable screenshot. Everything
 comes back on the next visit. Screenshots are kept on the device, and ChipSift's site copies
-them into a folder library at `/saved`, so a clipped article survives the article itself
-being deleted - or the extension being uninstalled.
+them into a folder library in its Saved panel, so a clipped article survives the article
+itself being deleted - or the extension being uninstalled.
 
 Loaded unpacked. No store listing, and no paid service behind it.
 
@@ -98,7 +98,7 @@ the site.
 
 Everything is stored locally in the browser profile. The only network traffic is
 the page load itself. The site may read the screenshot list and folder names so it
-can copy them into its own library at `/saved`; it cannot delete or alter anything,
+can copy them into its own library in the Saved panel; it cannot delete or alter anything,
 and no other site is allowed to ask at all (`externally_connectable`).
 
 ## Files

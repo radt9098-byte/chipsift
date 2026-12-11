@@ -3,8 +3,12 @@
  * article being deleted.
  *
  * A screenshot is taken through the extension, then the site's own Saved panel
- * must list it, render it, and offer a download with a sensible filename. The
- * panel must also behave in a browser without the extension.
+ * must list it inside its Screenshots view, render it, open it in the viewer,
+ * and offer a download with a sensible filename. The panel must also behave in
+ * a browser without the extension.
+ *
+ * The library lives in the panel rather than on a page, so this drives the tab
+ * a visitor would press.
  */
 import { launch, readExtensionId, reporter, sleep, SITE } from "./harness.mjs";
 
@@ -49,47 +53,120 @@ const opened = await site.evaluate(`
 `);
 check(opened === "clicked", "the Saved panel opens", opened);
 
-// The service worker may still be starting; the panel asks on open and again on
-// focus, so poll the rendered result rather than trusting one attempt.
-let panel = null;
+const toShots = `
+  (() => {
+    const tab = [...document.querySelectorAll('[role="tab"]')].find((t) => /Screenshots/.test(t.textContent));
+    if (!tab) return "no tab";
+    tab.click();
+    return "clicked";
+  })()
+`;
+const tabClicked = await site.evaluate(toShots);
+check(tabClicked === "clicked", "it has a Screenshots view", tabClicked);
+
+// The extension imports on mount and on focus; poll the rendered folder count
+// rather than trusting a single attempt.
+let folder = null;
 for (let i = 0; i < 16; i++) {
   await sleep(1000);
-  panel = await site.evaluate(`
+  folder = await site.evaluate(`
     (() => {
-      const dialog = document.querySelector('[role="dialog"][aria-label="Saved stories"]');
-      if (!dialog) return { error: "no panel" };
-      const heading = [...dialog.querySelectorAll("h3")].find((h) => /Screenshots/i.test(h.textContent));
-      const links = heading
-        ? [...dialog.querySelectorAll("section a[download]")].map((a) => ({
-            href: String(a.getAttribute("href") || "").slice(0, 24),
-            download: a.getAttribute("download"),
-            alt: a.querySelector("img")?.getAttribute("alt"),
-            width: a.querySelector("img")?.naturalWidth || 0,
-          }))
-        : [];
+      const panel = document.querySelector('[role="dialog"][aria-label="Saved stories"]');
+      if (!panel) return { error: "no panel" };
+      const tile = [...panel.querySelectorAll("button")].find((b) => /^Screenshots/.test(b.textContent.trim()) && /item/.test(b.textContent));
       return {
-        hasSection: Boolean(heading),
-        links,
-        explains: /survives even if the article goes away|kept on this device/i.test(dialog.innerText),
+        tile: tile?.textContent.trim() || "",
+        hasNewFolder: Boolean([...panel.querySelectorAll("button")].find((b) => /New folder/.test(b.textContent))),
       };
     })()
   `);
-  if (panel?.links?.length > 0) break;
+  if (/1 item/.test(folder?.tile || "")) break;
   // Nudge the panel the same way returning to the tab would.
   await site.evaluate(`window.dispatchEvent(new Event("focus"))`);
 }
 
-check(panel?.hasSection === true, "it has a Screenshots section");
-check((panel?.links || []).length === 1, "the clipped screenshot is listed", `count=${panel?.links?.length}`);
-check(panel?.links?.[0]?.href?.startsWith("data:image/"), "the tile points at the image itself", panel?.links?.[0]?.href);
-check((panel?.links?.[0]?.width || 0) > 0, "the image renders", `naturalWidth=${panel?.links?.[0]?.width}`);
+check(/Screenshots/.test(folder?.tile || ""), "the default folder is listed", JSON.stringify(folder));
+check(/1 item/.test(folder?.tile || ""), "the clipped screenshot is inside it", folder?.tile);
+check(folder?.hasNewFolder === true, "and the panel can make folders");
+
+/* open the folder, then the screenshot ----------------------------------- */
+await site.evaluate(`
+  (() => {
+    const panel = document.querySelector('[role="dialog"][aria-label="Saved stories"]');
+    [...panel.querySelectorAll("button")].find((b) => /^Screenshots/.test(b.textContent.trim()) && /item/.test(b.textContent)).click();
+  })()
+`);
+await sleep(800);
+
+const tile = await site.evaluate(`
+  (() => {
+    const panel = document.querySelector('[role="dialog"][aria-label="Saved stories"]');
+    const image = [...panel.querySelectorAll("img")].find((img) => img.getAttribute("alt") === "An article that was deleted");
+    return image ? { loaded: image.naturalWidth > 0, src: image.getAttribute("src")?.slice(0, 12) } : null;
+  })()
+`);
+check(Boolean(tile), "the screenshot is shown as a picture", JSON.stringify(tile));
+check(tile?.loaded === true, "the image renders", String(tile?.loaded));
+check(tile?.src === "blob:http://", "from the copy stored in this browser, not the page", tile?.src);
+
+await site.evaluate(`
+  (() => {
+    const panel = document.querySelector('[role="dialog"][aria-label="Saved stories"]');
+    [...panel.querySelectorAll("button")].find((b) => /An article that was deleted/.test(b.textContent)).click();
+  })()
+`);
+await sleep(900);
 check(
-  /^chipsift-\d{4}-\d{2}-\d{2}-\d{6}-/.test(panel?.links?.[0]?.download || ""),
-  "it downloads with a dated filename",
-  panel?.links?.[0]?.download,
+  await site.evaluate(`Boolean(document.querySelector('[role="dialog"][aria-label="Screenshot viewer"]'))`),
+  "tapping it opens the viewer",
 );
-check(panel?.links?.[0]?.alt === "An article that was deleted", "it is labelled with the article title", panel?.links?.[0]?.alt);
-check(panel?.explains === true, "the panel explains why a screenshot outlives its article");
+
+/* download from the viewer ---------------------------------------------- */
+await site.evaluate(`
+  (() => {
+    window.__download = null;
+    const original = HTMLAnchorElement.prototype.click;
+    HTMLAnchorElement.prototype.click = function () {
+      if (this.download) {
+        window.__download = { name: this.download };
+        return;
+      }
+      return original.call(this);
+    };
+    [...document.querySelectorAll('[role="dialog"][aria-label="Screenshot viewer"] button')]
+      .find((b) => /Download/.test(b.textContent)).click();
+  })()
+`);
+await sleep(400);
+const download = await site.evaluate(`window.__download`);
+check(/^chipsift-/.test(download?.name || ""), "Download keeps the clipped filename", String(download?.name));
+
+/* the editor offers crop and ink ---------------------------------------- */
+await site.evaluate(`
+  [...document.querySelectorAll('[role="dialog"][aria-label="Screenshot viewer"] button')]
+    .find((b) => /^Edit$/.test(b.textContent.trim())).click()
+`);
+await client.waitFor(site, `Boolean(document.querySelector('[role="toolbar"][aria-label="Editing tools"]'))`, 40);
+const tools = await site.evaluate(`
+  [...document.querySelectorAll('[role="toolbar"][aria-label="Editing tools"] button')].map((b) => b.textContent.trim())
+`);
+check(
+  ["Crop", "Pen", "Highlight", "Box", "Arrow"].every((name) => tools.includes(name)),
+  "the editor has crop, pen, highlight, box and arrow",
+  JSON.stringify(tools),
+);
+check(
+  await site.evaluate(`Boolean(document.querySelector('canvas[aria-label="Draw on the screenshot"]'))`),
+  "and a canvas to draw on",
+);
+
+await site.evaluate(`window.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" }))`);
+await sleep(300);
+await site.evaluate(`
+  [...document.querySelectorAll('[role="dialog"][aria-label="Screenshot viewer"] button')]
+    .find((b) => b.getAttribute("aria-label") === "Close viewer").click()
+`);
+await sleep(300);
 
 /* without the extension, the panel still works -------------------------- */
 const bareContext = (await client.send("Target.createBrowserContext")).browserContextId;
@@ -105,14 +182,21 @@ const bareOpened = await bare.evaluate(`
     return { opened: true, extensionId: globalThis.chrome?.runtime?.id || null };
   })()
 `);
-await sleep(1500);
+await sleep(1200);
+await bare.evaluate(`
+  (() => {
+    const tab = [...document.querySelectorAll('[role="tab"]')].find((t) => /Screenshots/.test(t.textContent));
+    tab?.click();
+  })()
+`);
+await sleep(1200);
 
 const barePanel = await bare.evaluate(`
   (() => {
     const dialog = document.querySelector('[role="dialog"][aria-label="Saved stories"]');
     if (!dialog) return { error: "no panel" };
     return {
-      hasSection: Boolean([...dialog.querySelectorAll("h3")].find((h) => /Screenshots/i.test(h.textContent))),
+      hasLibrary: Boolean([...dialog.querySelectorAll("button")].find((b) => /New folder/.test(b.textContent))),
       mentionsError: /error|failed/i.test(dialog.innerText),
     };
   })()
@@ -120,7 +204,7 @@ const barePanel = await bare.evaluate(`
 
 check(bareOpened?.opened === true, "the panel opens in a browser without the extension");
 check(!bareOpened?.extensionId, "that browser really has no extension", String(bareOpened?.extensionId));
-check(barePanel?.hasSection === false, "no screenshot section appears");
+check(barePanel?.hasLibrary === true, "the library is still usable there", JSON.stringify(barePanel));
 check(barePanel?.mentionsError === false, "and nothing looks broken", barePanel?.error || "");
 
 await client.close();

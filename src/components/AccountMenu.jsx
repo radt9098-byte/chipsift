@@ -101,15 +101,18 @@ export function AccountMenu({ auth, onOpenSaved, savedCount }) {
             ) : null}
           </button>
 
-          <Link
-            to="/saved"
+          <button
+            type="button"
             role="menuitem"
-            onClick={() => setOpen(false)}
+            onClick={() => {
+              setOpen(false);
+              onOpenSaved?.();
+            }}
             className="flex w-full items-center gap-2 px-3.5 py-2.5 text-left text-[12.5px] font-medium text-slate-700 transition hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-white/5"
           >
             <Icon name="image" className="h-3.5 w-3.5" />
             Screenshot library
-          </Link>
+          </button>
 
           <button
             type="button"

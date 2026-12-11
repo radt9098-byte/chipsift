@@ -343,8 +343,8 @@ export function LibrarySettings({ open, onClose, counts, auth, onChanged, onToas
         ) : null}
 
         <footer className="border-t border-slate-200 px-5 py-3 text-[10.5px] leading-relaxed text-slate-400 dark:border-white/10 dark:text-slate-500">
-          Screenshots are image files, so they are too large for the site&apos;s account database. The .zip is the
-          account-independent copy; syncing images to a cloud drive of your own can be added on top of it.
+          Screenshots are image files, so they are too large for the site&apos;s account database. The .zip - or the
+          Google Drive backup above - is the copy that survives clearing this browser.
         </footer>
       </div>
     </div>

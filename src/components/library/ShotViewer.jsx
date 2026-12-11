@@ -38,21 +38,105 @@ function useObjectUrl(blob) {
 }
 
 /**
- * Crop and rotate, one canvas.
+ * Editing tools.
  *
- * Rotation is applied to a canvas at the image's full resolution, and the crop
- * rectangle is kept as fractions of that canvas, so the same numbers work for
- * the preview and for the exported file. Nothing here touches the library; the
- * page saves the result and owns the toast and the undo record.
+ * Coordinates are fractions of the upright picture, never pixels, so the same
+ * numbers draw the preview and the exported file. Pen and highlighter keep
+ * every point; box and arrow only keep their two corners.
+ */
+const TOOLS = [
+  { id: "crop", label: "Crop", icon: "crop" },
+  { id: "pen", label: "Pen", icon: "pen" },
+  { id: "marker", label: "Highlight", icon: "marker" },
+  { id: "rect", label: "Box", icon: "rect" },
+  { id: "arrow", label: "Arrow", icon: "arrow" },
+];
+
+const COLORS = ["#bef264", "#fb7185", "#22d3ee", "#fbbf24", "#f8fafc", "#0f172a"];
+const WIDTHS = [
+  { id: "thin", value: 0.005, label: "Thin" },
+  { id: "mid", value: 0.009, label: "Medium" },
+  { id: "thick", value: 0.016, label: "Thick" },
+];
+
+function paintStrokes(context, strokes, width, height) {
+  const unit = Math.min(width, height);
+  for (const stroke of strokes) {
+    const points = stroke.points.map((point) => ({ x: point.x * width, y: point.y * height }));
+    if (points.length === 0) continue;
+
+    context.save();
+    context.lineJoin = "round";
+    context.lineCap = "round";
+    context.strokeStyle = stroke.color;
+    context.fillStyle = stroke.color;
+    context.lineWidth = Math.max(1, stroke.width * unit);
+    if (stroke.tool === "marker") context.globalAlpha = 0.3;
+
+    if (stroke.tool === "rect") {
+      const end = points[points.length - 1];
+      context.strokeRect(
+        Math.min(points[0].x, end.x),
+        Math.min(points[0].y, end.y),
+        Math.abs(end.x - points[0].x),
+        Math.abs(end.y - points[0].y),
+      );
+    } else if (stroke.tool === "arrow") {
+      const end = points[points.length - 1];
+      context.beginPath();
+      context.moveTo(points[0].x, points[0].y);
+      context.lineTo(end.x, end.y);
+      context.stroke();
+
+      const angle = Math.atan2(end.y - points[0].y, end.x - points[0].x);
+      const head = Math.max(8, context.lineWidth * 3.2);
+      context.beginPath();
+      context.moveTo(end.x, end.y);
+      context.lineTo(end.x - head * Math.cos(angle - Math.PI / 7), end.y - head * Math.sin(angle - Math.PI / 7));
+      context.lineTo(end.x - head * Math.cos(angle + Math.PI / 7), end.y - head * Math.sin(angle + Math.PI / 7));
+      context.closePath();
+      context.fill();
+    } else {
+      context.beginPath();
+      context.moveTo(points[0].x, points[0].y);
+      for (let i = 1; i < points.length; i += 1) context.lineTo(points[i].x, points[i].y);
+      context.stroke();
+    }
+
+    context.restore();
+  }
+}
+
+/** Turning the picture must not leave the ink pointing at the old corner. */
+function rotateStrokes(strokes) {
+  return strokes.map((stroke) => ({
+    ...stroke,
+    points: stroke.points.map((point) => ({ x: 1 - point.y, y: point.x })),
+  }));
+}
+
+/**
+ * Crop, rotate and draw, one editor.
+ *
+ * The image sits on a base canvas and the ink on an overlay above it, so
+ * dragging a line never re-decodes or re-draws the photo. On save, one
+ * full-size canvas is built in the same order the visitor sees - upright image,
+ * ink, then the crop rectangle - and that becomes the new screenshot.
  */
 function ShotEditor({ shot, busy, onCancel, onSave }) {
-  const canvasRef = useRef(null);
+  const baseRef = useRef(null);
+  const overlayRef = useRef(null);
   const imageRef = useRef(null);
   const dragRef = useRef(null);
   const [ready, setReady] = useState(0);
   const [rotation, setRotation] = useState(0);
   const [crop, setCrop] = useState(null);
   const [drawing, setDrawing] = useState(null);
+  const [tool, setTool] = useState("crop");
+  const [color, setColor] = useState(COLORS[0]);
+  const [width, setWidth] = useState(WIDTHS[1].value);
+  const [strokes, setStrokes] = useState([]);
+  const [active, setActive] = useState(null);
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -77,45 +161,60 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
     };
   }, [shot?.image]);
 
-  const rotatedSize = useCallback(
-    (source) => {
-      const image = imageRef.current;
-      if (!image) return { width: 0, height: 0 };
-      return rotation % 180 === 0
-        ? { width: image.naturalWidth, height: image.naturalHeight }
-        : { width: image.naturalHeight, height: image.naturalWidth };
-    },
-    [rotation],
-  );
+  const uprightSize = useCallback(() => {
+    const image = imageRef.current;
+    if (!image) return { width: 0, height: 0 };
+    return rotation % 180 === 0
+      ? { width: image.naturalWidth, height: image.naturalHeight }
+      : { width: image.naturalHeight, height: image.naturalWidth };
+  }, [rotation]);
 
+  // The picture itself: drawn once per rotation, never per pointer move.
   useEffect(() => {
-    const canvas = canvasRef.current;
+    const canvas = baseRef.current;
     const image = imageRef.current;
     if (!canvas || !image) return;
-    const { width, height } = rotatedSize();
-    if (!width || !height) return;
+    const { width: w, height: h } = uprightSize();
+    if (!w || !h) return;
 
-    canvas.width = width;
-    canvas.height = height;
+    canvas.width = w;
+    canvas.height = h;
     const context = canvas.getContext("2d");
-    context.clearRect(0, 0, width, height);
+    context.clearRect(0, 0, w, h);
     context.save();
-    context.translate(width / 2, height / 2);
+    context.translate(w / 2, h / 2);
     context.rotate((rotation * Math.PI) / 180);
     context.drawImage(image, -image.naturalWidth / 2, -image.naturalHeight / 2);
     context.restore();
-  }, [ready, rotation, rotatedSize]);
+  }, [ready, rotation, uprightSize]);
+
+  // The ink layer. Its size follows the picture, and it is redrawn alone while
+  // a stroke is in progress.
+  useEffect(() => {
+    const canvas = overlayRef.current;
+    const image = imageRef.current;
+    if (!canvas || !image) return;
+    const { width: w, height: h } = uprightSize();
+    if (!w || !h) return;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+    }
+    const context = canvas.getContext("2d");
+    context.clearRect(0, 0, w, h);
+    paintStrokes(context, active ? [...strokes, active] : strokes, w, h);
+  }, [ready, rotation, strokes, active, uprightSize]);
 
   const turn = () => {
     setRotation((value) => (value + 90) % 360);
-    // Crop coordinates belong to a particular orientation; carrying them across
-    // a quarter turn would silently select a different part of the picture.
+    // Crop belongs to a particular orientation; the ink can rotate with it.
     setCrop(null);
-    setDrawing(null);
+    setStrokes((current) => rotateStrokes(current));
+    setActive(null);
   };
 
   const pointOf = (event) => {
-    const canvas = canvasRef.current;
+    const canvas = overlayRef.current;
     const rect = canvas.getBoundingClientRect();
     return {
       x: clamp01((event.clientX - rect.left) / rect.width),
@@ -125,36 +224,68 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
 
   const onPointerDown = (event) => {
     if (event.button !== 0) return;
-    const point = pointOf(event);
-    dragRef.current = point;
-    setDrawing({ x: point.x, y: point.y, w: 0, h: 0 });
     event.currentTarget.setPointerCapture?.(event.pointerId);
+    const point = pointOf(event);
+
+    if (tool === "crop") {
+      dragRef.current = point;
+      setDrawing({ x: point.x, y: point.y, w: 0, h: 0 });
+      return;
+    }
+
+    setActive({ tool, color, width, points: [point] });
   };
 
   const onPointerMove = (event) => {
-    if (!dragRef.current) return;
     const point = pointOf(event);
-    const start = dragRef.current;
-    setDrawing({
-      x: Math.min(start.x, point.x),
-      y: Math.min(start.y, point.y),
-      w: Math.abs(point.x - start.x),
-      h: Math.abs(point.y - start.y),
+
+    if (tool === "crop") {
+      if (!dragRef.current) return;
+      const start = dragRef.current;
+      setDrawing({
+        x: Math.min(start.x, point.x),
+        y: Math.min(start.y, point.y),
+        w: Math.abs(point.x - start.x),
+        h: Math.abs(point.y - start.y),
+      });
+      return;
+    }
+
+    setActive((current) => {
+      if (!current) return current;
+      if (current.tool === "rect" || current.tool === "arrow") {
+        return { ...current, points: [current.points[0], point] };
+      }
+      return { ...current, points: [...current.points, point] };
     });
   };
 
   const onPointerUp = () => {
-    if (!dragRef.current) return;
-    dragRef.current = null;
-    setDrawing((current) => {
-      if (current && current.w > 0.02 && current.h > 0.02) setCrop(current);
-      else setCrop(null);
+    if (tool === "crop") {
+      if (!dragRef.current) return;
+      dragRef.current = null;
+      setDrawing((current) => {
+        if (current && current.w > 0.02 && current.h > 0.02) setCrop(current);
+        else setCrop(null);
+        return null;
+      });
+      return;
+    }
+
+    setActive((current) => {
+      if (!current) return null;
+      const points = current.points;
+      const usable =
+        current.tool === "rect" || current.tool === "arrow"
+          ? points.length > 1 && Math.hypot(points[1].x - points[0].x, points[1].y - points[0].y) > 0.01
+          : points.length > 1;
+      if (usable) setStrokes((existing) => [...existing, current]);
       return null;
     });
   };
 
   const result = (() => {
-    const size = rotatedSize();
+    const size = uprightSize();
     const rect = crop || { x: 0, y: 0, w: 1, h: 1 };
     return {
       width: Math.max(1, Math.round(size.width * rect.w)),
@@ -167,23 +298,25 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
     if (!image) return;
     setError("");
     try {
-      const { width, height } = rotatedSize();
+      const { width: w, height: h } = uprightSize();
 
-      // One full-size upright canvas, then a crop out of it. Doing the crop in
-      // the same transform as the rotation is where sign errors come from.
+      // One full-size upright canvas, then the ink, then a crop out of it.
       const full = document.createElement("canvas");
-      full.width = width;
-      full.height = height;
+      full.width = w;
+      full.height = h;
       const fullContext = full.getContext("2d");
-      fullContext.translate(width / 2, height / 2);
+      fullContext.save();
+      fullContext.translate(w / 2, h / 2);
       fullContext.rotate((rotation * Math.PI) / 180);
       fullContext.drawImage(image, -image.naturalWidth / 2, -image.naturalHeight / 2);
+      fullContext.restore();
+      paintStrokes(fullContext, strokes, w, h);
 
       const rect = crop || { x: 0, y: 0, w: 1, h: 1 };
-      const sx = Math.min(width - 1, Math.round(rect.x * width));
-      const sy = Math.min(height - 1, Math.round(rect.y * height));
-      const sw = Math.max(1, Math.min(width - sx, Math.round(rect.w * width)));
-      const sh = Math.max(1, Math.min(height - sy, Math.round(rect.h * height)));
+      const sx = Math.min(w - 1, Math.round(rect.x * w));
+      const sy = Math.min(h - 1, Math.round(rect.y * h));
+      const sw = Math.max(1, Math.min(w - sx, Math.round(rect.w * w)));
+      const sh = Math.max(1, Math.min(h - sy, Math.round(rect.h * h)));
 
       const output = document.createElement("canvas");
       output.width = sw;
@@ -198,29 +331,46 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
     }
   };
 
-  const active = drawing || crop;
+  const selection = drawing || crop;
+  const hint =
+    tool === "crop"
+      ? selection
+        ? "Release to keep this crop."
+        : "Drag on the picture to crop it."
+      : tool === "pen"
+        ? "Draw freely. Undo removes the last mark."
+        : tool === "marker"
+          ? "Drag across a line to highlight it."
+          : tool === "rect"
+            ? "Drag to box an area."
+            : "Drag from the tail to the tip of the arrow.";
 
   return (
-    <div className="flex w-full max-w-4xl flex-col items-center gap-3">
-      <div className="relative inline-flex max-h-[56vh] max-w-full select-none">
+    <div className="flex w-full max-w-4xl flex-col items-center gap-2.5">
+      <div className="relative inline-flex max-h-[46vh] max-w-full select-none">
         <canvas
-          ref={canvasRef}
+          ref={baseRef}
+          className="block h-auto max-h-[46vh] w-auto max-w-full rounded-lg bg-slate-900/60 shadow-lg"
+          aria-label="Screenshot being edited"
+        />
+        <canvas
+          ref={overlayRef}
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
           onPointerUp={onPointerUp}
           onPointerCancel={onPointerUp}
-          className="block h-auto max-h-[56vh] w-auto max-w-full cursor-crosshair touch-none rounded-lg bg-slate-900/60 shadow-lg"
-          aria-label="Crop preview"
+          className="absolute inset-0 h-full w-full cursor-crosshair touch-none rounded-lg"
+          aria-label="Draw on the screenshot"
         />
-        {active ? (
+        {selection ? (
           <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-lg">
             <div
               className="absolute border-2 border-dashed border-lime-300"
               style={{
-                left: `${active.x * 100}%`,
-                top: `${active.y * 100}%`,
-                width: `${active.w * 100}%`,
-                height: `${active.h * 100}%`,
+                left: `${selection.x * 100}%`,
+                top: `${selection.y * 100}%`,
+                width: `${selection.w * 100}%`,
+                height: `${selection.h * 100}%`,
                 boxShadow: "0 0 0 100vmax rgba(2,6,23,0.62)",
               }}
             />
@@ -229,9 +379,79 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
       </div>
 
       <p className="text-center text-[11.5px] text-slate-300/80">
-        {active ? "Release to keep this crop." : "Drag on the picture to crop it. Rotate first if the page was sideways."}{" "}
-        Result: {result.width} × {result.height}px
+        {hint} Result: {result.width} × {result.height}px
       </p>
+
+      <div className="flex flex-wrap items-center justify-center gap-1" role="toolbar" aria-label="Editing tools">
+        {TOOLS.map((entry) => (
+          <button
+            key={entry.id}
+            type="button"
+            onClick={() => setTool(entry.id)}
+            aria-pressed={tool === entry.id}
+            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-[12px] font-semibold transition ${
+              tool === entry.id
+                ? "border-lime-300 bg-lime-300 text-slate-900"
+                : "border-white/20 text-white hover:border-white/40"
+            }`}
+          >
+            <Icon name={entry.icon} className="h-3.5 w-3.5" />
+            {entry.label}
+          </button>
+        ))}
+      </div>
+
+      {tool !== "crop" ? (
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          <div className="flex items-center gap-1" role="group" aria-label="Ink colour">
+            {COLORS.map((swatch) => (
+              <button
+                key={swatch}
+                type="button"
+                onClick={() => setColor(swatch)}
+                aria-label={`Colour ${swatch}`}
+                aria-pressed={color === swatch}
+                style={{ backgroundColor: swatch }}
+                className={`h-[18px] w-[18px] rounded-full border transition ${
+                  color === swatch ? "border-white ring-2 ring-white/40" : "border-white/25"
+                }`}
+              />
+            ))}
+          </div>
+          <div className="flex items-center gap-1" role="group" aria-label="Ink width">
+            {WIDTHS.map((entry) => (
+              <button
+                key={entry.id}
+                type="button"
+                onClick={() => setWidth(entry.value)}
+                aria-pressed={width === entry.value}
+                className={`rounded-md px-1.5 py-1 text-[11px] font-semibold transition ${
+                  width === entry.value ? "bg-white/20 text-white" : "text-slate-400 hover:text-white"
+                }`}
+              >
+                {entry.label}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={() => setStrokes((current) => current.slice(0, -1))}
+            disabled={!strokes.length}
+            className="inline-flex items-center gap-1 rounded-md border border-white/20 px-2 py-1 text-[11.5px] font-semibold text-white transition hover:border-white/40 disabled:opacity-40"
+          >
+            <Icon name="undo" className="h-3 w-3" />
+            Undo mark
+          </button>
+          <button
+            type="button"
+            onClick={() => setStrokes([])}
+            disabled={!strokes.length}
+            className="rounded-md px-2 py-1 text-[11.5px] font-semibold text-slate-400 transition hover:text-white disabled:opacity-40"
+          >
+            Clear
+          </button>
+        </div>
+      ) : null}
 
       <div className="flex flex-wrap items-center justify-center gap-2">
         <button
@@ -381,7 +601,7 @@ export function ShotViewer({ shots, startId, folders, onClose, onSave, onDelete,
       </header>
 
       <div className="relative flex min-h-0 flex-1 items-center justify-center px-2 py-3 sm:px-16">
-        {index > 0 ? (
+        {index > 0 && !editing ? (
           <button
             type="button"
             onClick={() => go(-1)}
@@ -403,7 +623,7 @@ export function ShotViewer({ shots, startId, folders, onClose, onSave, onDelete,
           />
         )}
 
-        {index < shots.length - 1 ? (
+        {index < shots.length - 1 && !editing ? (
           <button
             type="button"
             onClick={() => go(1)}

@@ -1,12 +1,11 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 
 import App from "./App.jsx";
 import { HomePage } from "./pages/HomePage.jsx";
 import { SectionPage } from "./pages/SectionPage.jsx";
 import { LoginPage } from "./pages/LoginPage.jsx";
-import { LibraryPage } from "./pages/LibraryPage.jsx";
 import { PrivacyPage } from "./pages/PrivacyPage.jsx";
 import { TermsPage } from "./pages/TermsPage.jsx";
 import { NotFoundPage } from "./pages/NotFoundPage.jsx";
@@ -52,7 +51,9 @@ ReactDOM.createRoot(container).render(
             />
           ))}
           <Route path="login" element={<LoginPage />} />
-          <Route path="saved" element={<LibraryPage />} />
+          {/* The library lives in the Saved panel now. Old links land on the
+              home page instead of a dead route. */}
+          <Route path="saved" element={<Navigate to="/" replace />} />
           <Route path="privacy" element={<PrivacyPage />} />
           <Route path="terms" element={<TermsPage />} />
           <Route path="*" element={<NotFoundPage />} />

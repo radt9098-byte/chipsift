@@ -1,81 +1,7 @@
 {
-  "generatedAt": "2026-12-12T14:50:07.457Z",
+  "generatedAt": "2026-12-13T05:59:16.818Z",
   "section": "dev",
   "items": [
-    {
-      "id": "eacb71b7dc28",
-      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "60 points and 52 comments on Hacker News. Source: blog.nginx.org",
-      "image": "",
-      "publishedAt": "2026-12-11T17:03:34.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "mooreds",
-      "score": 1.495109945003589,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50855832",
-      "stats": {
-        "points": 60,
-        "comments": 52
-      },
-      "rank": 1.238,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.726,
-        "hnPoints": 60,
-        "hn": 0.357,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.074
-      },
-      "section": "dev"
-    },
-    {
-      "id": "77097e9ee453",
-      "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
-      "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "52 points and 16 comments on Hacker News. Source: snowflake.com",
-      "image": "",
-      "publishedAt": "2026-12-11T13:56:48.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "plaur782",
-      "score": 1.474758623200263,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50853105",
-      "stats": {
-        "points": 52,
-        "comments": 16
-      },
-      "rank": 1.206,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.71,
-        "hnPoints": 52,
-        "hn": 0.345,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.071
-      },
-      "section": "dev"
-    },
     {
       "id": "bcac6c24a135",
       "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
@@ -96,11 +22,11 @@
       "author": "Steven J. Vaughan-Nichols",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 1.009,
+      "rank": 0.925,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.812,
+        "recency": 0.728,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -128,11 +54,11 @@
       "author": "Nick Indge",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.973,
+      "rank": 0.895,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.755,
+        "recency": 0.677,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -162,11 +88,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.96,
+      "rank": 0.881,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.768,
+        "recency": 0.688,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -174,7 +100,69 @@
         "editorial": -0.008
       },
       "section": "dev"
+    },
+    {
+      "id": "fdbcbca9dd89",
+      "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Tomorrow's Linux 7.4-rc7 kernel is set to fix a performance regression that was reported on smaller systems (32 cores or less per LLC) around the Last Level Cache (LLC) scheduling behavior...",
+      "image": "",
+      "publishedAt": "2026-12-12T20:25:33.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.873,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.793,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "ecd2a21c15c1",
+      "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+      "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial...",
+      "image": "https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg",
+      "publishedAt": "2026-12-11T22:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.68,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Sergio De Simone",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.872,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.675,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
     }
   ],
-  "total": 63
+  "total": 57
 }

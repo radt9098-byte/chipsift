@@ -39,8 +39,31 @@ const clipped = await popup.evaluate(`
 check(clipped?.ok === true, "the extension clips the page", JSON.stringify(clipped).slice(0, 90));
 
 /* the site's Saved panel must show it ----------------------------------- */
+// A first visit now opens the Get started page. This harness starts with an
+// empty profile, so it lands there - assert that, then click through the way a
+// visitor would, which is also what records the visit.
 const site = await client.open(`${SITE}/`);
+// A fresh target starts on about:blank and navigates a moment later; setting
+// the viewport before that can cancel the navigation outright, leaving the tab
+// blank. Wait for a real URL first.
+await client.waitFor(site, `location.href.startsWith("http")`, 80);
 await site.call("Emulation.setDeviceMetricsOverride", { width: 1280, height: 940, deviceScaleFactor: 1, mobile: false });
+await client.waitFor(site, `location.pathname === "/welcome"`, 80);
+check(await site.evaluate(`location.pathname === "/welcome"`), "a first visit opens the Get started page");
+
+await site.evaluate(`
+  (() => {
+    const start = [...document.querySelectorAll("button")].find((b) => /Get started/.test(b.textContent));
+    if (start) start.click();
+    return Boolean(start);
+  })()
+`);
+await client.waitFor(site, `location.pathname === "/"`, 80);
+check(
+  (await site.evaluate(`location.pathname`)) === "/",
+  "and Get started leads to the news",
+  await site.evaluate(`location.pathname`),
+);
 await client.waitFor(site, `Boolean(document.querySelector('button[aria-label^="Saved stories"]'))`);
 
 const opened = await site.evaluate(`
@@ -102,12 +125,12 @@ const tile = await site.evaluate(`
   (() => {
     const panel = document.querySelector('[role="dialog"][aria-label="Saved stories"]');
     const image = [...panel.querySelectorAll("img")].find((img) => img.getAttribute("alt") === "An article that was deleted");
-    return image ? { loaded: image.naturalWidth > 0, src: image.getAttribute("src")?.slice(0, 12) } : null;
+    return image ? { loaded: image.naturalWidth > 0, src: image.getAttribute("src")?.slice(0, 24) } : null;
   })()
 `);
 check(Boolean(tile), "the screenshot is shown as a picture", JSON.stringify(tile));
 check(tile?.loaded === true, "the image renders", String(tile?.loaded));
-check(tile?.src === "blob:http://", "from the copy stored in this browser, not the page", tile?.src);
+check(/^blob:https?:\/\//.test(tile?.src || ""), "from the copy stored in this browser, not the page", tile?.src);
 
 await site.evaluate(`
   (() => {
@@ -324,8 +347,17 @@ await sleep(300);
 
 /* without the extension, the panel still works -------------------------- */
 const bareContext = (await client.send("Target.createBrowserContext")).browserContextId;
-const bareTarget = await client.send("Target.createTarget", { url: `${SITE}/`, browserContextId: bareContext });
+const bareTarget = await client.send("Target.createTarget", { url: `${SITE}/welcome`, browserContextId: bareContext });
 const bare = await client.attach(bareTarget.targetId);
+// This context is brand new, so the tour is up; a visitor leaves it first.
+await client.waitFor(bare, `Boolean(document.querySelector("h1"))`, 60);
+await bare.evaluate(`
+  (() => {
+    const start = [...document.querySelectorAll("button")].find((b) => /Get started/.test(b.textContent));
+    if (start) start.click();
+    return Boolean(start);
+  })()
+`);
 await client.waitFor(bare, `Boolean(document.querySelector('button[aria-label^="Saved stories"]'))`);
 
 const bareOpened = await bare.evaluate(`

@@ -335,6 +335,21 @@ export function Icon({ name, className = "h-4 w-4", strokeWidth = 1.8, ...props 
           <path d="M14 5.2h6v5.5" />
         </svg>
       );
+    case "line":
+      return (
+        <svg {...common}>
+          <path d="M4 20 20 4" />
+          <circle cx="4" cy="20" r="1.6" fill="currentColor" stroke="none" />
+          <circle cx="20" cy="4" r="1.6" fill="currentColor" stroke="none" />
+        </svg>
+      );
+    case "shape":
+      return (
+        <svg {...common}>
+          <rect x="3" y="4" width="11" height="10" rx="1.5" />
+          <circle cx="16" cy="16" r="4.6" />
+        </svg>
+      );
     default:
       return null;
   }

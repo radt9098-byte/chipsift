@@ -141,7 +141,7 @@ await sleep(400);
 const download = await site.evaluate(`window.__download`);
 check(/^chipsift-/.test(download?.name || ""), "Download keeps the clipped filename", String(download?.name));
 
-/* the editor offers crop and ink ---------------------------------------- */
+/* the editor offers crop, ink, shapes and lines ------------------------- */
 await site.evaluate(`
   [...document.querySelectorAll('[role="dialog"][aria-label="Screenshot viewer"] button')]
     .find((b) => /^Edit$/.test(b.textContent.trim())).click()
@@ -151,13 +151,167 @@ const tools = await site.evaluate(`
   [...document.querySelectorAll('[role="toolbar"][aria-label="Editing tools"] button')].map((b) => b.textContent.trim())
 `);
 check(
-  ["Crop", "Pen", "Highlight", "Box", "Arrow"].every((name) => tools.includes(name)),
-  "the editor has crop, pen, highlight, box and arrow",
+  ["Crop", "Pen", "Highlight", "Shape", "Line"].every((name) => tools.includes(name)),
+  "the editor has crop, ink, shapes and a line tool",
   JSON.stringify(tools),
 );
 check(
   await site.evaluate(`Boolean(document.querySelector('canvas[aria-label="Draw on the screenshot"]'))`),
   "and a canvas to draw on",
+);
+
+const pickTool = (name) =>
+  site.evaluate(`
+    (() => {
+      const b = [...document.querySelectorAll('[role="toolbar"][aria-label="Editing tools"] button')]
+        .find((x) => x.textContent.trim() === ${JSON.stringify(name)});
+      if (!b) return false;
+      b.click();
+      return true;
+    })()
+  `);
+
+check(await pickTool("Shape"), "the shape tool can be picked");
+await sleep(250);
+const shapeChoices = await site.evaluate(`
+  (() => {
+    const row = document.querySelector('[aria-label="Shape"]');
+    return { count: row ? row.querySelectorAll("button").length : 0, labels: row ? [...row.querySelectorAll("button")].map((b) => b.getAttribute("aria-label")) : [] };
+  })()
+`);
+check(shapeChoices.count === 9, "it offers the nine basic shapes", JSON.stringify(shapeChoices.labels));
+check(shapeChoices.labels.includes("Star"), "including a star", JSON.stringify(shapeChoices.labels));
+
+await site.evaluate(`document.querySelector('[aria-label="Shape"] button[aria-label="Star"]')?.click(); true`);
+await sleep(200);
+const starPicked = await site.evaluate(`document.querySelector('[aria-label="Shape"] button[aria-label="Star"]')?.getAttribute("aria-pressed")`);
+check(starPicked === "true", "and the star can be chosen", String(starPicked));
+
+const canvasBox = await site.evaluate(`
+  (() => {
+    const r = document.querySelector('canvas[aria-label="Draw on the screenshot"]').getBoundingClientRect();
+    return { x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height) };
+  })()
+`);
+
+async function siteDrag(from, to) {
+  await site.call("Input.dispatchMouseEvent", { type: "mousePressed", x: from.x, y: from.y, button: "left", buttons: 1, clickCount: 1 });
+  for (let i = 1; i <= 10; i += 1) {
+    await site.call("Input.dispatchMouseEvent", {
+      type: "mouseMoved",
+      x: from.x + ((to.x - from.x) * i) / 10,
+      y: from.y + ((to.y - from.y) * i) / 10,
+      button: "left",
+      buttons: 1,
+    });
+  }
+  await site.call("Input.dispatchMouseEvent", { type: "mouseReleased", x: to.x, y: to.y, button: "left", buttons: 0, clickCount: 1 });
+  await sleep(250);
+}
+
+await siteDrag(
+  { x: canvasBox.x + canvasBox.w * 0.12, y: canvasBox.y + canvasBox.h * 0.15 },
+  { x: canvasBox.x + canvasBox.w * 0.42, y: canvasBox.y + canvasBox.h * 0.5 },
+);
+const afterStar = await site.evaluate(`
+  (() => {
+    const undo = [...document.querySelectorAll("button")].find((b) => /Undo mark/.test(b.textContent));
+    return undo ? !undo.disabled : false;
+  })()
+`);
+check(afterStar === true, "dragging a star adds a mark that can be undone");
+
+check(await pickTool("Line"), "the line tool can be picked");
+await sleep(250);
+const endChoices = await site.evaluate(`
+  (() => {
+    const group = document.querySelector('[aria-label="Line ends"]');
+    return group ? [...group.querySelectorAll("button")].map((b) => b.getAttribute("aria-label")) : [];
+  })()
+`);
+check(
+  ["Start: Plain", "Start: Arrow", "Start: Dot", "End: Plain", "End: Arrow", "End: Dot"].every((label) => endChoices.includes(label)),
+  "either end can be plain, an arrow or a dot",
+  JSON.stringify(endChoices),
+);
+
+await site.evaluate(`
+  (() => {
+    document.querySelector('[aria-label="Line ends"] button[aria-label="Start: Arrow"]')?.click();
+    document.querySelector('[aria-label="Line ends"] button[aria-label="End: Dot"]')?.click();
+    return true;
+  })()
+`);
+await sleep(200);
+const endsPicked = await site.evaluate(`
+  (() => {
+    const q = (label) => document.querySelector('[aria-label="Line ends"] button[aria-label="' + label + '"]')?.getAttribute("aria-pressed");
+    return { start: q("Start: Arrow"), end: q("End: Dot") };
+  })()
+`);
+check(endsPicked.start === "true" && endsPicked.end === "true", "and both choices are held", JSON.stringify(endsPicked));
+
+await siteDrag(
+  { x: canvasBox.x + canvasBox.w * 0.55, y: canvasBox.y + canvasBox.h * 0.2 },
+  { x: canvasBox.x + canvasBox.w * 0.85, y: canvasBox.y + canvasBox.h * 0.4 },
+);
+
+// Save and then read the stored image back. The ink is lime (#bef264), a colour
+// that cannot occur in a white page screenshot, so finding it proves the star
+// and the line were baked into the file rather than only drawn on screen.
+await site.evaluate(`
+  [...document.querySelectorAll("button")].find((b) => /Save changes/.test(b.textContent)).click()
+`);
+let savedPixels = null;
+for (let i = 0; i < 20; i += 1) {
+  await sleep(700);
+  savedPixels = await site.evaluate(`
+    (async () => {
+      const open = () => new Promise((res, rej) => {
+        const request = indexedDB.open("chipsift-library");
+        request.onsuccess = () => res(request.result);
+        request.onerror = () => rej(request.error);
+      });
+      const db = await open();
+      const shots = await new Promise((res, rej) => {
+        const request = db.transaction("shots").objectStore("shots").getAll();
+        request.onsuccess = () => res(request.result);
+        request.onerror = () => rej(request.error);
+      });
+      db.close();
+      if (!shots.length) return { ready: false, shots: 0 };
+      const shot = shots[0];
+      const url = URL.createObjectURL(shot.image);
+      const image = new Image();
+      const loaded = await new Promise((ok, bad) => {
+        image.onload = () => ok(true);
+        image.onerror = () => ok(false);
+        image.src = url;
+      });
+      if (!loaded) return { ready: false, decode: false };
+      const canvas = document.createElement("canvas");
+      canvas.width = image.naturalWidth;
+      canvas.height = image.naturalHeight;
+      const context = canvas.getContext("2d");
+      context.drawImage(image, 0, 0);
+      const data = context.getImageData(0, 0, canvas.width, canvas.height).data;
+      let lime = 0;
+      for (let i = 0; i < data.length; i += 4) {
+        if (data[i] > 150 && data[i + 1] > 200 && data[i + 2] < 160) lime += 1;
+      }
+      URL.revokeObjectURL(url);
+      return { ready: true, lime, width: canvas.width, height: canvas.height, shots: shots.length };
+    })().catch((e) => ({ ready: false, error: String(e) }))
+  `);
+  if (savedPixels?.ready && savedPixels.lime > 100) break;
+}
+
+check(savedPixels?.shots === 1, "saving replaces the shot instead of adding another", JSON.stringify(savedPixels));
+check(savedPixels?.width > 0 && savedPixels?.height > 0, "the saved file still decodes", JSON.stringify(savedPixels));
+check(
+  (savedPixels?.lime || 0) > 100,
+  "the shapes and line are baked into the saved image",
+  JSON.stringify(savedPixels),
 );
 
 await site.evaluate(`window.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" }))`);

@@ -48,6 +48,28 @@ export function PrivacyPage() {
       </h1>
       <p className="mt-1 text-[12.5px] text-slate-500 dark:text-slate-400">Last updated {UPDATED}</p>
 
+      <PrivacyContent />
+
+      <p className="mt-10 border-t border-slate-200 pt-5 text-[12.5px] text-slate-500 dark:border-white/10 dark:text-slate-400">
+        See also the{" "}
+        <Link to="/terms" className="font-medium underline underline-offset-2">
+          terms of use
+        </Link>
+        .
+      </p>
+    </div>
+  );
+}
+
+/**
+ * The policy itself, without the page around it.
+ *
+ * The Get started page has to show the same text, and a second copy would drift
+ * from this one the first time anything changed.
+ */
+export function PrivacyContent() {
+  return (
+    <>
       <p className="mt-5 text-[13.5px] leading-relaxed text-slate-600 dark:text-slate-300">
         ChipSift is a free tech news digest. It has no advertising, no analytics, no tracking pixels
         and no third-party scripts. There is no need to create an account to read it.
@@ -161,14 +183,6 @@ export function PrivacyPage() {
           </a>
         </p>
       </Section>
-
-      <p className="mt-10 border-t border-slate-200 pt-5 text-[12.5px] text-slate-500 dark:border-white/10 dark:text-slate-400">
-        See also the{" "}
-        <Link to="/terms" className="font-medium underline underline-offset-2">
-          terms of use
-        </Link>
-        .
-      </p>
-    </div>
+    </>
   );
 }

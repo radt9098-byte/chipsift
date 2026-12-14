@@ -20,8 +20,8 @@ const TOOL_META = [
   { id: "crayon", label: "Crayon", key: "K" },
   { id: "marker", label: "Marker", key: "M" },
   { id: "highlight", label: "Highlighter", key: "H" },
-  { id: "arrow", label: "Arrow", key: "A" },
-  { id: "box", label: "Box", key: "B" },
+  { id: "line", label: "Line", key: "A" },
+  { id: "shape", label: "Shape", key: "B" },
   { id: "text", label: "Text", key: "T" },
   { id: "eraser", label: "Eraser", key: "E" },
 ];
@@ -36,6 +36,8 @@ const ICONS = {
   marker: "M8 4h8v5l-2 2v3H10v-3L8 9V4z M10 18h4v2h-4z",
   highlight: "M7 15l5-5 3 3-5 5H7v-3z M12 5l7 7",
   arrow: "M5 19L19 5 M19 5h-6 M19 5v6",
+  line: "M5 19L19 5 M19 5h-5 M19 5v5",
+  shape: "M4 6h8v8H4z M18.5 15.5a3.5 3.5 0 100-7 3.5 3.5 0 000 7z",
   box: "M4 5h16v14H4z",
   text: "M6 5h12 M12 5v14 M9 19h6",
   eraser: "M8 20h11 M5 16l7-7 6 6-4 4H7l-2-3z M12 9l3-3 5 5-3 3",
@@ -58,6 +60,35 @@ function icon(name, size = 20) {
   svg.setAttribute("aria-hidden", "true");
   const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
   path.setAttribute("d", ICONS[name] || ICONS.pen);
+  svg.appendChild(path);
+  return svg;
+}
+
+/** Outline previews of the shapes, for the picker in the options panel. */
+const SHAPE_ICONS = {
+  rect: "M4 6h16v12H4z",
+  round: "M7 6h10a3 3 0 013 3v6a3 3 0 01-3 3H7a3 3 0 01-3-3V9a3 3 0 013-3z",
+  ellipse: "M12 6c4.4 0 8 2.7 8 6s-3.6 6-8 6-8-2.7-8-6 3.6-6 8-6z",
+  triangle: "M12 5l7 13H5z",
+  diamond: "M12 4l8 8-8 8-8-8z",
+  pentagon: "M12 4l7.4 5.4-2.8 8.6H7.4L4.6 9.4z",
+  hexagon: "M8 5h8l4 7-4 7H8l-4-7z",
+  star: "M12 4l2.4 5 5.6.8-4 3.9 1 5.5-5-2.6-5 2.6 1-5.5-4-3.9 5.6-.8z",
+  arrow: "M4 10h9V6l7 6-7 6v-4H4z",
+};
+
+function shapeIcon(kind, size = 18) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("width", String(size));
+  svg.setAttribute("height", String(size));
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-width", "1.6");
+  svg.setAttribute("stroke-linejoin", "round");
+  svg.setAttribute("aria-hidden", "true");
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  path.setAttribute("d", SHAPE_ICONS[kind] || SHAPE_ICONS.rect);
   svg.appendChild(path);
   return svg;
 }
@@ -445,7 +476,7 @@ function create(options) {
 
     // Size: dots, thin to fat. A dot picker rather than a slider because the
     // target must be hit with a mouse on a moving page.
-    if (PENS.includes(active) || active === "arrow" || active === "box") {
+    if (PENS.includes(active) || active === "line" || active === "shape") {
       const sizeRow = section("Size");
       const dots = document.createElement("div");
       dots.setAttribute("data-row", "sizes");
@@ -473,6 +504,9 @@ function create(options) {
       panel.appendChild(sizeRow);
     }
 
+    if (active === "shape") renderShapeOptions(style, active);
+    if (active === "line") renderLineEndOptions(style, active);
+
     const colourRow = section("Colour");
     colourRow.appendChild(colourSwatches(style, active));
     panel.appendChild(colourRow);
@@ -480,6 +514,71 @@ function create(options) {
     const opacityRow = section("Opacity");
     opacityRow.appendChild(opacitySlider(style, active));
     panel.appendChild(opacityRow);
+  }
+
+  /** The nine basic shapes, in a grid, like a drawing toolbar. */
+  function renderShapeOptions(style, active) {
+    const row = section("Shape");
+    const grid = document.createElement("div");
+    grid.setAttribute("data-row", "shapes");
+    for (const shape of window.ChipSiftInk.SHAPE_KINDS) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.shape = shape.id;
+      button.dataset.active = String((style.shape || "rect") === shape.id);
+      button.title = shape.label;
+      button.setAttribute("aria-label", shape.label);
+      button.appendChild(shapeIcon(shape.id));
+      button.addEventListener("click", () => {
+        ink.setStyle({ shape: shape.id }, "shape");
+        styleTouched(active);
+        renderPanel("tool");
+        persist();
+      });
+      grid.appendChild(button);
+    }
+    row.appendChild(grid);
+    panel.appendChild(row);
+  }
+
+  /**
+   * Either end of a line: plain, arrow or dot, chosen separately - so a line
+   * can be a plain rule, an arrow, a double arrow, or a dimension line with a
+   * dot at each end.
+   */
+  function renderLineEndOptions(style, active) {
+    const ends = style.ends || { start: "none", end: "arrow" };
+    const row = section("Line ends");
+    for (const which of ["start", "end"]) {
+      const line = document.createElement("div");
+      line.setAttribute("data-row", "ends");
+      line.dataset.which = which;
+
+      const name = document.createElement("span");
+      name.setAttribute("data-end-label", "true");
+      name.textContent = which === "start" ? "Start" : "End";
+      line.appendChild(name);
+
+      for (const end of window.ChipSiftInk.LINE_ENDS) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.end = end.id;
+        button.dataset.active = String((ends[which] || "none") === end.id);
+        button.title = `${which === "start" ? "Start" : "End"}: ${end.label}`;
+        button.setAttribute("aria-label", button.title);
+        button.textContent = end.label;
+        button.addEventListener("click", () => {
+          ink.setStyle({ ends: { ...ends, [which]: end.id } }, "line");
+          styleTouched(active);
+          renderPanel("tool");
+          persist();
+        });
+        line.appendChild(button);
+      }
+
+      row.appendChild(line);
+    }
+    panel.appendChild(row);
   }
 
   function renderTextOptions(style) {

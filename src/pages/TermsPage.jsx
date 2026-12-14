@@ -35,7 +35,26 @@ export function TermsPage() {
         Last updated 3 December 2026
       </p>
 
-      <div className="mt-6 space-y-6 text-[13.5px] leading-relaxed text-slate-600 dark:text-slate-300">
+      <TermsContent />
+
+      <p className="mt-10 border-t border-slate-200 pt-5 text-[12.5px] text-slate-500 dark:border-white/10 dark:text-slate-400">
+        See also the{" "}
+        <Link to="/privacy" className="font-medium underline underline-offset-2">
+          privacy policy
+        </Link>
+        .
+      </p>
+    </div>
+  );
+}
+
+/**
+ * The terms themselves, without the page around them - shown in full on the Get
+ * started page so there is only ever one copy of the wording.
+ */
+export function TermsContent() {
+  return (
+    <div className="mt-6 space-y-6 text-[13.5px] leading-relaxed text-slate-600 dark:text-slate-300">
         <div>
           <h2 className="font-display text-[16px] font-bold text-slate-900 dark:text-white">
             What ChipSift is
@@ -116,14 +135,5 @@ export function TermsPage() {
           </p>
         </div>
       </div>
-
-      <p className="mt-10 border-t border-slate-200 pt-5 text-[12.5px] text-slate-500 dark:border-white/10 dark:text-slate-400">
-        See also the{" "}
-        <Link to="/privacy" className="font-medium underline underline-offset-2">
-          privacy policy
-        </Link>
-        .
-      </p>
-    </div>
   );
 }

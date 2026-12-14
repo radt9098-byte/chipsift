@@ -9,7 +9,7 @@ import { Logo } from "../components/Logo.jsx";
 import { Spinner } from "../components/ui.jsx";
 
 /** Google's mark, inlined so no third-party request is made just to sign in. */
-function GoogleMark({ className = "h-4 w-4" }) {
+export function GoogleMark({ className = "h-4 w-4" }) {
   return (
     <svg className={className} viewBox="0 0 24 24" aria-hidden="true">
       <path

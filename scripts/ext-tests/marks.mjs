@@ -181,7 +181,7 @@ const bar = await page.evaluate(`
 
 check(bar.present === true, "a toolbar is added to the page");
 check(
-  bar.tools.join(",") === "pen,pencil,crayon,marker,highlight,arrow,box,text,eraser",
+  bar.tools.join(",") === "pen,pencil,crayon,marker,highlight,line,shape,text,eraser",
   "it offers the nine drawing tools",
   bar.tools.join(","),
 );
@@ -948,22 +948,24 @@ await page.evaluate(`
   true
 `);
 await sleep(400);
-await tell({ type: "open-toolbar", tool: "arrow" });
+await tell({ type: "open-toolbar", tool: "line" });
 await sleep(500);
 
-const scrolled = await page.evaluate(`document.getElementById("p1").getBoundingClientRect().top`);
-await drag({ x: left, y: nearby(scrolled + 10) }, { x: right, y: nearby(scrolled + 40) });
+// Fixed viewport points, well inside the window: the point is that page
+// coordinates gain the scroll offset, not that a particular paragraph is under
+// the cursor.
+await drag({ x: left, y: 400 }, { x: right, y: 430 });
 
 const scrolledState = await state();
-const arrow = (scrolledState?.marks || []).find((mark) => mark.tool === "arrow");
-check(Boolean(arrow), "an arrow can be drawn while scrolled", String(arrow?.tool));
+const lineMark = (scrolledState?.marks || []).find((mark) => mark.tool === "line");
+check(Boolean(lineMark), "a line can be drawn while scrolled", String(lineMark?.tool));
 check(
-  arrow && Math.abs(arrow.points[0].y - 320 - (scrolled + 10)) < 3,
+  lineMark && Math.abs(lineMark.points[0].y - (320 + 400)) < 3,
   "and it is stored at the page position the cursor was over",
-  arrow ? `stored ${Math.round(arrow.points[0].y)}, expected ${Math.round(scrolled + 10 + 320)}` : "no arrow",
+  lineMark ? `stored ${Math.round(lineMark.points[0].y)}, expected ${320 + 400}` : "no line",
 );
 
-if (arrow) await tell({ type: "remove-mark", id: arrow.id });
+if (lineMark) await tell({ type: "remove-mark", id: lineMark.id });
 await page.evaluate(`
   (() => { document.getElementById("spacer").remove(); window.scrollTo(0, 0); return true; })()
 `);
@@ -972,18 +974,18 @@ check((await state())?.marks?.length === 1, "the page is clean apart from the no
 
 /* ---------------------- 15. marks survive a reload ---------------------- */
 
-await tell({ type: "set-tool", tool: "box" });
+await tell({ type: "set-tool", tool: "shape" });
 await sleep(150);
 await drag({ x: left, y: nearby(box.p1.y + 6) }, { x: right, y: nearby(box.p1.y + 34) });
 await tell({ type: "close-toolbar" });
 await sleep(400);
 
 const boxed = await state();
-check(boxed?.marks?.length === 2, "a box is saved before the reload", String(boxed?.marks?.length));
+check(boxed?.marks?.length === 2, "a shape is saved before the reload", String(boxed?.marks?.length));
 check(
-  (boxed?.marks || []).find((m) => m.tool === "box")?.anchor?.blockPath !== "",
+  (boxed?.marks || []).find((m) => m.tool === "shape")?.anchor?.blockPath !== "",
   "and anchored to a paragraph",
-  JSON.stringify((boxed?.marks || []).find((m) => m.tool === "box")?.anchor?.blockPath),
+  JSON.stringify((boxed?.marks || []).find((m) => m.tool === "shape")?.anchor?.blockPath),
 );
 
 await page.call("Page.reload", { ignoreCache: false });
@@ -1067,7 +1069,7 @@ check(
 
 /* --------------------- 18. removal from the saved list ------------------ */
 
-const boxId = (afterRemoval?.marks || []).find((m) => m.tool === "box")?.id;
+const boxId = (afterRemoval?.marks || []).find((m) => m.tool === "shape")?.id;
 const removed = await tell({ type: "remove-mark", id: boxId });
 await sleep(400);
 const afterRemove = await state();
@@ -1077,6 +1079,97 @@ check(
   (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="marks"] rect[data-mark-id]').length`)) === 0,
   "and from the page",
 );
+
+/* -------------------- 18b. shapes and line endings ---------------------- */
+
+// The old Box and Arrow tools became Shape and Line. The shape picker should
+// offer the basic set, and either end of a line should be configurable.
+await tell({ type: "open-toolbar", tool: "shape" });
+await sleep(500);
+await press('[data-tool="shape"]');
+await sleep(350);
+
+const shapePicker = await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    return {
+      hidden: p?.hidden ?? null,
+      shapes: p?.querySelectorAll('[data-row="shapes"] button').length ?? 0,
+      ends: p?.querySelectorAll('[data-row="ends"]').length ?? 0,
+      active: p?.querySelector('[data-row="shapes"] button[data-active="true"]')?.dataset.shape ?? null,
+    };
+  })()
+`);
+check(shapePicker.hidden === false, "the shape tool opens its own picker", String(shapePicker.hidden));
+check(shapePicker.shapes === 9, "it offers the nine basic shapes", String(shapePicker.shapes));
+check(shapePicker.ends === 0, "and no line endings, which belong to the line tool", String(shapePicker.ends));
+check(shapePicker.active === "rect", "with the rectangle picked first", String(shapePicker.active));
+
+await page.evaluate(
+  `document.querySelector('[data-chipsift-ui="inkpanel"] [data-row="shapes"] button[data-shape="star"]').click(); true`,
+);
+await sleep(300);
+const starActive = await page.evaluate(
+  `document.querySelector('[data-chipsift-ui="inkpanel"] [data-row="shapes"] button[data-active="true"]')?.dataset.shape ?? null`,
+);
+check(starActive === "star", "and the star can be chosen", String(starActive));
+
+await drag({ x: 700, y: 380 }, { x: 850, y: 470 });
+const withShape = await state();
+const starMark = (withShape?.marks || []).find((m) => m.tool === "shape" && m.shape === "star");
+check(Boolean(starMark), "dragging stores a star shape", JSON.stringify(starMark?.shape));
+check(
+  (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="marks"] path[data-mark-id]').length`)) >= 1,
+  "and it is drawn back as a path",
+);
+
+// Now the line tool and its two ends.
+await press('[data-tool="line"]');
+await sleep(350);
+const endPicker = await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    return {
+      rows: p?.querySelectorAll('[data-row="ends"]').length ?? 0,
+      start: p?.querySelector('[data-row="ends"][data-which="start"] button[data-active="true"]')?.dataset.end ?? null,
+      end: p?.querySelector('[data-row="ends"][data-which="end"] button[data-active="true"]')?.dataset.end ?? null,
+    };
+  })()
+`);
+check(endPicker.rows === 2, "the line tool has a picker for each end", String(endPicker.rows));
+check(endPicker.start === "none", "a new line starts plain", String(endPicker.start));
+check(endPicker.end === "arrow", "and finishes with an arrow", String(endPicker.end));
+
+await page.evaluate(`
+  (() => {
+    const p = document.querySelector('[data-chipsift-ui="inkpanel"]');
+    p.querySelector('[data-row="ends"][data-which="start"] button[data-end="arrow"]').click();
+    p.querySelector('[data-row="ends"][data-which="end"] button[data-end="dot"]').click();
+    return true;
+  })()
+`);
+await sleep(300);
+
+// Away from the panel, which sits in the middle of the lower half while a
+// tool's options are open - a drag started on it belongs to the panel.
+await drag({ x: 700, y: 250 }, { x: 850, y: 300 });
+const withLine = await state();
+const dotLine = (withLine?.marks || []).find((m) => m.tool === "line");
+check(
+  dotLine?.ends?.start === "arrow" && dotLine?.ends?.end === "dot",
+  "both ends are stored the way they were picked",
+  JSON.stringify({ ends: dotLine?.ends, marks: (withLine?.marks || []).map((m) => m.tool) }),
+);
+check(
+  (await page.evaluate(`document.querySelectorAll('[data-chipsift-ui="marks"] g[data-mark-id]').length`)) >= 1,
+  "and the line is drawn with its heads",
+);
+
+if (starMark) await tell({ type: "remove-mark", id: starMark.id });
+if (dotLine) await tell({ type: "remove-mark", id: dotLine.id });
+await tell({ type: "close-toolbar" });
+await sleep(400);
+check((await state())?.marks?.length === 1, "the test marks can be cleared away", String((await state())?.marks?.length));
 
 /* ---------------------------- 19. the popup state ---------------------- */
 

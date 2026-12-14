@@ -9,8 +9,23 @@ import { LoginPage } from "./pages/LoginPage.jsx";
 import { PrivacyPage } from "./pages/PrivacyPage.jsx";
 import { TermsPage } from "./pages/TermsPage.jsx";
 import { NotFoundPage } from "./pages/NotFoundPage.jsx";
+import { WelcomePage, hasSeenWelcome, isCrawler } from "./pages/WelcomePage.jsx";
 import { SECTIONS } from "./lib/sections.js";
 import "./index.css";
+
+/**
+ * The news, behind the first-visit tour.
+ *
+ * A first-time visitor to "/" is sent to /welcome once. Leaving that page - by
+ * Get started, Skip, or signing in - records the fact, so the same browser is
+ * never asked again. Nothing else is gated: a shared link to a section, the
+ * legal pages and the sign-in page all open directly, because breaking a deep
+ * link is worse than a visitor missing the tour.
+ */
+function HomeRoute() {
+  if (isCrawler() || hasSeenWelcome()) return <HomePage />;
+  return <Navigate to="/welcome" replace />;
+}
 
 /**
  * Real paths, not hash routes.
@@ -42,7 +57,7 @@ ReactDOM.createRoot(container).render(
     <BrowserRouter basename={basePath || "/"}>
       <Routes>
         <Route element={<App />}>
-          <Route index element={<HomePage />} />
+          <Route index element={<HomeRoute />} />
           {SECTIONS.map((section) => (
             <Route
               key={section.slug}
@@ -58,6 +73,8 @@ ReactDOM.createRoot(container).render(
           <Route path="terms" element={<TermsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
+        {/* Outside <App />: the tour has its own header and no site chrome. */}
+        <Route path="welcome" element={<WelcomePage />} />
       </Routes>
     </BrowserRouter>
   </React.StrictMode>,

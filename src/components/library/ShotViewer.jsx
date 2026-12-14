@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { downloadBlob } from "../../lib/zip.js";
+import { LINE_ENDS, SHAPES, lineEnds, lineShaft, shapePath, shapePreview } from "../../lib/shapes.js";
 import { Icon } from "../Icon.jsx";
 
 function clamp01(value) {
@@ -42,18 +43,20 @@ function useObjectUrl(blob) {
  *
  * Coordinates are fractions of the upright picture, never pixels, so the same
  * numbers draw the preview and the exported file. Pen and highlighter keep
- * every point; box and arrow only keep their two corners.
+ * every point; shapes and lines only keep their two corners.
  */
 const TOOLS = [
   { id: "crop", label: "Crop", icon: "crop" },
   { id: "pen", label: "Pen", icon: "pen" },
   { id: "marker", label: "Highlight", icon: "marker" },
-  { id: "rect", label: "Box", icon: "rect" },
-  { id: "arrow", label: "Arrow", icon: "arrow" },
+  { id: "shape", label: "Shape", icon: "shape" },
+  { id: "line", label: "Line", icon: "line" },
 ];
 
-const COLORS = ["#bef264", "#fb7185", "#22d3ee", "#fbbf24", "#f8fafc", "#0f172a"];
-const WIDTHS = [
+/** Marks that are defined by two corners rather than a freehand path. */
+const TWO_POINT_TOOLS = new Set(["rect", "arrow", "shape", "line"]);
+
+const COLORS = ["#bef264", "#fb7185", "#22d3ee", "#fbbf24", "#f8fafc", "#0f172a"];const WIDTHS = [
   { id: "thin", value: 0.005, label: "Thin" },
   { id: "mid", value: 0.009, label: "Medium" },
   { id: "thick", value: 0.016, label: "Thick" },
@@ -65,37 +68,37 @@ function paintStrokes(context, strokes, width, height) {
     const points = stroke.points.map((point) => ({ x: point.x * width, y: point.y * height }));
     if (points.length === 0) continue;
 
+    const from = points[0];
+    const to = points[points.length - 1];
+    const lineWidth = Math.max(1, stroke.width * unit);
+
     context.save();
     context.lineJoin = "round";
     context.lineCap = "round";
     context.strokeStyle = stroke.color;
     context.fillStyle = stroke.color;
-    context.lineWidth = Math.max(1, stroke.width * unit);
+    context.lineWidth = lineWidth;
     if (stroke.tool === "marker") context.globalAlpha = 0.3;
 
-    if (stroke.tool === "rect") {
-      const end = points[points.length - 1];
-      context.strokeRect(
-        Math.min(points[0].x, end.x),
-        Math.min(points[0].y, end.y),
-        Math.abs(end.x - points[0].x),
-        Math.abs(end.y - points[0].y),
-      );
-    } else if (stroke.tool === "arrow") {
-      const end = points[points.length - 1];
+    if (stroke.tool === "shape" || stroke.tool === "rect") {
+      // `rect` is the old name for the rectangle shape; a picture drawn with it
+      // before the shape picker still opens with its box intact.
+      const kind = stroke.tool === "rect" ? "rect" : stroke.shape || "rect";
+      context.stroke(new Path2D(shapePath(kind, from.x, from.y, to.x - from.x, to.y - from.y)));
+    } else if (stroke.tool === "line" || stroke.tool === "arrow") {
+      // Old arrow marks keep their single fixed head.
+      const ends =
+        stroke.tool === "arrow" ? { start: "none", end: "arrow" } : stroke.ends || { start: "none", end: "arrow" };
+      // The shaft is trimmed by its heads so a blunt stroke cannot show
+      // through the tip; the heads themselves are filled shapes.
+      const shaft = lineShaft(from, to, ends, lineWidth);
       context.beginPath();
-      context.moveTo(points[0].x, points[0].y);
-      context.lineTo(end.x, end.y);
+      context.moveTo(shaft.x1, shaft.y1);
+      context.lineTo(shaft.x2, shaft.y2);
       context.stroke();
-
-      const angle = Math.atan2(end.y - points[0].y, end.x - points[0].x);
-      const head = Math.max(8, context.lineWidth * 3.2);
-      context.beginPath();
-      context.moveTo(end.x, end.y);
-      context.lineTo(end.x - head * Math.cos(angle - Math.PI / 7), end.y - head * Math.sin(angle - Math.PI / 7));
-      context.lineTo(end.x - head * Math.cos(angle + Math.PI / 7), end.y - head * Math.sin(angle + Math.PI / 7));
-      context.closePath();
-      context.fill();
+      for (const decoration of lineEnds(from, to, ends, lineWidth)) {
+        if (decoration.path) context.fill(new Path2D(decoration.path));
+      }
     } else {
       context.beginPath();
       context.moveTo(points[0].x, points[0].y);
@@ -135,6 +138,8 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
   const [tool, setTool] = useState("crop");
   const [color, setColor] = useState(COLORS[0]);
   const [width, setWidth] = useState(WIDTHS[1].value);
+  const [shape, setShape] = useState("rect");
+  const [ends, setEnds] = useState({ start: "none", end: "arrow" });
   const [strokes, setStrokes] = useState([]);
   const [active, setActive] = useState(null);
   const [error, setError] = useState("");
@@ -233,7 +238,10 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
       return;
     }
 
-    setActive({ tool, color, width, points: [point] });
+    const mark = { tool, color, width, points: [point] };
+    if (tool === "shape") mark.shape = shape;
+    if (tool === "line") mark.ends = ends;
+    setActive(mark);
   };
 
   const onPointerMove = (event) => {
@@ -253,7 +261,7 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
 
     setActive((current) => {
       if (!current) return current;
-      if (current.tool === "rect" || current.tool === "arrow") {
+      if (TWO_POINT_TOOLS.has(current.tool)) {
         return { ...current, points: [current.points[0], point] };
       }
       return { ...current, points: [...current.points, point] };
@@ -275,10 +283,9 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
     setActive((current) => {
       if (!current) return null;
       const points = current.points;
-      const usable =
-        current.tool === "rect" || current.tool === "arrow"
-          ? points.length > 1 && Math.hypot(points[1].x - points[0].x, points[1].y - points[0].y) > 0.01
-          : points.length > 1;
+      const usable = TWO_POINT_TOOLS.has(current.tool)
+        ? points.length > 1 && Math.hypot(points[1].x - points[0].x, points[1].y - points[0].y) > 0.01
+        : points.length > 1;
       if (usable) setStrokes((existing) => [...existing, current]);
       return null;
     });
@@ -341,9 +348,9 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
         ? "Draw freely. Undo removes the last mark."
         : tool === "marker"
           ? "Drag across a line to highlight it."
-          : tool === "rect"
-            ? "Drag to box an area."
-            : "Drag from the tail to the tip of the arrow.";
+          : tool === "shape"
+            ? "Drag to draw the chosen shape."
+            : "Drag from one end of the line to the other.";
 
   return (
     <div className="flex w-full max-w-4xl flex-col items-center gap-2.5">
@@ -402,7 +409,64 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
       </div>
 
       {tool !== "crop" ? (
-        <div className="flex flex-wrap items-center justify-center gap-2">
+        <>
+          {tool === "shape" ? (
+            <div className="flex flex-wrap items-center justify-center gap-1" role="group" aria-label="Shape">
+              {SHAPES.map((entry) => (
+                <button
+                  key={entry.id}
+                  type="button"
+                  onClick={() => setShape(entry.id)}
+                  aria-pressed={shape === entry.id}
+                  aria-label={entry.label}
+                  title={entry.label}
+                  className={`grid h-7 w-7 place-items-center rounded-md border transition ${
+                    shape === entry.id
+                      ? "border-lime-300 bg-lime-300 text-slate-900"
+                      : "border-white/20 text-white hover:border-white/40"
+                  }`}
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-4 w-4"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d={shapePreview(entry.id)} />
+                  </svg>
+                </button>
+              ))}
+            </div>
+          ) : null}
+
+          {tool === "line" ? (
+            <div className="flex flex-wrap items-center justify-center gap-2" role="group" aria-label="Line ends">
+              {["start", "end"].map((which) => (
+                <div key={which} className="flex items-center gap-1">
+                  <span className="text-[10.5px] font-semibold uppercase tracking-wide text-slate-400">{which}</span>
+                  {LINE_ENDS.map((end) => (
+                    <button
+                      key={end.id}
+                      type="button"
+                      onClick={() => setEnds((current) => ({ ...current, [which]: end.id }))}
+                      aria-pressed={ends[which] === end.id}
+                      aria-label={`${which === "start" ? "Start" : "End"}: ${end.label}`}
+                      className={`rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+                        ends[which] === end.id ? "bg-white/20 text-white" : "text-slate-400 hover:text-white"
+                      }`}
+                    >
+                      {end.label}
+                    </button>
+                  ))}
+                </div>
+              ))}
+            </div>
+          ) : null}
+
+          <div className="flex flex-wrap items-center justify-center gap-2">
           <div className="flex items-center gap-1" role="group" aria-label="Ink colour">
             {COLORS.map((swatch) => (
               <button
@@ -450,7 +514,8 @@ function ShotEditor({ shot, busy, onCancel, onSave }) {
           >
             Clear
           </button>
-        </div>
+          </div>
+        </>
       ) : null}
 
       <div className="flex flex-wrap items-center justify-center gap-2">

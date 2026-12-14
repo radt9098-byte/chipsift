@@ -22,8 +22,31 @@
 
 /* ------------------------------- constants ------------------------------- */
 
-const INK_TOOLS = ["pen", "pencil", "crayon", "marker", "arrow", "box"];
+const INK_TOOLS = ["pen", "pencil", "crayon", "marker", "line", "shape"];
 const TOOLS = [...INK_TOOLS, "highlight", "text", "eraser"];
+
+/**
+ * The basic-shape set behind the Shape tool, named like an office toolbar.
+ * `box` and `arrow` are the old tools; marks drawn with them still render, so a
+ * page marked up before this version keeps its ink.
+ */
+const SHAPE_KINDS = [
+  { id: "rect", label: "Rectangle" },
+  { id: "round", label: "Rounded" },
+  { id: "ellipse", label: "Ellipse" },
+  { id: "triangle", label: "Triangle" },
+  { id: "diamond", label: "Diamond" },
+  { id: "pentagon", label: "Pentagon" },
+  { id: "hexagon", label: "Hexagon" },
+  { id: "star", label: "Star" },
+  { id: "arrow", label: "Block arrow" },
+];
+
+const LINE_ENDS = [
+  { id: "none", label: "Plain" },
+  { id: "arrow", label: "Arrow" },
+  { id: "dot", label: "Dot" },
+];
 
 /** Six swatches, like a drawing app. A custom colour is added on top of these. */
 const PALETTE = ["#111827", "#2563eb", "#ef4444", "#d97706", "#0d9488", "#7c3aed"];
@@ -96,6 +119,137 @@ function inkLook(tool, style) {
   return { opacity, width: style.size };
 }
 
+/* ------------------------------ shape geometry ---------------------------- */
+
+const round2 = (value) => Math.round(value * 100) / 100;
+
+/** A closed polygon through points on an ellipse inscribed in the box. */
+function polygonPath(cx, cy, rx, ry, sides, startDeg) {
+  const points = [];
+  for (let i = 0; i < sides; i += 1) {
+    const angle = ((startDeg + (360 / sides) * i) * Math.PI) / 180;
+    points.push(`${round2(cx + rx * Math.cos(angle))} ${round2(cy + ry * Math.sin(angle))}`);
+  }
+  return `M ${points.join(" L ")} Z`;
+}
+
+/** A five-pointed star: alternating outer and inner points. */
+function starPath(cx, cy, rx, ry) {
+  const points = [];
+  for (let i = 0; i < 10; i += 1) {
+    const angle = ((-90 + 36 * i) * Math.PI) / 180;
+    const scale = i % 2 === 0 ? 1 : 0.4;
+    points.push(`${round2(cx + rx * scale * Math.cos(angle))} ${round2(cy + ry * scale * Math.sin(angle))}`);
+  }
+  return `M ${points.join(" L ")} Z`;
+}
+
+/**
+ * One basic shape inside a dragged rectangle.
+ *
+ * The site's editor carries the same formulas (src/lib/shapes.js); keeping the
+ * numbers identical is what makes a picture marked up here and edited there
+ * look the same.
+ */
+function shapePathD(kind, rect) {
+  const left = Math.min(rect.x, rect.x + rect.w);
+  const top = Math.min(rect.y, rect.y + rect.h);
+  const width = Math.abs(rect.w);
+  const height = Math.abs(rect.h);
+  const cx = left + width / 2;
+  const cy = top + height / 2;
+  const rx = width / 2;
+  const ry = height / 2;
+
+  if (kind === "round") {
+    const r = Math.min(width, height) * 0.18;
+    return [
+      `M ${round2(left + r)} ${round2(top)}`,
+      `H ${round2(left + width - r)}`,
+      `A ${round2(r)} ${round2(r)} 0 0 1 ${round2(left + width)} ${round2(top + r)}`,
+      `V ${round2(top + height - r)}`,
+      `A ${round2(r)} ${round2(r)} 0 0 1 ${round2(left + width - r)} ${round2(top + height)}`,
+      `H ${round2(left + r)}`,
+      `A ${round2(r)} ${round2(r)} 0 0 1 ${round2(left)} ${round2(top + height - r)}`,
+      `V ${round2(top + r)}`,
+      `A ${round2(r)} ${round2(r)} 0 0 1 ${round2(left + r)} ${round2(top)}`,
+      "Z",
+    ].join(" ");
+  }
+  if (kind === "ellipse") {
+    return [
+      `M ${round2(left)} ${round2(cy)}`,
+      `A ${round2(rx)} ${round2(ry)} 0 1 1 ${round2(left + width)} ${round2(cy)}`,
+      `A ${round2(rx)} ${round2(ry)} 0 1 1 ${round2(left)} ${round2(cy)}`,
+      "Z",
+    ].join(" ");
+  }
+  if (kind === "triangle") {
+    return `M ${round2(cx)} ${round2(top)} L ${round2(left + width)} ${round2(top + height)} L ${round2(left)} ${round2(top + height)} Z`;
+  }
+  if (kind === "diamond") {
+    return `M ${round2(cx)} ${round2(top)} L ${round2(left + width)} ${round2(cy)} L ${round2(cx)} ${round2(top + height)} L ${round2(left)} ${round2(cy)} Z`;
+  }
+  if (kind === "pentagon") return polygonPath(cx, cy, rx, ry, 5, -90);
+  if (kind === "hexagon") return polygonPath(cx, cy, rx, ry, 6, 0);
+  if (kind === "star") return starPath(cx, cy, rx, ry);
+  if (kind === "arrow") {
+    const notch = left + width * 0.6;
+    return [
+      `M ${round2(left)} ${round2(top + height * 0.28)}`,
+      `H ${round2(notch)}`,
+      `V ${round2(top)}`,
+      `L ${round2(left + width)} ${round2(cy)}`,
+      `L ${round2(notch)} ${round2(top + height)}`,
+      `V ${round2(top + height * 0.72)}`,
+      `H ${round2(left)}`,
+      "Z",
+    ].join(" ");
+  }
+  return `M ${round2(left)} ${round2(top)} H ${round2(left + width)} V ${round2(top + height)} H ${round2(left)} Z`;
+}
+
+/**
+ * What sits on each end of a line, plus how far the shaft must stop short.
+ *
+ * A plain end contributes nothing; an arrow or dot is filled and the line is
+ * trimmed so a blunt stroke cannot show through the head.
+ */
+function lineEndsFor(from, to, ends, size) {
+  const angle = Math.atan2(to.y - from.y, to.x - from.x);
+  const head = Math.max(8, size * 3.4);
+  const output = [];
+
+  const decorate = (kind, tip, direction) => {
+    if (kind === "arrow") {
+      const base = { x: tip.x - Math.cos(direction) * head, y: tip.y - Math.sin(direction) * head };
+      const half = head * 0.42;
+      const left = { x: base.x + Math.cos(direction + Math.PI / 2) * half, y: base.y + Math.sin(direction + Math.PI / 2) * half };
+      const right = { x: base.x + Math.cos(direction - Math.PI / 2) * half, y: base.y + Math.sin(direction - Math.PI / 2) * half };
+      output.push({
+        kind,
+        path: `M ${round2(tip.x)} ${round2(tip.y)} L ${round2(left.x)} ${round2(left.y)} L ${round2(right.x)} ${round2(right.y)} Z`,
+        inset: head * 0.72,
+      });
+      return;
+    }
+    if (kind === "dot") {
+      const r = Math.max(3, size * 1.15);
+      output.push({
+        kind,
+        path: `M ${round2(tip.x - r)} ${round2(tip.y)} A ${round2(r)} ${round2(r)} 0 1 1 ${round2(tip.x + r)} ${round2(tip.y)} A ${round2(r)} ${round2(r)} 0 1 1 ${round2(tip.x - r)} ${round2(tip.y)} Z`,
+        inset: r * 0.9,
+      });
+      return;
+    }
+    output.push({ kind: "none", path: "", inset: 0 });
+  };
+
+  decorate(ends.end === "arrow" || ends.end === "dot" ? ends.end : "none", to, angle);
+  decorate(ends.start === "arrow" || ends.start === "dot" ? ends.start : "none", from, angle + Math.PI);
+  return output;
+}
+
 /**
  * @param {object} options
  * @param {(mark: object) => Promise<void>} options.onMark
@@ -127,8 +281,8 @@ function create(options = {}) {
     crayon: { color: PALETTE[0], size: 5, opacity: 0.9 },
     marker: { color: "#facc15", size: 8, opacity: 1 },
     highlight: { color: "#facc15", size: 6, opacity: 1 },
-    arrow: { color: PALETTE[2], size: 3, opacity: 1 },
-    box: { color: PALETTE[1], size: 3, opacity: 1 },
+    line: { color: PALETTE[2], size: 3, opacity: 1, ends: { start: "none", end: "arrow" } },
+    shape: { color: PALETTE[1], size: 3, opacity: 1, shape: "rect" },
     text: { color: "#111827", size: 16, opacity: 1, textBg: "none" },
     eraser: { color: PALETTE[0], size: 3, opacity: 1 },
   };
@@ -235,28 +389,56 @@ function create(options = {}) {
       start: point,
       rect: { x: point.x, y: point.y, w: 0, h: 0 },
     };
-    const look = inkLook(tool, draft.style);
-    draftNode = svgEl(tool === "box" ? "rect" : "path", {
-      stroke: draft.style.color,
-      "stroke-width": String(look.width),
-      "stroke-linecap": "round",
-      "stroke-linejoin": "round",
-      fill: "none",
-      opacity: String(look.opacity),
-      "pointer-events": "none",
-    });
-    if (tool === "box") {
-      Object.assign(draftNode.style, {});
-      draftNode.setAttribute("x", String(point.x));
-      draftNode.setAttribute("y", String(point.y));
-      draftNode.setAttribute("width", "0");
-      draftNode.setAttribute("height", "0");
-      draftNode.setAttribute("rx", "3");
+    // A line needs a second point from the start so its preview can be drawn
+    // before the pointer has moved at all.
+    if (tool === "line") draft.points = [point, point];
+
+    // Lines and shapes are drawn the same way they will be stored, so what the
+    // visitor drags out is exactly the ink that lands on the page.
+    if (tool === "line" || tool === "shape") {
+      paintDraft();
     } else {
+      const look = inkLook(tool, draft.style);
+      draftNode = svgEl("path", {
+        stroke: draft.style.color,
+        "stroke-width": String(look.width),
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round",
+        fill: "none",
+        opacity: String(look.opacity),
+        "pointer-events": "none",
+      });
       draftNode.setAttribute("d", `M ${point.x} ${point.y}`);
+      ensureRoot().querySelector("svg").appendChild(draftNode);
     }
-    ensureRoot().querySelector("svg").appendChild(draftNode);
     window.addEventListener("pointermove", onPointerMove, true);
+  }
+
+  /** The draft as a throwaway mark, so the preview uses the final renderer. */
+  function draftMark() {
+    if (!draft) return null;
+    const end = draft.points[draft.points.length - 1];
+    return {
+      tool: draft.tool,
+      style: draft.style,
+      rect: draft.rect,
+      points: [draft.start, end],
+      ends: draft.style.ends,
+      shape: draft.style.shape,
+    };
+  }
+
+  function paintDraft() {
+    const mark = draftMark();
+    if (!mark) return;
+    // The draft is already in page coordinates, so it is its own "shifted" mark.
+    const node = inkNode(mark, mark);
+    draftNode?.remove();
+    draftNode = null;
+    if (!node) return;
+    node.setAttribute("pointer-events", "none");
+    ensureRoot().querySelector("svg").appendChild(node);
+    draftNode = node;
   }
 
   function onPointerMove(event) {
@@ -269,28 +451,31 @@ function create(options = {}) {
       return;
     }
 
-    const last = draft.points[draft.points.length - 1];
-    if (Math.hypot(point.x - last.x, point.y - last.y) < 1.5) return;
+    if (draft.tool === "line") {
+      const previous = draft.points[1];
+      if (Math.hypot(point.x - previous.x, point.y - previous.y) < 1.5) return;
+      draft.points = [draft.start, point];
+      paintDraft();
+      return;
+    }
 
-    if (draft.tool === "box") {
-      draft.rect = {
+    if (draft.tool === "shape") {
+      const next = {
         x: Math.min(draft.start.x, point.x),
         y: Math.min(draft.start.y, point.y),
         w: Math.abs(point.x - draft.start.x),
         h: Math.abs(point.y - draft.start.y),
       };
-      draftNode.setAttribute("x", String(draft.rect.x));
-      draftNode.setAttribute("y", String(draft.rect.y));
-      draftNode.setAttribute("width", String(draft.rect.w));
-      draftNode.setAttribute("height", String(draft.rect.h));
+      if (Math.abs(next.w - draft.rect.w) < 1 && Math.abs(next.h - draft.rect.h) < 1) return;
+      draft.rect = next;
+      paintDraft();
       return;
     }
 
+    const last = draft.points[draft.points.length - 1];
+    if (Math.hypot(point.x - last.x, point.y - last.y) < 1.5) return;
+
     draft.points.push(point);
-    if (draft.tool === "arrow") {
-      draftNode.setAttribute("d", `M ${draft.start.x} ${draft.start.y} L ${point.x} ${point.y}`);
-      return;
-    }
     draftNode.setAttribute("d", smoothPath(draft.points));
   }
 
@@ -310,13 +495,23 @@ function create(options = {}) {
     }
 
     let record = null;
-    if (finished.tool === "box") {
+    if (finished.tool === "shape") {
       if (finished.rect.w < MIN_DRAG || finished.rect.h < MIN_DRAG) return;
-      record = { tool: "box", style: finished.style, rect: finished.rect };
-    } else if (finished.tool === "arrow") {
+      record = {
+        tool: "shape",
+        shape: finished.style.shape || "rect",
+        style: finished.style,
+        rect: finished.rect,
+      };
+    } else if (finished.tool === "line") {
       const end = finished.points[finished.points.length - 1];
       if (Math.hypot(end.x - finished.start.x, end.y - finished.start.y) < MIN_DRAG * 2) return;
-      record = { tool: "arrow", style: finished.style, points: [finished.start, end] };
+      record = {
+        tool: "line",
+        style: finished.style,
+        points: [finished.start, end],
+        ends: finished.style.ends || { start: "none", end: "arrow" },
+      };
     } else {
       if (finished.points.length < 2) return;
       record = { tool: finished.tool, style: finished.style, points: finished.points };
@@ -466,7 +661,7 @@ function create(options = {}) {
 
   function hitTest(point, mark) {
     const width = (mark.style?.size || 3) + ERASE_RADIUS;
-    if (mark.tool === "text" || mark.tool === "box") {
+    if (mark.tool === "text" || mark.tool === "box" || mark.tool === "shape") {
       const { x, y, w, h } = mark.rect || {};
       if (typeof w !== "number" || typeof h !== "number") return false;
       return point.x >= x - 8 && point.x <= x + w + 8 && point.y >= y - 8 && point.y <= y + h + 8;
@@ -493,7 +688,7 @@ function create(options = {}) {
 
   function shiftMark(mark, delta) {
     if (!delta || (!delta.dx && !delta.dy)) return mark;
-    if (mark.tool === "text" || mark.tool === "box") {
+    if (mark.tool === "text" || mark.tool === "box" || mark.tool === "shape") {
       return { ...mark, rect: { ...mark.rect, x: mark.rect.x + delta.dx, y: mark.rect.y + delta.dy } };
     }
     return { ...mark, points: (mark.points || []).map((p) => ({ x: p.x + delta.dx, y: p.y + delta.dy })) };
@@ -503,13 +698,29 @@ function create(options = {}) {
     const style = mark.style || { color: "#111827", size: 3, opacity: 1 };
     const look = inkLook(mark.tool, style);
 
-    if (mark.tool === "box") {
-      return svgEl("rect", {
-        x: String(shifted.rect.x),
-        y: String(shifted.rect.y),
-        width: String(shifted.rect.w),
-        height: String(shifted.rect.h),
-        rx: "3",
+    if (mark.tool === "shape" || mark.tool === "box") {
+      const rect = shifted.rect;
+      if (!rect || !rect.w || !rect.h) return null;
+      // `box` is the old name for the rectangle shape; it still renders.
+      const kind = mark.tool === "box" ? "rect" : mark.shape || "rect";
+      // A plain rectangle stays an SVG <rect> so it is cheap and keeps every
+      // attribute it always had; every other outline is one path.
+      if (kind === "rect") {
+        return svgEl("rect", {
+          x: String(Math.min(rect.x, rect.x + rect.w)),
+          y: String(Math.min(rect.y, rect.y + rect.h)),
+          width: String(Math.abs(rect.w)),
+          height: String(Math.abs(rect.h)),
+          rx: "3",
+          stroke: style.color,
+          "stroke-width": String(look.width),
+          fill: "none",
+          opacity: String(look.opacity),
+          "stroke-linejoin": "round",
+        });
+      }
+      return svgEl("path", {
+        d: shapePathD(kind, rect),
         stroke: style.color,
         "stroke-width": String(look.width),
         fill: "none",
@@ -518,10 +729,49 @@ function create(options = {}) {
       });
     }
 
+    if (mark.tool === "line" || mark.tool === "arrow") {
+      const points = shifted.points || [];
+      if (points.length < 2) return null;
+      const from = points[0];
+      const to = points[points.length - 1];
+      // Old arrow marks keep their single fixed head.
+      const ends = mark.tool === "arrow" ? { start: "none", end: "arrow" } : mark.ends || { start: "none", end: "arrow" };
+      const decorations = lineEndsFor(from, to, ends, style.size);
+      const startInset = decorations[1]?.inset || 0;
+      const endInset = decorations[0]?.inset || 0;
+      const angle = Math.atan2(to.y - from.y, to.x - from.x);
+
+      const group = svgEl("g");
+      group.appendChild(
+        svgEl("path", {
+          d: `M ${round2(from.x + Math.cos(angle) * startInset)} ${round2(from.y + Math.sin(angle) * startInset)} L ${round2(
+            to.x - Math.cos(angle) * endInset,
+          )} ${round2(to.y - Math.sin(angle) * endInset)}`,
+          stroke: style.color,
+          "stroke-width": String(look.width),
+          "stroke-linecap": "round",
+          fill: "none",
+          opacity: String(look.opacity),
+        }),
+      );
+      for (const decoration of decorations) {
+        if (!decoration.path) continue;
+        group.appendChild(
+          svgEl("path", {
+            d: decoration.path,
+            fill: style.color,
+            stroke: "none",
+            opacity: String(look.opacity),
+          }),
+        );
+      }
+      return group;
+    }
+
     const points = shifted.points || [];
     if (points.length < 2) return null;
     const node = svgEl("path", {
-      d: mark.tool === "arrow" ? `M ${points[0].x} ${points[0].y} L ${points[1].x} ${points[1].y}` : smoothPath(points),
+      d: smoothPath(points),
       stroke: style.color,
       "stroke-width": String(look.width),
       "stroke-linecap": "round",
@@ -531,32 +781,6 @@ function create(options = {}) {
     });
     if (look.dash) node.setAttribute("stroke-dasharray", look.dash);
     if (look.blend) node.style.mixBlendMode = look.blend;
-    if (mark.tool === "arrow") {
-      // A real arrowhead, drawn as a filled triangle rotated to the line, so it
-      // needs no SVG marker definition and survives being moved.
-      const [a, b] = points;
-      const angle = (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI;
-      const head = Math.max(10, style.size * 3.4);
-      node.setAttribute("stroke-linecap", "butt");
-      // Shorten the shaft so the head does not show a blunt end through it.
-      node.setAttribute("d", `M ${a.x} ${a.y} L ${b.x - Math.cos((angle * Math.PI) / 180) * head * 0.7} ${
-        b.y - Math.sin((angle * Math.PI) / 180) * head * 0.7
-      }`);
-      const group = svgEl("g");
-      group.appendChild(node);
-      const tip = svgEl("path", {
-        d: `M ${b.x} ${b.y} L ${b.x - Math.cos(((angle - 24) * Math.PI) / 180) * head} ${
-          b.y - Math.sin(((angle - 24) * Math.PI) / 180) * head
-        } L ${b.x - Math.cos(((angle + 24) * Math.PI) / 180) * head} ${
-          b.y - Math.sin(((angle + 24) * Math.PI) / 180) * head
-        } Z`,
-        fill: style.color,
-        opacity: String(look.opacity),
-        stroke: "none",
-      });
-      group.appendChild(tip);
-      return group;
-    }
     return node;
   }
 
@@ -772,5 +996,5 @@ function create(options = {}) {
   return api;
 }
 
-window.ChipSiftInk = { create, PALETTE, SIZES, TOOLS, INK_TOOLS };
+window.ChipSiftInk = { create, PALETTE, SIZES, TOOLS, INK_TOOLS, SHAPE_KINDS, LINE_ENDS };
 })();

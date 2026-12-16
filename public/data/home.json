@@ -1,27 +1,22 @@
 {
-  "generatedAt": "2026-12-16T05:58:10.741Z",
+  "generatedAt": "2026-12-16T17:15:39.414Z",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-16T05:58:10.741Z",
+    "generatedAt": "2026-12-16T17:15:39.414Z",
     "day": "2026-12-16",
-    "durationMs": 24126,
+    "durationMs": 26832,
     "homeCount": 5,
     "failures": [],
     "skippedSources": [
       {
-        "id": "theregister",
-        "name": "The Register",
-        "error": "Attribute without value\nLine: 6\nColumn: 23\nChar: t"
-      },
-      {
         "id": "reddit-technology",
         "name": "r/technology",
-        "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
+        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
       },
       {
         "id": "reddit-hardware",
         "name": "r/hardware",
-        "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+        "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
       },
       {
         "id": "reddit-opensource",
@@ -32,31 +27,6 @@
         "id": "reddit-programming",
         "name": "r/programming",
         "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
-      },
-      {
-        "id": "video-dave2d",
-        "name": "Dave2D",
-        "error": "HTTP 503"
-      },
-      {
-        "id": "video-asianometry",
-        "name": "Asianometry",
-        "error": "HTTP 503"
-      },
-      {
-        "id": "video-branch-education",
-        "name": "Branch Education",
-        "error": "HTTP 503"
-      },
-      {
-        "id": "video-fireship",
-        "name": "Fireship",
-        "error": "HTTP 503"
-      },
-      {
-        "id": "video-hardware-unboxed",
-        "name": "Hardware Unboxed",
-        "error": "HTTP 503"
       }
     ],
     "githubAuthenticated": true,
@@ -76,8 +46,8 @@
         "handle": "Dave2D",
         "channelId": "UCVYamHliCI9rw1tHR1xbkfw",
         "items": 0,
-        "ok": false,
-        "error": "HTTP 503"
+        "ok": true,
+        "error": null
       },
       {
         "id": "linus-tech-tips",
@@ -93,18 +63,18 @@
         "name": "Asianometry",
         "handle": "Asianometry",
         "channelId": "UC1LpsuAUaKoMzzJSEt5WImw",
-        "items": 0,
-        "ok": false,
-        "error": "HTTP 503"
+        "items": 7,
+        "ok": true,
+        "error": null
       },
       {
         "id": "branch-education",
         "name": "Branch Education",
         "handle": "BranchEducation",
         "channelId": "UCdp4_l1vPmpN-gDbUwhaRUQ",
-        "items": 0,
-        "ok": false,
-        "error": "HTTP 503"
+        "items": 1,
+        "ok": true,
+        "error": null
       },
       {
         "id": "real-engineering",
@@ -174,16 +144,16 @@
         "name": "Fireship",
         "handle": "Fireship",
         "channelId": "UCsBjURrPoezykLs9EqgamOA",
-        "items": 0,
-        "ok": false,
-        "error": "HTTP 503"
+        "items": 13,
+        "ok": true,
+        "error": null
       },
       {
         "id": "two-minute-papers",
         "name": "Two Minute Papers",
         "handle": "TwoMinutePapers",
         "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
-        "items": 11,
+        "items": 12,
         "ok": true,
         "error": null
       },
@@ -192,44 +162,47 @@
         "name": "Hardware Unboxed",
         "handle": "Hardwareunboxed",
         "channelId": "UCI8iQa1hv7oV_Z8D35vVuSg",
-        "items": 0,
-        "ok": false,
-        "error": "HTTP 503"
+        "items": 11,
+        "ok": true,
+        "error": null
       }
     ],
     "stats": {
-      "fetched": 1274,
-      "kept": 705,
-      "duplicatesDropped": 2,
-      "staleDropped": 99,
+      "fetched": 1315,
+      "kept": 746,
+      "duplicatesDropped": 1,
+      "staleDropped": 97,
       "buzzMatches": 3
     }
   },
   "hero": [
     {
-      "id": "70c351fff710",
-      "title": "Intel H910 Chipset for Nova Lake-S Shows Up in Leaked Table",
-      "url": "https://www.techpowerup.com/355855/intel-h910-chipset-for-nova-lake-s-shows-up-in-leaked-table",
+      "id": "6c9ce4821c88",
+      "title": "(PR) Micron and Apple Expand Partnership with American-made Memory",
+      "url": "https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory",
       "source": "TechPowerUp",
       "sourceId": "techpowerup",
       "sourceKind": "rss",
-      "summary": "Intel may be bringing back the entry-level \"H-series\" chipset for Nova Lake-S, after earlier leaks claimed otherwise. Leaker momomo_us has posted a table on X that lists H910 among Intel's 900-series desktop chipsets.",
-      "image": "https://www.techpowerup.com/img/8YiasCznP9dIwjZX.jpg",
-      "publishedAt": "2026-12-15T23:20:33.000Z",
+      "summary": "Micron Technology, Inc. (Nasdaq: MU) and Apple (Nasdaq: AAPL) today announced a set of strategic agreements that expand their long-standing partnership. At the center of the collaboration is the development of a memory solution to be integrated into Apple's in-house 5G cellular modems.",
+      "image": "https://www.techpowerup.com/img/9hYssCru0Bp7hG6n.jpg",
+      "publishedAt": "2026-12-16T15:23:09.000Z",
       "category": "semiconductors",
       "categoryConfidence": 0.78,
       "categorySignal": 1.95,
-      "tags": [],
-      "author": "DrUsmanSaleem",
+      "tags": [
+        "release"
+      ],
+      "author": "Nomad76",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 1.003,
+      "hnPoints": 189,
+      "rank": 1.487,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.81,
-        "hnPoints": 0,
-        "hn": 0,
+        "recency": 0.839,
+        "hnPoints": 189,
+        "hn": 0.456,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
@@ -243,7 +216,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "733 points and 277 comments on Hacker News. Source: blog.comma.ai",
+      "summary": "1048 points and 390 comments on Hacker News. Source: blog.comma.ai",
       "image": "",
       "publishedAt": "2026-12-15T19:14:36.000Z",
       "category": "news",
@@ -258,16 +231,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50909348",
       "stats": {
-        "points": 733,
-        "comments": 277
+        "points": 1048,
+        "comments": 390
       },
-      "rank": 1.515,
+      "rank": 1.484,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.787,
-        "hnPoints": 733,
-        "hn": 0.573,
+        "recency": 0.725,
+        "hnPoints": 1048,
+        "hn": 0.604,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -275,32 +248,39 @@
       "section": "news"
     },
     {
-      "id": "0ad4a2d0154e",
-      "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant",
-      "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
-      "sourceKind": "rss",
-      "summary": "After appearing on several certification websites in recent weeks, the Redmi Note 18 series has now been officially confirmed by Xiaomi. The lineup will consist of three models, including a Pro Max variant, a first for the Note series in China.",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-18-pro-max-launch-date-design/-184x111/gsmarena_00.jpg",
-      "publishedAt": "2026-12-16T05:30:02.000Z",
+      "id": "9464d4ef5b4b",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "577 points and 428 comments on Hacker News. Source: jaywamsted.substack.com",
+      "image": "",
+      "publishedAt": "2026-12-16T04:54:00.000Z",
       "category": "devices",
-      "categoryConfidence": 0.93,
-      "categorySignal": 4.05,
-      "tags": [],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 1.047,
+      "categoryConfidence": 0.67,
+      "categorySignal": 2.25,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "SLHamlet",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50915069",
+      "stats": {
+        "points": 577,
+        "comments": 428
+      },
+      "rank": 1.485,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.847,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
+        "recency": 0.777,
+        "hnPoints": 577,
+        "hn": 0.552,
+        "presentation": 0.08,
         "preprint": 0,
-        "editorial": 0
+        "editorial": 0.075
       },
       "section": "devices"
     },
@@ -314,10 +294,10 @@
       "sourceKind": "github",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-      "publishedAt": "2026-12-16T05:58:07Z",
+      "publishedAt": "2026-12-16T17:12:51Z",
       "createdAt": "2026-04-14T00:51:32Z",
-      "pushedAt": "2026-12-16T05:58:07Z",
-      "updatedAt": "2026-12-16T05:58:01Z",
+      "pushedAt": "2026-12-16T17:12:51Z",
+      "updatedAt": "2026-12-16T17:11:52Z",
       "category": "opensource",
       "tags": [
         "ai",
@@ -336,25 +316,25 @@
         "dsh-plugin",
         "html"
       ],
-      "stars": 500861,
-      "forks": 120090,
-      "openIssues": 1006,
+      "stars": 501562,
+      "forks": 120212,
+      "openIssues": 1190,
       "license": "MIT",
       "homepage": "https://rea.tools",
       "isNew": false,
-      "ageDays": 246,
+      "ageDays": 247,
       "score": 1.24,
       "site": "https://github.com",
       "stats": {
-        "stars": 500861,
-        "forks": 120090
+        "stars": 501562,
+        "forks": 120212
       },
-      "starsGained": 6244,
+      "starsGained": 6945,
       "starsGainedMeasured": true,
       "historyDays": 15,
       "rank": 3.13,
       "rankParts": {
-        "starsGained": 6244,
+        "starsGained": 6945,
         "growth": 1.5,
         "total": 0.95,
         "active": 0.25,
@@ -363,51 +343,54 @@
       "section": "opensource"
     },
     {
-      "id": "2ffc4b1bdd80",
-      "title": "Pragmata Has Just Hit Another Sales Milestone",
-      "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
-      "source": "Nintendo Life",
-      "sourceId": "nintendolife",
+      "id": "38532f572ef3",
+      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+      "source": "The Verge",
+      "sourceId": "verge",
       "sourceKind": "rss",
-      "summary": "Three million sales and counting. Capcom has delivered an outstanding lineup of games in 2026, and one of the many highlights was its new IP Pragmata. Read the full article on nintendolife.com",
-      "image": "https://images.nintendolife.com/2cf45122337e6/large.jpg",
-      "publishedAt": "2026-12-16T03:15:00.000Z",
+      "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
       "category": "games",
-      "categoryConfidence": 1,
-      "categorySignal": 2.45,
-      "tags": [],
-      "author": "",
-      "score": 0.9,
-      "site": "https://www.nintendolife.com/feeds/latest",
-      "rank": 1.018,
+      "categoryConfidence": 0.51,
+      "categorySignal": 4.25,
+      "tags": [
+        "release",
+        "gaming"
+      ],
+      "author": "Andrew Liszewski",
+      "score": 1.15,
+      "site": "https://www.theverge.com",
+      "rank": 1.065,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.833,
+        "recency": 0.842,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": -0.015
+        "editorial": 0.022
       },
       "section": "games"
     }
   ],
   "totals": {
-    "kept": 705,
-    "collected": 1274,
-    "staleDropped": 99,
-    "duplicatesDropped": 2,
-    "cappedDropped": 468,
+    "kept": 746,
+    "collected": 1315,
+    "staleDropped": 97,
+    "duplicatesDropped": 1,
+    "cappedDropped": 471,
     "buzzMatches": 3,
     "sections": {
       "devices": 110,
-      "semiconductors": 62,
+      "semiconductors": 72,
       "news": 140,
       "games": 90,
       "opensource": 150,
-      "videos": 43,
-      "dev": 61,
+      "videos": 76,
+      "dev": 59,
       "courses": 49
     }
   },
@@ -457,10 +440,10 @@
     {
       "id": "verge",
       "name": "The Verge",
-      "items": 9,
+      "items": 10,
       "ok": true,
       "error": null,
-      "ms": 258
+      "ms": 349
     },
     {
       "id": "ars",
@@ -468,7 +451,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 119
+      "ms": 232
     },
     {
       "id": "techcrunch",
@@ -476,15 +459,15 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 172
+      "ms": 277
     },
     {
       "id": "wired",
       "name": "Wired",
-      "items": 36,
+      "items": 24,
       "ok": true,
       "error": null,
-      "ms": 156
+      "ms": 369
     },
     {
       "id": "ieee",
@@ -492,15 +475,15 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 474
+      "ms": 448
     },
     {
       "id": "theregister",
       "name": "The Register",
-      "items": 0,
-      "ok": false,
-      "error": "Attribute without value\nLine: 6\nColumn: 23\nChar: t",
-      "ms": 265
+      "items": 40,
+      "ok": true,
+      "error": null,
+      "ms": 819
     },
     {
       "id": "cnx-software",
@@ -508,7 +491,7 @@
       "items": 32,
       "ok": true,
       "error": null,
-      "ms": 446
+      "ms": 622
     },
     {
       "id": "eejournal",
@@ -516,7 +499,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 340
+      "ms": 522
     },
     {
       "id": "semidigest",
@@ -524,7 +507,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 1953
+      "ms": 1959
     },
     {
       "id": "toms",
@@ -532,7 +515,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 242
+      "ms": 260
     },
     {
       "id": "techpowerup",
@@ -540,7 +523,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 650
+      "ms": 229
     },
     {
       "id": "gsmarena",
@@ -548,7 +531,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 973
+      "ms": 894
     },
     {
       "id": "androidauthority",
@@ -556,7 +539,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 68
+      "ms": 108
     },
     {
       "id": "9to5mac",
@@ -564,7 +547,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 88
+      "ms": 109
     },
     {
       "id": "hackaday",
@@ -572,7 +555,7 @@
       "items": 7,
       "ok": true,
       "error": null,
-      "ms": 71
+      "ms": 116
     },
     {
       "id": "servethehome",
@@ -580,7 +563,7 @@
       "items": 6,
       "ok": true,
       "error": null,
-      "ms": 215
+      "ms": 417
     },
     {
       "id": "semieng",
@@ -588,7 +571,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 1219
+      "ms": 1622
     },
     {
       "id": "eetimes",
@@ -596,7 +579,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 222
+      "ms": 177
     },
     {
       "id": "phoronix",
@@ -604,7 +587,7 @@
       "items": 32,
       "ok": true,
       "error": null,
-      "ms": 89
+      "ms": 69
     },
     {
       "id": "lwn",
@@ -612,7 +595,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 276
+      "ms": 122
     },
     {
       "id": "github-blog",
@@ -620,7 +603,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 113
+      "ms": 100
     },
     {
       "id": "infoq",
@@ -628,7 +611,7 @@
       "items": 15,
       "ok": true,
       "error": null,
-      "ms": 28
+      "ms": 521
     },
     {
       "id": "sdtimes",
@@ -636,7 +619,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 802
+      "ms": 846
     },
     {
       "id": "changelog",
@@ -644,7 +627,7 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 310
+      "ms": 257
     },
     {
       "id": "eurogamer",
@@ -652,7 +635,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 112
+      "ms": 175
     },
     {
       "id": "pcgamer",
@@ -660,7 +643,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 115
+      "ms": 198
     },
     {
       "id": "rps",
@@ -668,7 +651,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 84
+      "ms": 139
     },
     {
       "id": "gamesindustry",
@@ -676,7 +659,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 98
+      "ms": 125
     },
     {
       "id": "gamedeveloper",
@@ -684,7 +667,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 889
+      "ms": 525
     },
     {
       "id": "vg247",
@@ -692,7 +675,7 @@
       "items": 40,
       "ok": true,
       "error": null,
-      "ms": 122
+      "ms": 201
     },
     {
       "id": "polygon",
@@ -700,7 +683,7 @@
       "items": 10,
       "ok": true,
       "error": null,
-      "ms": 624
+      "ms": 122
     },
     {
       "id": "nintendolife",
@@ -708,7 +691,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 363
+      "ms": 571
     },
     {
       "id": "pushsquare",
@@ -716,7 +699,7 @@
       "items": 25,
       "ok": true,
       "error": null,
-      "ms": 236
+      "ms": 417
     },
     {
       "id": "arxiv-ai",
@@ -724,7 +707,7 @@
       "items": 30,
       "ok": true,
       "error": null,
-      "ms": 169
+      "ms": 210
     },
     {
       "id": "arxiv-ar",
@@ -732,19 +715,19 @@
       "items": 20,
       "ok": true,
       "error": null,
-      "ms": 49
+      "ms": 70
     },
     {
       "id": "hackernews",
       "name": "Hacker News",
-      "items": 31,
+      "items": 37,
       "ok": true,
       "error": null
     },
     {
       "id": "github",
       "name": "GitHub",
-      "items": 292,
+      "items": 267,
       "ok": true,
       "error": null,
       "authenticated": true,
@@ -754,7 +737,7 @@
     {
       "id": "devto",
       "name": "dev.to",
-      "items": 32,
+      "items": 30,
       "ok": true,
       "error": null
     },
@@ -763,14 +746,14 @@
       "name": "r/technology",
       "items": 0,
       "ok": false,
-      "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
+      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-hardware",
       "name": "r/hardware",
       "items": 0,
       "ok": false,
-      "error": "rss: RSS blocked (HTTP 429); pullpush: PullPush failed (HTTP 403)"
+      "error": "rss: RSS blocked (HTTP 404); pullpush: PullPush failed (HTTP 403)"
     },
     {
       "id": "reddit-opensource",
@@ -789,10 +772,10 @@
     {
       "id": "videos",
       "name": "Tech videos",
-      "items": 43,
+      "items": 76,
       "ok": true,
-      "error": "Dave2D: HTTP 503; Asianometry: HTTP 503; Branch Education: HTTP 503; Fireship: HTTP 503; Hardware Unboxed: HTTP 503",
-      "channels": 10,
+      "error": null,
+      "channels": 15,
       "channelTotal": 15
     },
     {
@@ -807,8 +790,8 @@
       "id": "video-dave2d",
       "name": "Dave2D",
       "items": 0,
-      "ok": false,
-      "error": "HTTP 503",
+      "ok": true,
+      "error": null,
       "kind": "youtube"
     },
     {
@@ -822,17 +805,17 @@
     {
       "id": "video-asianometry",
       "name": "Asianometry",
-      "items": 0,
-      "ok": false,
-      "error": "HTTP 503",
+      "items": 7,
+      "ok": true,
+      "error": null,
       "kind": "youtube"
     },
     {
       "id": "video-branch-education",
       "name": "Branch Education",
-      "items": 0,
-      "ok": false,
-      "error": "HTTP 503",
+      "items": 1,
+      "ok": true,
+      "error": null,
       "kind": "youtube"
     },
     {
@@ -894,15 +877,15 @@
     {
       "id": "video-fireship",
       "name": "Fireship",
-      "items": 0,
-      "ok": false,
-      "error": "HTTP 503",
+      "items": 13,
+      "ok": true,
+      "error": null,
       "kind": "youtube"
     },
     {
       "id": "video-two-minute-papers",
       "name": "Two Minute Papers",
-      "items": 11,
+      "items": 12,
       "ok": true,
       "error": null,
       "kind": "youtube"
@@ -910,9 +893,9 @@
     {
       "id": "video-hardware-unboxed",
       "name": "Hardware Unboxed",
-      "items": 0,
-      "ok": false,
-      "error": "HTTP 503",
+      "items": 11,
+      "ok": true,
+      "error": null,
       "kind": "youtube"
     },
     {
@@ -932,7 +915,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "733 points and 277 comments on Hacker News. Source: blog.comma.ai",
+        "summary": "1048 points and 390 comments on Hacker News. Source: blog.comma.ai",
         "image": "",
         "publishedAt": "2026-12-15T19:14:36.000Z",
         "category": "news",
@@ -947,16 +930,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50909348",
         "stats": {
-          "points": 733,
-          "comments": 277
+          "points": 1048,
+          "comments": 390
         },
-        "rank": 1.515,
+        "rank": 1.484,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.787,
-          "hnPoints": 733,
-          "hn": 0.573,
+          "recency": 0.725,
+          "hnPoints": 1048,
+          "hn": 0.604,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -964,37 +947,36 @@
         "section": "news"
       },
       {
-        "id": "5756b4e63c03",
-        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-        "url": "https://www.health100.com/phr_privacy_policy",
+        "id": "c06565d8fab8",
+        "title": "Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "358 points and 102 comments on Hacker News. Source: health100.com",
+        "summary": "211 points and 95 comments on Hacker News. Source: blog.google",
         "image": "",
-        "publishedAt": "2026-12-15T20:48:44.000Z",
+        "publishedAt": "2026-12-16T16:03:28.000Z",
         "category": "news",
-        "categoryConfidence": 0.91,
-        "categorySignal": 6.95,
+        "categoryConfidence": 0.78,
+        "categorySignal": 1.95,
         "tags": [
-          "hackernews",
-          "security"
+          "hackernews"
         ],
-        "author": "sklargh",
+        "author": "acossta",
         "score": 1.5,
         "site": "https://news.ycombinator.com",
-        "discussionUrl": "https://news.ycombinator.com/item?id=50910525",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
         "stats": {
-          "points": 358,
-          "comments": 102
+          "points": 211,
+          "comments": 95
         },
-        "rank": 1.462,
+        "rank": 1.463,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.796,
-          "hnPoints": 358,
-          "hn": 0.511,
+          "recency": 0.843,
+          "hnPoints": 211,
+          "hn": 0.465,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -1002,29 +984,29 @@
         "section": "news"
       },
       {
-        "id": "748e1ca0f01c",
-        "title": "Sky blue is the future of LG’s RGB LED TVs",
-        "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+        "id": "c5039c11fb30",
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
         "source": "The Verge",
         "sourceId": "verge",
         "sourceKind": "rss",
-        "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-16T01:00:00.000Z",
+        "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-16T16:33:19.000Z",
         "category": "news",
         "categoryConfidence": 1,
-        "categorySignal": 0.85,
+        "categorySignal": 5.7,
         "tags": [
           "ai"
         ],
-        "author": "John Higgins",
+        "author": "Hayden Field",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.043,
+        "rank": 1.068,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.82,
+          "recency": 0.846,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1034,69 +1016,107 @@
         "section": "news"
       },
       {
-        "id": "60fe7be79973",
-        "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-        "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-        "source": "Ars Technica",
-        "sourceId": "ars",
-        "sourceKind": "rss",
-        "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
-        "publishedAt": "2026-12-15T23:33:33.000Z",
-        "category": "news",
-        "categoryConfidence": 1,
-        "categorySignal": 0,
-        "tags": [],
-        "author": "Beth Mole",
-        "score": 1.12,
-        "site": "https://arstechnica.com",
-        "rank": 1.03,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.812,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": 0.018
-        },
-        "section": "news"
-      },
-      {
-        "id": "464fc7071dec",
-        "title": "Gemini’s computer use is now free on Mac",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "id": "041e92a49b34",
+        "title": "Photoshop and Lightroom will let you disable generative AI",
+        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
         "source": "The Verge",
         "sourceId": "verge",
         "sourceKind": "rss",
-        "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-15T21:45:14.000Z",
+        "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to...",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-16T15:45:27.000Z",
         "category": "news",
         "categoryConfidence": 1,
-        "categorySignal": 3.4,
+        "categorySignal": 3,
         "tags": [
-          "web"
+          "ai",
+          "datacenter"
         ],
-        "author": "Stevie Bonifield",
+        "author": "Jess Weatherbed",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.024,
+        "rank": 1.063,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.801,
+          "recency": 0.841,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
           "editorial": 0.022
+        },
+        "section": "news"
+      },
+      {
+        "id": "2c9173245630",
+        "title": "IBM Explains How Quantum Will Make Billions by 2030",
+        "url": "https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030/",
+        "source": "EE Times",
+        "sourceId": "eetimes",
+        "sourceKind": "rss",
+        "summary": "IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand.",
+        "image": "https://www.eetimes.com/wp-content/uploads/IBM-Quantum-System-Two-01-with-people.jpg",
+        "publishedAt": "2026-12-16T16:39:25.000Z",
+        "category": "news",
+        "categoryConfidence": 0.82,
+        "categorySignal": 2.65,
+        "tags": [],
+        "author": "Alan Patterson",
+        "score": 1.05,
+        "site": "https://www.eetimes.com/",
+        "rank": 1.054,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.846,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.008
         },
         "section": "news"
       }
     ],
     "devices": [
+      {
+        "id": "9464d4ef5b4b",
+        "title": "I figured out how to handle cell phones in my classroom",
+        "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+        "source": "Hacker News",
+        "sourceId": "hackernews",
+        "sourceKind": "hackernews",
+        "summary": "577 points and 428 comments on Hacker News. Source: jaywamsted.substack.com",
+        "image": "",
+        "publishedAt": "2026-12-16T04:54:00.000Z",
+        "category": "devices",
+        "categoryConfidence": 0.67,
+        "categorySignal": 2.25,
+        "tags": [
+          "hackernews"
+        ],
+        "author": "SLHamlet",
+        "score": 1.5,
+        "site": "https://news.ycombinator.com",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50915069",
+        "stats": {
+          "points": 577,
+          "comments": 428
+        },
+        "rank": 1.485,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.777,
+          "hnPoints": 577,
+          "hn": 0.552,
+          "presentation": 0.08,
+          "preprint": 0,
+          "editorial": 0.075
+        },
+        "section": "devices"
+      },
       {
         "id": "e7382636fa3e",
         "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
@@ -1120,16 +1140,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50891739",
         "stats": {
-          "points": 82,
+          "points": 83,
           "comments": 45
         },
-        "rank": 1.184,
+        "rank": 1.135,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.645,
-          "hnPoints": 82,
-          "hn": 0.384,
+          "recency": 0.595,
+          "hnPoints": 83,
+          "hn": 0.385,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -1137,27 +1157,59 @@
         "section": "devices"
       },
       {
-        "id": "0ad4a2d0154e",
-        "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant",
-        "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php",
+        "id": "dcef7203fd3c",
+        "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+        "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
+        "source": "The Verge",
+        "sourceId": "verge",
+        "sourceKind": "rss",
+        "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture.",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/razrflex.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-16T14:30:39.000Z",
+        "category": "devices",
+        "categoryConfidence": 0.89,
+        "categorySignal": 5.3,
+        "tags": [
+          "mobile"
+        ],
+        "author": "Andrew Liszewski",
+        "score": 1.15,
+        "site": "https://www.theverge.com",
+        "rank": 1.056,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.833,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.022
+        },
+        "section": "devices"
+      },
+      {
+        "id": "86c258a5f2aa",
+        "title": "LG caught cheating in RTINGS TV testing by applying test-specific optimizations",
+        "url": "https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php",
         "source": "GSMArena",
         "sourceId": "gsmarena",
         "sourceKind": "rss",
-        "summary": "After appearing on several certification websites in recent weeks, the Redmi Note 18 series has now been officially confirmed by Xiaomi. The lineup will consist of three models, including a Pro Max variant, a first for the Note series in China.",
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-18-pro-max-launch-date-design/-184x111/gsmarena_00.jpg",
-        "publishedAt": "2026-12-16T05:30:02.000Z",
+        "summary": "Three months after the reports of its TVs spying on users surfaced, LG once again finds itself in hot water with the media, this time over a report of manipulating TV test results by incorporating targeted optimizations within the firmware.",
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/lg-rtings-test-cheat/-184x111/gsmarena_000.jpg",
+        "publishedAt": "2026-12-16T16:33:02.000Z",
         "category": "devices",
-        "categoryConfidence": 0.93,
-        "categorySignal": 4.05,
+        "categoryConfidence": 1,
+        "categorySignal": 0,
         "tags": [],
         "author": "",
         "score": 1,
         "site": "https://www.gsmarena.com/",
-        "rank": 1.047,
+        "rank": 1.046,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.847,
+          "recency": 0.846,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1167,254 +1219,200 @@
         "section": "devices"
       },
       {
-        "id": "a4f692c50000",
-        "title": "Google Flow’s agent can now plan, shoot, score, and edit a video for you",
-        "url": "https://www.androidauthority.com/google-flow-agent-multi-shot-videos-3746988/",
-        "source": "Android Authority",
-        "sourceId": "androidauthority",
+        "id": "f883374b970d",
+        "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+        "source": "Tom's Hardware",
+        "sourceId": "toms",
         "sourceKind": "rss",
-        "summary": "Google is making it easier to generate long, multi-shot videos.",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/Google-Flow.jpg",
-        "publishedAt": "2026-12-16T04:41:22.000Z",
+        "summary": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked use cases that were...",
+        "image": "https://cdn.mos.cms.futurecdn.net/cBt2w967fXZTMoSCKBYzoY-1920-80.jpg",
+        "publishedAt": "2026-12-16T14:15:56.000Z",
         "category": "devices",
-        "categoryConfidence": 1,
-        "categorySignal": 0,
-        "tags": [],
-        "author": "Akshay Gangwar",
-        "score": 0.92,
-        "site": "https://www.androidauthority.com/",
-        "rank": 1.03,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.842,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.012
-        },
-        "section": "devices"
-      },
-      {
-        "id": "591d53717298",
-        "title": "Insta360 Toast is a pocket-sized E-Ink photo frame you can hang off your bag",
-        "url": "https://www.androidauthority.com/insta360-toast-e-ink-photo-frame-3746979/",
-        "source": "Android Authority",
-        "sourceId": "androidauthority",
-        "sourceKind": "rss",
-        "summary": "You can remotely send photos to a Toast for your parents, partner, or friends.",
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/insta360-toast-in-hand-displaying-picture.jpg",
-        "publishedAt": "2026-12-16T04:38:38.000Z",
-        "category": "devices",
-        "categoryConfidence": 1,
-        "categorySignal": 0,
-        "tags": [],
-        "author": "Akshay Gangwar",
-        "score": 0.92,
-        "site": "https://www.androidauthority.com/",
-        "rank": 1.03,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.842,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.012
-        },
-        "section": "devices"
-      },
-      {
-        "id": "60ece243172a",
-        "title": "RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)",
-        "url": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/",
-        "source": "CNX Software",
-        "sourceId": "cnx-software",
-        "sourceKind": "rss",
-        "summary": "ESP-NOW is a proprietary, low-power protocol developed by Espressif Systems that supports unicast (P2P) and broadcast communication over the Wi-Fi radio of ESP32 and ESP8266 wireless microcontrollers.",
-        "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/Raspberry-Pi-ESP-NOW-720x580.jpg",
-        "publishedAt": "2026-12-16T04:44:49.000Z",
-        "category": "devices",
-        "categoryConfidence": 1,
-        "categorySignal": 0,
-        "tags": [
-          "embedded"
-        ],
-        "author": "Jean-Luc Aufranc (CNXSoft)",
-        "score": 0.86,
-        "site": "https://www.cnx-software.com/",
-        "rank": 1.022,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.843,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.021
-        },
-        "section": "devices"
-      }
-    ],
-    "semiconductors": [
-      {
-        "id": "5fb2d23f2c70",
-        "title": "CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer",
-        "url": "https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/",
-        "source": "Semiconductor Digest",
-        "sourceId": "semidigest",
-        "sourceKind": "rss",
-        "summary": "IEDM paper reports amplifier output of 4.69 W/mm at 28 GHz and interconnects about 12 times smaller than copper pillars.",
-        "image": "",
-        "publishedAt": "2026-12-15T19:33:14.000Z",
-        "category": "semiconductors",
-        "categoryConfidence": 1,
-        "categorySignal": 7,
-        "tags": [
-          "chips",
-          "research"
-        ],
-        "author": "Shannon Davis",
-        "score": 0.95,
-        "site": "https://www.semiconductor-digest.com/",
-        "alsoOn": [
-          "EE Journal"
-        ],
-        "rank": 1.411,
-        "rankParts": {
-          "coverage": 2,
-          "coverageScore": 0.55,
-          "recency": 0.788,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.08,
-          "preprint": 0,
-          "editorial": -0.008
-        },
-        "section": "semiconductors"
-      },
-      {
-        "id": "7a6a6a9be83c",
-        "title": "French Researchers Turn ReRAM Programming Noise into an Engine for On-Chip AI Learning",
-        "url": "https://www.semiconductor-digest.com/french-researchers-turn-reram-programming-noise-into-an-engine-for-on-chip-ai-learning/",
-        "source": "Semiconductor Digest",
-        "sourceId": "semidigest",
-        "sourceKind": "rss",
-        "summary": "IEDM 2026 presentation shows a chip that learns by exploiting the variability in its own memory instead of suppressing it.",
-        "image": "",
-        "publishedAt": "2026-12-14T22:20:50.000Z",
-        "category": "semiconductors",
-        "categoryConfidence": 0.63,
-        "categorySignal": 2.7,
+        "categoryConfidence": 0.6,
+        "categorySignal": 5.7,
         "tags": [
           "ai",
-          "chips",
+          "mobile",
+          "release",
           "research"
         ],
-        "author": "Shannon Davis",
-        "score": 0.95,
-        "site": "https://www.semiconductor-digest.com/",
-        "alsoOn": [
-          "EE Journal"
-        ],
-        "rank": 1.299,
-        "rankParts": {
-          "coverage": 2,
-          "coverageScore": 0.55,
-          "recency": 0.676,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.08,
-          "preprint": 0,
-          "editorial": -0.008
-        },
-        "section": "semiconductors"
-      },
-      {
-        "id": "70c351fff710",
-        "title": "Intel H910 Chipset for Nova Lake-S Shows Up in Leaked Table",
-        "url": "https://www.techpowerup.com/355855/intel-h910-chipset-for-nova-lake-s-shows-up-in-leaked-table",
-        "source": "TechPowerUp",
-        "sourceId": "techpowerup",
-        "sourceKind": "rss",
-        "summary": "Intel may be bringing back the entry-level \"H-series\" chipset for Nova Lake-S, after earlier leaks claimed otherwise. Leaker momomo_us has posted a table on X that lists H910 among Intel's 900-series desktop chipsets.",
-        "image": "https://www.techpowerup.com/img/8YiasCznP9dIwjZX.jpg",
-        "publishedAt": "2026-12-15T23:20:33.000Z",
-        "category": "semiconductors",
-        "categoryConfidence": 0.78,
-        "categorySignal": 1.95,
-        "tags": [],
-        "author": "DrUsmanSaleem",
-        "score": 0.95,
-        "site": "https://www.techpowerup.com",
-        "rank": 1.003,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.81,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.008
-        },
-        "section": "semiconductors"
-      },
-      {
-        "id": "9dc58cf21d04",
-        "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
-        "url": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/",
-        "source": "EE Times",
-        "sourceId": "eetimes",
-        "sourceKind": "rss",
-        "summary": "Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach.",
-        "image": "https://www.eetimes.com/wp-content/uploads/3D-IC_Siemens_image-for-page.png",
-        "publishedAt": "2026-12-15T14:18:52.000Z",
-        "category": "semiconductors",
-        "categoryConfidence": 1,
-        "categorySignal": 1.4,
-        "tags": [],
-        "author": "Siemens",
+        "author": "Andrew Heinzman",
         "score": 1.05,
-        "site": "https://www.eetimes.com/",
-        "rank": 0.967,
+        "site": "https://www.tomshardware.com/feeds.xml",
+        "rank": 1.039,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.759,
+          "recency": 0.832,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
           "editorial": 0.008
         },
-        "section": "semiconductors"
-      },
+        "section": "devices"
+      }
+    ],
+    "semiconductors": [
       {
-        "id": "c403707c428a",
-        "title": "The 24-Month Vehicle: Rethinking Automotive Development",
-        "url": "https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development/",
-        "source": "EE Times",
-        "sourceId": "eetimes",
+        "id": "6c9ce4821c88",
+        "title": "(PR) Micron and Apple Expand Partnership with American-made Memory",
+        "url": "https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory",
+        "source": "TechPowerUp",
+        "sourceId": "techpowerup",
         "sourceKind": "rss",
-        "summary": "Discover why automakers are rethinking vehicle development and how virtual-first engineering can accelerate innovation, integration, and time to market.",
-        "image": "https://www.eetimes.com/wp-content/uploads/SYN-SDV-Silicon-Cover-eBook-coast-car-sunset-600x340-1.png",
-        "publishedAt": "2026-12-15T14:00:00.000Z",
+        "summary": "Micron Technology, Inc. (Nasdaq: MU) and Apple (Nasdaq: AAPL) today announced a set of strategic agreements that expand their long-standing partnership. At the center of the collaboration is the development of a memory solution to be integrated into Apple's in-house 5G cellular modems.",
+        "image": "https://www.techpowerup.com/img/9hYssCru0Bp7hG6n.jpg",
+        "publishedAt": "2026-12-16T15:23:09.000Z",
         "category": "semiconductors",
-        "categoryConfidence": 1,
-        "categorySignal": 0,
-        "tags": [],
-        "author": "Hanno Wolff, Executive Director - Head of Business Development Automotive,...",
-        "score": 1.05,
-        "site": "https://www.eetimes.com/",
-        "rank": 0.965,
+        "categoryConfidence": 0.78,
+        "categorySignal": 1.95,
+        "tags": [
+          "release"
+        ],
+        "author": "Nomad76",
+        "score": 0.95,
+        "site": "https://www.techpowerup.com",
+        "hnPoints": 189,
+        "rank": 1.487,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.757,
+          "recency": 0.839,
+          "hnPoints": 189,
+          "hn": 0.456,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": -0.008
+        },
+        "section": "semiconductors"
+      },
+      {
+        "id": "28c9f7d03615",
+        "title": "Micron and Apple expand partnership with American-made memory",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+        "source": "Hacker News",
+        "sourceId": "hackernews",
+        "sourceKind": "hackernews",
+        "summary": "189 points and 70 comments on Hacker News. Source: apple.com",
+        "image": "",
+        "publishedAt": "2026-12-16T14:29:14.000Z",
+        "category": "semiconductors",
+        "categoryConfidence": 0.58,
+        "categorySignal": 1.25,
+        "tags": [
+          "hackernews"
+        ],
+        "author": "frizlab",
+        "score": 1.5,
+        "site": "https://news.ycombinator.com",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50920167",
+        "stats": {
+          "points": 189,
+          "comments": 70
+        },
+        "rank": 1.364,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.833,
+          "hnPoints": 189,
+          "hn": 0.456,
+          "presentation": 0,
+          "preprint": 0,
+          "editorial": 0.075
+        },
+        "section": "semiconductors"
+      },
+      {
+        "id": "bd2ffc213f8b",
+        "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+        "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+        "source": "The Verge",
+        "sourceId": "verge",
+        "sourceKind": "rss",
+        "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California.",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-16T14:59:53.000Z",
+        "category": "semiconductors",
+        "categoryConfidence": 0.52,
+        "categorySignal": 2.25,
+        "tags": [
+          "gpu"
+        ],
+        "author": "Stevie Bonifield",
+        "score": 1.15,
+        "site": "https://www.theverge.com",
+        "rank": 1.059,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.836,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.022
+        },
+        "section": "semiconductors"
+      },
+      {
+        "id": "8e2141de91b0",
+        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+        "source": "Ars Technica",
+        "sourceId": "ars",
+        "sourceKind": "rss",
+        "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
+        "publishedAt": "2026-12-16T15:14:56.000Z",
+        "category": "semiconductors",
+        "categoryConfidence": 0.83,
+        "categorySignal": 3,
+        "tags": [
+          "gpu"
+        ],
+        "author": "Joe Leahy",
+        "score": 1.12,
+        "site": "https://arstechnica.com",
+        "rank": 1.056,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.838,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.018
+        },
+        "section": "semiconductors"
+      },
+      {
+        "id": "2c2030c6c2ba",
+        "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
+        "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
+        "source": "Tom's Hardware",
+        "sourceId": "toms",
+        "sourceKind": "rss",
+        "summary": "Police managed to catch the first Nvidia-filled trailer after tracking its run from Ontario. The second trailer, also full of Nvidia hardware, was uncovered later. Two men have been arrested as part of this investigation, and police suggest that more arrests may come.",
+        "image": "https://cdn.mos.cms.futurecdn.net/HouKAb8QnhuQBkZkvQ3NyS-1920-80.jpg",
+        "publishedAt": "2026-12-16T16:03:03.000Z",
+        "category": "semiconductors",
+        "categoryConfidence": 0.73,
+        "categorySignal": 1.25,
+        "tags": [
+          "gpu"
+        ],
+        "author": "Andrew Heinzman",
+        "score": 1.05,
+        "site": "https://www.tomshardware.com/feeds.xml",
+        "rank": 1.05,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.843,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
@@ -1426,156 +1424,164 @@
     ],
     "games": [
       {
-        "id": "2ffc4b1bdd80",
-        "title": "Pragmata Has Just Hit Another Sales Milestone",
-        "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
-        "source": "Nintendo Life",
-        "sourceId": "nintendolife",
-        "sourceKind": "rss",
-        "summary": "Three million sales and counting. Capcom has delivered an outstanding lineup of games in 2026, and one of the many highlights was its new IP Pragmata. Read the full article on nintendolife.com",
-        "image": "https://images.nintendolife.com/2cf45122337e6/large.jpg",
-        "publishedAt": "2026-12-16T03:15:00.000Z",
-        "category": "games",
-        "categoryConfidence": 1,
-        "categorySignal": 2.45,
-        "tags": [],
-        "author": "",
-        "score": 0.9,
-        "site": "https://www.nintendolife.com/feeds/latest",
-        "rank": 1.018,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.833,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.015
-        },
-        "section": "games"
-      },
-      {
-        "id": "f2420828b678",
-        "title": "Stellar Blade Updated To Version 1.0.4, Adds New Graphics Settings, Docked VRR And More",
-        "url": "https://www.nintendolife.com/news/2026/12/stellar-blade-updated-to-version-1-0-4-adds-new-graphics-settings-docked-vrr-and-more",
-        "source": "Nintendo Life",
-        "sourceId": "nintendolife",
-        "sourceKind": "rss",
-        "summary": "Looking good, Eve. We might be at the tail end of 2026, but developers aren't slowing down with updates. To add to a bunch of other patches we've already got this week, Shift Up has now released one for its Switch 2 version of Stellar Blade.",
-        "image": "https://images.nintendolife.com/5dc6609e8794f/large.jpg",
-        "publishedAt": "2026-12-16T02:05:00.000Z",
-        "category": "games",
-        "categoryConfidence": 0.64,
-        "categorySignal": 2.65,
-        "tags": [
-          "release"
-        ],
-        "author": "",
-        "score": 0.9,
-        "site": "https://www.nintendolife.com/feeds/latest",
-        "rank": 1.011,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.826,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.015
-        },
-        "section": "games"
-      },
-      {
-        "id": "94c0d25bfa85",
-        "title": "Monster Jam Mania Looks Like Goofy PS5 Fun",
-        "url": "https://www.pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun",
-        "source": "Push Square",
-        "sourceId": "pushsquare",
-        "sourceKind": "rss",
-        "summary": "Keep on truckin'. Judging by this announcement trailer, Monster Jam Mania is bringing some real early 2000s arcade racing energy to the PS5. This trailer looks like it’s stepped straight out of the PS2 era, and there’s nothing wrong with that. Read the full article on pushsquare.com",
-        "image": "https://images.pushsquare.com/a473fd1451f34/large.jpg",
-        "publishedAt": "2026-12-16T02:00:00.000Z",
-        "category": "games",
-        "categoryConfidence": 0.69,
-        "categorySignal": 5.4,
-        "tags": [],
-        "author": "",
-        "score": 0.9,
-        "site": "https://www.pushsquare.com/feeds/latest",
-        "rank": 1.011,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.826,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.015
-        },
-        "section": "games"
-      },
-      {
-        "id": "66451017162d",
-        "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
-        "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
-        "source": "PC Gamer",
-        "sourceId": "pcgamer",
-        "sourceKind": "rss",
-        "summary": "Look, having Spirit City: Lofi Sessions on in the background all day makes me more productive, I swear.",
-        "image": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-1920-80.jpg",
-        "publishedAt": "2026-12-15T23:32:02.000Z",
-        "category": "games",
-        "categoryConfidence": 1,
-        "categorySignal": 2,
-        "tags": [],
-        "author": "Jody Macgregor",
-        "score": 1,
-        "site": "https://www.pcgamer.com/rss/",
-        "rank": 1.011,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.811,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": 0
-        },
-        "section": "games"
-      },
-      {
-        "id": "d819b5499c87",
-        "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-        "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+        "id": "38532f572ef3",
+        "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+        "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
         "source": "The Verge",
         "sourceId": "verge",
         "sourceKind": "rss",
-        "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "publishedAt": "2026-12-15T19:33:05.000Z",
+        "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old.",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-16T16:00:00.000Z",
         "category": "games",
-        "categoryConfidence": 0.84,
-        "categorySignal": 15.05,
+        "categoryConfidence": 0.51,
+        "categorySignal": 4.25,
+        "tags": [
+          "release",
+          "gaming"
+        ],
+        "author": "Andrew Liszewski",
+        "score": 1.15,
+        "site": "https://www.theverge.com",
+        "rank": 1.065,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.842,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.022
+        },
+        "section": "games"
+      },
+      {
+        "id": "dca3ed58338c",
+        "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+        "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
+        "source": "The Verge",
+        "sourceId": "verge",
+        "sourceKind": "rss",
+        "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s...",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Legend-of-Zelda-Ocarina-Switch2-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "publishedAt": "2026-12-16T15:09:30.000Z",
+        "category": "games",
+        "categoryConfidence": 0.94,
+        "categorySignal": 11.9,
         "tags": [
           "gaming"
         ],
         "author": "Cameron Faulkner",
         "score": 1.15,
         "site": "https://www.theverge.com",
-        "rank": 1.011,
+        "rank": 1.06,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.788,
+          "recency": 0.837,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
           "editorial": 0.022
+        },
+        "section": "games"
+      },
+      {
+        "id": "0c83dd99b9e1",
+        "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+        "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+        "source": "Eurogamer",
+        "sourceId": "eurogamer",
+        "sourceKind": "rss",
+        "summary": "Squadron 42 finally has a release date. This is the star-studded single-player Star Citizen spin-off we've been waiting for, in some form, for more than a decade. The one with all the Hollywood actors in.",
+        "image": "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "publishedAt": "2026-12-16T16:56:40.000Z",
+        "category": "games",
+        "categoryConfidence": 0.56,
+        "categorySignal": 2.7,
+        "tags": [
+          "release"
+        ],
+        "author": "Robert Purchese",
+        "score": 1.02,
+        "site": "https://www.eurogamer.net/feed",
+        "rank": 1.051,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.848,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.003
+        },
+        "section": "games"
+      },
+      {
+        "id": "e64a3f1792c1",
+        "title": "Electronic Arts to become part of Savvy Entertainment",
+        "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+        "source": "GamesIndustry.biz",
+        "sourceId": "gamesindustry",
+        "sourceKind": "rss",
+        "summary": "Saudi Arabia's Public Investment Fund (PIF) has announced that Electronic Arts will be added to Savvy Entertainment's portfolio of companies, alongside the mobile firm Scopely and the esports-focused ESL FaceIt Group.",
+        "image": "https://assetsio.gnwcdn.com/electronic-arts.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "publishedAt": "2026-12-16T16:05:00.000Z",
+        "category": "games",
+        "categoryConfidence": 1,
+        "categorySignal": 9.85,
+        "tags": [
+          "release",
+          "esports"
+        ],
+        "author": "Lewis Packwood",
+        "score": 1.05,
+        "site": "https://www.gamesindustry.biz/feed",
+        "rank": 1.05,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.843,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.008
+        },
+        "section": "games"
+      },
+      {
+        "id": "11df131c074d",
+        "title": "ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck",
+        "url": "https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review",
+        "source": "Tom's Hardware",
+        "sourceId": "toms",
+        "sourceKind": "rss",
+        "summary": "ViewSonic delivers impressive performance for the price of a gaming mouse with its VX2726. It’s a 27-inch IPS panel with FHD resolution, 240 Hz, Adaptive-Sync and HDR10.",
+        "image": "https://cdn.mos.cms.futurecdn.net/eaaWaPwsF34dEi6UkRHVwG-1920-80.jpg",
+        "publishedAt": "2026-12-16T16:00:00.000Z",
+        "category": "games",
+        "categoryConfidence": 0.57,
+        "categorySignal": 4.65,
+        "tags": [
+          "gaming"
+        ],
+        "author": "Christian Eberle",
+        "score": 1.05,
+        "site": "https://www.tomshardware.com/feeds.xml",
+        "rank": 1.05,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.842,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.008
         },
         "section": "games"
       }
@@ -1591,10 +1597,10 @@
         "sourceKind": "github",
         "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "image": "https://avatars.githubusercontent.com/u/76467478?v=4",
-        "publishedAt": "2026-12-16T05:58:07Z",
+        "publishedAt": "2026-12-16T17:12:51Z",
         "createdAt": "2026-04-14T00:51:32Z",
-        "pushedAt": "2026-12-16T05:58:07Z",
-        "updatedAt": "2026-12-16T05:58:01Z",
+        "pushedAt": "2026-12-16T17:12:51Z",
+        "updatedAt": "2026-12-16T17:11:52Z",
         "category": "opensource",
         "tags": [
           "ai",
@@ -1613,25 +1619,25 @@
           "dsh-plugin",
           "html"
         ],
-        "stars": 500861,
-        "forks": 120090,
-        "openIssues": 1006,
+        "stars": 501562,
+        "forks": 120212,
+        "openIssues": 1190,
         "license": "MIT",
         "homepage": "https://rea.tools",
         "isNew": false,
-        "ageDays": 246,
+        "ageDays": 247,
         "score": 1.24,
         "site": "https://github.com",
         "stats": {
-          "stars": 500861,
-          "forks": 120090
+          "stars": 501562,
+          "forks": 120212
         },
-        "starsGained": 6244,
+        "starsGained": 6945,
         "starsGainedMeasured": true,
         "historyDays": 15,
         "rank": 3.13,
         "rankParts": {
-          "starsGained": 6244,
+          "starsGained": 6945,
           "growth": 1.5,
           "total": 0.95,
           "active": 0.25,
@@ -1649,19 +1655,19 @@
         "sourceKind": "github",
         "summary": "Skills for Real Engineers. Straight from my .agents directory.",
         "image": "https://avatars.githubusercontent.com/u/28293365?v=4",
-        "publishedAt": "2026-12-15T13:20:28Z",
+        "publishedAt": "2026-12-16T08:07:36Z",
         "createdAt": "2026-02-03T11:15:53Z",
-        "pushedAt": "2026-12-15T13:20:28Z",
-        "updatedAt": "2026-12-16T05:56:47Z",
+        "pushedAt": "2026-12-16T08:07:36Z",
+        "updatedAt": "2026-12-16T17:10:58Z",
         "category": "opensource",
         "tags": [
           "active-popular"
         ],
         "language": "Shell",
         "topics": [],
-        "stars": 348581,
-        "forks": 29607,
-        "openIssues": 229,
+        "stars": 349318,
+        "forks": 29673,
+        "openIssues": 226,
         "license": "MIT",
         "homepage": "https://aihero.dev/skills",
         "isNew": false,
@@ -1669,70 +1675,73 @@
         "score": 1.21,
         "site": "https://github.com",
         "stats": {
-          "stars": 348581,
-          "forks": 29607
+          "stars": 349318,
+          "forks": 29673
         },
-        "starsGained": 5008,
+        "starsGained": 5745,
         "starsGainedMeasured": true,
         "historyDays": 15,
-        "rank": 3.095,
+        "rank": 3.1,
         "rankParts": {
-          "starsGained": 5008,
+          "starsGained": 5745,
           "growth": 1.5,
           "total": 0.924,
-          "active": 0.238,
+          "active": 0.243,
           "isNew": 0
         },
         "section": "opensource"
       },
       {
-        "id": "0389461b8a2d",
-        "fullName": "stablyai/orca",
-        "title": "stablyai/orca",
-        "url": "https://github.com/stablyai/orca",
+        "id": "ae678b38d02f",
+        "fullName": "NousResearch/hermes-agent",
+        "title": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
         "source": "GitHub",
         "sourceId": "github",
         "sourceKind": "github",
-        "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "image": "https://avatars.githubusercontent.com/u/127256420?v=4",
-        "publishedAt": "2026-12-16T05:55:15Z",
-        "createdAt": "2026-03-17T03:28:57Z",
-        "pushedAt": "2026-12-16T05:55:15Z",
-        "updatedAt": "2026-12-16T05:57:49Z",
+        "summary": "The agent that grows with you",
+        "image": "https://avatars.githubusercontent.com/u/134168893?v=4",
+        "publishedAt": "2026-12-16T17:14:54Z",
+        "createdAt": "2025-07-22T22:22:28Z",
+        "pushedAt": "2026-12-16T17:14:54Z",
+        "updatedAt": "2026-12-16T17:14:28Z",
         "category": "opensource",
-        "tags": [],
-        "language": "TypeScript",
-        "topics": [
-          "agent-ide",
-          "ai-agents",
-          "automation",
-          "bot",
-          "claude-code",
-          "codex",
-          "ghostty",
-          "grok-bot"
+        "tags": [
+          "ai",
+          "active-popular"
         ],
-        "stars": 186772,
-        "forks": 12020,
-        "openIssues": 13589,
-        "license": "MIT",
-        "homepage": "https://orca.dev",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex"
+        ],
+        "stars": 273460,
+        "forks": 62678,
+        "openIssues": 56660,
+        "license": "NOASSERTION",
+        "homepage": "https://hermesagent.com",
         "isNew": false,
-        "ageDays": 274,
-        "score": 1.15,
+        "ageDays": 512,
+        "score": 1.19,
         "site": "https://github.com",
         "stats": {
-          "stars": 186772,
-          "forks": 12020
+          "stars": 273460,
+          "forks": 62678
         },
-        "starsGained": 17574,
+        "starsGained": 3825,
         "starsGainedMeasured": true,
-        "historyDays": 13,
-        "rank": 3.066,
+        "historyDays": 15,
+        "rank": 3.081,
         "rankParts": {
-          "starsGained": 17574,
-          "growth": 1.5,
-          "total": 0.879,
+          "starsGained": 3825,
+          "growth": 1.493,
+          "total": 0.906,
           "active": 0.25,
           "isNew": 0
         },
@@ -1751,7 +1760,7 @@
         "publishedAt": "2026-12-16T02:51:03Z",
         "createdAt": "2026-01-18T00:51:51Z",
         "pushedAt": "2026-12-16T02:51:03Z",
-        "updatedAt": "2026-12-16T05:57:38Z",
+        "updatedAt": "2026-12-16T17:13:44Z",
         "category": "opensource",
         "tags": [
           "active-popular"
@@ -1767,90 +1776,156 @@
           "mcp",
           "productivity"
         ],
-        "stars": 323601,
-        "forks": 47325,
-        "openIssues": 284,
+        "stars": 323836,
+        "forks": 47371,
+        "openIssues": 285,
         "license": "MIT",
         "homepage": "https://ecc.tools",
         "isNew": false,
-        "ageDays": 332,
+        "ageDays": 333,
         "score": 1.2,
         "site": "https://github.com",
         "stats": {
-          "stars": 323601,
-          "forks": 47325
+          "stars": 323836,
+          "forks": 47371
         },
-        "starsGained": 3440,
+        "starsGained": 3675,
         "starsGainedMeasured": true,
         "historyDays": 15,
-        "rank": 3.064,
+        "rank": 3.072,
         "rankParts": {
-          "starsGained": 3440,
-          "growth": 1.474,
+          "starsGained": 3675,
+          "growth": 1.486,
           "total": 0.918,
-          "active": 0.248,
+          "active": 0.24,
           "isNew": 0
         },
         "section": "opensource"
       },
       {
-        "id": "ae678b38d02f",
-        "fullName": "NousResearch/hermes-agent",
-        "title": "NousResearch/hermes-agent",
-        "url": "https://github.com/NousResearch/hermes-agent",
+        "id": "374b166634d6",
+        "fullName": "obra/superpowers",
+        "title": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
         "source": "GitHub",
         "sourceId": "github",
         "sourceKind": "github",
-        "summary": "The agent that grows with you",
-        "image": "https://avatars.githubusercontent.com/u/134168893?v=4",
-        "publishedAt": "2026-12-16T05:58:08Z",
-        "createdAt": "2025-07-22T22:22:28Z",
-        "pushedAt": "2026-12-16T05:58:08Z",
-        "updatedAt": "2026-12-16T05:56:35Z",
+        "summary": "An agentic skills framework & software development methodology that works.",
+        "image": "https://avatars.githubusercontent.com/u/45416?v=4",
+        "publishedAt": "2026-12-15T23:21:03Z",
+        "createdAt": "2025-10-09T19:45:18Z",
+        "pushedAt": "2026-12-15T23:21:03Z",
+        "updatedAt": "2026-12-16T17:11:50Z",
         "category": "opensource",
         "tags": [
           "ai",
           "active-popular"
         ],
-        "language": "Python",
+        "language": "Shell",
         "topics": [
           "ai",
-          "ai-agent",
-          "ai-agents",
-          "anthropic",
-          "chatgpt",
-          "claude",
-          "claude-code",
-          "codex"
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
         ],
-        "stars": 273160,
-        "forks": 62591,
-        "openIssues": 56518,
-        "license": "NOASSERTION",
-        "homepage": "https://hermesagent.com",
+        "stars": 339077,
+        "forks": 30252,
+        "openIssues": 244,
+        "license": "MIT",
+        "homepage": "",
         "isNew": false,
-        "ageDays": 511,
-        "score": 1.19,
+        "ageDays": 433,
+        "score": 1.21,
         "site": "https://github.com",
         "stats": {
-          "stars": 273160,
-          "forks": 62591
+          "stars": 339077,
+          "forks": 30252
         },
-        "starsGained": 3525,
+        "starsGained": 3638,
         "starsGainedMeasured": true,
-        "historyDays": 15,
-        "rank": 3.061,
+        "historyDays": 13,
+        "rank": 3.07,
         "rankParts": {
-          "starsGained": 3525,
-          "growth": 1.478,
-          "total": 0.906,
-          "active": 0.25,
+          "starsGained": 3638,
+          "growth": 1.484,
+          "total": 0.922,
+          "active": 0.237,
           "isNew": 0
         },
         "section": "opensource"
       }
     ],
     "videos": [
+      {
+        "id": "1fd00fca75ee",
+        "videoId": "WsdgTvE8N4A",
+        "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+        "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+        "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+        "source": "Two Minute Papers",
+        "sourceId": "two-minute-papers",
+        "sourceKind": "youtube",
+        "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources:...",
+        "image": "https://i.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+        "publishedAt": "2026-12-16T10:26:22.000Z",
+        "category": "videos",
+        "topics": [
+          "ai"
+        ],
+        "tags": [
+          "video",
+          "ai"
+        ],
+        "views": 117900,
+        "embedUrl": "https://www.youtube-nocookie.com/embed/WsdgTvE8N4A",
+        "channelUrl": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "weight": 1.05,
+        "ageDays": 0.3,
+        "videoScore": 0.889,
+        "rank": 0.889,
+        "rankParts": {
+          "videoScore": 0.889,
+          "views": 117900
+        },
+        "section": "videos"
+      },
+      {
+        "id": "05d60d2f457d",
+        "videoId": "s74HmD5gonE",
+        "channelId": "UC1LpsuAUaKoMzzJSEt5WImw",
+        "title": "Why Airlines Don’t Make Airplanes",
+        "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
+        "source": "Asianometry",
+        "sourceId": "asianometry",
+        "sourceKind": "youtube",
+        "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus):...",
+        "image": "https://i.ytimg.com/vi/s74HmD5gonE/hqdefault.jpg",
+        "publishedAt": "2026-12-13T23:00:10.000Z",
+        "category": "videos",
+        "topics": [
+          "semiconductors"
+        ],
+        "tags": [
+          "video",
+          "semiconductors"
+        ],
+        "views": 103557,
+        "embedUrl": "https://www.youtube-nocookie.com/embed/s74HmD5gonE",
+        "channelUrl": "https://www.youtube.com/channel/UC1LpsuAUaKoMzzJSEt5WImw",
+        "weight": 1.2,
+        "ageDays": 2.8,
+        "videoScore": 0.877,
+        "rank": 0.877,
+        "rankParts": {
+          "videoScore": 0.877,
+          "views": 103557
+        },
+        "section": "videos"
+      },
       {
         "id": "adee5faee429",
         "videoId": "b-MVZQAdhwE",
@@ -1873,16 +1948,16 @@
           "devices",
           "hardware"
         ],
-        "views": 1127000,
+        "views": 1563753,
         "embedUrl": "https://www.youtube-nocookie.com/embed/b-MVZQAdhwE",
         "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
         "weight": 1,
-        "ageDays": 0.5,
-        "videoScore": 0.882,
-        "rank": 0.882,
+        "ageDays": 1,
+        "videoScore": 0.865,
+        "rank": 0.865,
         "rankParts": {
-          "videoScore": 0.882,
-          "views": 1127000
+          "videoScore": 0.865,
+          "views": 1563753
         },
         "section": "videos"
       },
@@ -1906,119 +1981,49 @@
           "video",
           "ai"
         ],
-        "views": 176885,
+        "views": 203943,
         "embedUrl": "https://www.youtube-nocookie.com/embed/OvlxQGTuwow",
         "channelUrl": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
         "weight": 1.05,
-        "ageDays": 0.7,
-        "videoScore": 0.875,
-        "rank": 0.875,
+        "ageDays": 1.2,
+        "videoScore": 0.854,
+        "rank": 0.854,
         "rankParts": {
-          "videoScore": 0.875,
-          "views": 176885
+          "videoScore": 0.854,
+          "views": 203943
         },
         "section": "videos"
       },
       {
-        "id": "73714d1d6172",
-        "videoId": "ERxntvNp4Kc",
-        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
-        "title": "I Cancelled Every Cloud Subscription",
-        "url": "https://www.youtube.com/watch?v=ERxntvNp4Kc",
-        "source": "Linus Tech Tips",
-        "sourceId": "linus-tech-tips",
+        "id": "bc3049f1c079",
+        "videoId": "kQf7sUyjQ_o",
+        "channelId": "UCsBjURrPoezykLs9EqgamOA",
+        "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+        "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+        "source": "Fireship",
+        "sourceId": "fireship",
         "sourceKind": "youtube",
-        "summary": "🌎 Get an exclusive 15% discount on Saily data plans! Use the code LTT at checkout. Download the Saily app or go to: https://saily.com/ltt ⛵ With his precious data backed up securely on a temporary...",
-        "image": "https://i.ytimg.com/vi/ERxntvNp4Kc/hqdefault.jpg",
-        "publishedAt": "2026-12-14T18:49:22.000Z",
+        "summary": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp OpenAI just dropped GPT-6.3 Astra 24...",
+        "image": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hqdefault.jpg",
+        "publishedAt": "2026-12-14T17:44:23.000Z",
         "category": "videos",
         "topics": [
-          "devices",
-          "hardware"
+          "dev"
         ],
         "tags": [
           "video",
-          "devices",
-          "hardware"
+          "dev"
         ],
-        "views": 1023531,
-        "embedUrl": "https://www.youtube-nocookie.com/embed/ERxntvNp4Kc",
-        "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
+        "views": 1886522,
+        "embedUrl": "https://www.youtube-nocookie.com/embed/kQf7sUyjQ_o",
+        "channelUrl": "https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA",
         "weight": 1,
-        "ageDays": 1.5,
-        "videoScore": 0.834,
-        "rank": 0.834,
+        "ageDays": 2,
+        "videoScore": 0.824,
+        "rank": 0.824,
         "rankParts": {
-          "videoScore": 0.834,
-          "views": 1023531
-        },
-        "section": "videos"
-      },
-      {
-        "id": "c7c12e5ba020",
-        "videoId": "pcAHBLaR3jY",
-        "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
-        "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-        "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-        "source": "Two Minute Papers",
-        "sourceId": "two-minute-papers",
-        "sourceKind": "youtube",
-        "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper:...",
-        "image": "https://i.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
-        "publishedAt": "2026-12-14T08:23:10.000Z",
-        "category": "videos",
-        "topics": [
-          "ai"
-        ],
-        "tags": [
-          "video",
-          "ai"
-        ],
-        "views": 198832,
-        "embedUrl": "https://www.youtube-nocookie.com/embed/pcAHBLaR3jY",
-        "channelUrl": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
-        "weight": 1.05,
-        "ageDays": 1.9,
-        "videoScore": 0.82,
-        "rank": 0.82,
-        "rankParts": {
-          "videoScore": 0.82,
-          "views": 198832
-        },
-        "section": "videos"
-      },
-      {
-        "id": "7c75abe8300f",
-        "videoId": "2Dnj9Dw-lX0",
-        "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
-        "title": "Costco Knows Something I Don't",
-        "url": "https://www.youtube.com/watch?v=2Dnj9Dw-lX0",
-        "source": "Linus Tech Tips",
-        "sourceId": "linus-tech-tips",
-        "sourceKind": "youtube",
-        "summary": "Click this link https://boot.dev/?promo=LTT to get 25% off your first payment for Boot.dev’s devops courses. Thank you Boot.Dev for Sponsoring! Costco is home to all SORTS of products, and if it's...",
-        "image": "https://i.ytimg.com/vi/2Dnj9Dw-lX0/hqdefault.jpg",
-        "publishedAt": "2026-12-13T17:00:15.000Z",
-        "category": "videos",
-        "topics": [
-          "devices",
-          "hardware"
-        ],
-        "tags": [
-          "video",
-          "devices",
-          "hardware"
-        ],
-        "views": 2549790,
-        "embedUrl": "https://www.youtube-nocookie.com/embed/2Dnj9Dw-lX0",
-        "channelUrl": "https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw",
-        "weight": 1,
-        "ageDays": 2.5,
-        "videoScore": 0.806,
-        "rank": 0.806,
-        "rankParts": {
-          "videoScore": 0.806,
-          "views": 2549790
+          "videoScore": 0.824,
+          "views": 1886522
         },
         "section": "videos"
       }
@@ -2031,7 +2036,7 @@
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "1988 points and 1028 comments on Hacker News. Source: github.com",
+        "summary": "2434 points and 1215 comments on Hacker News. Source: github.com",
         "image": "",
         "publishedAt": "2026-12-15T16:03:32.000Z",
         "category": "dev",
@@ -2046,16 +2051,16 @@
         "site": "https://news.ycombinator.com",
         "discussionUrl": "https://news.ycombinator.com/item?id=50906571",
         "stats": {
-          "points": 1988,
-          "comments": 1028
+          "points": 2434,
+          "comments": 1215
         },
-        "rank": 1.584,
+        "rank": 1.541,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.769,
-          "hnPoints": 1988,
-          "hn": 0.66,
+          "recency": 0.709,
+          "hnPoints": 2434,
+          "hn": 0.677,
           "presentation": 0.08,
           "preprint": 0,
           "editorial": 0.075
@@ -2063,132 +2068,154 @@
         "section": "dev"
       },
       {
-        "id": "911f6460e9d9",
-        "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-        "url": "https://github.com/cleett/amda",
+        "id": "86fb9d7d6052",
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "url": "https://arxiv.org/abs/2612.23815",
         "source": "Hacker News",
         "sourceId": "hackernews",
         "sourceKind": "hackernews",
-        "summary": "142 points and 34 comments on Hacker News. Source: github.com",
+        "summary": "128 points and 43 comments on Hacker News. Source: arxiv.org",
         "image": "",
-        "publishedAt": "2026-12-15T15:21:50.000Z",
+        "publishedAt": "2026-12-16T14:01:47.000Z",
         "category": "dev",
-        "categoryConfidence": 0.48,
+        "categoryConfidence": 0.84,
         "categorySignal": 3,
         "tags": [
           "hackernews",
-          "rust"
+          "research"
         ],
-        "author": "cleett",
+        "author": "mfrw",
         "score": 1.5,
         "site": "https://news.ycombinator.com",
-        "discussionUrl": "https://news.ycombinator.com/item?id=50906026",
+        "discussionUrl": "https://news.ycombinator.com/item?id=50919789",
         "stats": {
-          "points": 142,
-          "comments": 34
+          "points": 128,
+          "comments": 43
         },
-        "rank": 1.351,
+        "rank": 1.328,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.765,
-          "hnPoints": 142,
-          "hn": 0.431,
-          "presentation": 0.08,
+          "recency": 0.83,
+          "hnPoints": 128,
+          "hn": 0.422,
+          "presentation": 0,
           "preprint": 0,
           "editorial": 0.075
         },
         "section": "dev"
       },
       {
-        "id": "8865ae55b182",
-        "title": "You can now doodle your way through Apple’s SF Symbols library",
-        "url": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library/",
-        "source": "9to5Mac",
-        "sourceId": "9to5mac",
-        "sourceKind": "rss",
-        "summary": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search the library. more…",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sf-symbols-doodle.jpg?quality=82&#038;strip=all&#038;w=1600",
-        "publishedAt": "2026-12-15T20:58:28.000Z",
-        "category": "dev",
-        "categoryConfidence": 0.85,
-        "categorySignal": 3.4,
-        "tags": [],
-        "author": "Marcus Mendes",
-        "score": 0.9,
-        "site": "https://9to5mac.com/",
-        "rank": 0.982,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.797,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.015
-        },
-        "section": "dev"
-      },
-      {
-        "id": "d12f63ded0b5",
-        "title": "Apple releases beta 1 for iPadOS 27.4, watchOS 27.4, more",
-        "url": "https://9to5mac.com/2026/12/15/apple-releases-beta-1-for-ipados-27-4-watchos-27-4-more/",
-        "source": "9to5Mac",
-        "sourceId": "9to5mac",
-        "sourceKind": "rss",
-        "summary": "Apple has a new wave of beta software updates rolling out now, including iPadOS 27.4, watchOS 27.4, and more. more…",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPadOS-27.4-b1.jpg?quality=82&#038;strip=all&#038;w=1600",
-        "publishedAt": "2026-12-15T18:10:42.000Z",
-        "category": "dev",
-        "categoryConfidence": 0.73,
-        "categorySignal": 1.25,
-        "tags": [],
-        "author": "Ryan Christoffel",
-        "score": 0.9,
-        "site": "https://9to5mac.com/",
-        "rank": 0.966,
-        "rankParts": {
-          "coverage": 1,
-          "coverageScore": 0,
-          "recency": 0.781,
-          "hnPoints": 0,
-          "hn": 0,
-          "presentation": 0.2,
-          "preprint": 0,
-          "editorial": -0.015
-        },
-        "section": "dev"
-      },
-      {
-        "id": "bfd2e0b421fa",
-        "title": "(PR) Huion Officially Released Its Kamvas 12 (Gen 3) Pen Display",
-        "url": "https://www.techpowerup.com/355839/huion-officially-released-its-kamvas-12-gen-3-pen-display",
+        "id": "c074c832c8f2",
+        "title": "(PR) Squadron 42 Sets Course for June 30, 2027 Release",
+        "url": "https://www.techpowerup.com/355877/squadron-42-sets-course-for-june-30-2027-release",
         "source": "TechPowerUp",
         "sourceId": "techpowerup",
         "sourceKind": "rss",
-        "summary": "Today, Huion officially released its Kamvas 12 (Gen 3) pen display across all platforms. For art lovers, art students, and traditional artists looking to move into digital drawing, this is the perfect go-to option. It brings an intuitive creative experience without a steep learning curve.",
-        "image": "https://www.techpowerup.com/img/mjiCcgwggmevrqyS.jpg",
-        "publishedAt": "2026-12-15T16:43:20.000Z",
+        "summary": "Cloud Imperium Games has announced that Squadron 42, the highly anticipated, cinematic single-player sci-fi adventure set in the expansive Star Citizen universe, will launch worldwide on June 30, 2027. Fans can wishlist the game on Steam here.",
+        "image": "https://www.techpowerup.com/img/YvuisiwJIsa2lJtk.jpg",
+        "publishedAt": "2026-12-16T16:31:35.000Z",
         "category": "dev",
-        "categoryConfidence": 0.78,
-        "categorySignal": 1.95,
+        "categoryConfidence": 0.45,
+        "categorySignal": 1.25,
         "tags": [
-          "release"
+          "release",
+          "datacenter"
         ],
-        "author": "Nomad76",
+        "author": "TheLostSwede",
         "score": 0.95,
         "site": "https://www.techpowerup.com",
-        "rank": 0.965,
+        "rank": 1.038,
         "rankParts": {
           "coverage": 1,
           "coverageScore": 0,
-          "recency": 0.772,
+          "recency": 0.846,
           "hnPoints": 0,
           "hn": 0,
           "presentation": 0.2,
           "preprint": 0,
           "editorial": -0.008
+        },
+        "section": "dev"
+      },
+      {
+        "id": "4775864a40dc",
+        "title": "A multicloud control tower for AI agents: Backstage, AGNTCY and auto-discovery",
+        "url": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn",
+        "source": "dev.to",
+        "sourceId": "devto",
+        "sourceKind": "devto",
+        "summary": "AI agents appear in many places at once. We find them from the root of each cloud, publish them to a federated AGNTCY directory, and govern them from Backstage with Git as the desired state: four planes, one control tower, across Google Cloud and Azure.",
+        "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnfy9bw4uds4jl24bzb7c.png",
+        "publishedAt": "2026-12-16T12:59:43Z",
+        "category": "dev",
+        "categoryConfidence": 0.78,
+        "categorySignal": 1.95,
+        "tags": [
+          "googlecloud",
+          "azure",
+          "ai",
+          "architecture",
+          "datacenter"
+        ],
+        "author": "Miguel Moreno",
+        "readingTime": 15,
+        "score": 1.0298635410079375,
+        "site": "https://dev.to",
+        "stats": {
+          "reactions": 11,
+          "comments": 1
+        },
+        "rank": 1.029,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.824,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.004
+        },
+        "section": "dev"
+      },
+      {
+        "id": "4f7087f5ec76",
+        "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+        "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6",
+        "source": "dev.to",
+        "sourceId": "devto",
+        "sourceKind": "devto",
+        "summary": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
+        "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F79ch97ccupw7jb4gax53.png",
+        "publishedAt": "2026-12-16T06:52:14Z",
+        "category": "dev",
+        "categoryConfidence": 0.78,
+        "categorySignal": 1.95,
+        "tags": [
+          "ai",
+          "gemini",
+          "antigravity",
+          "science"
+        ],
+        "author": "Tanaike",
+        "readingTime": 78,
+        "score": 1.0356572253844727,
+        "site": "https://dev.to",
+        "stats": {
+          "reactions": 12,
+          "comments": 1
+        },
+        "rank": 0.994,
+        "rankParts": {
+          "coverage": 1,
+          "coverageScore": 0,
+          "recency": 0.789,
+          "hnPoints": 0,
+          "hn": 0,
+          "presentation": 0.2,
+          "preprint": 0,
+          "editorial": 0.005
         },
         "section": "dev"
       }
@@ -2203,9 +2230,9 @@
         "sourceKind": "course",
         "summary": "The shell, editors, version control, debugging and profiling - the practical skills CS degrees skip.",
         "image": "",
-        "publishedAt": "2026-12-15T12:01:12.947Z",
+        "publishedAt": "2026-12-16T05:58:13.396Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-15T12:01:12.947Z",
+        "lastCheckedAt": "2026-12-16T05:58:13.396Z",
         "category": "courses",
         "tags": [
           "cs",
@@ -2236,47 +2263,6 @@
         "section": "courses"
       },
       {
-        "id": "google-ml-crash-course",
-        "title": "Machine Learning Crash Course",
-        "url": "https://developers.google.com/machine-learning/crash-course",
-        "source": "Google",
-        "sourceId": "courses",
-        "sourceKind": "course",
-        "summary": "Google's fast-paced introduction with interactive Colab exercises, covering regression through neural networks.",
-        "image": "",
-        "publishedAt": "2026-12-15T12:01:12.007Z",
-        "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-15T12:01:12.007Z",
-        "category": "courses",
-        "tags": [
-          "ml",
-          "ai"
-        ],
-        "topics": [
-          "ml",
-          "ai"
-        ],
-        "level": "beginner",
-        "provider": "Google",
-        "durationHours": 15,
-        "certificate": false,
-        "free": true,
-        "featured": true,
-        "auditNote": "",
-        "linkOk": true,
-        "linkStatus": 200,
-        "score": 1,
-        "site": "https://developers.google.com",
-        "rank": 2.4,
-        "rankParts": {
-          "featured": 1,
-          "linkOk": 0.1,
-          "level": "beginner",
-          "levelBonus": 0.25
-        },
-        "section": "courses"
-      },
-      {
         "id": "cs50x",
         "title": "CS50x: Introduction to Computer Science",
         "url": "https://cs50.harvard.edu/x/",
@@ -2285,9 +2271,9 @@
         "sourceKind": "course",
         "summary": "Harvard's flagship introduction to programming and computer science, covering C, Python, SQL and web.",
         "image": "",
-        "publishedAt": "2026-12-15T12:01:11.945Z",
+        "publishedAt": "2026-12-16T05:58:11.979Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-15T12:01:11.945Z",
+        "lastCheckedAt": "2026-12-16T05:58:11.979Z",
         "category": "courses",
         "tags": [
           "cs",
@@ -2322,6 +2308,47 @@
         "section": "courses"
       },
       {
+        "id": "google-ml-crash-course",
+        "title": "Machine Learning Crash Course",
+        "url": "https://developers.google.com/machine-learning/crash-course",
+        "source": "Google",
+        "sourceId": "courses",
+        "sourceKind": "course",
+        "summary": "Google's fast-paced introduction with interactive Colab exercises, covering regression through neural networks.",
+        "image": "",
+        "publishedAt": "2026-12-16T05:58:11.765Z",
+        "addedAt": "2026-01-01T00:00:00.000Z",
+        "lastCheckedAt": "2026-12-16T05:58:11.765Z",
+        "category": "courses",
+        "tags": [
+          "ml",
+          "ai"
+        ],
+        "topics": [
+          "ml",
+          "ai"
+        ],
+        "level": "beginner",
+        "provider": "Google",
+        "durationHours": 15,
+        "certificate": false,
+        "free": true,
+        "featured": true,
+        "auditNote": "",
+        "linkOk": true,
+        "linkStatus": 200,
+        "score": 1,
+        "site": "https://developers.google.com",
+        "rank": 2.4,
+        "rankParts": {
+          "featured": 1,
+          "linkOk": 0.1,
+          "level": "beginner",
+          "levelBonus": 0.25
+        },
+        "section": "courses"
+      },
+      {
         "id": "microsoft-ai-for-beginners",
         "title": "AI for Beginners",
         "url": "https://microsoft.github.io/AI-For-Beginners/",
@@ -2330,9 +2357,9 @@
         "sourceKind": "course",
         "summary": "A 12-week, 24-lesson curriculum on GitHub covering symbolic AI through neural networks and ethics.",
         "image": "",
-        "publishedAt": "2026-12-15T12:01:11.786Z",
+        "publishedAt": "2026-12-16T05:58:11.583Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-15T12:01:11.786Z",
+        "lastCheckedAt": "2026-12-16T05:58:11.583Z",
         "category": "courses",
         "tags": [
           "ai",
@@ -2371,9 +2398,9 @@
         "sourceKind": "course",
         "summary": "Build a working computer, from NAND gates to an assembler, OS and a running game. Free course material.",
         "image": "",
-        "publishedAt": "2026-12-15T12:01:13.017Z",
+        "publishedAt": "2026-12-16T05:58:13.220Z",
         "addedAt": "2026-01-01T00:00:00.000Z",
-        "lastCheckedAt": "2026-12-15T12:01:13.017Z",
+        "lastCheckedAt": "2026-12-16T05:58:13.220Z",
         "category": "courses",
         "tags": [
           "cs",
@@ -2407,12 +2434,12 @@
   },
   "counts": {
     "devices": 110,
-    "semiconductors": 62,
+    "semiconductors": 72,
     "news": 140,
     "games": 90,
     "opensource": 150,
-    "videos": 43,
-    "dev": 61,
+    "videos": 76,
+    "dev": 59,
     "courses": 49
   }
 }

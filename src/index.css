@@ -20,13 +20,26 @@ html {
   scroll-padding-top: 5.5rem;
 }
 
+/* One quiet ground per theme: near-black in dark, warm paper in light. */
 body {
-  @apply bg-slate-950 text-slate-100 antialiased;
+  background-color: #080a0d;
+  @apply text-slate-100 antialiased;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
 html.light body {
-  @apply bg-slate-50 text-slate-900;
+  background-color: #fafaf9;
+  @apply text-slate-900;
+}
+
+::selection {
+  background-color: rgba(34, 211, 238, 0.28);
+}
+
+/* Page headings balance; card titles keep their natural clamp. */
+h1,
+h2 {
+  text-wrap: balance;
 }
 
 /* Thin, theme-aware scrollbars */

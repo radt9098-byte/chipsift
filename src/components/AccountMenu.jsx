@@ -39,7 +39,7 @@ export function AccountMenu({ auth, onOpenSaved, savedCount }) {
     return (
       <Link
         to="/login"
-        className="flex h-9 items-center gap-1.5 rounded-full border border-slate-200 bg-white/70 px-3 text-[13px] font-medium text-slate-600 transition hover:border-slate-300 hover:text-slate-900 dark:border-white/10 dark:bg-white/5 dark:text-slate-300 dark:hover:border-white/20 dark:hover:text-white"
+        className="flex h-9 items-center gap-1.5 rounded-full px-2.5 text-[13px] font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/[0.06] dark:hover:text-white"
       >
         <Icon name="user" className="h-4 w-4" />
         <span className="hidden sm:inline">Sign in</span>

@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { useHome } from "../hooks/useData.js";
 import { useChrome } from "../lib/chrome.js";
 import { useSeo } from "../lib/seo.js";
-import { HOME_ORDER, SECTION_BY_ID, SECTIONS, routeFor, accentFor } from "../lib/sections.js";
+import { HOME_ORDER, SECTION_BY_ID, SECTIONS, routeFor } from "../lib/sections.js";
 import { Hero } from "../components/Hero.jsx";
 import { SectionPreview } from "../components/SectionPreview.jsx";
 import { Spinner, EmptyState } from "../components/ui.jsx";
@@ -88,43 +88,37 @@ export function HomePage() {
   );
 }
 
-/** A plain list of every section, so the homepage has an obvious map. */
+/** A plain index of every section, so the homepage has an obvious map. */
 function SectionIndex({ counts }) {
   return (
-    <section className="mt-14 rounded-2xl border border-slate-200 bg-white/60 p-5 dark:border-white/10 dark:bg-white/[0.02] sm:p-6">
-      <h2 className="font-display text-[15px] font-bold text-slate-900 dark:text-white">All sections</h2>
-      <p className="mt-0.5 text-[12px] text-slate-500 dark:text-slate-400">
-        The homepage shows a short preview. Each section page has the full list with search, filters and sorting.
-      </p>
-      <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
-        {SECTIONS.map((section) => {
-          const accent = accentFor(section.id);
-          return (
-            <Link
-              key={section.id}
-              to={routeFor(section.id)}
-              className={`group flex items-center gap-2.5 rounded-xl border border-slate-200 bg-white px-3 py-2.5 transition hover:-translate-y-0.5 hover:shadow-card dark:border-white/10 dark:bg-slate-900/50 ${accent.border}`}
-            >
-              <span className={`h-2 w-2 shrink-0 rounded-full ${accent.dot}`} />
+    <section className="mt-16 border-t border-slate-200 pt-8 dark:border-white/[0.08] sm:mt-20">
+      <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
+        <h2 className="font-display text-[22px] font-bold tracking-[-0.02em] text-slate-900 dark:text-white sm:text-[26px]">
+          All sections
+        </h2>
+        <p className="max-w-md text-[13px] leading-relaxed text-slate-500 dark:text-slate-400">
+          The homepage shows a short preview. Each section page has the full list with search, filters and sorting.
+        </p>
+      </div>
+      <ul className="mt-6 grid grid-cols-1 gap-x-10 sm:grid-cols-2">
+        {SECTIONS.map((section) => (
+          <li key={section.id} className="border-t border-slate-200/80 dark:border-white/[0.07]">
+            <Link to={routeFor(section.id)} className="group flex items-baseline gap-3 py-3.5">
               <span className="min-w-0 flex-1">
-                <span className="block truncate text-[12.5px] font-semibold text-slate-800 dark:text-slate-100">
+                <span className="block text-[15px] font-semibold text-slate-900 underline-offset-4 group-hover:underline dark:text-slate-100">
                   {section.label}
                 </span>
-                <span className="block truncate text-[11px] text-slate-500 dark:text-slate-400">
+                <span className="mt-0.5 block truncate text-[12.5px] text-slate-500 dark:text-slate-400">
                   {section.blurb}
                 </span>
               </span>
-              <span className="shrink-0 text-[11px] font-semibold text-slate-400">
+              <span className="shrink-0 text-[12px] font-medium tabular-nums text-slate-400 dark:text-slate-500">
                 {counts?.[section.id] || 0}
               </span>
-              <Icon
-                name="chevron-right"
-                className="h-3.5 w-3.5 shrink-0 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-slate-500 dark:text-slate-600"
-              />
             </Link>
-          );
-        })}
-      </div>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

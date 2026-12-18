@@ -1,43 +1,46 @@
 ﻿import { Link } from "react-router-dom";
 
 import { accentFor, routeFor } from "../lib/sections.js";
-import { ItemCard, itemGridClass } from "./ItemCard.jsx";
+import { ItemCard } from "./ItemCard.jsx";
 import { Icon } from "./Icon.jsx";
 
 /**
  * A short homepage preview of one section.
  *
- * The point is a taste, not the archive: five top-ranked items and one clear
- * way into the section page. The full list, search and filters live there.
+ * The point is a taste, not the archive: a handful of top-ranked items and one
+ * clear way into the section page. The count is chosen so the grid always
+ * fills its rows - four cards for the story and video desks, three for repos
+ * and courses - never an orphan card beside empty columns.
  */
 export function SectionPreview({ section, items, total, isSaved, onToggleSaved }) {
   const accent = accentFor(section.id);
   const href = routeFor(section.id);
-  const shown = items || [];
+  const isThreeUp = section.id === "opensource" || section.id === "courses";
+  const limit = isThreeUp ? 3 : 4;
+  const shown = (items || []).slice(0, limit);
   const remaining = Math.max(0, (total || shown.length) - shown.length);
 
   return (
     <section aria-labelledby={`${section.id}-heading`} className="scroll-mt-24">
-      <div className="mb-3.5 flex items-end justify-between gap-3">
+      <div className="mb-5 flex items-end justify-between gap-4 border-b border-slate-200 pb-3 dark:border-white/[0.08]">
         <div className="min-w-0">
           <h2
             id={`${section.id}-heading`}
-            className="flex items-center gap-2 font-display text-[19px] font-bold tracking-tight text-slate-900 dark:text-white sm:text-[21px]"
+            className="font-display text-[22px] font-bold tracking-[-0.02em] text-slate-900 dark:text-white sm:text-[26px]"
           >
-            <span className={`h-4 w-1 rounded-full ${accent.dot}`} />
             {section.label}
             {total ? (
-              <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10.5px] font-semibold text-slate-500 dark:bg-white/5 dark:text-slate-400">
+              <span className="ml-2 align-middle font-sans text-[13px] font-medium tabular-nums text-slate-400 dark:text-slate-500">
                 {total}
               </span>
             ) : null}
           </h2>
-          <p className="mt-0.5 pl-3 text-[12px] text-slate-500 dark:text-slate-400">{section.blurb}</p>
+          <p className="mt-1 text-[13px] text-slate-500 dark:text-slate-400">{section.blurb}</p>
         </div>
 
         <Link
           to={href}
-          className={`group hidden shrink-0 items-center gap-1 rounded-full border px-3 py-1.5 text-[12px] font-semibold transition sm:inline-flex ${accent.bg} ${accent.text} border-transparent hover:border-slate-300 dark:hover:border-white/20`}
+          className="group hidden shrink-0 items-center gap-1 pb-0.5 text-[13px] font-semibold text-slate-900 underline decoration-slate-300 underline-offset-4 transition hover:decoration-slate-900 dark:text-white dark:decoration-slate-600 dark:hover:decoration-white sm:inline-flex"
         >
           {remaining > 0 ? `See all ${total}` : "See all"}
           <Icon
@@ -48,7 +51,13 @@ export function SectionPreview({ section, items, total, isSaved, onToggleSaved }
       </div>
 
       {shown.length ? (
-        <div className={itemGridClass(section.id)}>
+        <div
+          className={
+            isThreeUp
+              ? "grid grid-cols-1 gap-x-5 gap-y-6 md:grid-cols-3"
+              : "grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 xl:grid-cols-4"
+          }
+        >
           {shown.map((item, index) => (
             <ItemCard
               key={item.id}
@@ -61,18 +70,18 @@ export function SectionPreview({ section, items, total, isSaved, onToggleSaved }
           ))}
         </div>
       ) : (
-        <div className="rounded-xl border border-dashed border-slate-300 bg-white/50 px-4 py-8 text-center text-[12.5px] text-slate-500 dark:border-slate-700 dark:bg-slate-900/40 dark:text-slate-400">
+        <div className="rounded-lg border border-dashed border-slate-300 px-4 py-8 text-center text-[13px] text-slate-500 dark:border-slate-700 dark:text-slate-400">
           Nothing collected for this section today.{" "}
-          <Link to={href} className={`font-semibold ${accent.text}`}>
+          <Link to={href} className={`font-semibold underline-offset-4 hover:underline ${accent.text}`}>
             Open the section
           </Link>
         </div>
       )}
 
-      <div className="mt-3 flex justify-center sm:hidden">
+      <div className="mt-6 text-center sm:hidden">
         <Link
           to={href}
-          className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-[12.5px] font-semibold ${accent.bg} ${accent.text} border-transparent`}
+          className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-slate-900 underline decoration-slate-300 underline-offset-4 dark:text-white dark:decoration-slate-600"
         >
           See all {section.label}
           <Icon name="arrow-right" className="h-3.5 w-3.5" />
@@ -81,4 +90,3 @@ export function SectionPreview({ section, items, total, isSaved, onToggleSaved }
     </section>
   );
 }
-

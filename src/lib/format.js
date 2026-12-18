@@ -77,15 +77,13 @@ export function hostOf(url) {
   }
 }
 
-/** Deterministic gradient for cards without an image, keyed by title. */
+/** Deterministic quiet placeholder for cards without an image, keyed by title. */
 export function fallbackGradient(seed = "") {
   const palettes = [
-    "from-cyan-500/30 via-sky-500/20 to-slate-900/10",
-    "from-violet-500/30 via-fuchsia-500/15 to-slate-900/10",
-    "from-emerald-500/30 via-teal-500/15 to-slate-900/10",
-    "from-amber-500/30 via-orange-500/15 to-slate-900/10",
-    "from-rose-500/30 via-pink-500/15 to-slate-900/10",
-    "from-indigo-500/30 via-blue-500/15 to-slate-900/10",
+    "from-slate-700 via-slate-800 to-slate-900",
+    "from-slate-600 via-slate-800 to-slate-950",
+    "from-cyan-950 via-slate-800 to-slate-900",
+    "from-slate-700 via-slate-900 to-slate-950",
   ];
   let hash = 0;
   for (let i = 0; i < seed.length; i += 1) hash = (hash * 31 + seed.charCodeAt(i)) % 100000;

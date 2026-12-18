@@ -15,21 +15,21 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
   const kept = info?.totals?.kept;
 
   return (
-    <footer className="mt-14 border-t border-slate-200 bg-slate-50/70 dark:border-white/10 dark:bg-slate-950">
-      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
+    <footer className="mt-16 border-t border-slate-200 dark:border-white/[0.08]">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+        <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
           <div className="max-w-md">
             <Logo size="sm" />
-            <p className="mt-2 text-[12px] leading-relaxed text-slate-500 dark:text-slate-400">
+            <p className="mt-3 text-[13px] leading-relaxed text-slate-500 dark:text-slate-400">
               Your daily bit of what's next in tech. A digest built from free public sources:
               headlines and short summaries link straight to the original publisher, so the
               traffic and credit belong to them.
             </p>
-            <p className="mt-2 text-[11px] text-slate-400 dark:text-slate-500">
+            <p className="mt-2 text-[12px] leading-relaxed text-slate-400 dark:text-slate-500">
               No tracking, no ads, no paid APIs. Saved items work without an account;{" "}
               <Link
                 to="/login"
-                className="underline underline-offset-2 transition hover:text-cyan-600 dark:hover:text-cyan-300"
+                className="underline underline-offset-2 transition hover:text-slate-900 dark:hover:text-white"
               >
                 sign in
               </Link>{" "}
@@ -37,17 +37,17 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-x-8 gap-y-4 text-[12px] sm:gap-x-12">
+          <div className="grid grid-cols-2 gap-x-8 gap-y-5 text-[13px] sm:gap-x-14">
             <div>
-              <p className="mb-1.5 text-[10.5px] font-semibold uppercase tracking-widest text-slate-400">
+              <p className="mb-2 text-[12px] font-semibold text-slate-900 dark:text-slate-200">
                 Data
               </p>
-              <ul className="space-y-1 text-slate-600 dark:text-slate-300">
+              <ul className="space-y-1.5 text-slate-500 dark:text-slate-400">
                 <li>
                   <button
                     type="button"
                     onClick={onOpenSources}
-                    className="text-left transition hover:text-cyan-600 dark:hover:text-cyan-300"
+                    className="text-left transition hover:text-slate-900 dark:hover:text-white"
                   >
                     Sources ({sources.length})
                   </button>
@@ -56,7 +56,7 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
                   <button
                     type="button"
                     onClick={onOpenSaved}
-                    className="text-left transition hover:text-cyan-600 dark:hover:text-cyan-300"
+                    className="text-left transition hover:text-slate-900 dark:hover:text-white"
                   >
                     Saved items
                   </button>
@@ -64,7 +64,7 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
                 <li>
                   <a
                     href={dataUrl("feed.json")}
-                    className="transition hover:text-cyan-600 dark:hover:text-cyan-300"
+                    className="transition hover:text-slate-900 dark:hover:text-white"
                   >
                     Raw feed.json
                   </a>
@@ -72,15 +72,15 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
               </ul>
             </div>
             <div>
-              <p className="mb-1.5 text-[10.5px] font-semibold uppercase tracking-widest text-slate-400">
+              <p className="mb-2 text-[12px] font-semibold text-slate-900 dark:text-slate-200">
                 Sections
               </p>
-              <ul className="space-y-1 text-slate-600 dark:text-slate-300">
+              <ul className="space-y-1.5 text-slate-500 dark:text-slate-400">
                 {SECTIONS.map((section) => (
                   <li key={section.id}>
                     <Link
                       to={routeFor(section.id)}
-                      className="transition hover:text-cyan-600 dark:hover:text-cyan-300"
+                      className="transition hover:text-slate-900 dark:hover:text-white"
                     >
                       {section.label}
                     </Link>
@@ -91,7 +91,7 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
           </div>
         </div>
 
-        <div className="mt-7 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-slate-200 pt-4 text-[11px] text-slate-400 dark:border-white/5 dark:text-slate-500">
+        <div className="mt-9 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-slate-200 pt-5 text-[12px] text-slate-400 dark:border-white/[0.07] dark:text-slate-500">
           <span className="inline-flex items-center gap-1" title={updated ? longDateTime(updated) : undefined}>
             <Icon name="clock" className="h-3 w-3" />
             {updated ? `Collected ${longDateTime(updated)}` : "Not collected yet"}
@@ -120,10 +120,10 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
             </span>
           ) : null}
           <span className="ml-auto flex items-center gap-3">
-            <Link to="/privacy" className="transition hover:text-cyan-600 dark:hover:text-cyan-300">
+            <Link to="/privacy" className="transition hover:text-slate-700 dark:hover:text-slate-200">
               Privacy
             </Link>
-            <Link to="/terms" className="transition hover:text-cyan-600 dark:hover:text-cyan-300">
+            <Link to="/terms" className="transition hover:text-slate-700 dark:hover:text-slate-200">
               Terms
             </Link>
             <span className="hidden sm:inline">Built with React, Vite and Tailwind CSS</span>

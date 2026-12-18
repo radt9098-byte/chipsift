@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { useSection, useHome } from "../hooks/useData.js";
 import { useChrome } from "../lib/chrome.js";
 import { useSeo } from "../lib/seo.js";
-import { SECTION_BY_ID, SORT_OPTIONS, accentFor } from "../lib/sections.js";
+import { SECTION_BY_ID, SORT_OPTIONS } from "../lib/sections.js";
 import { applyFilters, activeFilterCount, buildFacets } from "../lib/filter.js";
 import { ItemCard, itemGridClass } from "../components/ItemCard.jsx";
 import { FilterSelect, SearchInput } from "../components/Controls.jsx";
@@ -82,44 +82,42 @@ export function SectionPage({ sectionId }) {
 
   if (!section) return null;
 
-  const accent = accentFor(section.id);
   const updatedAt = data?.generatedAt || home.data?.generatedAt;
   const sortOptions = SORT_OPTIONS[kind] || SORT_OPTIONS.story;
 
   return (
     <div className="mx-auto max-w-7xl px-4 pb-4 pt-5 sm:px-6 sm:pt-7">
-      <div className="mb-4 flex items-center gap-2 text-[12px] text-slate-500 dark:text-slate-400">
+      <div className="mb-5 flex items-center gap-1.5 text-[12px] text-slate-500 dark:text-slate-400">
         <Link
           to="/"
-          className="inline-flex items-center gap-1 rounded-full px-1.5 py-1 font-medium transition hover:bg-slate-100 hover:text-slate-800 dark:hover:bg-white/5 dark:hover:text-white"
+          className="inline-flex items-center gap-1 font-medium transition hover:text-slate-900 dark:hover:text-white"
         >
           <Icon name="arrow-left" className="h-3.5 w-3.5" />
           Home
         </Link>
-        <Icon name="chevron-right" className="h-3 w-3 text-slate-300 dark:text-slate-700" />
+        <Icon name="chevron-right" className="h-3 w-3 text-slate-300 dark:text-slate-600" />
         <span className="font-medium text-slate-700 dark:text-slate-200">{section.label}</span>
       </div>
 
-      <header className="flex flex-wrap items-end justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
+      <header className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 border-b border-slate-200 pb-5 dark:border-white/[0.08]">
         <div className="min-w-0">
           {/* The item count sits outside the h1 so the page's main heading is
               just the section name. Search engines were reading the badge as
               part of the heading ("Hardware & Devices110"). */}
-          <div className="flex items-center gap-2.5">
-            <h1 className="flex items-center gap-2.5 font-display text-[24px] font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-[28px]">
-              <span className={`h-6 w-1.5 rounded-full ${accent.dot}`} />
+          <div className="flex items-baseline gap-3">
+            <h1 className="font-display text-[30px] font-bold tracking-[-0.025em] text-slate-900 dark:text-white sm:text-[40px]">
               {section.label}
             </h1>
             {items.length ? (
-              <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11.5px] font-semibold text-slate-500 dark:bg-white/5 dark:text-slate-400">
+              <span className="text-[13px] font-medium tabular-nums text-slate-400 dark:text-slate-500">
                 {items.length}
               </span>
             ) : null}
           </div>
-          <p className="mt-1 pl-4 text-[12.5px] text-slate-500 dark:text-slate-400">{section.blurb}</p>
+          <p className="mt-1 text-[14px] text-slate-500 dark:text-slate-400">{section.blurb}</p>
         </div>
         {section.id === "videos" ? (
-          <p className="max-w-sm text-[11px] leading-relaxed text-slate-400 dark:text-slate-500">
+          <p className="max-w-xs text-[12px] leading-relaxed text-slate-500 dark:text-slate-400">
             Only hand-picked channels, last 30 days. No Shorts, no live streams, no recommendations.
           </p>
         ) : null}
@@ -161,7 +159,7 @@ export function SectionPage({ sectionId }) {
         </div>
       ) : (
         <>
-          <div className="sticky top-[var(--header-h,4rem)] z-20 -mx-4 mt-4 border-b border-slate-200/70 bg-slate-50/95 px-4 py-2.5 backdrop-blur dark:border-white/10 dark:bg-slate-950/90 sm:-mx-6 sm:px-6">
+          <div className="sticky top-[var(--header-h,4rem)] z-20 -mx-4 mt-4 border-b border-slate-200/80 bg-[#fafaf9]/95 px-4 py-2.5 backdrop-blur dark:border-white/[0.08] dark:bg-[#080a0d]/90 sm:-mx-6 sm:px-6">
             <div className="flex flex-col gap-2 lg:flex-row lg:items-center">
               <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
                 <FilterSelect
@@ -219,7 +217,7 @@ export function SectionPage({ sectionId }) {
                   <button
                     type="button"
                     onClick={reset}
-                    className="inline-flex h-8 items-center gap-1 rounded-full px-2.5 text-[11.5px] font-medium text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-white"
+                    className="inline-flex h-8 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-white"
                   >
                     <Icon name="close" className="h-3 w-3" />
                     Reset
@@ -289,10 +287,12 @@ export function SectionPage({ sectionId }) {
                   <button
                     type="button"
                     onClick={() => setVisible((value) => value + PAGE_SIZE)}
-                    className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-[12.5px] font-semibold transition ${accent.bg} ${accent.text} border-transparent hover:opacity-80`}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 px-5 py-2.5 text-[13px] font-semibold text-slate-900 transition hover:border-slate-500 hover:bg-white dark:border-white/20 dark:text-white dark:hover:border-white/40 dark:hover:bg-white/[0.04]"
                   >
                     Load more
-                    <span className="font-normal opacity-60">({filtered.length - shown.length} left)</span>
+                    <span className="font-normal tabular-nums text-slate-400 dark:text-slate-500">
+                      {filtered.length - shown.length} left
+                    </span>
                     <Icon name="chevron-down" className="h-3.5 w-3.5" />
                   </button>
                   {visible > PAGE_SIZE ? (
@@ -316,10 +316,10 @@ export function SectionPage({ sectionId }) {
             </>
           )}
 
-          <div className="mt-10 flex justify-center border-t border-slate-200 pt-6 dark:border-white/10">
+          <div className="mt-12 border-t border-slate-200 pt-6 dark:border-white/[0.08]">
             <Link
               to="/"
-              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-[12.5px] font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:shadow-card dark:border-white/10 dark:bg-white/5 dark:text-slate-200"
+              className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-slate-600 underline decoration-slate-300 underline-offset-4 transition hover:text-slate-900 hover:decoration-slate-900 dark:text-slate-300 dark:decoration-slate-600 dark:hover:text-white dark:hover:decoration-white"
             >
               <Icon name="arrow-left" className="h-3.5 w-3.5" />
               Back to home

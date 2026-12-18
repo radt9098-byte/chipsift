@@ -20,14 +20,14 @@ export function VideoCard({ item, isSaved, onToggleSaved, eager = false }) {
 
   return (
     <>
-      <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition duration-200 hover:-translate-y-0.5 hover:border-indigo-400/50 hover:shadow-lift dark:border-white/10 dark:bg-slate-900/50 dark:hover:border-indigo-300/30">
+      <article className="group flex h-full flex-col">
         <button
           type="button"
           onClick={() => setPlaying(true)}
           className="relative block w-full text-left"
           aria-label={`Play ${item.title}`}
         >
-          <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
+          <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
             {thumb && !thumbFailed ? (
               <img
                 src={thumb}
@@ -35,30 +35,29 @@ export function VideoCard({ item, isSaved, onToggleSaved, eager = false }) {
                 loading={eager ? "eager" : "lazy"}
                 decoding="async"
                 onError={() => setThumbFailed(true)}
-                className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.02]"
               />
             ) : (
-              <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900">
-                <Icon name="play" className="h-8 w-8 text-white/40" />
-              </div>
+              <span className="flex h-full w-full items-center justify-center">
+                <Icon name="play" className="h-8 w-8 text-slate-400 dark:text-slate-500" />
+              </span>
             )}
-            <span className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent" />
             <span className="absolute inset-0 flex items-center justify-center">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-white/90 text-slate-900 shadow-lg transition group-hover:scale-105 group-hover:bg-white">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-white/95 text-slate-900 shadow-md transition group-hover:scale-105">
                 <Icon name="play" className="ml-0.5 h-5 w-5" />
               </span>
             </span>
           </div>
         </button>
 
-        <div className="flex flex-1 flex-col gap-1.5 p-3.5">
+        <div className="flex flex-1 flex-col gap-1.5 pt-3">
           <div className="flex items-start gap-2">
             <button
               type="button"
               onClick={() => setPlaying(true)}
               className="min-w-0 flex-1 text-left"
             >
-              <h3 className="clamp-2 text-[13.5px] font-semibold leading-snug text-slate-900 transition group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-300">
+              <h3 className="clamp-2 font-display text-[16px] font-bold leading-snug tracking-[-0.01em] text-slate-900 underline-offset-4 transition group-hover:underline dark:text-white">
                 {item.title}
               </h3>
             </button>
@@ -66,17 +65,17 @@ export function VideoCard({ item, isSaved, onToggleSaved, eager = false }) {
               active={isSaved}
               onClick={onToggleSaved}
               label={item.title}
-              className="-mt-0.5 -mr-0.5 h-7 w-7"
+              className="-mr-1 -mt-1 h-8 w-8"
             />
           </div>
 
-          <p className="text-[11.5px] font-medium text-slate-500 dark:text-slate-400">
+          <p className="text-[12px] font-medium text-cyan-700 dark:text-cyan-300">
             {item.source}
           </p>
 
-          <div className="mt-auto flex items-center gap-2 pt-1 text-[11px] text-slate-400 dark:text-slate-500">
+          <div className="mt-auto flex items-center gap-2 pt-1 text-[11.5px] text-slate-400 dark:text-slate-500">
             <span className="inline-flex items-center gap-1">
-              <Icon name="eye" className="h-3 w-3" />
+              <Icon name="eye" className="h-3.5 w-3.5" />
               {compactNumber(item.views)} views
             </span>
             <span className="ml-auto whitespace-nowrap">{relativeTime(item.publishedAt)}</span>

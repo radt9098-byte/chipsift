@@ -60,16 +60,11 @@ export function Logo({ size = "md", withIcon = true, className = "" }) {
       {withIcon ? (
         <LogoMark className={`${s.icon} shrink-0 text-slate-900 dark:text-white`} />
       ) : null}
-      {/* A thin rule separates the mark from the name, as in the brand sheet. */}
-      {withIcon ? (
-        <span
-          aria-hidden="true"
-          className="h-[1.15em] w-px bg-slate-300 dark:bg-white/20"
-        />
-      ) : null}
-      <span className={`font-display font-extrabold leading-none tracking-tight ${s.text}`}>
-        <span className="text-slate-900 dark:text-white">Chip</span>
-        <span className="text-cyan-600 dark:text-cyan-400">Sift</span>
+      {/* One ink for the name: the mark already carries the accent. */}
+      <span
+        className={`font-display font-extrabold leading-none tracking-[-0.02em] text-slate-900 dark:text-white ${s.text}`}
+      >
+        ChipSift
       </span>
     </span>
   );

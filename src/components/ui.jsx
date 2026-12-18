@@ -12,10 +12,10 @@ export function BookmarkButton({ active, onClick, label, className = "" }) {
       aria-pressed={active}
       aria-label={active ? `Remove ${label} from saved` : `Save ${label}`}
       title={active ? "Saved - click to remove" : "Save for later"}
-      className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border backdrop-blur transition ${
+      className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition ${
         active
-          ? "border-amber-400/60 bg-amber-400/20 text-amber-500 dark:text-amber-300"
-          : "border-slate-200/80 bg-white/70 text-slate-500 hover:border-slate-300 hover:text-slate-800 dark:border-white/10 dark:bg-slate-900/70 dark:text-slate-400 dark:hover:border-white/20 dark:hover:text-slate-100"
+          ? "text-cyan-700 dark:text-cyan-300"
+          : "text-slate-400 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-500 dark:hover:bg-white/[0.06] dark:hover:text-white"
       } ${className}`}
     >
       <Icon name={active ? "bookmark-filled" : "bookmark"} className="h-4 w-4" strokeWidth={1.9} />

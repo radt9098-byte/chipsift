@@ -12,7 +12,7 @@ export function RepoCard({ item, isSaved, onToggleSaved }) {
   const isNew = item.isNew;
 
   return (
-    <article className="group flex h-full flex-col rounded-xl border border-slate-200 bg-white p-4 transition duration-200 hover:-translate-y-0.5 hover:border-emerald-400/40 hover:shadow-lift dark:border-white/10 dark:bg-slate-900/50 dark:hover:border-emerald-300/25">
+    <article className="group flex h-full flex-col rounded-lg border border-slate-200 bg-white p-4 transition hover:border-slate-300 dark:border-white/[0.08] dark:bg-white/[0.02] dark:hover:border-white/20">
       <div className="flex items-start gap-3">
         {item.image ? (
           <img
@@ -34,7 +34,7 @@ export function RepoCard({ item, isSaved, onToggleSaved }) {
             href={item.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="block truncate text-[13.5px] font-semibold text-slate-900 transition group-hover:text-emerald-600 dark:text-white dark:group-hover:text-emerald-300"
+            className="block truncate text-[14px] font-semibold text-slate-900 underline-offset-4 transition group-hover:underline dark:text-white"
             title={item.fullName}
           >
             {item.fullName || item.title}
@@ -58,34 +58,27 @@ export function RepoCard({ item, isSaved, onToggleSaved }) {
         </p>
 
         {item.topics?.length ? (
-          <div className="flex flex-wrap gap-1">
-            {item.topics.slice(0, 3).map((topic) => (
-              <span
-                key={topic}
-                className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-600 dark:bg-white/5 dark:text-slate-400"
-              >
-                {topic}
-              </span>
-            ))}
-          </div>
+          <p className="text-[11.5px] text-slate-500 dark:text-slate-400">
+            {item.topics.slice(0, 3).join(" · ")}
+          </p>
         ) : null}
 
-        <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-1 text-[11.5px]">
+        <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-1 text-[11.5px] text-slate-500 dark:text-slate-400">
           <span className="inline-flex items-center gap-1 font-semibold text-slate-700 dark:text-slate-200">
-            <Icon name="star" className="h-3.5 w-3.5 text-amber-500" />
+            <Icon name="star" className="h-3.5 w-3.5 text-slate-400 dark:text-slate-500" />
             {formatStars(item.stars)}
           </span>
           {gained !== null && gained !== undefined ? (
             <span
-              className={`inline-flex items-center gap-0.5 font-semibold ${
-                gained > 0 ? "text-emerald-600 dark:text-emerald-400" : "text-slate-400"
+              className={`inline-flex items-center gap-0.5 font-medium ${
+                gained > 0 ? "text-slate-700 dark:text-slate-200" : "text-slate-400 dark:text-slate-500"
               }`}
               title={item.starsGainedMeasured ? "Measured from the daily history file" : "New repository: all stars arrived recently"}
             >
               <Icon name="trending" className="h-3.5 w-3.5" />+{formatStars(gained)} this week
             </span>
           ) : isNew ? (
-            <span className="font-medium text-cyan-600 dark:text-cyan-400">
+            <span className="font-medium text-cyan-700 dark:text-cyan-300">
               new {item.ageDays === 0 ? "today" : `${item.ageDays}d ago`}
             </span>
           ) : (
@@ -144,7 +137,7 @@ function SaveButton({ active, onClick, label }) {
       aria-pressed={active}
       aria-label={active ? `Remove ${label} from saved` : `Save ${label}`}
       className={`shrink-0 rounded-full p-1 transition ${
-        active ? "text-amber-500 dark:text-amber-300" : "text-slate-300 hover:text-slate-600 dark:text-slate-600 dark:hover:text-slate-300"
+        active ? "text-cyan-700 dark:text-cyan-300" : "text-slate-300 hover:text-slate-700 dark:text-slate-600 dark:hover:text-slate-200"
       }`}
     >
       <Icon name={active ? "bookmark-filled" : "bookmark"} className="h-4 w-4" />

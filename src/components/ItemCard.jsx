@@ -33,10 +33,10 @@ export function ItemCard({ item, sectionId, isSaved, onToggleSaved, eager = fals
 /** Grid that suits the card type: wider for text cards, 3-up for repos/courses. */
 export function itemGridClass(sectionId) {
   if (sectionId === "opensource" || sectionId === "courses") {
-    return "grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3";
+    return "grid grid-cols-1 gap-x-5 gap-y-6 sm:grid-cols-2 xl:grid-cols-3";
   }
   if (sectionId === "videos") {
-    return "grid grid-cols-1 gap-3.5 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4";
+    return "grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4";
   }
-  return "grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4";
+  return "grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4";
 }

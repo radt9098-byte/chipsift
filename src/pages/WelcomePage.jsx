@@ -1,9 +1,13 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
 import { googleStartUrl } from "../lib/api.js";
+import { loadJson } from "../lib/data.js";
+import { relativeTime } from "../lib/format.js";
+import { SECTIONS, SECTION_BY_ID, routeFor } from "../lib/sections.js";
 import { useSeo } from "../lib/seo.js";
 import { Icon } from "../components/Icon.jsx";
+import { Logo } from "../components/Logo.jsx";
 import { GoogleMark } from "./LoginPage.jsx";
 import { PrivacyContent } from "./PrivacyPage.jsx";
 import { TermsContent } from "./TermsPage.jsx";
@@ -12,10 +16,11 @@ import { TermsContent } from "./TermsPage.jsx";
  * Get started: the one page a first-time visitor sees before the news.
  *
  * It explains what the site is and what it costs without describing how it is
- * built, compares it honestly with the alternatives, and carries the full terms
- * and privacy text so nobody has to hunt for them. Leaving through "Get
- * started" (or signing in) records that this has been seen, and the gate in
- * main.jsx never sends that browser here again.
+ * built, shows a live sample of the day's brief, compares the site honestly
+ * with the alternatives, and carries the full terms and privacy text so nobody
+ * has to hunt for them. Leaving through "Get started" (or signing in) records
+ * that this has been seen, and the gate in main.jsx never sends that browser
+ * here again.
  */
 
 export const WELCOME_KEY = "chipsift:welcome-seen";
@@ -52,49 +57,6 @@ export function isCrawler() {
     agent,
   );
 }
-
-const FEATURES = [
-  {
-    icon: "spark",
-    title: "One brief a day",
-    text: "AI, devices, chips, games, open source, dev news, videos and free courses, gathered into a single readable page instead of a dozen tabs.",
-  },
-  {
-    icon: "code",
-    title: "Eight desks, one place",
-    text: "Every section has its own page, its own ranking and the same calm layout, so you can go deep on chips without losing the rest of the day.",
-  },
-  {
-    icon: "search",
-    title: "Search that respects you",
-    text: "Press / or Ctrl+K to search every headline and summary. No search history, no suggested-for-you feed.",
-  },
-  {
-    icon: "bookmark",
-    title: "Saved for later",
-    text: "Keep a story with one tap, sort it into folders, and it stays put even when the original link rots. Sign in to carry saved stories to another device.",
-  },
-  {
-    icon: "image",
-    title: "Screenshots that survive",
-    text: "Clip a page with the ChipSift Clips extension, then keep it in the Screenshots library inside the Saved panel. Links change; your copy does not.",
-  },
-  {
-    icon: "pen",
-    title: "An editor built in",
-    text: "Crop, rotate, draw freehand, highlight, and add shapes or lines with arrow and dot ends. Everything is baked into the saved image.",
-  },
-  {
-    icon: "cloud",
-    title: "Backups you own",
-    text: "Download the whole library as a ZIP, or connect Google Drive so a fresh copy is written after every change.",
-  },
-  {
-    icon: "moon",
-    title: "Free, quiet, and yours",
-    text: "No ads, no analytics, no tracking scripts, no paywall. Light and dark themes, and nothing to install unless you want the extension.",
-  },
-];
 
 const COMPARISON = [
   {
@@ -141,16 +103,170 @@ const COMPARISON = [
   },
 ];
 
+/** What you can do with what you save, as plain rows: label left, fact right. */
+const KEEPS = [
+  {
+    term: "Saved stories",
+    text: "Tap the bookmark on any story to keep it and sort saves into folders. They live in this browser, and reach your other devices only if you sign in.",
+  },
+  {
+    term: "Screenshots",
+    text: "Clip a page with the ChipSift Clips extension and it lands in the library inside the Saved panel. Links rot and pages change; your copy does not.",
+  },
+  {
+    term: "Editor",
+    text: "Crop, rotate, draw with a pen or highlighter, and add shapes or lines with an arrow or dot at either end. Marks are baked into the saved image.",
+  },
+  {
+    term: "Backups",
+    text: "Download the whole library as a ZIP whenever you like, or connect Google Drive and a fresh copy is written after every change.",
+  },
+];
+
+const linkFocus =
+  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-500";
+
 function GetStarted({ onStart, className = "" }) {
   return (
     <button
       type="button"
       onClick={onStart}
-      className={`inline-flex items-center justify-center gap-2 rounded-xl bg-lime-300 px-5 py-3 text-[14px] font-bold text-slate-900 shadow-sm transition hover:bg-lime-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-400 ${className}`}
+      className={`inline-flex items-center justify-center rounded-lg bg-slate-900 px-6 py-3.5 text-[14px] font-semibold text-white transition hover:bg-slate-700 dark:bg-cyan-300 dark:text-slate-950 dark:hover:bg-cyan-200 ${linkFocus} ${className}`}
     >
       Get started
-      <Icon name="arrow-right" className="h-4 w-4" />
     </button>
+  );
+}
+
+function SignInLink({ className = "" }) {
+  return (
+    <a
+      href={googleStartUrl("/")}
+      onClick={markWelcomeSeen}
+      className={`inline-flex items-center gap-2 text-[14px] font-semibold text-slate-700 underline decoration-slate-300 underline-offset-[6px] transition hover:text-slate-900 hover:decoration-slate-900 dark:text-slate-200 dark:decoration-slate-600 dark:hover:text-white dark:hover:decoration-white ${linkFocus} ${className}`}
+    >
+      <GoogleMark />
+      Sign in with Google
+    </a>
+  );
+}
+
+function SectionHeading({ id, children, note }) {
+  return (
+    <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-slate-200 pb-3 dark:border-white/[0.08]">
+      <h2
+        id={id}
+        className="font-display text-[26px] font-bold tracking-[-0.025em] text-slate-900 dark:text-white sm:text-[32px]"
+      >
+        {children}
+      </h2>
+      {note ? <span className="text-[12px] text-slate-500 dark:text-slate-400">{note}</span> : null}
+    </div>
+  );
+}
+
+/**
+ * A live sample of the day's brief, taken from the same home.json the homepage
+ * loads. Nothing here is invented: if the file is missing the section quietly
+ * drops out, and while it loads the space is held by a plain skeleton.
+ */
+function TodaysBrief() {
+  const [brief, setBrief] = useState(null);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    loadJson("home.json")
+      .then((data) => {
+        if (active) setBrief(data);
+      })
+      .catch(() => {
+        if (active) setFailed(true);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  if (failed) return null;
+
+  const hero = brief?.hero?.[0];
+  const rest = brief?.hero?.slice(1, 5) || [];
+  const total = brief?.totals?.kept;
+  const desks = brief?.counts ? Object.keys(brief.counts).length : 0;
+
+  return (
+    <section aria-labelledby="brief-heading" className="mt-20 sm:mt-24">
+      <SectionHeading
+        id="brief-heading"
+        note={brief?.generatedAt ? `Updated ${relativeTime(brief.generatedAt)}` : null}
+      >
+        Today's brief
+      </SectionHeading>
+
+      {hero ? (
+        <>
+          <div className="mt-6 grid gap-x-10 gap-y-7 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <p className="text-[12px]">
+                <span className="font-semibold text-cyan-700 dark:text-cyan-300">
+                  {SECTION_BY_ID[hero.section || hero.category]?.label || hero.category}
+                </span>
+                <span className="text-slate-500 dark:text-slate-400">
+                  {" "}
+                  · {hero.source} · {relativeTime(hero.publishedAt)}
+                </span>
+              </p>
+              <p className="mt-2 font-display text-[24px] font-bold leading-[1.12] tracking-[-0.02em] text-slate-900 dark:text-white sm:text-[30px]">
+                {hero.title}
+              </p>
+              {hero.summary ? (
+                <p className="clamp-2 mt-3 max-w-xl text-[14.5px] leading-relaxed text-slate-600 dark:text-slate-300">
+                  {hero.summary}
+                </p>
+              ) : null}
+            </div>
+
+            <div className="lg:col-span-5">
+              <ol className="divide-y divide-slate-200/80 border-t border-slate-200 dark:divide-white/[0.07] dark:border-white/[0.08] lg:border-t-0">
+                {rest.map((item, index) => {
+                  const desk = SECTION_BY_ID[item.section || item.category];
+                  return (
+                    <li key={item.id} className="flex gap-3 py-3 lg:py-2.5">
+                      <span className="w-4 shrink-0 pt-0.5 text-[12px] font-semibold tabular-nums text-slate-400 dark:text-slate-500">
+                        {index + 2}
+                      </span>
+                      <div className="min-w-0">
+                        <p className="clamp-2 text-[14px] font-semibold leading-snug text-slate-900 dark:text-slate-100">
+                          {item.title}
+                        </p>
+                        <p className="mt-0.5 text-[11.5px] text-slate-500 dark:text-slate-400">
+                          {desk?.short || item.category} · {item.source} · {relativeTime(item.publishedAt)}
+                        </p>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          </div>
+
+          {typeof total === "number" ? (
+            <p className="mt-6 text-[12.5px] text-slate-500 dark:text-slate-400">
+              {total} stories across {desks} sections in this build. Every headline links to the publisher who
+              reported it.
+            </p>
+          ) : null}
+        </>
+      ) : (
+        <div className="mt-6 space-y-3" aria-hidden="true">
+          <div className="h-3 w-40 animate-pulse rounded bg-slate-200 dark:bg-white/[0.07]" />
+          <div className="h-8 w-3/4 animate-pulse rounded bg-slate-200 dark:bg-white/[0.07]" />
+          <div className="h-8 w-1/2 animate-pulse rounded bg-slate-200 dark:bg-white/[0.07]" />
+          <div className="h-3 w-2/3 animate-pulse rounded bg-slate-200 dark:bg-white/[0.07]" />
+        </div>
+      )}
+    </section>
   );
 }
 
@@ -187,118 +303,154 @@ export function WelcomePage() {
     navigate("/", { replace: true });
   };
 
+  const textLink =
+    "font-medium text-slate-900 underline decoration-slate-300 underline-offset-4 transition hover:decoration-slate-900 dark:text-white dark:decoration-slate-600 dark:hover:decoration-white";
+
   return (
-    <div className="min-h-screen bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <div className="min-h-screen bg-[#fafaf9] text-slate-900 dark:bg-[#080a0d] dark:text-slate-100">
       <header className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-5 sm:px-6">
-        <Link to="/welcome" className="flex items-center gap-2" aria-label="ChipSift">
-          <span className="grid h-8 w-8 place-items-center rounded-lg bg-slate-900 text-[13px] font-black text-lime-300 dark:bg-white dark:text-slate-900">
-            CS
-          </span>
-          <span className="font-display text-[16px] font-bold tracking-tight">ChipSift</span>
+        <Link to="/welcome" className="flex items-center" aria-label="ChipSift">
+          <Logo size="md" />
         </Link>
         <button
           type="button"
           onClick={start}
-          className="text-[12.5px] font-semibold text-slate-500 transition hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
+          className={`rounded text-[13px] font-medium text-slate-500 transition hover:text-slate-900 dark:text-slate-400 dark:hover:text-white ${linkFocus}`}
         >
           Skip to the site
         </button>
       </header>
 
-      <main className="mx-auto max-w-5xl px-4 pb-20 sm:px-6">
+      <main className="mx-auto max-w-5xl px-4 pb-24 sm:px-6">
+        {/* 1. Opening: what it is and the one next step, clear in three seconds. */}
         <section className="pt-10 sm:pt-16">
-          <p className="inline-flex items-center gap-1.5 rounded-full bg-lime-300/20 px-3 py-1 text-[11.5px] font-bold uppercase tracking-wide text-lime-700 dark:text-lime-300">
-            Free · No ads · No account needed
-          </p>
-          <h1 className="mt-5 max-w-3xl font-display text-[34px] font-black leading-[1.1] tracking-tight sm:text-[46px]">
+          <h1 className="max-w-3xl font-display text-[40px] font-extrabold leading-[0.98] tracking-[-0.035em] text-slate-900 dark:text-white sm:text-[68px]">
             The day in tech, in one calm brief.
           </h1>
-          <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
-            ChipSift gathers the technology stories that matter — AI, chips, devices, games, open
-            source, developer news, videos and free courses — and puts them on one page you can read
-            in a few minutes. Keep what you want, clip what you need, then get on with your day.
+          <p className="mt-5 max-w-2xl text-[16px] leading-relaxed text-slate-600 dark:text-slate-300 sm:text-[17px]">
+            ChipSift puts one day of technology news on a single page and ranks it by importance — AI,
+            chips, devices, games, open source, developer news, videos and free courses. It takes a few
+            minutes to read.
           </p>
-
-          <div className="mt-7 flex flex-wrap items-center gap-3">
+          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
             <GetStarted onStart={start} />
-            <a
-              href={googleStartUrl("/")}
-              onClick={markWelcomeSeen}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 px-5 py-3 text-[14px] font-semibold text-slate-800 transition hover:border-slate-500 hover:bg-slate-50 dark:border-white/20 dark:text-white dark:hover:border-white/40 dark:hover:bg-white/5"
-            >
-              <GoogleMark />
-              Sign in with Google
-            </a>
+            <SignInLink />
           </div>
-          <p className="mt-3 text-[12px] text-slate-500 dark:text-slate-400">
+          <p className="mt-4 text-[12.5px] text-slate-500 dark:text-slate-400">
             Signing in is optional. It keeps saved stories on every device you use.
           </p>
         </section>
 
-        <section className="mt-16" aria-labelledby="features-heading">
-          <h2 id="features-heading" className="font-display text-[22px] font-bold tracking-tight">
-            What you get
-          </h2>
-          <p className="mt-1.5 max-w-2xl text-[13.5px] leading-relaxed text-slate-600 dark:text-slate-300">
-            Everything here is part of the site. Nothing is an upgrade, and nothing is locked behind
-            an account.
+        {/* 2. The product itself, from the same file the homepage loads. */}
+        <TodaysBrief />
+
+        {/* 3. What is on the page, as an index rather than a card grid. */}
+        <section aria-labelledby="desks-heading" className="mt-20 sm:mt-24">
+          <SectionHeading id="desks-heading" note="Links open the desk">
+            Eight desks, one page a day
+          </SectionHeading>
+          <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
+            Every desk has its own page with the full list, search, filters and sorting. On the homepage,
+            each one gets a short preview.
           </p>
-          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {FEATURES.map((feature) => (
-              <li
-                key={feature.title}
-                className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-white/10 dark:bg-white/[0.03]"
-              >
-                <span className="grid h-9 w-9 place-items-center rounded-lg bg-slate-100 text-slate-700 dark:bg-white/10 dark:text-lime-300">
-                  <Icon name={feature.icon} className="h-4.5 w-4.5" />
-                </span>
-                <h3 className="mt-3 font-display text-[14px] font-bold">{feature.title}</h3>
-                <p className="mt-1.5 text-[12.5px] leading-relaxed text-slate-600 dark:text-slate-300">
-                  {feature.text}
-                </p>
+          <ul className="mt-6 grid grid-cols-1 gap-x-10 sm:grid-cols-2">
+            {SECTIONS.map((section) => (
+              <li key={section.id} className="border-t border-slate-200 dark:border-white/[0.08]">
+                <Link
+                  to={routeFor(section.id)}
+                  onClick={markWelcomeSeen}
+                  className="group flex flex-col gap-0.5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
+                >
+                  <span className="text-[16px] font-semibold text-slate-900 underline-offset-4 group-hover:underline dark:text-slate-100">
+                    {section.label}
+                  </span>
+                  <span className="text-[12.5px] text-slate-500 dark:text-slate-400 sm:shrink-0 sm:text-right">
+                    {section.blurb}
+                  </span>
+                </Link>
               </li>
             ))}
           </ul>
         </section>
 
-        <section className="mt-16" aria-labelledby="compare-heading">
-          <h2 id="compare-heading" className="font-display text-[22px] font-bold tracking-tight">
-            How it compares
-          </h2>
-          <p className="mt-1.5 max-w-2xl text-[13.5px] leading-relaxed text-slate-600 dark:text-slate-300">
-            ChipSift is a small, independent digest, not a newsroom. The other two columns describe
-            what is common rather than any one site — plenty of good outlets sit somewhere in
-            between.
+        {/* 4. The one standalone statement on the page. */}
+        <section className="mt-20 border-y border-slate-200 py-10 dark:border-white/[0.08] sm:mt-24 sm:py-14">
+          <p className="max-w-3xl font-display text-[26px] font-bold leading-[1.12] tracking-[-0.025em] text-slate-900 dark:text-white sm:text-[38px]">
+            No ads. No analytics. No paywall. Reading never needs an account.
           </p>
-          <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200 dark:border-white/10">
-            <table className="w-full min-w-[760px] border-collapse text-left text-[12.5px]">
+        </section>
+
+        {/* 5. What happens to what you keep. */}
+        <section aria-labelledby="keep-heading" className="mt-20 grid gap-x-10 gap-y-6 sm:mt-24 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <h2
+              id="keep-heading"
+              className="font-display text-[26px] font-bold tracking-[-0.025em] text-slate-900 dark:text-white sm:text-[32px]"
+            >
+              What you save stays saved
+            </h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
+              Saved stories and screenshots live in the Saved panel, not on a separate page. Nothing there
+              is removed because a link rotted or a page changed.
+            </p>
+          </div>
+          <dl className="lg:col-span-7 lg:col-start-6">
+            {KEEPS.map((row) => (
+              <div
+                key={row.term}
+                className="grid gap-1 border-t border-slate-200 py-4 dark:border-white/[0.08] sm:grid-cols-[9rem_1fr] sm:gap-6"
+              >
+                <dt className="text-[13.5px] font-semibold text-slate-900 dark:text-slate-100">
+                  {row.term}
+                </dt>
+                <dd className="text-[14px] leading-relaxed text-slate-600 dark:text-slate-300">{row.text}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        {/* 6. The honest comparison. */}
+        <section aria-labelledby="compare-heading" className="mt-20 sm:mt-24">
+          <SectionHeading id="compare-heading">How it compares</SectionHeading>
+          <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
+            ChipSift is a small, independent digest, not a newsroom. The other two columns describe what
+            is common rather than any one site — plenty of good outlets sit somewhere in between.
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full min-w-[760px] border-collapse text-left text-[13.5px]">
               <thead>
-                <tr className="bg-slate-50 dark:bg-white/[0.04]">
-                  <th scope="col" className="p-3 font-semibold text-slate-500 dark:text-slate-400">
-                    &nbsp;
+                <tr className="border-b border-slate-300 dark:border-white/20">
+                  <th scope="col" className="w-[15%] pb-2.5 pr-4 font-medium text-slate-500 dark:text-slate-400">
+                    <span className="sr-only">Aspect</span>
                   </th>
-                  <th scope="col" className="p-3 font-display text-[13px] font-bold text-slate-900 dark:text-white">
+                  <th
+                    scope="col"
+                    className="w-[34%] pb-2.5 pr-4 font-display text-[15px] font-bold text-slate-900 dark:text-white"
+                  >
                     ChipSift
                   </th>
-                  <th scope="col" className="p-3 font-semibold text-slate-500 dark:text-slate-400">
+                  <th scope="col" className="pb-2.5 pr-4 font-medium text-slate-500 dark:text-slate-400">
                     Typical tech news site
                   </th>
-                  <th scope="col" className="p-3 font-semibold text-slate-500 dark:text-slate-400">
+                  <th scope="col" className="pb-2.5 font-medium text-slate-500 dark:text-slate-400">
                     Social feed
                   </th>
                 </tr>
               </thead>
               <tbody>
                 {COMPARISON.map((row) => (
-                  <tr key={row.label} className="border-t border-slate-200 dark:border-white/10">
-                    <th scope="row" className="p-3 align-top font-semibold text-slate-700 dark:text-slate-200">
+                  <tr key={row.label} className="border-t border-slate-200/80 first:border-t-0 dark:border-white/[0.07]">
+                    <th
+                      scope="row"
+                      className="py-3 pr-4 align-top font-semibold text-slate-700 dark:text-slate-200"
+                    >
                       {row.label}
                     </th>
-                    <td className="p-3 align-top font-medium text-slate-900 dark:text-white">
+                    <td className="py-3 pr-4 align-top font-medium text-slate-900 dark:text-white">
                       {row.chipsift}
                     </td>
-                    <td className="p-3 align-top text-slate-600 dark:text-slate-300">{row.typical}</td>
-                    <td className="p-3 align-top text-slate-600 dark:text-slate-300">{row.social}</td>
+                    <td className="py-3 pr-4 align-top text-slate-500 dark:text-slate-400">{row.typical}</td>
+                    <td className="py-3 align-top text-slate-500 dark:text-slate-400">{row.social}</td>
                   </tr>
                 ))}
               </tbody>
@@ -306,26 +458,22 @@ export function WelcomePage() {
           </div>
         </section>
 
-        <section className="mt-16" aria-labelledby="about-heading">
-          <h2 id="about-heading" className="font-display text-[22px] font-bold tracking-tight">
-            About me
-          </h2>
-          <div className="mt-4 max-w-2xl space-y-3 text-[13.5px] leading-relaxed text-slate-600 dark:text-slate-300">
+        {/* 7. About the person behind it (wording to be replaced by the author). */}
+        <section aria-labelledby="about-heading" className="mt-20 sm:mt-24">
+          <SectionHeading id="about-heading">About me</SectionHeading>
+          <div className="mt-5 max-w-2xl space-y-3 text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
             <p>
-              ChipSift is an independent, one-person project. There is no newsroom, no advertising and
-              no analytics, and reading it never needs an account.
+              ChipSift is an independent, one-person project. There is no newsroom, no advertising and no
+              analytics, and reading it never needs an account.
             </p>
             <p>
-              Headlines and summaries always link to the people who did the reporting. The value here
-              is the sorting, the saving, and the fact that nothing on the page is trying to sell you
+              Headlines and summaries always link to the people who did the reporting. The value here is
+              the sorting, the saving, and the fact that nothing on the page is trying to sell you
               anything.
             </p>
             <p>
               Want to say hello, or suggest a source worth following? Write to{" "}
-              <a
-                href="mailto:radt9098@gmail.com"
-                className="font-medium underline underline-offset-2"
-              >
+              <a href="mailto:radt9098@gmail.com" className={textLink}>
                 radt9098@gmail.com
               </a>
               .
@@ -333,66 +481,61 @@ export function WelcomePage() {
           </div>
         </section>
 
-        <section className="mt-16" aria-labelledby="legal-heading">
-          <h2 id="legal-heading" className="font-display text-[22px] font-bold tracking-tight">
-            Terms and privacy
-          </h2>
-          <p className="mt-1.5 max-w-2xl text-[13.5px] leading-relaxed text-slate-600 dark:text-slate-300">
+        {/* 8. The full legal text, the same copy as /terms and /privacy. */}
+        <section aria-labelledby="legal-heading" className="mt-20 sm:mt-24">
+          <SectionHeading id="legal-heading">Terms and privacy</SectionHeading>
+          <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
             The full text, not a summary. The same policies also live at{" "}
-            <Link to="/terms" className="font-medium underline underline-offset-2">
+            <Link to="/terms" className={textLink}>
               /terms
             </Link>{" "}
             and{" "}
-            <Link to="/privacy" className="font-medium underline underline-offset-2">
+            <Link to="/privacy" className={textLink}>
               /privacy
             </Link>
             .
           </p>
 
-          <div className="mt-5 space-y-3">
-            <details className="group rounded-2xl border border-slate-200 dark:border-white/10">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-4 font-display text-[15px] font-bold [&::-webkit-details-marker]:hidden">
+          <div className="mt-6 border-b border-slate-200 dark:border-white/[0.08]">
+            <details className="group border-t border-slate-200 dark:border-white/[0.08]">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 py-4 font-display text-[17px] font-bold text-slate-900 [&::-webkit-details-marker]:hidden dark:text-white">
                 Terms of use
                 <Icon
                   name="chevron-down"
                   className="h-4 w-4 shrink-0 text-slate-400 transition group-open:rotate-180"
                 />
               </summary>
-              <div className="px-4 pb-5">
+              <div className="pb-6">
                 <TermsContent />
               </div>
             </details>
 
-            <details className="group rounded-2xl border border-slate-200 dark:border-white/10">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-4 font-display text-[15px] font-bold [&::-webkit-details-marker]:hidden">
+            <details className="group border-t border-slate-200 dark:border-white/[0.08]">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 py-4 font-display text-[17px] font-bold text-slate-900 [&::-webkit-details-marker]:hidden dark:text-white">
                 Privacy policy
                 <Icon
                   name="chevron-down"
                   className="h-4 w-4 shrink-0 text-slate-400 transition group-open:rotate-180"
                 />
               </summary>
-              <div className="px-4 pb-5">
+              <div className="pb-6">
                 <PrivacyContent />
               </div>
             </details>
           </div>
         </section>
 
-        <section className="mt-14 rounded-2xl border border-slate-200 bg-slate-50 p-6 text-center dark:border-white/10 dark:bg-white/[0.03]">
-          <h2 className="font-display text-[20px] font-bold tracking-tight">That is everything.</h2>
-          <p className="mx-auto mt-2 max-w-xl text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
+        {/* 9. Close: the same two ways in, standing on the page itself. */}
+        <section className="mt-20 border-t border-slate-200 pt-10 dark:border-white/[0.08] sm:mt-24">
+          <h2 className="font-display text-[30px] font-bold tracking-[-0.025em] text-slate-900 dark:text-white sm:text-[38px]">
+            Everything above is free.
+          </h2>
+          <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
             No tour, no checklist, no second welcome screen. The site is one page away.
           </p>
-          <div className="mt-5 flex flex-wrap justify-center gap-3">
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
             <GetStarted onStart={start} />
-            <a
-              href={googleStartUrl("/")}
-              onClick={markWelcomeSeen}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 px-5 py-3 text-[14px] font-semibold text-slate-800 transition hover:border-slate-500 hover:bg-white dark:border-white/20 dark:text-white dark:hover:border-white/40"
-            >
-              <GoogleMark />
-              Sign in with Google
-            </a>
+            <SignInLink />
           </div>
         </section>
       </main>

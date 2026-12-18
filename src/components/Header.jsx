@@ -29,12 +29,11 @@ export function Header({
   const location = useLocation();
   const navRef = useRef(null);
   const linkRefs = useRef(new Map());
-  const [hoveredId, setHoveredId] = useState(null);
   const [lens, setLens] = useState(null);
 
   const routeActiveId = sections.find((section) => routeFor(section.id) === location.pathname)?.id;
   const activeId = activeSection || routeActiveId;
-  const lensTarget = hoveredId || activeId;
+  const lensTarget = activeId;
 
   // Measure the target nav item so the glass lens can slide under it.
   const measureLens = useCallback(() => {
@@ -98,7 +97,6 @@ export function Header({
           <nav
             ref={navRef}
             aria-label="Sections"
-            onMouseLeave={() => setHoveredId(null)}
             className="relative ml-3 hidden min-w-0 flex-1 items-center gap-0.5 lg:flex"
           >
             {lens ? (
@@ -119,9 +117,6 @@ export function Header({
                   if (node) linkRefs.current.set(section.id, node);
                   else linkRefs.current.delete(section.id);
                 }}
-                onMouseEnter={() => setHoveredId(section.id)}
-                onFocus={() => setHoveredId(section.id)}
-                onBlur={() => setHoveredId(null)}
                 className={`relative z-10 whitespace-nowrap rounded-full px-2.5 py-2 text-[13px] font-medium transition-colors duration-300 ${
                   activeId === section.id
                     ? "text-cyan-700 dark:text-cyan-300"

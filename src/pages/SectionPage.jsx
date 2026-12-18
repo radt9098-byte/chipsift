@@ -1,4 +1,4 @@
-﻿import { useMemo, useState } from "react";
+﻿import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 
 import { useSection, useHome } from "../hooks/useData.js";
@@ -10,6 +10,7 @@ import { applyFilters, activeFilterCount, buildFacets } from "../lib/filter.js";
 import { ItemCard, itemGridClass } from "../components/ItemCard.jsx";
 import { Reveal } from "../components/Reveal.jsx";
 import { FilterSelect, SearchInput } from "../components/Controls.jsx";
+import { SectionDock } from "../components/SectionDock.jsx";
 import { EmptyState, Spinner } from "../components/ui.jsx";
 import { Icon } from "../components/Icon.jsx";
 import { PlayStrip } from "../components/PlayStrip.jsx";
@@ -48,9 +49,29 @@ export function SectionPage({ sectionId }) {
   const [filters, setFilters] = useState({});
   const [sort, setSort] = useState("rank");
   const [visible, setVisible] = useState(PAGE_SIZE);
+  const controlsRef = useRef(null);
+  const [showDock, setShowDock] = useState(false);
 
   const items = data?.items || [];
   const kind = section?.kind || "story";
+
+  // The floating glass dots only appear once the inline controls have scrolled
+  // away under the header capsule.
+  useEffect(() => {
+    const node = controlsRef.current;
+    if (!node || typeof IntersectionObserver === "undefined") {
+      setShowDock(false);
+      return undefined;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) setShowDock(!entry.isIntersecting);
+      },
+      { rootMargin: "-84px 0px 0px 0px", threshold: 0 },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [status, items.length]);
 
   const sourceOptions = useMemo(() => {
     const counts = new Map();
@@ -86,6 +107,72 @@ export function SectionPage({ sectionId }) {
 
   const updatedAt = data?.generatedAt || home.data?.generatedAt;
   const sortOptions = SORT_OPTIONS[kind] || SORT_OPTIONS.story;
+
+  const applyQuery = (value) => {
+    setQuery(value);
+    setVisible(PAGE_SIZE);
+  };
+
+  const applySort = (value) => {
+    setSort(value || "rank");
+    setVisible(PAGE_SIZE);
+  };
+
+  const filterFields = (
+    <>
+      <FilterSelect
+        label="Source"
+        value={filters.source || ""}
+        options={sourceOptions}
+        onChange={(value) => update({ source: value })}
+      />
+      {kind === "repo" ? (
+        <FilterSelect
+          label="Language"
+          value={filters.language || ""}
+          options={facets.language || []}
+          onChange={(value) => update({ language: value })}
+        />
+      ) : null}
+      {kind === "video" ? (
+        <FilterSelect
+          label="Channel"
+          value={filters.channel || ""}
+          options={facets.channel || []}
+          onChange={(value) => update({ channel: value })}
+          allLabel="All channels"
+        />
+      ) : null}
+      {section.id === "games" && facets.tag?.length ? (
+        <FilterSelect
+          label="Topic"
+          value={filters.tag || ""}
+          options={facets.tag.slice(0, 12).map((option) => ({
+            ...option,
+            label: TAG_LABELS[option.value] || option.value,
+          }))}
+          onChange={(value) => update({ tag: value })}
+          allLabel="All topics"
+        />
+      ) : null}
+      {kind === "course" ? (
+        <>
+          <FilterSelect
+            label="Level"
+            value={filters.level || ""}
+            options={facets.level || []}
+            onChange={(value) => update({ level: value })}
+          />
+          <FilterSelect
+            label="Provider"
+            value={filters.provider || ""}
+            options={facets.provider || []}
+            onChange={(value) => update({ provider: value })}
+          />
+        </>
+      ) : null}
+    </>
+  );
 
   return (
     <div className="mx-auto max-w-7xl px-4 pb-4 pt-5 sm:px-6 sm:pt-7">
@@ -161,96 +248,51 @@ export function SectionPage({ sectionId }) {
         </div>
       ) : (
         <>
-          <div className="glass-toolbar sticky top-[var(--header-h,4rem)] z-20 -mx-4 mt-4 px-4 py-2.5 sm:-mx-6 sm:px-6">
-            <div className="flex flex-col gap-2 lg:flex-row lg:items-center">
-              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
-                <FilterSelect
-                  label="Source"
-                  value={filters.source || ""}
-                  options={sourceOptions}
-                  onChange={(value) => update({ source: value })}
-                />
-                {kind === "repo" ? (
-                  <FilterSelect
-                    label="Language"
-                    value={filters.language || ""}
-                    options={facets.language || []}
-                    onChange={(value) => update({ language: value })}
-                  />
-                ) : null}
-                {kind === "video" ? (
-                  <FilterSelect
-                    label="Channel"
-                    value={filters.channel || ""}
-                    options={facets.channel || []}
-                    onChange={(value) => update({ channel: value })}
-                    allLabel="All channels"
-                  />
-                ) : null}
-                {section.id === "games" && facets.tag?.length ? (
-                  <FilterSelect
-                    label="Topic"
-                    value={filters.tag || ""}
-                    options={facets.tag.slice(0, 12).map((option) => ({
-                      ...option,
-                      label: TAG_LABELS[option.value] || option.value,
-                    }))}
-                    onChange={(value) => update({ tag: value })}
-                    allLabel="All topics"
-                  />
-                ) : null}
-                {kind === "course" ? (
-                  <>
-                    <FilterSelect
-                      label="Level"
-                      value={filters.level || ""}
-                      options={facets.level || []}
-                      onChange={(value) => update({ level: value })}
-                    />
-                    <FilterSelect
-                      label="Provider"
-                      value={filters.provider || ""}
-                      options={facets.provider || []}
-                      onChange={(value) => update({ provider: value })}
-                    />
-                  </>
-                ) : null}
-                {filterCount || query ? (
-                  <button
-                    type="button"
-                    onClick={reset}
-                    className="glass-field inline-flex h-8 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
-                  >
-                    <Icon name="close" className="h-3 w-3" />
-                    Reset
-                  </button>
-                ) : null}
-              </div>
+          <div ref={controlsRef} className="mt-5 flex flex-col gap-2.5 lg:flex-row lg:items-center">
+            <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
+              {filterFields}
+              {filterCount || query ? (
+                <button
+                  type="button"
+                  onClick={reset}
+                  className="glass-field inline-flex h-8 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium text-slate-700 hover:text-slate-900 dark:text-slate-200 dark:hover:text-white"
+                >
+                  <Icon name="close" className="h-3 w-3" />
+                  Reset
+                </button>
+              ) : null}
+            </div>
 
-              <div className="flex items-center gap-2">
-                <FilterSelect
-                  label="Sort"
-                  value={sort}
-                  options={sortOptions}
-                  onChange={(value) => {
-                    setSort(value || "rank");
-                    setVisible(PAGE_SIZE);
-                  }}
-                  allLabel={null}
+            <div className="flex items-center gap-2">
+              <FilterSelect
+                label="Sort"
+                value={sort}
+                options={sortOptions}
+                onChange={applySort}
+                allLabel={null}
+              />
+              <div className="min-w-0 flex-1 lg:w-56">
+                <SearchInput
+                  value={query}
+                  onChange={applyQuery}
+                  placeholder={`Search ${section.short.toLowerCase()}...`}
                 />
-                <div className="min-w-0 flex-1 lg:w-56">
-                  <SearchInput
-                    value={query}
-                    onChange={(value) => {
-                      setQuery(value);
-                      setVisible(PAGE_SIZE);
-                    }}
-                    placeholder={`Search ${section.short.toLowerCase()}...`}
-                  />
-                </div>
               </div>
             </div>
           </div>
+
+          <SectionDock
+            show={showDock}
+            filterCount={filterCount}
+            query={query}
+            sort={sort}
+            sortOptions={sortOptions}
+            onSort={applySort}
+            onQuery={applyQuery}
+            onReset={reset}
+            searchPlaceholder={`Search ${section.short.toLowerCase()}...`}
+            filterFields={filterFields}
+          />
 
           <div className="mt-3 flex items-center justify-between gap-2 text-[11.5px] text-slate-500 dark:text-slate-400">
             <span>

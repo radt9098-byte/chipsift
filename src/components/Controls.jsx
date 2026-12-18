@@ -38,10 +38,10 @@ export function FilterSelect({ label, value, options, onChange, allLabel = "All"
         className={`inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-[12px] font-medium transition ${
           value
             ? "border border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900"
-            : "glass-field text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
+            : "glass-field text-slate-700 hover:text-slate-900 dark:text-slate-100 dark:hover:text-white"
         }`}
       >
-        <span className="text-slate-400 dark:text-slate-500">{label}</span>
+        <span className="text-slate-500 dark:text-slate-400">{label}</span>
         <span className="max-w-[10rem] truncate">{current ? current.label : allLabel}</span>
         <Icon
           name="chevron-down"
@@ -118,7 +118,7 @@ export function SearchInput({ value, onChange, placeholder, autoFocus = false, o
         size === "lg" ? "h-11" : "h-9"
       }`}
     >
-      <Icon name="search" className="h-4 w-4 shrink-0 text-slate-400" />
+      <Icon name="search" className="h-4 w-4 shrink-0 text-slate-500 dark:text-slate-400" />
       <input
         ref={ref}
         type="search"
@@ -128,14 +128,14 @@ export function SearchInput({ value, onChange, placeholder, autoFocus = false, o
           if (event.key === "Escape") onEscape?.();
         }}
         placeholder={placeholder}
-        className="w-full bg-transparent text-[13px] text-slate-900 outline-none placeholder:text-slate-400 dark:text-white dark:placeholder:text-slate-500"
+        className="w-full bg-transparent text-[13px] text-slate-900 outline-none placeholder:text-slate-500 dark:text-white dark:placeholder:text-slate-400"
         aria-label={placeholder}
       />
       {value ? (
         <button
           type="button"
           onClick={() => onChange("")}
-          className="shrink-0 rounded-full p-0.5 text-slate-400 transition hover:text-slate-700 dark:hover:text-slate-200"
+          className="shrink-0 rounded-full p-0.5 text-slate-500 transition hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-100"
           aria-label="Clear search"
         >
           <Icon name="close" className="h-3.5 w-3.5" />

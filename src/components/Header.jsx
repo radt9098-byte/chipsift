@@ -84,7 +84,7 @@ export function Header({
   }, []);
 
   const ghost =
-    "flex h-9 items-center rounded-full text-slate-500 transition duration-300 hover:bg-slate-900/[0.05] hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.08] dark:hover:text-white";
+    "flex h-9 items-center rounded-full text-slate-600 transition duration-300 hover:bg-slate-900/[0.06] hover:text-slate-900 dark:text-slate-200 dark:hover:bg-white/[0.1] dark:hover:text-white";
 
   return (
     <header ref={ref} className="pointer-events-none sticky top-0 z-40 px-3 pt-3 sm:px-5 sm:pt-4">
@@ -120,7 +120,7 @@ export function Header({
                 className={`relative z-10 whitespace-nowrap rounded-full px-2.5 py-2 text-[13px] font-medium transition-colors duration-300 ${
                   activeId === section.id
                     ? "text-cyan-700 dark:text-cyan-300"
-                    : "text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
+                    : "text-slate-600 hover:text-slate-900 dark:text-slate-200 dark:hover:text-white"
                 }`}
               >
                 {section.short}
@@ -190,7 +190,7 @@ export function Header({
                 `shrink-0 whitespace-nowrap rounded-full border border-transparent px-2.5 py-1 text-[12.5px] font-medium transition ${
                   isActive
                     ? "nav-chip-active text-cyan-700 dark:text-cyan-300"
-                    : "text-slate-500 dark:text-slate-400"
+                    : "text-slate-600 dark:text-slate-300"
                 }`
               }
             >
@@ -204,7 +204,7 @@ export function Header({
                   `shrink-0 whitespace-nowrap rounded-full border border-transparent px-2.5 py-1 text-[12.5px] font-medium transition ${
                     isActive
                       ? "nav-chip-active text-cyan-700 dark:text-cyan-300"
-                      : "text-slate-500 dark:text-slate-400"
+                      : "text-slate-600 dark:text-slate-300"
                   }`
                 }
               >

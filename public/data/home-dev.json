@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:12:37.374Z",
+  "generatedAt": "2026-12-18T09:10:01.089Z",
   "section": "dev",
   "items": [
     {
@@ -27,11 +27,11 @@
         "points": 2511,
         "comments": 1280
       },
-      "rank": 1.37,
+      "rank": 1.366,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.535,
+        "recency": 0.531,
         "hnPoints": 2511,
         "hn": 0.68,
         "presentation": 0.08,
@@ -47,7 +47,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "201 points and 79 comments on Hacker News. Source: go.dev",
+      "summary": "204 points and 79 comments on Hacker News. Source: go.dev",
       "image": "",
       "publishedAt": "2026-12-17T17:08:18.000Z",
       "category": "dev",
@@ -63,19 +63,79 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50938897",
       "stats": {
-        "points": 201,
+        "points": 204,
         "comments": 79
       },
-      "rank": 1.298,
+      "rank": 1.294,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.762,
-        "hnPoints": 201,
-        "hn": 0.461,
+        "recency": 0.757,
+        "hnPoints": 204,
+        "hn": 0.462,
         "presentation": 0,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "ab5b7a41a06e",
+      "title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+      "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response times.",
+      "image": "https://res.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/en/headerimage/header-1797332956006.jpg",
+      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Raju Challagundla, Dharma Gorja",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.046,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.849,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "e71fccb2d65e",
+      "title": "Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators",
+      "url": "https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "In this podcast, Shane Hastie, Lead Editor for Culture & Methods, spoke to Neil Thompson about what his research across hundreds of Teach the Geek Podcast interviews reveals about why technical people struggle to communicate, the communication maturity model from individual contributor to CTO,...",
+      "image": "https://res.infoq.com/podcasts/why-technical-people-struggle-communicate/en/smallimage/engineering-culture-500-1796649482455.jpg",
+      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.63,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Neil Thompson",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.046,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.849,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -106,11 +166,11 @@
         "reactions": 18,
         "comments": 4
       },
-      "rank": 0.996,
+      "rank": 0.99,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.786,
+        "recency": 0.781,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -118,80 +178,7 @@
         "editorial": 0.009
       },
       "section": "dev"
-    },
-    {
-      "id": "4d07890a9717",
-      "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
-      "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models. By Sergio De Simone",
-      "image": "https://res.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/en/headerimage/google-adk-java-1-0-1797533089586.jpeg",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.88,
-      "categorySignal": 2.7,
-      "tags": [
-        "mobile",
-        "datacenter"
-      ],
-      "author": "Sergio De Simone",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.97,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.773,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "e8c9294f26e5",
-      "title": "How to generate a parallax game with Gemini Nano Banana and Antigravity",
-      "url": "https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Building a 16-bit parallax game using Gemini Nano Banana 3 SVG layering and Google Antigravity.",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fstorage.googleapis.com%2Flpdemo-misc%2Fparallax-retro-dino%2Fblog%2Fv2%2F14_cover-parallax-retro-dino.gif",
-      "publishedAt": "2026-12-17T16:31:16Z",
-      "category": "dev",
-      "categoryConfidence": 0.44,
-      "categorySignal": 1.95,
-      "tags": [
-        "gemini",
-        "antigravity",
-        "nanobanana",
-        "gamedev"
-      ],
-      "author": "Laurent Picard",
-      "readingTime": 17,
-      "score": 1.0410213392797063,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 13,
-        "comments": 1
-      },
-      "rank": 0.965,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.759,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.006
-      },
-      "section": "dev"
     }
   ],
-  "total": 73
+  "total": 72
 }

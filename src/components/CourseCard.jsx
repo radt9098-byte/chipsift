@@ -18,10 +18,8 @@ export function CourseCard({ item, isSaved, onToggleSaved }) {
 
   return (
     <article
-      className={`group relative flex h-full flex-col rounded-lg border bg-white p-4 transition dark:bg-white/[0.02] ${
-        broken
-          ? "border-amber-300/70 dark:border-amber-400/30"
-          : "border-slate-200 hover:border-slate-300 dark:border-white/[0.08] dark:hover:border-white/20"
+      className={`group glass-card glass-sheen relative flex h-full flex-col rounded-2xl p-4 ${
+        broken ? "border-amber-400/60 dark:border-amber-400/40" : ""
       }`}
     >
       <div className="flex items-start gap-2">

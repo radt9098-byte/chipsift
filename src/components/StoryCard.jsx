@@ -20,7 +20,7 @@ export function StoryCard({ item, isSaved, onToggleSaved, sectionId, eager = fal
   const isPaper = (item.tags || []).includes("paper");
 
   return (
-    <article className="group flex h-full flex-col">
+    <article className="group glass-card glass-sheen flex h-full flex-col overflow-hidden rounded-2xl p-3">
       <a href={item.url} target="_blank" rel="noopener noreferrer" className="flex flex-1 flex-col">
         {showImage ? (
           <SmartImage
@@ -29,12 +29,14 @@ export function StoryCard({ item, isSaved, onToggleSaved, sectionId, eager = fal
             seed={item.title}
             ratio="aspect-[16/9]"
             eager={eager}
-            className="rounded-lg"
+            className="rounded-xl"
             onFail={() => setImageFailed(true)}
           />
         ) : null}
 
-        <div className={`flex flex-1 flex-col gap-1.5 ${showImage ? "pt-3" : "pt-4"}`}>
+        <div
+          className={`flex flex-1 flex-col gap-1.5 ${showImage ? "px-1.5 pb-1 pt-3.5" : "p-1.5 pt-2"}`}
+        >
           <div className="flex items-center gap-2 text-[11.5px] text-slate-500 dark:text-slate-400">
             <span className={`truncate font-semibold ${accent.text}`}>
               {isPaper ? "Research preprint" : item.source}

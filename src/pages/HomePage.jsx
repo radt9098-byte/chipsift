@@ -7,6 +7,7 @@ import { useSeo } from "../lib/seo.js";
 import { HOME_ORDER, SECTION_BY_ID, SECTIONS, routeFor } from "../lib/sections.js";
 import { Hero } from "../components/Hero.jsx";
 import { SectionPreview } from "../components/SectionPreview.jsx";
+import { Reveal } from "../components/Reveal.jsx";
 import { Spinner, EmptyState } from "../components/ui.jsx";
 import { Icon } from "../components/Icon.jsx";
 
@@ -91,7 +92,7 @@ export function HomePage() {
 /** A plain index of every section, so the homepage has an obvious map. */
 function SectionIndex({ counts }) {
   return (
-    <section className="mt-16 border-t border-slate-200 pt-8 dark:border-white/[0.08] sm:mt-20">
+    <Reveal as="section" className="mt-16 border-t border-slate-900/[0.07] pt-8 dark:border-white/[0.08] sm:mt-20">
       <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
         <h2 className="font-display text-[22px] font-bold tracking-[-0.02em] text-slate-900 dark:text-white sm:text-[26px]">
           All sections
@@ -102,8 +103,11 @@ function SectionIndex({ counts }) {
       </div>
       <ul className="mt-6 grid grid-cols-1 gap-x-10 sm:grid-cols-2">
         {SECTIONS.map((section) => (
-          <li key={section.id} className="border-t border-slate-200/80 dark:border-white/[0.07]">
-            <Link to={routeFor(section.id)} className="group flex items-baseline gap-3 py-3.5">
+          <li key={section.id} className="border-t border-slate-900/[0.06] dark:border-white/[0.07]">
+            <Link
+              to={routeFor(section.id)}
+              className="group -mx-2 flex items-baseline gap-3 rounded-xl px-2 py-3.5 transition-colors duration-300 hover:bg-white/45 dark:hover:bg-white/[0.04]"
+            >
               <span className="min-w-0 flex-1">
                 <span className="block text-[15px] font-semibold text-slate-900 underline-offset-4 group-hover:underline dark:text-slate-100">
                   {section.label}
@@ -119,7 +123,7 @@ function SectionIndex({ counts }) {
           </li>
         ))}
       </ul>
-    </section>
+    </Reveal>
   );
 }
 

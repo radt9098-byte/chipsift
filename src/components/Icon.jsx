@@ -350,6 +350,13 @@ export function Icon({ name, className = "h-4 w-4", strokeWidth = 1.8, ...props 
           <circle cx="16" cy="16" r="4.6" />
         </svg>
       );
+    case "pause":
+      return (
+        <svg {...common}>
+          <rect x="6.5" y="5" width="3.5" height="14" rx="1" fill="currentColor" stroke="none" />
+          <rect x="14" y="5" width="3.5" height="14" rx="1" fill="currentColor" stroke="none" />
+        </svg>
+      );
     default:
       return null;
   }

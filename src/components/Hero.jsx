@@ -3,14 +3,15 @@ import { Link } from "react-router-dom";
 import { relativeTime, longDateTime } from "../lib/format.js";
 import { SECTION_BY_ID, accentFor, routeFor } from "../lib/sections.js";
 import { Icon } from "./Icon.jsx";
+import { Reveal } from "./Reveal.jsx";
 import { BookmarkButton } from "./ui.jsx";
 
 /**
  * Homepage hero: the single biggest story plus four runner-ups.
  *
- * The lead carries the headline at display size; the runner-ups are a ranked,
- * ruled list beside it so the strip shows breadth instead of four versions of
- * the same topic. No glow, no chips: type and space do the work.
+ * The lead sits in a thin glass frame and carries the headline at display
+ * size; the runner-ups live in a frosted "Also today" panel beside it. Both
+ * fade in as the page settles.
  */
 export function Hero({ items = [], updatedAt, totals, status, isSaved, onToggleSaved }) {
   if (!items.length) return null;
@@ -19,7 +20,7 @@ export function Hero({ items = [], updatedAt, totals, status, isSaved, onToggleS
   const leadAccent = accentFor(leadSection);
 
   return (
-    <section className="border-b border-slate-200/80 dark:border-white/[0.08]">
+    <section className="border-b border-slate-900/[0.06] dark:border-white/[0.07]">
       <div className="mx-auto max-w-7xl px-4 pb-10 pt-6 sm:px-6 sm:pb-12 sm:pt-8">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-slate-500 dark:text-slate-400">
           <span className="font-medium text-slate-700 dark:text-slate-200">
@@ -35,7 +36,7 @@ export function Hero({ items = [], updatedAt, totals, status, isSaved, onToggleS
         </div>
 
         <div className="mt-5 grid gap-x-10 gap-y-9 sm:mt-7 lg:grid-cols-12">
-          <div className="lg:col-span-7 xl:col-span-8">
+          <Reveal className="lg:col-span-7 xl:col-span-8" delay={40}>
             <LeadStory
               item={lead}
               sectionId={leadSection}
@@ -43,16 +44,21 @@ export function Hero({ items = [], updatedAt, totals, status, isSaved, onToggleS
               onToggleSaved={() => onToggleSaved(lead)}
               accent={leadAccent}
             />
-          </div>
+          </Reveal>
 
-          <aside className="lg:col-span-5 xl:col-span-4" aria-label="Also today">
-            <div className="flex items-baseline justify-between border-b border-slate-200 pb-2 dark:border-white/[0.08]">
+          <Reveal
+            as="aside"
+            className="glass-surface self-start rounded-2xl p-4 sm:p-5 lg:col-span-5 xl:col-span-4"
+            aria-label="Also today"
+            delay={160}
+          >
+            <div className="flex items-baseline justify-between border-b border-slate-900/[0.07] pb-2.5 dark:border-white/[0.09]">
               <h2 className="font-display text-[15px] font-bold tracking-tight text-slate-900 dark:text-white">
                 Also today
               </h2>
               <span className="text-[12px] text-slate-500 dark:text-slate-400">{rest.length} more</span>
             </div>
-            <ol className="divide-y divide-slate-200/80 dark:divide-white/[0.07]">
+            <ol>
               {rest.map((item, index) => (
                 <RunnerUp
                   key={item.id}
@@ -60,10 +66,11 @@ export function Hero({ items = [], updatedAt, totals, status, isSaved, onToggleS
                   rank={index + 2}
                   isSaved={isSaved(item.id)}
                   onToggleSaved={() => onToggleSaved(item)}
+                  last={index === rest.length - 1}
                 />
               ))}
             </ol>
-          </aside>
+          </Reveal>
         </div>
       </div>
     </section>
@@ -81,34 +88,36 @@ function LeadStory({ item, sectionId, isSaved, onToggleSaved, accent }) {
         href={item.url}
         target="_blank"
         rel="noopener noreferrer"
-        className="relative block aspect-[16/9] w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800/70"
+        className="glass-surface glass-sheen relative block w-full rounded-2xl p-1.5 sm:p-2"
         tabIndex={-1}
         aria-hidden="true"
       >
-        {item.image ? (
-          <img
-            src={item.image}
-            alt=""
-            loading="eager"
-            fetchPriority="high"
-            className="h-full w-full object-cover transition duration-700 group-hover:scale-[1.02]"
-          />
-        ) : (
-          <span
-            className={`flex h-full w-full items-center justify-center bg-gradient-to-br ${accent.gradient}`}
-          >
-            <span className="font-display text-[15px] font-semibold text-white/50">
-              {section?.label || item.source}
+        <span className="relative block aspect-[16/9] w-full overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800/70">
+          {item.image ? (
+            <img
+              src={item.image}
+              alt=""
+              loading="eager"
+              fetchPriority="high"
+              className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+            />
+          ) : (
+            <span
+              className={`flex h-full w-full items-center justify-center bg-gradient-to-br ${accent.gradient}`}
+            >
+              <span className="font-display text-[15px] font-semibold text-white/50">
+                {section?.label || item.source}
+              </span>
             </span>
-          </span>
-        )}
-        {isVideo ? (
-          <span className="absolute inset-0 flex items-center justify-center">
-            <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/95 text-slate-900 shadow-lg transition group-hover:scale-105">
-              <Icon name="play" className="ml-0.5 h-6 w-6" />
+          )}
+          {isVideo ? (
+            <span className="absolute inset-0 flex items-center justify-center">
+              <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/85 text-slate-900 shadow-lg backdrop-blur transition-transform duration-500 group-hover:scale-110">
+                <Icon name="play" className="ml-0.5 h-6 w-6" />
+              </span>
             </span>
-          </span>
-        ) : null}
+          ) : null}
+        </span>
       </a>
 
       <div className="mt-4">
@@ -164,13 +173,17 @@ function LeadStory({ item, sectionId, isSaved, onToggleSaved, accent }) {
   );
 }
 
-function RunnerUp({ item, rank, isSaved, onToggleSaved }) {
+function RunnerUp({ item, rank, isSaved, onToggleSaved, last = false }) {
   const sectionId = item.section || item.category;
   const section = SECTION_BY_ID[sectionId];
   const accent = accentFor(sectionId);
 
   return (
-    <li className="group flex items-start gap-3 py-3">
+    <li
+      className={`group -mx-2 flex items-start gap-3 rounded-xl px-2 py-3 transition-colors duration-300 hover:bg-white/50 dark:hover:bg-white/[0.045] ${
+        last ? "" : "border-b border-slate-900/[0.06] dark:border-white/[0.07]"
+      }`}
+    >
       <span className="w-5 shrink-0 pt-0.5 font-display text-[13px] font-bold tabular-nums text-slate-300 dark:text-slate-600">
         {rank}
       </span>

@@ -20,14 +20,14 @@ export function VideoCard({ item, isSaved, onToggleSaved, eager = false }) {
 
   return (
     <>
-      <article className="group flex h-full flex-col">
+      <article className="group glass-card glass-sheen flex h-full flex-col overflow-hidden rounded-2xl p-3">
         <button
           type="button"
           onClick={() => setPlaying(true)}
           className="relative block w-full text-left"
           aria-label={`Play ${item.title}`}
         >
-          <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+          <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800">
             {thumb && !thumbFailed ? (
               <img
                 src={thumb}
@@ -35,7 +35,7 @@ export function VideoCard({ item, isSaved, onToggleSaved, eager = false }) {
                 loading={eager ? "eager" : "lazy"}
                 decoding="async"
                 onError={() => setThumbFailed(true)}
-                className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.02]"
+                className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
               />
             ) : (
               <span className="flex h-full w-full items-center justify-center">
@@ -43,14 +43,14 @@ export function VideoCard({ item, isSaved, onToggleSaved, eager = false }) {
               </span>
             )}
             <span className="absolute inset-0 flex items-center justify-center">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-white/95 text-slate-900 shadow-md transition group-hover:scale-105">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-white/85 text-slate-900 shadow-md backdrop-blur transition-transform duration-500 group-hover:scale-110">
                 <Icon name="play" className="ml-0.5 h-5 w-5" />
               </span>
             </span>
           </div>
         </button>
 
-        <div className="flex flex-1 flex-col gap-1.5 pt-3">
+        <div className="flex flex-1 flex-col gap-1.5 px-1.5 pb-1 pt-3">
           <div className="flex items-start gap-2">
             <button
               type="button"

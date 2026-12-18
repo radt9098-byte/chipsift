@@ -15,7 +15,7 @@ export function Footer({ info, onOpenSources, onOpenSaved }) {
   const kept = info?.totals?.kept;
 
   return (
-    <footer className="mt-16 border-t border-slate-200 dark:border-white/[0.08]">
+    <footer className="mt-16 border-t border-slate-900/[0.07] dark:border-white/[0.08]">
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
         <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
           <div className="max-w-md">

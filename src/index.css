@@ -20,15 +20,33 @@ html {
   scroll-padding-top: 5.5rem;
 }
 
-/* One quiet ground per theme: near-black in dark, warm paper in light. */
+/*
+ * Ground: a soft, slowly drifting colour field behind everything, so the glass
+ * surfaces above it have something real to blur and refract. Kept very low
+ * contrast - the brief itself stays calm.
+ */
 body {
   background-color: #080a0d;
+  background-image:
+    radial-gradient(56rem 40rem at 8% -8%, rgba(34, 211, 238, 0.2), transparent 62%),
+    radial-gradient(44rem 34rem at 96% 4%, rgba(99, 102, 241, 0.17), transparent 64%),
+    radial-gradient(52rem 38rem at 52% 108%, rgba(14, 165, 233, 0.14), transparent 62%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: 130% 130%;
+  background-position: 0% 0%, 100% 0%, 50% 100%;
+  animation: ambient-drift 26s ease-in-out infinite alternate;
   @apply text-slate-100 antialiased;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
 html.light body {
-  background-color: #fafaf9;
+  background-color: #f3f5f8;
+  background-image:
+    radial-gradient(56rem 40rem at 8% -8%, rgba(34, 211, 238, 0.24), transparent 62%),
+    radial-gradient(44rem 34rem at 96% 4%, rgba(99, 102, 241, 0.16), transparent 64%),
+    radial-gradient(52rem 38rem at 52% 108%, rgba(14, 165, 233, 0.16), transparent 62%);
+  background-position: 0% 0%, 100% 0%, 50% 100%;
   @apply text-slate-900;
 }
 
@@ -81,6 +99,522 @@ h2 {
   overflow: hidden;
 }
 
+/* ------------------------------------------------------------------------- */
+/* Glass                                                                      */
+/* ------------------------------------------------------------------------- */
+
+@layer components {
+  /* A frosted panel: translucent fill, blur + saturation, bright rim, deep
+     soft drop. Light glass is milky white; dark glass is a faint lift. */
+  .glass-surface {
+    position: relative;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.74), rgba(255, 255, 255, 0.46));
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.28),
+      0 18px 44px -26px rgba(15, 23, 42, 0.38);
+    -webkit-backdrop-filter: blur(22px) saturate(170%);
+    backdrop-filter: blur(22px) saturate(170%);
+  }
+
+  .dark .glass-surface {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.085), rgba(255, 255, 255, 0.032));
+    border-color: rgba(255, 255, 255, 0.115);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.14),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.03),
+      0 26px 54px -30px rgba(0, 0, 0, 0.85);
+  }
+
+  /* Hoverable card: the same glass, with a smooth lift and a light that
+     travels across it (the sheen sits in ::before). */
+  .glass-card {
+    position: relative;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.44));
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.28),
+      0 14px 34px -22px rgba(15, 23, 42, 0.32);
+    -webkit-backdrop-filter: blur(18px) saturate(165%);
+    backdrop-filter: blur(18px) saturate(165%);
+    transition:
+      transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.3s ease,
+      background-color 0.3s ease;
+    will-change: transform;
+  }
+
+  .dark .glass-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.026));
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.12),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.025),
+      0 20px 44px -28px rgba(0, 0, 0, 0.8);
+  }
+
+  .glass-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.95);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 1),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.35),
+      0 26px 52px -24px rgba(15, 23, 42, 0.32),
+      0 0 0 1px rgba(34, 211, 238, 0.14);
+  }
+
+  .dark .glass-card:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.2),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.04),
+      0 30px 60px -30px rgba(0, 0, 0, 0.95),
+      0 0 0 1px rgba(34, 211, 238, 0.16);
+  }
+
+  /* Small translucent control (filter pill, search field, dropdown). */
+  .glass-field {
+    background: rgba(255, 255, 255, 0.58);
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    backdrop-filter: blur(14px) saturate(160%);
+    transition:
+      border-color 0.25s ease,
+      background-color 0.25s ease,
+      box-shadow 0.25s ease,
+      color 0.25s ease;
+  }
+  .glass-field:hover {
+    background: rgba(255, 255, 255, 0.8);
+    border-color: rgba(255, 255, 255, 1);
+  }
+  .dark .glass-field {
+    background: rgba(255, 255, 255, 0.055);
+    border-color: rgba(255, 255, 255, 0.11);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  }
+  .dark .glass-field:hover {
+    background: rgba(255, 255, 255, 0.085);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+
+  /* Sticky header and section toolbar: heavier blur so type stays legible
+     over anything that scrolls beneath. */
+  .glass-header {
+    background: rgba(255, 255, 255, 0.62);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 1px 0 rgba(15, 23, 42, 0.06);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    backdrop-filter: blur(24px) saturate(180%);
+  }
+  .dark .glass-header {
+    background: rgba(8, 10, 13, 0.58);
+    border-bottom-color: rgba(255, 255, 255, 0.09);
+    box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+  }
+
+  .glass-toolbar {
+    background: rgba(255, 255, 255, 0.6);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 1px 0 rgba(15, 23, 42, 0.05);
+    -webkit-backdrop-filter: blur(20px) saturate(170%);
+    backdrop-filter: blur(20px) saturate(170%);
+  }
+  .dark .glass-toolbar {
+    background: rgba(8, 10, 13, 0.6);
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+  }
+}
+
+/* Moving light across a glass card. Sits beneath nothing - it is a faint
+   white sweep, so it never hides the text it passes. */
+.glass-sheen {
+  overflow: hidden;
+}
+.glass-sheen::before {
+  content: "";
+  position: absolute;
+  top: -60%;
+  bottom: -60%;
+  left: -30%;
+  width: 45%;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.55) 45%,
+    rgba(255, 255, 255, 0.12) 60%,
+    transparent 100%
+  );
+  opacity: 0;
+  transform: translateX(-40%) rotate(8deg);
+  transition:
+    transform 0.95s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.35s ease;
+}
+.dark .glass-sheen::before {
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.14) 45%,
+    rgba(255, 255, 255, 0.04) 60%,
+    transparent 100%
+  );
+}
+.glass-sheen:hover::before {
+  opacity: 1;
+  transform: translateX(420%) rotate(8deg);
+}
+
+/* ------------------------------------------------------------------------- */
+/* Motion                                                                     */
+/* ------------------------------------------------------------------------- */
+
+/* Route change: the page settles in instead of snapping. */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.page-enter {
+  animation: page-enter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Scroll reveal: add .reveal to an element and is-visible is set on first
+   intersection (see useRevealRef). Without JS the observer never runs, so the
+   default state stays visible unless scripting is on. */
+@media (scripting: enabled) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+      opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Load-in for the opening screen: plays once, immediately. */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise-in {
+  animation: rise-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+
+/* Word-by-word reveal. */
+.word {
+  display: inline-block;
+}
+@keyframes word-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.55em);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (scripting: enabled) {
+  .words .word {
+    opacity: 0;
+    transform: translateY(0.55em);
+  }
+  .words.is-visible .word {
+    animation: word-in 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--i, 0) * 55ms + 80ms);
+  }
+  .words-onload .word {
+    opacity: 1;
+    transform: none;
+    animation: word-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--i, 0) * 70ms + 100ms);
+  }
+}
+
+/* Slow drift of the background colour field. */
+@keyframes ambient-drift {
+  0% {
+    background-position: 0% 0%, 100% 0%, 50% 100%;
+  }
+  100% {
+    background-position: 5% 4%, 95% 5%, 47% 95%;
+  }
+}
+
+/* Welcome page orbs. */
+.orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(72px);
+  opacity: 0.55;
+  pointer-events: none;
+  will-change: transform;
+}
+html.light .orb {
+  opacity: 0.34;
+}
+.orb-a {
+  width: 34rem;
+  height: 34rem;
+  left: -10rem;
+  top: -12rem;
+  background: radial-gradient(circle at 35% 35%, rgba(34, 211, 238, 0.6), transparent 70%);
+  animation: orb-a 17s ease-in-out infinite alternate;
+}
+.orb-b {
+  width: 30rem;
+  height: 30rem;
+  right: -10rem;
+  top: 14%;
+  background: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.5), transparent 70%);
+  animation: orb-b 21s ease-in-out infinite alternate;
+}
+.orb-c {
+  width: 32rem;
+  height: 32rem;
+  left: 28%;
+  bottom: -14rem;
+  background: radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.48), transparent 70%);
+  animation: orb-a 26s ease-in-out infinite alternate-reverse;
+}
+@keyframes orb-a {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(4rem, 3rem, 0) scale(1.12);
+  }
+}
+@keyframes orb-b {
+  from {
+    transform: translate3d(0, 0, 0) scale(1.05);
+  }
+  to {
+    transform: translate3d(-3rem, 2.5rem, 0) scale(0.94);
+  }
+}
+
+/* Brief carousel. */
+@keyframes brief-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.brief-slide {
+  animation: brief-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes progress-run {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.progress-run {
+  transform-origin: left center;
+  animation: progress-run var(--progress-ms, 4600ms) linear forwards;
+}
+
+/* Desk marquee: one row travels left, the other right. */
+.marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  animation: marquee 38s linear infinite;
+  will-change: transform;
+}
+.marquee-seq {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+.marquee-reverse .marquee-track {
+  animation-direction: reverse;
+  animation-duration: 46s;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Saving showcase. */
+@keyframes keep-in {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.keep-item {
+  animation: keep-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--i, 0) * 130ms + 90ms);
+}
+@keyframes keep-scan {
+  from {
+    top: 2%;
+  }
+  to {
+    top: 68%;
+  }
+}
+.keep-scan {
+  animation: keep-scan 2.2s ease-in-out infinite alternate;
+}
+@keyframes keep-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.keep-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: keep-draw 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
+}
+@keyframes keep-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.keep-pop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: keep-pop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  animation-delay: calc(var(--i, 0) * 150ms + 720ms);
+}
+@keyframes keep-bob {
+  from {
+    transform: translateY(2px);
+  }
+  to {
+    transform: translateY(-6px);
+  }
+}
+.keep-bob {
+  animation: keep-bob 2.6s ease-in-out infinite alternate;
+}
+@keyframes keep-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.keep-fill {
+  transform-origin: left center;
+  animation: keep-fill 2.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Comparison rows slide in one after another once the table is on screen. */
+.compare-rows tbody tr {
+  transition:
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--row, 0) * 55ms + 60ms);
+}
+@media (scripting: enabled) {
+  .reveal .compare-rows tbody tr {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  .reveal.is-visible .compare-rows tbody tr {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Legal details: content eases in when opened. */
+@keyframes detail-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+details[open] .detail-body {
+  animation: detail-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Call-to-action breathing halo. */
+@keyframes cta-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0);
+  }
+  50% {
+    box-shadow: 0 14px 38px -12px rgba(34, 211, 238, 0.55);
+  }
+}
+.cta-glow {
+  animation: cta-glow 3.4s ease-in-out infinite;
+}
+
+/* Showcase and marquee motion waits until the reveal wrapper is on screen. */
+.reveal:not(.is-visible) .brief-slide,
+.reveal:not(.is-visible) .progress-run,
+.reveal:not(.is-visible) .keep-item,
+.reveal:not(.is-visible) .keep-scan,
+.reveal:not(.is-visible) .keep-draw,
+.reveal:not(.is-visible) .keep-pop,
+.reveal:not(.is-visible) .keep-bob,
+.reveal:not(.is-visible) .keep-fill,
+.reveal:not(.is-visible) .marquee-track {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -89,7 +623,65 @@ h2 {
   *::before,
   *::after {
     animation-duration: 0.001ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
+    transition-delay: 0ms !important;
+  }
+  /* Reveal elements must be visible at once, and marquee clones are noise. */
+  .reveal,
+  .reveal .compare-rows tbody tr,
+  .words .word {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .marquee {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .marquee-track {
+    flex-wrap: wrap;
+    width: auto;
+    justify-content: center;
+    animation: none !important;
+    transform: none !important;
+  }
+  .marquee-seq {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .marquee-clone,
+  .marquee-alt {
+    display: none !important;
+  }
+  .marquee-item {
+    margin-left: 0.9rem;
+    margin-right: 0.9rem;
+  }
+  .glass-card:hover {
+    transform: none;
+  }
+  /* Nothing may stay paused behind a reveal that never fires; jump to the
+     finished state instead. */
+  .keep-item,
+  .keep-scan,
+  .keep-draw,
+  .keep-pop,
+  .keep-bob,
+  .keep-fill,
+  .brief-slide,
+  .progress-run {
+    animation-play-state: running !important;
+  }
+  .keep-item,
+  .keep-pop {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .keep-fill {
+    transform: scaleX(1) !important;
+  }
+  .keep-draw {
+    stroke-dashoffset: 0 !important;
   }
 }

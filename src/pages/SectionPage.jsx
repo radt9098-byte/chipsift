@@ -2,11 +2,13 @@
 import { Link } from "react-router-dom";
 
 import { useSection, useHome } from "../hooks/useData.js";
+import { prefersReducedMotion } from "../hooks/useMotion.js";
 import { useChrome } from "../lib/chrome.js";
 import { useSeo } from "../lib/seo.js";
 import { SECTION_BY_ID, SORT_OPTIONS } from "../lib/sections.js";
 import { applyFilters, activeFilterCount, buildFacets } from "../lib/filter.js";
 import { ItemCard, itemGridClass } from "../components/ItemCard.jsx";
+import { Reveal } from "../components/Reveal.jsx";
 import { FilterSelect, SearchInput } from "../components/Controls.jsx";
 import { EmptyState, Spinner } from "../components/ui.jsx";
 import { Icon } from "../components/Icon.jsx";
@@ -99,7 +101,7 @@ export function SectionPage({ sectionId }) {
         <span className="font-medium text-slate-700 dark:text-slate-200">{section.label}</span>
       </div>
 
-      <header className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 border-b border-slate-200 pb-5 dark:border-white/[0.08]">
+      <header className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 border-b border-slate-900/[0.07] pb-5 dark:border-white/[0.08]">
         <div className="min-w-0">
           {/* The item count sits outside the h1 so the page's main heading is
               just the section name. Search engines were reading the badge as
@@ -159,7 +161,7 @@ export function SectionPage({ sectionId }) {
         </div>
       ) : (
         <>
-          <div className="sticky top-[var(--header-h,4rem)] z-20 -mx-4 mt-4 border-b border-slate-200/80 bg-[#fafaf9]/95 px-4 py-2.5 backdrop-blur dark:border-white/[0.08] dark:bg-[#080a0d]/90 sm:-mx-6 sm:px-6">
+          <div className="glass-toolbar sticky top-[var(--header-h,4rem)] z-20 -mx-4 mt-4 px-4 py-2.5 sm:-mx-6 sm:px-6">
             <div className="flex flex-col gap-2 lg:flex-row lg:items-center">
               <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
                 <FilterSelect
@@ -217,7 +219,7 @@ export function SectionPage({ sectionId }) {
                   <button
                     type="button"
                     onClick={reset}
-                    className="inline-flex h-8 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/5 dark:hover:text-white"
+                    className="glass-field inline-flex h-8 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
                   >
                     <Icon name="close" className="h-3 w-3" />
                     Reset
@@ -269,16 +271,17 @@ export function SectionPage({ sectionId }) {
             </div>
           ) : (
             <>
-              <div className={`mt-4 ${itemGridClass(section.id)}`}>
+              <div className={`mt-5 ${itemGridClass(section.id)}`}>
                 {shown.map((item, index) => (
-                  <ItemCard
-                    key={item.id}
-                    item={{ ...item, section: section.id }}
-                    sectionId={section.id}
-                    isSaved={isSaved(item.id)}
-                    onToggleSaved={() => onToggleSaved(item)}
-                    eager={index < 6}
-                  />
+                  <Reveal key={item.id} className="h-full" delay={(index % 8) * 45}>
+                    <ItemCard
+                      item={{ ...item, section: section.id }}
+                      sectionId={section.id}
+                      isSaved={isSaved(item.id)}
+                      onToggleSaved={() => onToggleSaved(item)}
+                      eager={index < 6}
+                    />
+                  </Reveal>
                 ))}
               </div>
 
@@ -287,7 +290,7 @@ export function SectionPage({ sectionId }) {
                   <button
                     type="button"
                     onClick={() => setVisible((value) => value + PAGE_SIZE)}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 px-5 py-2.5 text-[13px] font-semibold text-slate-900 transition hover:border-slate-500 hover:bg-white dark:border-white/20 dark:text-white dark:hover:border-white/40 dark:hover:bg-white/[0.04]"
+                    className="glass-field inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-[13px] font-semibold text-slate-900 hover:text-cyan-700 dark:text-white dark:hover:text-cyan-300"
                   >
                     Load more
                     <span className="font-normal tabular-nums text-slate-400 dark:text-slate-500">
@@ -300,7 +303,10 @@ export function SectionPage({ sectionId }) {
                       type="button"
                       onClick={() => {
                         setVisible(PAGE_SIZE);
-                        window.scrollTo({ top: 0, behavior: "smooth" });
+                        window.scrollTo({
+                          top: 0,
+                          behavior: prefersReducedMotion() ? "auto" : "smooth",
+                        });
                       }}
                       className="text-[11.5px] font-medium text-slate-400 transition hover:text-slate-700 dark:hover:text-slate-200"
                     >

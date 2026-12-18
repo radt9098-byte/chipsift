@@ -2,6 +2,7 @@
 
 import { accentFor, routeFor } from "../lib/sections.js";
 import { ItemCard } from "./ItemCard.jsx";
+import { Reveal } from "./Reveal.jsx";
 import { Icon } from "./Icon.jsx";
 
 /**
@@ -21,8 +22,8 @@ export function SectionPreview({ section, items, total, isSaved, onToggleSaved }
   const remaining = Math.max(0, (total || shown.length) - shown.length);
 
   return (
-    <section aria-labelledby={`${section.id}-heading`} className="scroll-mt-24">
-      <div className="mb-5 flex items-end justify-between gap-4 border-b border-slate-200 pb-3 dark:border-white/[0.08]">
+    <Reveal as="section" aria-labelledby={`${section.id}-heading`} className="scroll-mt-24">
+      <div className="mb-5 flex items-end justify-between gap-4 border-b border-slate-900/[0.07] pb-3 dark:border-white/[0.08]">
         <div className="min-w-0">
           <h2
             id={`${section.id}-heading`}
@@ -59,14 +60,15 @@ export function SectionPreview({ section, items, total, isSaved, onToggleSaved }
           }
         >
           {shown.map((item, index) => (
-            <ItemCard
-              key={item.id}
-              item={{ ...item, section: section.id }}
-              sectionId={section.id}
-              isSaved={isSaved(item.id)}
-              onToggleSaved={() => onToggleSaved(item)}
-              eager={index < 4 && section.id !== "courses"}
-            />
+            <Reveal key={item.id} className="h-full" delay={index * 70}>
+              <ItemCard
+                item={{ ...item, section: section.id }}
+                sectionId={section.id}
+                isSaved={isSaved(item.id)}
+                onToggleSaved={() => onToggleSaved(item)}
+                eager={index < 4 && section.id !== "courses"}
+              />
+            </Reveal>
           ))}
         </div>
       ) : (
@@ -87,6 +89,6 @@ export function SectionPreview({ section, items, total, isSaved, onToggleSaved }
           <Icon name="arrow-right" className="h-3.5 w-3.5" />
         </Link>
       </div>
-    </section>
+    </Reveal>
   );
 }

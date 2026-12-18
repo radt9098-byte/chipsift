@@ -35,20 +35,23 @@ export function FilterSelect({ label, value, options, onChange, allLabel = "All"
         onClick={() => setOpen((v) => !v)}
         aria-haspopup="listbox"
         aria-expanded={open}
-        className={`inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-[12px] font-medium transition ${
+        className={`inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-[12px] font-medium transition ${
           value
-            ? "border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900"
-            : "border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:text-slate-900 dark:border-white/10 dark:bg-white/5 dark:text-slate-300 dark:hover:border-white/20 dark:hover:text-white"
+            ? "border border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900"
+            : "glass-field text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
         }`}
       >
         <span className="text-slate-400 dark:text-slate-500">{label}</span>
         <span className="max-w-[10rem] truncate">{current ? current.label : allLabel}</span>
-        <Icon name="chevron-down" className="h-3 w-3 opacity-60" />
+        <Icon
+          name="chevron-down"
+          className={`h-3 w-3 opacity-60 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+        />
       </button>
       {open ? (
         <div
           role="listbox"
-          className="absolute left-0 z-30 mt-1.5 max-h-72 w-56 overflow-auto rounded-xl border border-slate-200 bg-white p-1 shadow-xl dark:border-white/10 dark:bg-slate-900"
+          className="glass-surface absolute left-0 z-30 mt-1.5 max-h-72 w-56 overflow-auto rounded-xl p-1 shadow-xl"
         >
           {options_.map((option) => (
             <button
@@ -62,8 +65,8 @@ export function FilterSelect({ label, value, options, onChange, allLabel = "All"
               }}
               className={`flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-left text-[12.5px] transition ${
                 option.value === value
-                  ? "bg-slate-100 font-semibold text-slate-900 dark:bg-white/10 dark:text-white"
-                  : "text-slate-600 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-white/5"
+                  ? "bg-white/70 font-semibold text-slate-900 dark:bg-white/10 dark:text-white"
+                  : "text-slate-600 hover:bg-white/60 dark:text-slate-300 dark:hover:bg-white/[0.06]"
               }`}
             >
               <span className="truncate">{option.label}</span>
@@ -83,7 +86,7 @@ export function Segmented({ options, value, onChange, label }) {
     <div
       role="group"
       aria-label={label}
-      className="inline-flex h-8 items-center gap-0.5 rounded-full border border-slate-200 bg-white p-0.5 dark:border-white/10 dark:bg-white/5"
+      className="glass-field inline-flex h-8 items-center gap-0.5 rounded-full p-0.5"
     >
       {options.map((option) => (
         <button
@@ -111,7 +114,7 @@ export function SearchInput({ value, onChange, placeholder, autoFocus = false, o
   }, [autoFocus]);
   return (
     <label
-      className={`relative flex w-full items-center gap-2 rounded-full border border-slate-200 bg-white px-3 transition focus-within:border-cyan-400 focus-within:ring-2 focus-within:ring-cyan-400/20 dark:border-white/10 dark:bg-white/5 dark:focus-within:border-cyan-300/50 ${
+      className={`glass-field relative flex w-full items-center gap-2 rounded-full px-3 focus-within:border-cyan-400 focus-within:ring-2 focus-within:ring-cyan-400/20 dark:focus-within:border-cyan-300/50 ${
         size === "lg" ? "h-11" : "h-9"
       }`}
     >

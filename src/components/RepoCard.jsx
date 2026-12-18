@@ -12,7 +12,7 @@ export function RepoCard({ item, isSaved, onToggleSaved }) {
   const isNew = item.isNew;
 
   return (
-    <article className="group flex h-full flex-col rounded-lg border border-slate-200 bg-white p-4 transition hover:border-slate-300 dark:border-white/[0.08] dark:bg-white/[0.02] dark:hover:border-white/20">
+    <article className="group glass-card glass-sheen flex h-full flex-col rounded-2xl p-4">
       <div className="flex items-start gap-3">
         {item.image ? (
           <img

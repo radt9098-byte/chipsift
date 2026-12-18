@@ -45,13 +45,10 @@ export function Header({
   }, []);
 
   const ghost =
-    "flex h-9 items-center rounded-full text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.06] dark:hover:text-white";
+    "flex h-9 items-center rounded-full text-slate-500 transition duration-300 hover:bg-white/60 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.07] dark:hover:text-white";
 
   return (
-    <header
-      ref={ref}
-      className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md dark:border-white/[0.08] dark:bg-[#080a0d]/85"
-    >
+    <header ref={ref} className="glass-header sticky top-0 z-40">
       <div className="mx-auto flex h-14 max-w-7xl items-center gap-2 px-4 sm:h-16 sm:px-6">
         <Link to="/" className="group flex shrink-0 items-center" aria-label="ChipSift home">
           <Logo size="md" />

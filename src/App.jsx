@@ -99,7 +99,7 @@ export default function App() {
 
   return (
     <ChromeContext.Provider value={chrome}>
-      <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+      <div className="min-h-screen text-slate-900 dark:text-slate-100">
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-900 focus:shadow-lg dark:focus:bg-slate-800 dark:focus:text-white"
@@ -119,7 +119,7 @@ export default function App() {
           onOpenSearch={() => setSearchOpen(true)}
         />
 
-        <main id="main">
+        <main id="main" key={pathname} className="page-enter">
           <Outlet context={chrome} />
         </main>
 

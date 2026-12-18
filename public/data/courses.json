@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T10:54:16.544Z",
+  "generatedAt": "2026-12-18T11:12:20.720Z",
   "section": "courses",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-18T10:54:16.544Z",
+    "generatedAt": "2026-12-18T11:12:20.720Z",
     "day": "2026-12-18"
   },
   "facets": {
@@ -82,7 +82,7 @@
     "languages": [
       {
         "value": "Rust",
-        "count": 53
+        "count": 55
       },
       {
         "value": "Python",
@@ -90,7 +90,7 @@
       },
       {
         "value": "TypeScript",
-        "count": 24
+        "count": 25
       },
       {
         "value": "C++",
@@ -98,22 +98,22 @@
       },
       {
         "value": "C",
-        "count": 9
-      },
-      {
-        "value": "JavaScript",
         "count": 7
       },
       {
-        "value": "Go",
+        "value": "JavaScript",
         "count": 6
       },
       {
-        "value": "Shell",
-        "count": 2
+        "value": "Go",
+        "count": 5
       },
       {
         "value": "Unknown",
+        "count": 3
+      },
+      {
+        "value": "Shell",
         "count": 2
       },
       {
@@ -183,11 +183,11 @@
         "count": 2
       },
       {
-        "value": "Rust Project",
+        "value": "Nand2Tetris",
         "count": 1
       },
       {
-        "value": "Nand2Tetris",
+        "value": "Rust Project",
         "count": 1
       },
       {
@@ -230,7 +230,7 @@
       },
       {
         "value": "release",
-        "count": 90
+        "count": 91
       },
       {
         "value": "video",
@@ -238,30 +238,30 @@
       },
       {
         "value": "mobile",
-        "count": 46
+        "count": 49
       },
       {
         "value": "chips",
-        "count": 45
+        "count": 43
+      },
+      {
+        "value": "gpu",
+        "count": 29
       },
       {
         "value": "hardware",
         "count": 29
       },
       {
-        "value": "gpu",
-        "count": 28
-      },
-      {
         "value": "security",
         "count": 28
       },
       {
-        "value": "gaming",
-        "count": 27
+        "value": "hackernews",
+        "count": 26
       },
       {
-        "value": "hackernews",
+        "value": "gaming",
         "count": 26
       },
       {
@@ -273,19 +273,19 @@
         "count": 24
       },
       {
-        "value": "new-all",
-        "count": 23
-      },
-      {
-        "value": "ml",
+        "value": "linux",
         "count": 22
       },
       {
-        "value": "linux",
-        "count": 21
+        "value": "new-all",
+        "count": 22
       },
       {
         "value": "active-popular",
+        "count": 21
+      },
+      {
+        "value": "ml",
         "count": 21
       },
       {
@@ -302,7 +302,7 @@
       },
       {
         "value": "web",
-        "count": 15
+        "count": 16
       },
       {
         "value": "datacenter",
@@ -397,9 +397,9 @@
       "sourceKind": "course",
       "summary": "The shell, editors, version control, debugging and profiling - the practical skills CS degrees skip.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.334Z",
+      "publishedAt": "2026-12-18T10:54:18.200Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.334Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.200Z",
       "category": "courses",
       "tags": [
         "cs",
@@ -430,6 +430,47 @@
       "section": "courses"
     },
     {
+      "id": "google-ml-crash-course",
+      "title": "Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "source": "Google",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "Google's fast-paced introduction with interactive Colab exercises, covering regression through neural networks.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.444Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.444Z",
+      "category": "courses",
+      "tags": [
+        "ml",
+        "ai"
+      ],
+      "topics": [
+        "ml",
+        "ai"
+      ],
+      "level": "beginner",
+      "provider": "Google",
+      "durationHours": 15,
+      "certificate": false,
+      "free": true,
+      "featured": true,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://developers.google.com",
+      "rank": 2.4,
+      "rankParts": {
+        "featured": 1,
+        "linkOk": 0.1,
+        "level": "beginner",
+        "levelBonus": 0.25
+      },
+      "section": "courses"
+    },
+    {
       "id": "cs50x",
       "title": "CS50x: Introduction to Computer Science",
       "url": "https://cs50.harvard.edu/x/",
@@ -438,9 +479,9 @@
       "sourceKind": "course",
       "summary": "Harvard's flagship introduction to programming and computer science, covering C, Python, SQL and web.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.444Z",
+      "publishedAt": "2026-12-18T10:54:17.121Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.444Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.121Z",
       "category": "courses",
       "tags": [
         "cs",
@@ -475,47 +516,6 @@
       "section": "courses"
     },
     {
-      "id": "google-ml-crash-course",
-      "title": "Machine Learning Crash Course",
-      "url": "https://developers.google.com/machine-learning/crash-course",
-      "source": "Google",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "Google's fast-paced introduction with interactive Colab exercises, covering regression through neural networks.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.262Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.262Z",
-      "category": "courses",
-      "tags": [
-        "ml",
-        "ai"
-      ],
-      "topics": [
-        "ml",
-        "ai"
-      ],
-      "level": "beginner",
-      "provider": "Google",
-      "durationHours": 15,
-      "certificate": false,
-      "free": true,
-      "featured": true,
-      "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://developers.google.com",
-      "rank": 2.4,
-      "rankParts": {
-        "featured": 1,
-        "linkOk": 0.1,
-        "level": "beginner",
-        "levelBonus": 0.25
-      },
-      "section": "courses"
-    },
-    {
       "id": "microsoft-ai-for-beginners",
       "title": "AI for Beginners",
       "url": "https://microsoft.github.io/AI-For-Beginners/",
@@ -524,9 +524,9 @@
       "sourceKind": "course",
       "summary": "A 12-week, 24-lesson curriculum on GitHub covering symbolic AI through neural networks and ethics.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.003Z",
+      "publishedAt": "2026-12-18T10:54:17.018Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.003Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.018Z",
       "category": "courses",
       "tags": [
         "ai",
@@ -557,47 +557,6 @@
       "section": "courses"
     },
     {
-      "id": "rust-book",
-      "title": "The Rust Programming Language",
-      "url": "https://doc.rust-lang.org/book/",
-      "source": "Rust Project",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "The official, free Rust book with an interactive version and exercises for each chapter.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:29.169Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.169Z",
-      "category": "courses",
-      "tags": [
-        "rust",
-        "cs"
-      ],
-      "topics": [
-        "rust",
-        "cs"
-      ],
-      "level": "intermediate",
-      "provider": "Rust Project",
-      "durationHours": 25,
-      "certificate": false,
-      "free": true,
-      "featured": true,
-      "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://doc.rust-lang.org",
-      "rank": 2.3,
-      "rankParts": {
-        "featured": 1,
-        "linkOk": 0.1,
-        "level": "intermediate",
-        "levelBonus": 0.15
-      },
-      "section": "courses"
-    },
-    {
       "id": "nand2tetris",
       "title": "Build a Modern Computer from First Principles",
       "url": "https://www.nand2tetris.org/",
@@ -606,9 +565,9 @@
       "sourceKind": "course",
       "summary": "Build a working computer, from NAND gates to an assembler, OS and a running game. Free course material.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.136Z",
+      "publishedAt": "2026-12-18T10:54:18.196Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.136Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.196Z",
       "category": "courses",
       "tags": [
         "cs",
@@ -639,6 +598,47 @@
       "section": "courses"
     },
     {
+      "id": "rust-book",
+      "title": "The Rust Programming Language",
+      "url": "https://doc.rust-lang.org/book/",
+      "source": "Rust Project",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "The official, free Rust book with an interactive version and exercises for each chapter.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:18.171Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.171Z",
+      "category": "courses",
+      "tags": [
+        "rust",
+        "cs"
+      ],
+      "topics": [
+        "rust",
+        "cs"
+      ],
+      "level": "intermediate",
+      "provider": "Rust Project",
+      "durationHours": 25,
+      "certificate": false,
+      "free": true,
+      "featured": true,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://doc.rust-lang.org",
+      "rank": 2.3,
+      "rankParts": {
+        "featured": 1,
+        "linkOk": 0.1,
+        "level": "intermediate",
+        "levelBonus": 0.15
+      },
+      "section": "courses"
+    },
+    {
       "id": "fastai-practical-dl",
       "title": "Practical Deep Learning for Coders",
       "url": "https://course.fast.ai/",
@@ -647,9 +647,9 @@
       "sourceKind": "course",
       "summary": "Top-down deep learning: train a working model in lesson one, then learn why it works. Free videos and notebooks.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.001Z",
+      "publishedAt": "2026-12-18T10:54:16.984Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.001Z",
+      "lastCheckedAt": "2026-12-18T10:54:16.984Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -690,9 +690,9 @@
       "sourceKind": "course",
       "summary": "Transformers, fine-tuning, datasets and tokenizers, taught with the Hugging Face libraries you will actually use.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:27.740Z",
+      "publishedAt": "2026-12-18T10:54:16.928Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:27.740Z",
+      "lastCheckedAt": "2026-12-18T10:54:16.928Z",
       "category": "courses",
       "tags": [
         "ai",
@@ -733,9 +733,9 @@
       "sourceKind": "course",
       "summary": "The classic vision course: CNNs, backpropagation, detection and segmentation, with public lecture videos.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.989Z",
+      "publishedAt": "2026-12-18T10:54:18.131Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.989Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.131Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -776,9 +776,9 @@
       "sourceKind": "course",
       "summary": "Raft, MapReduce, replication and fault tolerance, with labs that reimplement key parts of a real system.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.383Z",
+      "publishedAt": "2026-12-18T10:54:27.283Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.383Z",
+      "lastCheckedAt": "2026-12-18T10:54:27.283Z",
       "category": "courses",
       "tags": [
         "cs",
@@ -795,14 +795,14 @@
       "free": true,
       "featured": true,
       "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
+      "linkOk": false,
+      "linkStatus": null,
       "score": 1,
       "site": "https://pdos.csail.mit.edu",
-      "rank": 2.2,
+      "rank": 1.75,
       "rankParts": {
         "featured": 1,
-        "linkOk": 0.1,
+        "linkOk": -0.35,
         "level": "advanced",
         "levelBonus": 0.05
       },
@@ -817,9 +817,9 @@
       "sourceKind": "course",
       "summary": "Free, project-based electronics learning: circuits, sensors, motors and microcontrollers with real code.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.687Z",
+      "publishedAt": "2026-12-18T10:54:18.341Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.687Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.341Z",
       "category": "courses",
       "tags": [
         "electronics",
@@ -858,9 +858,9 @@
       "sourceKind": "course",
       "summary": "Hundreds of free guided projects across hardware, Python, physical computing and digital making.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.434Z",
+      "publishedAt": "2026-12-18T10:54:18.298Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.434Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.298Z",
       "category": "courses",
       "tags": [
         "electronics",
@@ -901,9 +901,9 @@
       "sourceKind": "course",
       "summary": "Data wrangling, visualisation and statistics in R, aimed at people who already program a little.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.344Z",
+      "publishedAt": "2026-12-18T10:54:18.265Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.344Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.265Z",
       "category": "courses",
       "tags": [
         "data"
@@ -940,9 +940,9 @@
       "sourceKind": "course",
       "summary": "Chuck Severance's free text and video course covering Python, data structures, web scraping and databases.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.293Z",
+      "publishedAt": "2026-12-18T10:54:18.163Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.293Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.163Z",
       "category": "courses",
       "tags": [
         "python",
@@ -973,47 +973,6 @@
       "section": "courses"
     },
     {
-      "id": "coursera-andrew-ng-ml",
-      "title": "Machine Learning Specialization",
-      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
-      "source": "Coursera (free audit)",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "Andrew Ng's updated specialisation: supervised learning, neural networks and reinforcement learning. Audit free.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:29.270Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.270Z",
-      "category": "courses",
-      "tags": [
-        "ml",
-        "ai"
-      ],
-      "topics": [
-        "ml",
-        "ai"
-      ],
-      "level": "beginner",
-      "provider": "Coursera (free audit)",
-      "durationHours": 40,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "Audit the courses individually for free access to lectures and labs.",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://www.coursera.org",
-      "rank": 0.4,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": 0.1,
-        "level": "beginner",
-        "levelBonus": 0.25
-      },
-      "section": "courses"
-    },
-    {
       "id": "harvard-cs50-cyber",
       "title": "CS50 Cybersecurity",
       "url": "https://cs50.harvard.edu/cybersecurity/",
@@ -1022,9 +981,9 @@
       "sourceKind": "course",
       "summary": "How attackers compromise systems and how defenders stop them, with hands-on security problems.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.056Z",
+      "publishedAt": "2026-12-18T10:54:17.987Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.056Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.987Z",
       "category": "courses",
       "tags": [
         "security"
@@ -1061,9 +1020,9 @@
       "sourceKind": "course",
       "summary": "NVIDIA's free self-paced training catalogue, including GPU-accelerated deep learning fundamentals.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.977Z",
+      "publishedAt": "2026-12-18T10:54:17.960Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.977Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.960Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -1096,78 +1055,37 @@
       "section": "courses"
     },
     {
-      "id": "kaggle-python",
-      "title": "Python",
-      "url": "https://www.kaggle.com/learn/python",
-      "source": "Kaggle Learn",
+      "id": "dla-chatgpt-prompt",
+      "title": "ChatGPT Prompt Engineering for Developers",
+      "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+      "source": "DeepLearning.AI",
       "sourceId": "courses",
       "sourceKind": "course",
-      "summary": "A fast, hands-on Python track aimed at data work: functions, lists, dictionaries and libraries.",
+      "summary": "A 90-minute short course on writing effective prompts and building a small chatbot with the OpenAI API.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.802Z",
+      "publishedAt": "2026-12-18T10:54:17.824Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.802Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.824Z",
       "category": "courses",
       "tags": [
-        "python",
-        "data"
+        "ai",
+        "llm"
       ],
       "topics": [
-        "python",
-        "data"
+        "ai",
+        "llm"
       ],
       "level": "beginner",
-      "provider": "Kaggle Learn",
-      "durationHours": 5,
-      "certificate": true,
+      "provider": "DeepLearning.AI",
+      "durationHours": 2,
+      "certificate": false,
       "free": true,
       "featured": false,
       "auditNote": "",
       "linkOk": true,
       "linkStatus": 200,
       "score": 1,
-      "site": "https://www.kaggle.com",
-      "rank": 0.4,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": 0.1,
-        "level": "beginner",
-        "levelBonus": 0.25
-      },
-      "section": "courses"
-    },
-    {
-      "id": "kaggle-intro-ml",
-      "title": "Intro to Machine Learning",
-      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
-      "source": "Kaggle Learn",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "A three-hour, notebook-based introduction to decision trees and model validation.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.733Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.733Z",
-      "category": "courses",
-      "tags": [
-        "ml",
-        "data"
-      ],
-      "topics": [
-        "ml",
-        "data"
-      ],
-      "level": "beginner",
-      "provider": "Kaggle Learn",
-      "durationHours": 3,
-      "certificate": true,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://www.kaggle.com",
+      "site": "https://www.deeplearning.ai",
       "rank": 0.4,
       "rankParts": {
         "featured": 0,
@@ -1186,9 +1104,9 @@
       "sourceKind": "course",
       "summary": "A guided path of short courses on large language models, responsible AI and prompt design.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.623Z",
+      "publishedAt": "2026-12-18T10:54:17.813Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.623Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.813Z",
       "category": "courses",
       "tags": [
         "ai",
@@ -1219,27 +1137,29 @@
       "section": "courses"
     },
     {
-      "id": "cs50p",
-      "title": "CS50P: Introduction to Programming with Python",
-      "url": "https://cs50.harvard.edu/python/",
-      "source": "Harvard",
+      "id": "kaggle-python",
+      "title": "Python",
+      "url": "https://www.kaggle.com/learn/python",
+      "source": "Kaggle Learn",
       "sourceId": "courses",
       "sourceKind": "course",
-      "summary": "A focused Python course covering functions, exceptions, file I/O, testing and libraries.",
+      "summary": "A fast, hands-on Python track aimed at data work: functions, lists, dictionaries and libraries.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.485Z",
+      "publishedAt": "2026-12-18T10:54:17.660Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.485Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.660Z",
       "category": "courses",
       "tags": [
-        "python"
+        "python",
+        "data"
       ],
       "topics": [
-        "python"
+        "python",
+        "data"
       ],
       "level": "beginner",
-      "provider": "Harvard",
-      "durationHours": 30,
+      "provider": "Kaggle Learn",
+      "durationHours": 5,
       "certificate": true,
       "free": true,
       "featured": false,
@@ -1247,7 +1167,7 @@
       "linkOk": true,
       "linkStatus": 200,
       "score": 1,
-      "site": "https://cs50.harvard.edu",
+      "site": "https://www.kaggle.com",
       "rank": 0.4,
       "rankParts": {
         "featured": 0,
@@ -1258,78 +1178,78 @@
       "section": "courses"
     },
     {
-      "id": "mit-6001-python",
-      "title": "6.100L Introduction to CS and Programming Using Python",
-      "url": "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/",
-      "source": "MIT OpenCourseWare",
+      "id": "coursera-andrew-ng-ml",
+      "title": "Machine Learning Specialization",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "source": "Coursera (free audit)",
       "sourceId": "courses",
       "sourceKind": "course",
-      "summary": "A full MIT introductory programming course: variables, functions, recursion and algorithmic complexity.",
+      "summary": "Andrew Ng's updated specialisation: supervised learning, neural networks and reinforcement learning. Audit free.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.234Z",
+      "publishedAt": "2026-12-18T10:54:17.625Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.234Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.625Z",
       "category": "courses",
       "tags": [
-        "python",
-        "cs"
+        "ml",
+        "ai"
       ],
       "topics": [
-        "python",
-        "cs"
+        "ml",
+        "ai"
       ],
       "level": "beginner",
-      "provider": "MIT OpenCourseWare",
-      "durationHours": 35,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://ocw.mit.edu",
-      "rank": 0.4,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": 0.1,
-        "level": "beginner",
-        "levelBonus": 0.25
-      },
-      "section": "courses"
-    },
-    {
-      "id": "mit-linear-algebra",
-      "title": "18.06 Linear Algebra",
-      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
-      "source": "MIT OpenCourseWare",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "Gilbert Strang's foundational course on matrices, eigenvectors and least squares, essential for ML.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.171Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.171Z",
-      "category": "courses",
-      "tags": [
-        "math",
-        "ml"
-      ],
-      "topics": [
-        "math",
-        "ml"
-      ],
-      "level": "beginner",
-      "provider": "MIT OpenCourseWare",
+      "provider": "Coursera (free audit)",
       "durationHours": 40,
       "certificate": false,
       "free": true,
       "featured": false,
+      "auditNote": "Audit the courses individually for free access to lectures and labs.",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://www.coursera.org",
+      "rank": 0.4,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "beginner",
+        "levelBonus": 0.25
+      },
+      "section": "courses"
+    },
+    {
+      "id": "kaggle-intro-ml",
+      "title": "Intro to Machine Learning",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "source": "Kaggle Learn",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "A three-hour, notebook-based introduction to decision trees and model validation.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.610Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.610Z",
+      "category": "courses",
+      "tags": [
+        "ml",
+        "data"
+      ],
+      "topics": [
+        "ml",
+        "data"
+      ],
+      "level": "beginner",
+      "provider": "Kaggle Learn",
+      "durationHours": 3,
+      "certificate": true,
+      "free": true,
+      "featured": false,
       "auditNote": "",
       "linkOk": true,
       "linkStatus": 200,
       "score": 1,
-      "site": "https://ocw.mit.edu",
+      "site": "https://www.kaggle.com",
       "rank": 0.4,
       "rankParts": {
         "featured": 0,
@@ -1348,9 +1268,9 @@
       "sourceKind": "course",
       "summary": "A 24-lesson curriculum covering HTML, CSS and JavaScript with projects and a browser-based terrarium.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.119Z",
+      "publishedAt": "2026-12-18T10:54:17.239Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.119Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.239Z",
       "category": "courses",
       "tags": [
         "web",
@@ -1381,6 +1301,127 @@
       "section": "courses"
     },
     {
+      "id": "cs50p",
+      "title": "CS50P: Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "source": "Harvard",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "A focused Python course covering functions, exceptions, file I/O, testing and libraries.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.147Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.147Z",
+      "category": "courses",
+      "tags": [
+        "python"
+      ],
+      "topics": [
+        "python"
+      ],
+      "level": "beginner",
+      "provider": "Harvard",
+      "durationHours": 30,
+      "certificate": true,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://cs50.harvard.edu",
+      "rank": 0.4,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "beginner",
+        "levelBonus": 0.25
+      },
+      "section": "courses"
+    },
+    {
+      "id": "mit-linear-algebra",
+      "title": "18.06 Linear Algebra",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "source": "MIT OpenCourseWare",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "Gilbert Strang's foundational course on matrices, eigenvectors and least squares, essential for ML.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.070Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.070Z",
+      "category": "courses",
+      "tags": [
+        "math",
+        "ml"
+      ],
+      "topics": [
+        "math",
+        "ml"
+      ],
+      "level": "beginner",
+      "provider": "MIT OpenCourseWare",
+      "durationHours": 40,
+      "certificate": false,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://ocw.mit.edu",
+      "rank": 0.4,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "beginner",
+        "levelBonus": 0.25
+      },
+      "section": "courses"
+    },
+    {
+      "id": "mit-6001-python",
+      "title": "6.100L Introduction to CS and Programming Using Python",
+      "url": "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/",
+      "source": "MIT OpenCourseWare",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "A full MIT introductory programming course: variables, functions, recursion and algorithmic complexity.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.065Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.065Z",
+      "category": "courses",
+      "tags": [
+        "python",
+        "cs"
+      ],
+      "topics": [
+        "python",
+        "cs"
+      ],
+      "level": "beginner",
+      "provider": "MIT OpenCourseWare",
+      "durationHours": 35,
+      "certificate": false,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://ocw.mit.edu",
+      "rank": 0.4,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "beginner",
+        "levelBonus": 0.25
+      },
+      "section": "courses"
+    },
+    {
       "id": "microsoft-ml-for-beginners",
       "title": "Machine Learning for Beginners",
       "url": "https://microsoft.github.io/ML-For-Beginners/",
@@ -1389,9 +1430,9 @@
       "sourceKind": "course",
       "summary": "Classic machine learning with Scikit-learn across 26 lessons, including quizzes and projects.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.103Z",
+      "publishedAt": "2026-12-18T10:54:17.053Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.103Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.053Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -1424,47 +1465,6 @@
       "section": "courses"
     },
     {
-      "id": "freecodecamp-data-analysis",
-      "title": "Data Analysis with Python",
-      "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/",
-      "source": "freeCodeCamp",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "Pandas, NumPy, Matplotlib and data cleaning with a certification project set at the end.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:27.768Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:27.768Z",
-      "category": "courses",
-      "tags": [
-        "data",
-        "python"
-      ],
-      "topics": [
-        "data",
-        "python"
-      ],
-      "level": "beginner",
-      "provider": "freeCodeCamp",
-      "durationHours": 25,
-      "certificate": true,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://www.freecodecamp.org",
-      "rank": 0.4,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": 0.1,
-        "level": "beginner",
-        "levelBonus": 0.25
-      },
-      "section": "courses"
-    },
-    {
       "id": "freecodecamp-responsive-web",
       "title": "Responsive Web Design",
       "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
@@ -1473,9 +1473,9 @@
       "sourceKind": "course",
       "summary": "HTML and CSS from scratch: flexbox, grid, accessibility and five certification projects.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:27.710Z",
+      "publishedAt": "2026-12-18T10:54:16.883Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:27.710Z",
+      "lastCheckedAt": "2026-12-18T10:54:16.883Z",
       "category": "courses",
       "tags": [
         "web",
@@ -1506,6 +1506,47 @@
       "section": "courses"
     },
     {
+      "id": "freecodecamp-data-analysis",
+      "title": "Data Analysis with Python",
+      "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/",
+      "source": "freeCodeCamp",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "Pandas, NumPy, Matplotlib and data cleaning with a certification project set at the end.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:16.879Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:16.879Z",
+      "category": "courses",
+      "tags": [
+        "data",
+        "python"
+      ],
+      "topics": [
+        "data",
+        "python"
+      ],
+      "level": "beginner",
+      "provider": "freeCodeCamp",
+      "durationHours": 25,
+      "certificate": true,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://www.freecodecamp.org",
+      "rank": 0.4,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "beginner",
+        "levelBonus": 0.25
+      },
+      "section": "courses"
+    },
+    {
       "id": "freecodecamp-js-algorithms",
       "title": "JavaScript Algorithms and Data Structures",
       "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/",
@@ -1514,9 +1555,9 @@
       "sourceKind": "course",
       "summary": "Core JavaScript, ES6, regular expressions, object-oriented and functional programming.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:27.691Z",
+      "publishedAt": "2026-12-18T10:54:16.878Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:27.691Z",
+      "lastCheckedAt": "2026-12-18T10:54:16.878Z",
       "category": "courses",
       "tags": [
         "web",
@@ -1555,9 +1596,9 @@
       "sourceKind": "course",
       "summary": "A guided path of free videos and practice problems for interview-level algorithm work.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.623Z",
+      "publishedAt": "2026-12-18T10:54:18.513Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.623Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.513Z",
       "category": "courses",
       "tags": [
         "cs",
@@ -1588,6 +1629,170 @@
       "section": "courses"
     },
     {
+      "id": "teachyourselfcs",
+      "title": "Teach Yourself Computer Science",
+      "url": "https://teachyourselfcs.com/",
+      "source": "teachyourselfcs.com",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "A curated, opinionated map of nine core CS subjects with the best free books and video lectures for each.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:18.065Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.065Z",
+      "category": "courses",
+      "tags": [
+        "cs"
+      ],
+      "topics": [
+        "cs"
+      ],
+      "level": "intermediate",
+      "provider": "teachyourselfcs.com",
+      "durationHours": 300,
+      "certificate": false,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://teachyourselfcs.com",
+      "rank": 0.3,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "intermediate",
+        "levelBonus": 0.15
+      },
+      "section": "courses"
+    },
+    {
+      "id": "dla-build-systems",
+      "title": "Building Systems with the ChatGPT API",
+      "url": "https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/",
+      "source": "DeepLearning.AI",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "Chaining calls, moderation, and evaluating outputs to build a reliable multi-step LLM system.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.932Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.932Z",
+      "category": "courses",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "level": "intermediate",
+      "provider": "DeepLearning.AI",
+      "durationHours": 2,
+      "certificate": false,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://www.deeplearning.ai",
+      "rank": 0.3,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "intermediate",
+        "levelBonus": 0.15
+      },
+      "section": "courses"
+    },
+    {
+      "id": "dla-finetuning",
+      "title": "Finetuning Large Language Models",
+      "url": "https://www.deeplearning.ai/short-courses/finetuning-large-language-models/",
+      "source": "DeepLearning.AI",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "When to fine-tune instead of prompt, and how to prepare data and run a training job on a real model.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.899Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.899Z",
+      "category": "courses",
+      "tags": [
+        "ai",
+        "llm",
+        "ml"
+      ],
+      "topics": [
+        "ai",
+        "llm",
+        "ml"
+      ],
+      "level": "intermediate",
+      "provider": "DeepLearning.AI",
+      "durationHours": 2,
+      "certificate": false,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://www.deeplearning.ai",
+      "rank": 0.3,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "intermediate",
+        "levelBonus": 0.15
+      },
+      "section": "courses"
+    },
+    {
+      "id": "dla-langchain",
+      "title": "LangChain for LLM Application Development",
+      "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",
+      "source": "DeepLearning.AI",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "Chains, memory, agents and document question answering with LangChain in about an hour.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.836Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.836Z",
+      "category": "courses",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "topics": [
+        "ai",
+        "llm"
+      ],
+      "level": "intermediate",
+      "provider": "DeepLearning.AI",
+      "durationHours": 2,
+      "certificate": false,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://www.deeplearning.ai",
+      "rank": 0.3,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "intermediate",
+        "levelBonus": 0.15
+      },
+      "section": "courses"
+    },
+    {
       "id": "coursera-deep-learning-spec",
       "title": "Deep Learning Specialization",
       "url": "https://www.coursera.org/specializations/deep-learning",
@@ -1596,9 +1801,9 @@
       "sourceKind": "course",
       "summary": "Five courses on neural networks, CNNs, sequence models and structuring ML projects.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.321Z",
+      "publishedAt": "2026-12-18T10:54:17.723Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.321Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.723Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -1629,86 +1834,6 @@
       "section": "courses"
     },
     {
-      "id": "teachyourselfcs",
-      "title": "Teach Yourself Computer Science",
-      "url": "https://teachyourselfcs.com/",
-      "source": "teachyourselfcs.com",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "A curated, opinionated map of nine core CS subjects with the best free books and video lectures for each.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:29.163Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.163Z",
-      "category": "courses",
-      "tags": [
-        "cs"
-      ],
-      "topics": [
-        "cs"
-      ],
-      "level": "intermediate",
-      "provider": "teachyourselfcs.com",
-      "durationHours": 300,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://teachyourselfcs.com",
-      "rank": 0.3,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": 0.1,
-        "level": "intermediate",
-        "levelBonus": 0.15
-      },
-      "section": "courses"
-    },
-    {
-      "id": "edx-intro-ai",
-      "title": "CS50's Introduction to Artificial Intelligence (edX)",
-      "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
-      "source": "edX (free audit)",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "The edX-hosted version of CS50 AI, auditable for free without a certificate.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.736Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.736Z",
-      "category": "courses",
-      "tags": [
-        "ai",
-        "python"
-      ],
-      "topics": [
-        "ai",
-        "python"
-      ],
-      "level": "intermediate",
-      "provider": "edX (free audit)",
-      "durationHours": 45,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://www.edx.org",
-      "rank": 0.3,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": 0.1,
-        "level": "intermediate",
-        "levelBonus": 0.15
-      },
-      "section": "courses"
-    },
-    {
       "id": "kaggle-intermediate-ml",
       "title": "Intermediate Machine Learning",
       "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
@@ -1717,9 +1842,9 @@
       "sourceKind": "course",
       "summary": "Missing values, categorical variables, pipelines and cross-validation, with real competition datasets.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.730Z",
+      "publishedAt": "2026-12-18T10:54:17.636Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.730Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.636Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -1750,6 +1875,47 @@
       "section": "courses"
     },
     {
+      "id": "edx-intro-ai",
+      "title": "CS50's Introduction to Artificial Intelligence (edX)",
+      "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "source": "edX (free audit)",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "The edX-hosted version of CS50 AI, auditable for free without a certificate.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:17.545Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.545Z",
+      "category": "courses",
+      "tags": [
+        "ai",
+        "python"
+      ],
+      "topics": [
+        "ai",
+        "python"
+      ],
+      "level": "intermediate",
+      "provider": "edX (free audit)",
+      "durationHours": 45,
+      "certificate": false,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://www.edx.org",
+      "rank": 0.3,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "intermediate",
+        "levelBonus": 0.15
+      },
+      "section": "courses"
+    },
+    {
       "id": "cs50-web",
       "title": "CS50W: Web Programming with Python and JavaScript",
       "url": "https://cs50.harvard.edu/web/",
@@ -1758,9 +1924,9 @@
       "sourceKind": "course",
       "summary": "Django, SQL, JavaScript and React, finishing with a capstone web application you build yourself.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.614Z",
+      "publishedAt": "2026-12-18T10:54:17.198Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.614Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.198Z",
       "category": "courses",
       "tags": [
         "web",
@@ -1803,9 +1969,9 @@
       "sourceKind": "course",
       "summary": "Search, logic, probability, optimisation and neural networks, each with a Python project.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.477Z",
+      "publishedAt": "2026-12-18T10:54:17.173Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.477Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.173Z",
       "category": "courses",
       "tags": [
         "ai",
@@ -1848,9 +2014,9 @@
       "sourceKind": "course",
       "summary": "Lecture videos, notes and problem sets on data structures and algorithm analysis from MIT's CS curriculum.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.160Z",
+      "publishedAt": "2026-12-18T10:54:17.060Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.160Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.060Z",
       "category": "courses",
       "tags": [
         "cs",
@@ -1889,9 +2055,9 @@
       "sourceKind": "course",
       "summary": "Twenty-one lessons on building LLM applications, from prompt engineering to retrieval and agents.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.098Z",
+      "publishedAt": "2026-12-18T10:54:17.043Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.098Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.043Z",
       "category": "courses",
       "tags": [
         "ai",
@@ -1922,49 +2088,6 @@
       "section": "courses"
     },
     {
-      "id": "freecodecamp-ml-python",
-      "title": "Machine Learning with Python",
-      "url": "https://www.freecodecamp.org/learn/machine-learning-with-python/",
-      "source": "freeCodeCamp",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "Hands-on certification path covering TensorFlow, neural networks, and the classic freeCodeCamp machine learning projects.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:27.866Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:27.866Z",
-      "category": "courses",
-      "tags": [
-        "ml",
-        "python",
-        "ai"
-      ],
-      "topics": [
-        "ml",
-        "python",
-        "ai"
-      ],
-      "level": "intermediate",
-      "provider": "freeCodeCamp",
-      "durationHours": 30,
-      "certificate": true,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": true,
-      "linkStatus": 200,
-      "score": 1,
-      "site": "https://www.freecodecamp.org",
-      "rank": 0.3,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": 0.1,
-        "level": "intermediate",
-        "levelBonus": 0.15
-      },
-      "section": "courses"
-    },
-    {
       "id": "hf-agents-course",
       "title": "AI Agents Course",
       "url": "https://huggingface.co/learn/agents-course",
@@ -1973,9 +2096,9 @@
       "sourceKind": "course",
       "summary": "Build autonomous agents with tool use, planning and evaluation, ending in a certified final project.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:27.864Z",
+      "publishedAt": "2026-12-18T10:54:16.958Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:27.864Z",
+      "lastCheckedAt": "2026-12-18T10:54:16.958Z",
       "category": "courses",
       "tags": [
         "ai",
@@ -2008,6 +2131,49 @@
       "section": "courses"
     },
     {
+      "id": "freecodecamp-ml-python",
+      "title": "Machine Learning with Python",
+      "url": "https://www.freecodecamp.org/learn/machine-learning-with-python/",
+      "source": "freeCodeCamp",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "Hands-on certification path covering TensorFlow, neural networks, and the classic freeCodeCamp machine learning projects.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:16.956Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:16.956Z",
+      "category": "courses",
+      "tags": [
+        "ml",
+        "python",
+        "ai"
+      ],
+      "topics": [
+        "ml",
+        "python",
+        "ai"
+      ],
+      "level": "intermediate",
+      "provider": "freeCodeCamp",
+      "durationHours": 30,
+      "certificate": true,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://www.freecodecamp.org",
+      "rank": 0.3,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "intermediate",
+        "levelBonus": 0.15
+      },
+      "section": "courses"
+    },
+    {
       "id": "stanford-cs229",
       "title": "CS229: Machine Learning",
       "url": "https://cs229.stanford.edu/",
@@ -2016,9 +2182,9 @@
       "sourceKind": "course",
       "summary": "The mathematically rigorous ML course: linear models, kernels, SVMs, EM and reinforcement learning.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:29.017Z",
+      "publishedAt": "2026-12-18T10:54:18.235Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:29.017Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.235Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -2049,6 +2215,49 @@
       "section": "courses"
     },
     {
+      "id": "dla-diffusion",
+      "title": "How Diffusion Models Work",
+      "url": "https://www.deeplearning.ai/short-courses/how-diffusion-models-work/",
+      "source": "DeepLearning.AI",
+      "sourceId": "courses",
+      "sourceKind": "course",
+      "summary": "Build a diffusion model from scratch in PyTorch, including sampling and classifier-free guidance.",
+      "image": "",
+      "publishedAt": "2026-12-18T10:54:18.095Z",
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "lastCheckedAt": "2026-12-18T10:54:18.095Z",
+      "category": "courses",
+      "tags": [
+        "ai",
+        "ml",
+        "computervision"
+      ],
+      "topics": [
+        "ai",
+        "ml",
+        "computervision"
+      ],
+      "level": "advanced",
+      "provider": "DeepLearning.AI",
+      "durationHours": 2,
+      "certificate": false,
+      "free": true,
+      "featured": false,
+      "auditNote": "",
+      "linkOk": true,
+      "linkStatus": 200,
+      "score": 1,
+      "site": "https://www.deeplearning.ai",
+      "rank": 0.2,
+      "rankParts": {
+        "featured": 0,
+        "linkOk": 0.1,
+        "level": "advanced",
+        "levelBonus": 0.05
+      },
+      "section": "courses"
+    },
+    {
       "id": "fastai-from-scratch",
       "title": "Deep Learning from the Foundations",
       "url": "https://course.fast.ai/Lessons/part2.html",
@@ -2057,9 +2266,9 @@
       "sourceKind": "course",
       "summary": "Rebuild the fastai library from first principles: autograd, optimizers, and a ResNet trained from scratch.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.006Z",
+      "publishedAt": "2026-12-18T10:54:17.036Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.006Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.036Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -2098,9 +2307,9 @@
       "sourceKind": "course",
       "summary": "From Q-learning to PPO, training agents in Unity and Gym environments with hands-on notebooks.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:27.875Z",
+      "publishedAt": "2026-12-18T10:54:17.009Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:27.875Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.009Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -2141,9 +2350,9 @@
       "sourceKind": "course",
       "summary": "How image and video diffusion models work, from the math of the forward process to training your own sampler.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:27.853Z",
+      "publishedAt": "2026-12-18T10:54:17.002Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:27.853Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.002Z",
       "category": "courses",
       "tags": [
         "ai",
@@ -2178,172 +2387,6 @@
       "section": "courses"
     },
     {
-      "id": "dla-chatgpt-prompt",
-      "title": "ChatGPT Prompt Engineering for Developers",
-      "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
-      "source": "DeepLearning.AI",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "A 90-minute short course on writing effective prompts and building a small chatbot with the OpenAI API.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.797Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.797Z",
-      "category": "courses",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "topics": [
-        "ai",
-        "llm"
-      ],
-      "level": "beginner",
-      "provider": "DeepLearning.AI",
-      "durationHours": 2,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": false,
-      "linkStatus": 403,
-      "score": 1,
-      "site": "https://www.deeplearning.ai",
-      "rank": -0.05,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": -0.35,
-        "level": "beginner",
-        "levelBonus": 0.25
-      },
-      "section": "courses"
-    },
-    {
-      "id": "dla-finetuning",
-      "title": "Finetuning Large Language Models",
-      "url": "https://www.deeplearning.ai/short-courses/finetuning-large-language-models/",
-      "source": "DeepLearning.AI",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "When to fine-tune instead of prompt, and how to prepare data and run a training job on a real model.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.845Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.845Z",
-      "category": "courses",
-      "tags": [
-        "ai",
-        "llm",
-        "ml"
-      ],
-      "topics": [
-        "ai",
-        "llm",
-        "ml"
-      ],
-      "level": "intermediate",
-      "provider": "DeepLearning.AI",
-      "durationHours": 2,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": false,
-      "linkStatus": 403,
-      "score": 1,
-      "site": "https://www.deeplearning.ai",
-      "rank": -0.15,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": -0.35,
-        "level": "intermediate",
-        "levelBonus": 0.15
-      },
-      "section": "courses"
-    },
-    {
-      "id": "dla-build-systems",
-      "title": "Building Systems with the ChatGPT API",
-      "url": "https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/",
-      "source": "DeepLearning.AI",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "Chaining calls, moderation, and evaluating outputs to build a reliable multi-step LLM system.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.844Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.844Z",
-      "category": "courses",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "topics": [
-        "ai",
-        "llm"
-      ],
-      "level": "intermediate",
-      "provider": "DeepLearning.AI",
-      "durationHours": 2,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": false,
-      "linkStatus": 403,
-      "score": 1,
-      "site": "https://www.deeplearning.ai",
-      "rank": -0.15,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": -0.35,
-        "level": "intermediate",
-        "levelBonus": 0.15
-      },
-      "section": "courses"
-    },
-    {
-      "id": "dla-langchain",
-      "title": "LangChain for LLM Application Development",
-      "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",
-      "source": "DeepLearning.AI",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "Chains, memory, agents and document question answering with LangChain in about an hour.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.838Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.838Z",
-      "category": "courses",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "topics": [
-        "ai",
-        "llm"
-      ],
-      "level": "intermediate",
-      "provider": "DeepLearning.AI",
-      "durationHours": 2,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": false,
-      "linkStatus": 403,
-      "score": 1,
-      "site": "https://www.deeplearning.ai",
-      "rank": -0.15,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": -0.35,
-        "level": "intermediate",
-        "levelBonus": 0.15
-      },
-      "section": "courses"
-    },
-    {
       "id": "kaggle-intro-deep-learning",
       "title": "Intro to Deep Learning",
       "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
@@ -2352,9 +2395,9 @@
       "sourceKind": "course",
       "summary": "Build and train neural networks with Keras, including dropout and batch normalisation.",
       "image": "",
-      "publishedAt": "2026-12-18T09:38:28.803Z",
+      "publishedAt": "2026-12-18T10:54:17.668Z",
       "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.803Z",
+      "lastCheckedAt": "2026-12-18T10:54:17.668Z",
       "category": "courses",
       "tags": [
         "ml",
@@ -2381,49 +2424,6 @@
         "linkOk": -0.35,
         "level": "intermediate",
         "levelBonus": 0.15
-      },
-      "section": "courses"
-    },
-    {
-      "id": "dla-diffusion",
-      "title": "How Diffusion Models Work",
-      "url": "https://www.deeplearning.ai/short-courses/how-diffusion-models-work/",
-      "source": "DeepLearning.AI",
-      "sourceId": "courses",
-      "sourceKind": "course",
-      "summary": "Build a diffusion model from scratch in PyTorch, including sampling and classifier-free guidance.",
-      "image": "",
-      "publishedAt": "2026-12-18T09:38:28.874Z",
-      "addedAt": "2026-01-01T00:00:00.000Z",
-      "lastCheckedAt": "2026-12-18T09:38:28.874Z",
-      "category": "courses",
-      "tags": [
-        "ai",
-        "ml",
-        "computervision"
-      ],
-      "topics": [
-        "ai",
-        "ml",
-        "computervision"
-      ],
-      "level": "advanced",
-      "provider": "DeepLearning.AI",
-      "durationHours": 2,
-      "certificate": false,
-      "free": true,
-      "featured": false,
-      "auditNote": "",
-      "linkOk": false,
-      "linkStatus": 403,
-      "score": 1,
-      "site": "https://www.deeplearning.ai",
-      "rank": -0.25,
-      "rankParts": {
-        "featured": 0,
-        "linkOk": -0.35,
-        "level": "advanced",
-        "levelBonus": 0.05
       },
       "section": "courses"
     }

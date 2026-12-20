@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-19T21:19:49.488Z",
+  "generatedAt": "2026-12-20T05:02:25.912Z",
   "section": "dev",
   "items": [
+    {
+      "id": "8e0e1dc09bbe",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "580 points and 274 comments on Hacker News. Source: lukasschwab.me",
+      "image": "",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.8,
+      "categorySignal": 2,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "lukasschwab",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
+      "stats": {
+        "points": 580,
+        "comments": 274
+      },
+      "rank": 1.52,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.812,
+        "hnPoints": 580,
+        "hn": 0.553,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "dev"
+    },
     {
       "id": "60ca9ff5aef5",
       "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
@@ -19,16 +56,48 @@
       "author": "Renato Losio",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.983,
+      "rank": 0.94,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.786,
+        "recency": 0.743,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "3c8b054a60ae",
+      "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+      "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...",
+      "image": "",
+      "publishedAt": "2026-12-20T01:37:47.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.909,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.829,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -52,44 +121,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.927,
+      "rank": 0.881,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.847,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "0748eaecaf58",
-      "title": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
-      "url": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Last week Linus Torvalds added new helpers to the Linux kernel for helping to avoid control CPU speculation issues. It turns out his kernel helpers weren't quite as hardened as envisioned in part due to \"incompetent compilers doing truly stupid things\" and thus leading to a last minute change...",
-      "image": "",
-      "publishedAt": "2026-12-19T20:35:02.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.52,
-      "categorySignal": 0,
-      "tags": [
-        "cpu",
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.925,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.845,
+        "recency": 0.801,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -125,11 +161,11 @@
         "reactions": 19,
         "comments": 2
       },
-      "rank": 0.912,
+      "rank": 0.874,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.702,
+        "recency": 0.664,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -137,37 +173,7 @@
         "editorial": 0.01
       },
       "section": "dev"
-    },
-    {
-      "id": "b089e8e5d9ae",
-      "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
-      "url": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "The new messages distinguish between blocked downloads and updates.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Store-home-page-on-Samsung-phone-scaled.jpg",
-      "publishedAt": "2026-12-18T22:07:17.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
-      "tags": [],
-      "author": "Matt Horne",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.907,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.719,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "dev"
     }
   ],
-  "total": 68
+  "total": 69
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T21:19:49.488Z",
+  "generatedAt": "2026-12-20T05:02:25.912Z",
   "section": "dev",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-19T21:19:49.488Z",
-    "day": "2026-12-19"
+    "generatedAt": "2026-12-20T05:02:25.912Z",
+    "day": "2026-12-20"
   },
   "facets": {
     "sources": [
@@ -80,34 +80,38 @@
     "languages": [
       {
         "value": "Rust",
-        "count": 71
+        "count": 61
       },
       {
         "value": "Python",
-        "count": 26
+        "count": 31
       },
       {
         "value": "TypeScript",
-        "count": 22
+        "count": 24
       },
       {
         "value": "C++",
         "count": 7
       },
       {
-        "value": "Unknown",
+        "value": "JavaScript",
         "count": 6
       },
       {
-        "value": "JavaScript",
-        "count": 5
-      },
-      {
         "value": "C",
-        "count": 3
+        "count": 6
       },
       {
         "value": "Go",
+        "count": 4
+      },
+      {
+        "value": "Shell",
+        "count": 3
+      },
+      {
+        "value": "Unknown",
         "count": 3
       },
       {
@@ -115,15 +119,11 @@
         "count": 3
       },
       {
-        "value": "Shell",
-        "count": 2
-      },
-      {
-        "value": "HTML",
+        "value": "PowerShell",
         "count": 1
       },
       {
-        "value": "PowerShell",
+        "value": "Java",
         "count": 1
       }
     ],
@@ -216,51 +216,47 @@
     "tags": [
       {
         "value": "ai",
-        "count": 139
+        "count": 141
       },
       {
         "value": "new",
-        "count": 114
+        "count": 121
       },
       {
         "value": "release",
-        "count": 81
+        "count": 79
       },
       {
         "value": "video",
-        "count": 77
+        "count": 76
       },
       {
         "value": "mobile",
         "count": 62
       },
       {
-        "value": "chips",
-        "count": 37
+        "value": "gaming",
+        "count": 36
       },
       {
-        "value": "gaming",
+        "value": "chips",
         "count": 34
       },
       {
         "value": "gpu",
-        "count": 28
+        "count": 32
       },
       {
         "value": "devices",
         "count": 26
       },
       {
-        "value": "hackernews",
+        "value": "linux",
         "count": 25
       },
       {
-        "value": "linux",
-        "count": 23
-      },
-      {
-        "value": "new-all",
-        "count": 23
+        "value": "hackernews",
+        "count": 24
       },
       {
         "value": "ml",
@@ -268,6 +264,10 @@
       },
       {
         "value": "active-popular",
+        "count": 22
+      },
+      {
+        "value": "new-all",
         "count": 22
       },
       {
@@ -279,11 +279,11 @@
         "count": 19
       },
       {
-        "value": "gamedev",
+        "value": "electronics",
         "count": 19
       },
       {
-        "value": "electronics",
+        "value": "gamedev",
         "count": 18
       },
       {
@@ -291,15 +291,7 @@
         "count": 18
       },
       {
-        "value": "research",
-        "count": 14
-      },
-      {
         "value": "datacenter",
-        "count": 13
-      },
-      {
-        "value": "web",
         "count": 13
       },
       {
@@ -307,12 +299,16 @@
         "count": 13
       },
       {
-        "value": "engineering",
-        "count": 10
+        "value": "research",
+        "count": 12
       },
       {
-        "value": "semiconductors",
-        "count": 9
+        "value": "web",
+        "count": 11
+      },
+      {
+        "value": "engineering",
+        "count": 10
       },
       {
         "value": "gemini",
@@ -323,23 +319,19 @@
         "count": 9
       },
       {
+        "value": "semiconductors",
+        "count": 8
+      },
+      {
         "value": "data",
         "count": 8
       },
       {
-        "value": "cpu",
-        "count": 7
+        "value": "laptops",
+        "count": 6
       },
       {
         "value": "maker",
-        "count": 7
-      },
-      {
-        "value": "embedded",
-        "count": 7
-      },
-      {
-        "value": "laptops",
         "count": 6
       },
       {
@@ -349,6 +341,14 @@
       {
         "value": "math",
         "count": 6
+      },
+      {
+        "value": "embedded",
+        "count": 5
+      },
+      {
+        "value": "cpu",
+        "count": 5
       },
       {
         "value": "llm",
@@ -367,12 +367,12 @@
         "count": 3
       },
       {
-        "value": "enterprise",
+        "value": "computervision",
         "count": 3
       },
       {
-        "value": "computervision",
-        "count": 3
+        "value": "regulation",
+        "count": 2
       }
     ],
     "levels": [
@@ -382,6 +382,43 @@
     ]
   },
   "items": [
+    {
+      "id": "8e0e1dc09bbe",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "580 points and 274 comments on Hacker News. Source: lukasschwab.me",
+      "image": "",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.8,
+      "categorySignal": 2,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "lukasschwab",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
+      "stats": {
+        "points": 580,
+        "comments": 274
+      },
+      "rank": 1.52,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.812,
+        "hnPoints": 580,
+        "hn": 0.553,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "dev"
+    },
     {
       "id": "60ca9ff5aef5",
       "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
@@ -399,16 +436,48 @@
       "author": "Renato Losio",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.983,
+      "rank": 0.94,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.786,
+        "recency": 0.743,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "3c8b054a60ae",
+      "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+      "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...",
+      "image": "",
+      "publishedAt": "2026-12-20T01:37:47.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.909,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.829,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -432,11 +501,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.927,
+      "rank": 0.881,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.847,
+        "recency": 0.801,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -465,11 +534,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.925,
+      "rank": 0.88,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.845,
+        "recency": 0.8,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -505,11 +574,11 @@
         "reactions": 19,
         "comments": 2
       },
-      "rank": 0.912,
+      "rank": 0.874,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.702,
+        "recency": 0.664,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -535,11 +604,11 @@
       "author": "Matt Horne",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.907,
+      "rank": 0.868,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.719,
+        "recency": 0.68,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -568,11 +637,11 @@
       "author": "Connor Makar",
       "score": 1.02,
       "site": "https://www.eurogamer.net/feed",
-      "rank": 0.895,
+      "rank": 0.858,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.692,
+        "recency": 0.655,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -608,16 +677,48 @@
         "reactions": 23,
         "comments": 8
       },
-      "rank": 0.894,
+      "rank": 0.857,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.682,
+        "recency": 0.645,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.012
+      },
+      "section": "dev"
+    },
+    {
+      "id": "e4d07849e9e8",
+      "title": "Apple TV changes release schedule next week for three big finales",
+      "url": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "Apple TV has three hit shows airing season finales next week, and those new episodes will arrive two days earlier than usual. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-tv-logo-ocean-sunset.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-18T17:23:47.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.73,
+      "categorySignal": 1.25,
+      "tags": [
+        "release"
+      ],
+      "author": "Ryan Christoffel",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 0.842,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.657,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
       },
       "section": "dev"
     },
@@ -640,11 +741,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.884,
+      "rank": 0.841,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.804,
+        "recency": 0.761,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -672,48 +773,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.883,
+      "rank": 0.839,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.803,
+        "recency": 0.759,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "e4d07849e9e8",
-      "title": "Apple TV changes release schedule next week for three big finales",
-      "url": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/",
-      "source": "9to5Mac",
-      "sourceId": "9to5mac",
-      "sourceKind": "rss",
-      "summary": "Apple TV has three hit shows airing season finales next week, and those new episodes will arrive two days earlier than usual. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-tv-logo-ocean-sunset.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "publishedAt": "2026-12-18T17:23:47.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
-      "tags": [
-        "release"
-      ],
-      "author": "Ryan Christoffel",
-      "score": 0.9,
-      "site": "https://9to5mac.com/",
-      "rank": 0.88,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.695,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
       },
       "section": "dev"
     },
@@ -734,11 +803,11 @@
       "author": "Leela Kumili",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.876,
+      "rank": 0.839,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.679,
+        "recency": 0.642,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -764,11 +833,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.87,
+      "rank": 0.827,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.79,
+        "recency": 0.747,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -796,11 +865,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.869,
+      "rank": 0.826,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.789,
+        "recency": 0.746,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -826,11 +895,11 @@
       "author": "Adrienne So",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.862,
+      "rank": 0.826,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.662,
+        "recency": 0.626,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -858,11 +927,11 @@
       "author": "Ethan Brierley",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.86,
+      "rank": 0.824,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.663,
+        "recency": 0.627,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -898,11 +967,11 @@
         "reactions": 16,
         "comments": 6
       },
-      "rank": 0.857,
+      "rank": 0.822,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.648,
+        "recency": 0.613,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -932,11 +1001,11 @@
       "author": "Claudio Masolo",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.856,
+      "rank": 0.82,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.659,
+        "recency": 0.623,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -964,11 +1033,11 @@
       "author": "Benjamin Mayo",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.855,
+      "rank": 0.818,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.67,
+        "recency": 0.633,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -994,11 +1063,11 @@
       "author": "Raju Challagundla, Dharma Gorja",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.851,
+      "rank": 0.815,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.654,
+        "recency": 0.618,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1024,11 +1093,11 @@
       "author": "Neil Thompson",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.851,
+      "rank": 0.815,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.654,
+        "recency": 0.618,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1062,13 +1131,13 @@
       "site": "https://dev.to",
       "stats": {
         "reactions": 39,
-        "comments": 11
+        "comments": 13
       },
-      "rank": 0.819,
+      "rank": 0.786,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.601,
+        "recency": 0.569,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1097,11 +1166,11 @@
       "author": "Technical Paper Link",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.814,
+      "rank": 0.775,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.719,
+        "recency": 0.68,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1127,11 +1196,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.808,
+      "rank": 0.769,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.728,
+        "recency": 0.689,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1167,11 +1236,11 @@
         "reactions": 17,
         "comments": 1
       },
-      "rank": 0.789,
+      "rank": 0.758,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.581,
+        "recency": 0.549,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1200,11 +1269,11 @@
       "author": "Sergio De Simone",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.788,
+      "rank": 0.756,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.591,
+        "recency": 0.559,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1240,16 +1309,46 @@
         "reactions": 27,
         "comments": 11
       },
-      "rank": 0.788,
+      "rank": 0.756,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.574,
+        "recency": 0.543,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.014
+      },
+      "section": "dev"
+    },
+    {
+      "id": "90508c3c419d",
+      "title": "Oracle squashes critical database bug that's been lurking since 2002",
+      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "source": "The Register",
+      "sourceId": "theregister",
+      "sourceKind": "rss",
+      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+      "image": "https://image.theregister.com/?imageId=228993&width=800",
+      "publishedAt": "2026-12-17T17:35:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.73,
+      "categorySignal": 1.25,
+      "tags": [],
+      "author": "Carly Page",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 0.75,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.553,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1273,46 +1372,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.783,
+      "rank": 0.745,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.703,
+        "recency": 0.665,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "90508c3c419d",
-      "title": "Oracle squashes critical database bug that's been lurking since 2002",
-      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-      "source": "The Register",
-      "sourceId": "theregister",
-      "sourceKind": "rss",
-      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
-      "image": "https://image.theregister.com/?imageId=228993&width=800",
-      "publishedAt": "2026-12-17T17:35:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
-      "tags": [],
-      "author": "Carly Page",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.782,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.585,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1333,11 +1402,11 @@
       "author": "James Deller",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.774,
+      "rank": 0.736,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.703,
+        "recency": 0.665,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1366,11 +1435,11 @@
       "author": "Daniel Curtis",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.764,
+      "rank": 0.734,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.567,
+        "recency": 0.537,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1398,11 +1467,11 @@
       "author": "daroc",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.762,
+      "rank": 0.725,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.682,
+        "recency": 0.645,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1431,11 +1500,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.761,
+      "rank": 0.724,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.681,
+        "recency": 0.644,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1464,11 +1533,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.761,
+      "rank": 0.724,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.681,
+        "recency": 0.644,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1497,11 +1566,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.757,
+      "rank": 0.721,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.677,
+        "recency": 0.641,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1530,11 +1599,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.752,
+      "rank": 0.716,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.672,
+        "recency": 0.636,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1562,11 +1631,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.751,
+      "rank": 0.714,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.671,
+        "recency": 0.634,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1595,11 +1664,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.744,
+      "rank": 0.708,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.664,
+        "recency": 0.628,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1627,11 +1696,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.743,
+      "rank": 0.707,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.663,
+        "recency": 0.627,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1657,11 +1726,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.742,
+      "rank": 0.706,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.662,
+        "recency": 0.626,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1689,11 +1758,11 @@
       "author": "Olimpiu Pop",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.735,
+      "rank": 0.706,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.538,
+        "recency": 0.509,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1730,11 +1799,11 @@
         "reactions": 32,
         "comments": 4
       },
-      "rank": 0.724,
+      "rank": 0.696,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.508,
+        "recency": 0.481,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1770,11 +1839,11 @@
         "reactions": 29,
         "comments": 2
       },
-      "rank": 0.711,
+      "rank": 0.684,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.497,
+        "recency": 0.47,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1803,41 +1872,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.701,
+      "rank": 0.668,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.621,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "763329fd9291",
-      "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities",
-      "url": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "It's been quite a while since hearing much out of Slim Bootloader as the open-source project started by Intel back in 2018 as an EFI implementation based on Coreboot and designed to be secure, lightweight, and optimized...",
-      "image": "",
-      "publishedAt": "2026-12-17T21:13:21.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.61,
-      "categorySignal": 2,
-      "tags": [],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.681,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.601,
+        "recency": 0.588,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1865,16 +1904,46 @@
       "author": "Avram Piltch",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.681,
+      "rank": 0.65,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.564,
+        "recency": 0.533,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "763329fd9291",
+      "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities",
+      "url": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "It's been quite a while since hearing much out of Slim Bootloader as the open-source project started by Intel back in 2018 as an EFI implementation based on Coreboot and designed to be secure, lightweight, and optimized...",
+      "image": "",
+      "publishedAt": "2026-12-17T21:13:21.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.61,
+      "categorySignal": 2,
+      "tags": [],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.648,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.568,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -1898,11 +1967,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.674,
+      "rank": 0.642,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.594,
+        "recency": 0.562,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1938,11 +2007,11 @@
         "reactions": 16,
         "comments": 9
       },
-      "rank": 0.664,
+      "rank": 0.639,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.455,
+        "recency": 0.431,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1971,11 +2040,43 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.659,
+      "rank": 0.627,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.579,
+        "recency": 0.547,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "8eccc0e0c6cb",
+      "title": "Systemd v263 released",
+      "url": "https://lwn.net/Articles/1114741/",
+      "source": "LWN.net",
+      "sourceId": "lwn",
+      "sourceKind": "rss",
+      "summary": "Systemd v263 has been released. Noteworthy new features include the addition of a pseudo-TTY broker, ability to restrict display of boot menu items using UKI profiles with systemd-boot, new metrics providers for systemd-report, and much more.",
+      "image": "",
+      "publishedAt": "2026-12-17T15:53:34.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.95,
+      "tags": [
+        "release"
+      ],
+      "author": "jzb",
+      "score": 1,
+      "site": "https://lwn.net",
+      "rank": 0.627,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.547,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2001,48 +2102,16 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.658,
+      "rank": 0.626,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.59,
+        "recency": 0.558,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.012
-      },
-      "section": "dev"
-    },
-    {
-      "id": "8eccc0e0c6cb",
-      "title": "Systemd v263 released",
-      "url": "https://lwn.net/Articles/1114741/",
-      "source": "LWN.net",
-      "sourceId": "lwn",
-      "sourceKind": "rss",
-      "summary": "Systemd v263 has been released. Noteworthy new features include the addition of a pseudo-TTY broker, ability to restrict display of boot menu items using UKI profiles with systemd-boot, new metrics providers for systemd-report, and much more.",
-      "image": "",
-      "publishedAt": "2026-12-17T15:53:34.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.95,
-      "tags": [
-        "release"
-      ],
-      "author": "jzb",
-      "score": 1,
-      "site": "https://lwn.net",
-      "rank": 0.658,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.578,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     },
@@ -2065,11 +2134,11 @@
       "author": "Max Vermeir",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.656,
+      "rank": 0.624,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.585,
+        "recency": 0.553,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2099,11 +2168,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.655,
+      "rank": 0.624,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.575,
+        "recency": 0.544,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2131,11 +2200,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.654,
+      "rank": 0.623,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.574,
+        "recency": 0.543,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2163,11 +2232,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.65,
+      "rank": 0.619,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.57,
+        "recency": 0.539,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2193,11 +2262,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.639,
+      "rank": 0.609,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.559,
+        "recency": 0.529,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2225,11 +2294,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.639,
+      "rank": 0.608,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.559,
+        "recency": 0.528,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2265,11 +2334,11 @@
         "reactions": 96,
         "comments": 30
       },
-      "rank": 0.617,
+      "rank": 0.596,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.394,
+        "recency": 0.373,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2302,14 +2371,14 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 210,
-        "comments": 143
+        "reactions": 213,
+        "comments": 146
       },
-      "rank": 0.612,
+      "rank": 0.591,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.389,
+        "recency": 0.368,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2340,43 +2409,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.603,
+      "rank": 0.574,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.523,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "7955e235cd2c",
-      "title": "Linux Program Loading 2.7x To 11x Faster With Experimental Research",
-      "url": "https://www.phoronix.com/news/Linux-Faster-Program-Loading",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Rui Ueyama, the lead developer of the high speed Mold linker and before that known for his work on LLVM's LLD, along with University of Tokyo researcher Takahiro Shinagawa have been exploring faster program loading on Linux.",
-      "image": "",
-      "publishedAt": "2026-12-17T00:33:41.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0.7,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.597,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.517,
+        "recency": 0.494,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2405,11 +2442,11 @@
       "author": "David Rubinstein",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.572,
+      "rank": 0.545,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.501,
+        "recency": 0.474,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2437,11 +2474,11 @@
       "author": "jake",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.566,
+      "rank": 0.54,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.486,
+        "recency": 0.46,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2477,11 +2514,11 @@
         "reactions": 23,
         "comments": 3
       },
-      "rank": 0.503,
+      "rank": 0.488,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.291,
+        "recency": 0.276,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2509,11 +2546,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.498,
+      "rank": 0.476,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.418,
+        "recency": 0.396,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2542,11 +2579,11 @@
       "author": "David Rubinstein",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.423,
+      "rank": 0.404,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.352,
+        "recency": 0.333,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2583,11 +2620,11 @@
         "reactions": 213,
         "comments": 121
       },
-      "rank": 0.414,
+      "rank": 0.404,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.192,
+        "recency": 0.181,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2623,11 +2660,11 @@
         "reactions": 65,
         "comments": 43
       },
-      "rank": 0.39,
+      "rank": 0.381,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.167,
+        "recency": 0.158,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2663,11 +2700,11 @@
         "reactions": 191,
         "comments": 311
       },
-      "rank": 0.336,
+      "rank": 0.33,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.113,
+        "recency": 0.107,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,

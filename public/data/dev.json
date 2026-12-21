@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T00:24:30.173Z",
+  "generatedAt": "2026-12-21T10:37:05.566Z",
   "section": "dev",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-21T00:24:30.173Z",
+    "generatedAt": "2026-12-21T10:37:05.566Z",
     "day": "2026-12-21"
   },
   "facets": {
@@ -70,6 +70,8 @@
       "Two Minute Papers",
       "University of Michigan",
       "Wired",
+      "arXiv cs.AI",
+      "arXiv cs.AR",
       "dev.to",
       "edX (free audit)",
       "fast.ai",
@@ -82,28 +84,28 @@
         "count": 52
       },
       {
-        "value": "TypeScript",
-        "count": 27
+        "value": "Python",
+        "count": 31
       },
       {
-        "value": "Python",
-        "count": 27
+        "value": "TypeScript",
+        "count": 25
       },
       {
         "value": "C++",
-        "count": 12
+        "count": 9
+      },
+      {
+        "value": "JavaScript",
+        "count": 7
       },
       {
         "value": "C",
         "count": 7
       },
       {
-        "value": "JavaScript",
-        "count": 6
-      },
-      {
         "value": "Unknown",
-        "count": 4
+        "count": 7
       },
       {
         "value": "Go",
@@ -114,23 +116,11 @@
         "count": 3
       },
       {
-        "value": "HTML",
-        "count": 2
-      },
-      {
         "value": "Swift",
-        "count": 2
+        "count": 3
       },
       {
         "value": "PowerShell",
-        "count": 1
-      },
-      {
-        "value": "Nix",
-        "count": 1
-      },
-      {
-        "value": "Java",
         "count": 1
       },
       {
@@ -196,11 +186,11 @@
         "count": 1
       },
       {
-        "value": "Arduino",
+        "value": "Raspberry Pi Foundation",
         "count": 1
       },
       {
-        "value": "Raspberry Pi Foundation",
+        "value": "Arduino",
         "count": 1
       },
       {
@@ -227,63 +217,67 @@
     "tags": [
       {
         "value": "ai",
-        "count": 132
+        "count": 140
       },
       {
         "value": "new",
-        "count": 120
+        "count": 121
       },
       {
         "value": "video",
-        "count": 77
+        "count": 76
       },
       {
         "value": "release",
-        "count": 71
+        "count": 72
       },
       {
         "value": "mobile",
-        "count": 64
+        "count": 67
       },
       {
         "value": "chips",
         "count": 38
       },
       {
-        "value": "gaming",
+        "value": "hardware",
         "count": 29
+      },
+      {
+        "value": "hackernews",
+        "count": 27
+      },
+      {
+        "value": "gaming",
+        "count": 27
       },
       {
         "value": "linux",
         "count": 27
       },
       {
-        "value": "hackernews",
-        "count": 26
-      },
-      {
-        "value": "devices",
-        "count": 26
-      },
-      {
         "value": "gpu",
         "count": 25
       },
       {
-        "value": "new-all",
-        "count": 23
+        "value": "devices",
+        "count": 25
       },
       {
         "value": "ml",
-        "count": 22
+        "count": 24
+      },
+      {
+        "value": "new-all",
+        "count": 24
       },
       {
         "value": "active-popular",
-        "count": 22
+        "count": 23
       },
       {
-        "value": "hardware",
-        "count": 21
+        "value": "research",
+        "count": 18
       },
       {
         "value": "gamedev",
@@ -299,14 +293,14 @@
       },
       {
         "value": "security",
-        "count": 15
-      },
-      {
-        "value": "datacenter",
-        "count": 12
+        "count": 14
       },
       {
         "value": "web",
+        "count": 13
+      },
+      {
+        "value": "datacenter",
         "count": 12
       },
       {
@@ -314,8 +308,8 @@
         "count": 12
       },
       {
-        "value": "research",
-        "count": 10
+        "value": "paper",
+        "count": 11
       },
       {
         "value": "engineering",
@@ -326,12 +320,16 @@
         "count": 9
       },
       {
-        "value": "gemini",
+        "value": "cs",
         "count": 9
       },
       {
-        "value": "cs",
-        "count": 9
+        "value": "embedded",
+        "count": 8
+      },
+      {
+        "value": "gemini",
+        "count": 8
       },
       {
         "value": "data",
@@ -342,7 +340,7 @@
         "count": 7
       },
       {
-        "value": "embedded",
+        "value": "cpu",
         "count": 6
       },
       {
@@ -354,15 +352,11 @@
         "count": 6
       },
       {
-        "value": "cpu",
-        "count": 5
-      },
-      {
         "value": "llm",
         "count": 5
       },
       {
-        "value": "laptops",
+        "value": "regulation",
         "count": 4
       },
       {
@@ -370,20 +364,16 @@
         "count": 4
       },
       {
-        "value": "googlecloud",
+        "value": "laptops",
         "count": 3
       },
       {
-        "value": "discuss",
+        "value": "enterprise",
         "count": 3
       },
       {
-        "value": "computervision",
+        "value": "robotics",
         "count": 3
-      },
-      {
-        "value": "regulation",
-        "count": 2
       }
     ],
     "levels": [
@@ -394,50 +384,13 @@
   },
   "items": [
     {
-      "id": "8e0e1dc09bbe",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "958 points and 430 comments on Hacker News. Source: lukasschwab.me",
-      "image": "",
-      "publishedAt": "2026-12-19T22:47:07.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "lukasschwab",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
-      "stats": {
-        "points": 958,
-        "comments": 430
-      },
-      "rank": 1.458,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.706,
-        "hnPoints": 958,
-        "hn": 0.596,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.075
-      },
-      "section": "dev"
-    },
-    {
       "id": "e2f252b8b9be",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "534 points and 138 comments on Hacker News. Source: colinhacks.com",
+      "summary": "564 points and 146 comments on Hacker News. Source: colinhacks.com",
       "image": "",
       "publishedAt": "2026-12-20T07:48:49.000Z",
       "category": "dev",
@@ -452,19 +405,83 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=50974454",
       "stats": {
-        "points": 534,
-        "comments": 138
+        "points": 564,
+        "comments": 146
       },
-      "rank": 1.455,
+      "rank": 1.406,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.754,
-        "hnPoints": 534,
-        "hn": 0.546,
+        "recency": 0.7,
+        "hnPoints": 564,
+        "hn": 0.55,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "082c445ed7e8",
+      "title": "Santa has a database... But how does it work?",
+      "url": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
+      "source": "The Register",
+      "sourceId": "theregister",
+      "sourceKind": "rss",
+      "summary": "El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day",
+      "image": "https://image.theregister.com/?imageId=252804&width=800",
+      "publishedAt": "2026-12-21T10:34:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.73,
+      "categorySignal": 1.25,
+      "tags": [],
+      "author": "Lindsay Clark",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 1.047,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.85,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "198a686dd1ec",
+      "title": "Linux 7.4 release – Main changes, Arm, RISC-V, and MIPS architectures",
+      "url": "https://www.cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
+      "sourceKind": "rss",
+      "summary": "Linus Torvalds has just announced the release of Linux 7.4 on the Linux Kernel Mailing List (LKML). If history is any guide, it is likely to become the next LTS kernel.",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/Linux-7.4-Arm-RISC-V-MIPS-720x450.jpg",
+      "publishedAt": "2026-12-21T07:00:34.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.66,
+      "categorySignal": 4.65,
+      "tags": [
+        "embedded",
+        "linux",
+        "release"
+      ],
+      "author": "Jean-Luc Aufranc (CNXSoft)",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 1.007,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.828,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.021
       },
       "section": "dev"
     },
@@ -485,16 +502,49 @@
       "author": "Sergio De Simone",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 1.009,
+      "rank": 0.951,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.812,
+        "recency": 0.754,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "b938d30af3be",
+      "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+      "url": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules.",
+      "image": "",
+      "publishedAt": "2026-12-21T01:17:27.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 3.4,
+      "tags": [
+        "linux",
+        "release"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.875,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.795,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -518,11 +568,11 @@
       "author": "corbet",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.911,
+      "rank": 0.852,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.831,
+        "recency": 0.772,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -551,43 +601,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.909,
+      "rank": 0.85,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.829,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "c80f54051ca9",
-      "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
-      "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...",
-      "image": "",
-      "publishedAt": "2026-12-20T20:02:14.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.904,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.824,
+        "recency": 0.77,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -615,16 +633,48 @@
       "author": "Joab Jackson",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.903,
+      "rank": 0.847,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.786,
+        "recency": 0.73,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "c80f54051ca9",
+      "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+      "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...",
+      "image": "",
+      "publishedAt": "2026-12-20T20:02:14.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.845,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.765,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -647,11 +697,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.897,
+      "rank": 0.839,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.817,
+        "recency": 0.759,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -677,11 +727,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.855,
+      "rank": 0.8,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.775,
+        "recency": 0.72,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -709,43 +759,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.853,
+      "rank": 0.798,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.773,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "cc88b55e9692",
-      "title": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...",
-      "image": "",
-      "publishedAt": "2026-12-20T10:50:25.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.851,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.771,
+        "recency": 0.718,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -771,11 +789,11 @@
       "author": "Renato Losio",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.843,
+      "rank": 0.797,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.646,
+        "recency": 0.6,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -785,39 +803,34 @@
       "section": "dev"
     },
     {
-      "id": "9639f3866203",
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "61 points and 7 comments on Hacker News. Source: youtube.com",
+      "id": "cc88b55e9692",
+      "title": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...",
       "image": "",
-      "publishedAt": "2026-12-16T12:40:13.000Z",
+      "publishedAt": "2026-12-20T10:50:25.000Z",
       "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
       "tags": [
-        "hackernews"
+        "linux"
       ],
-      "author": "surprisetalk",
-      "score": 1.497463896499418,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50918742",
-      "stats": {
-        "points": 61,
-        "comments": 7
-      },
-      "rank": 0.824,
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.796,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.39,
-        "hnPoints": 61,
-        "hn": 0.358,
-        "presentation": 0,
+        "recency": 0.716,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
         "preprint": 0,
-        "editorial": 0.075
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -840,11 +853,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.801,
+      "rank": 0.75,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.721,
+        "recency": 0.67,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -880,11 +893,11 @@
         "reactions": 21,
         "comments": 2
       },
-      "rank": 0.789,
+      "rank": 0.748,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.578,
+        "recency": 0.537,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -910,16 +923,89 @@
       "author": "Matt Horne",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.779,
+      "rank": 0.737,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.591,
+        "recency": 0.549,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.012
+      },
+      "section": "dev"
+    },
+    {
+      "id": "fe05aa298e28",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8h1zrunvvl8hxa6juiub.jpg",
+      "publishedAt": "2026-12-18T14:55:00Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 4,
+      "tags": [
+        "testing",
+        "docker",
+        "postgres",
+        "devops"
+      ],
+      "author": "Raju Dandigam",
+      "readingTime": 3,
+      "score": 1.093732999649826,
+      "site": "https://dev.to",
+      "stats": {
+        "reactions": 28,
+        "comments": 26
+      },
+      "rank": 0.735,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.521,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.014
+      },
+      "section": "dev"
+    },
+    {
+      "id": "aaee9690f7e1",
+      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+      "source": "Eurogamer",
+      "sourceId": "eurogamer",
+      "sourceKind": "rss",
+      "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted use in a recent DLC release.",
+      "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "publishedAt": "2026-12-18T16:52:20.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.54,
+      "categorySignal": 4.25,
+      "tags": [
+        "ai",
+        "release"
+      ],
+      "author": "Connor Makar",
+      "score": 1.02,
+      "site": "https://www.eurogamer.net/feed",
+      "rank": 0.732,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.529,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.003
       },
       "section": "dev"
     },
@@ -943,11 +1029,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.777,
+      "rank": 0.727,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.697,
+        "recency": 0.647,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -976,89 +1062,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.775,
+      "rank": 0.726,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.695,
+        "recency": 0.646,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "fe05aa298e28",
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8h1zrunvvl8hxa6juiub.jpg",
-      "publishedAt": "2026-12-18T14:55:00Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 4,
-      "tags": [
-        "testing",
-        "docker",
-        "postgres",
-        "devops"
-      ],
-      "author": "Raju Dandigam",
-      "readingTime": 3,
-      "score": 1.0885606273598312,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 26,
-        "comments": 23
-      },
-      "rank": 0.775,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.561,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.013
-      },
-      "section": "dev"
-    },
-    {
-      "id": "aaee9690f7e1",
-      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
-      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
-      "source": "Eurogamer",
-      "sourceId": "eurogamer",
-      "sourceKind": "rss",
-      "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted use in a recent DLC release.",
-      "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "publishedAt": "2026-12-18T16:52:20.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.54,
-      "categorySignal": 4.25,
-      "tags": [
-        "ai",
-        "release"
-      ],
-      "author": "Connor Makar",
-      "score": 1.02,
-      "site": "https://www.eurogamer.net/feed",
-      "rank": 0.772,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.569,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.003
       },
       "section": "dev"
     },
@@ -1081,11 +1094,11 @@
       "author": "Ryan Christoffel",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.756,
+      "rank": 0.716,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.571,
+        "recency": 0.531,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1111,11 +1124,11 @@
       "author": "Leela Kumili",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.756,
+      "rank": 0.716,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.559,
+        "recency": 0.519,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1141,11 +1154,11 @@
       "author": "Adrienne So",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.744,
+      "rank": 0.706,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.544,
+        "recency": 0.506,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1173,48 +1186,16 @@
       "author": "Ethan Brierley",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.743,
+      "rank": 0.704,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.546,
+        "recency": 0.507,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "7564001c0809",
-      "title": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
-      "url": "https://www.phoronix.com/news/Linux-7.5-EDAC",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Among the increasing number of early pull requests submitted for the upcoming Linux 7.5 kernel are the Error Detection And Correction \"EDAC\" changes that were sent out today...",
-      "image": "",
-      "publishedAt": "2026-12-19T13:42:27.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.742,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.662,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     },
@@ -1245,48 +1226,16 @@
         "reactions": 16,
         "comments": 6
       },
-      "rank": 0.742,
+      "rank": 0.704,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.533,
+        "recency": 0.495,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
-      },
-      "section": "dev"
-    },
-    {
-      "id": "30cf5debdfbb",
-      "title": "Btrfs Ready With More Performance Enhancements In Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Btrfs",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Btrfs continues seeing more performance improvements with the upstream Linux kernel. The upcoming Linux 7.5 merge window is set to land some more enhancements for delivering better Btrfs performance in 2027...",
-      "image": "",
-      "publishedAt": "2026-12-19T13:24:15.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.74,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.66,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     },
@@ -1311,11 +1260,11 @@
       "author": "Claudio Masolo",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.739,
+      "rank": 0.7,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.542,
+        "recency": 0.503,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1341,11 +1290,11 @@
       "author": "Raju Challagundla, Dharma Gorja",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.735,
+      "rank": 0.697,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.538,
+        "recency": 0.5,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1371,16 +1320,80 @@
       "author": "Neil Thompson",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.735,
+      "rank": 0.697,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.538,
+        "recency": 0.5,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "7564001c0809",
+      "title": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
+      "url": "https://www.phoronix.com/news/Linux-7.5-EDAC",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Among the increasing number of early pull requests submitted for the upcoming Linux 7.5 kernel are the Error Detection And Correction \"EDAC\" changes that were sent out today...",
+      "image": "",
+      "publishedAt": "2026-12-19T13:42:27.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.695,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.615,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "30cf5debdfbb",
+      "title": "Btrfs Ready With More Performance Enhancements In Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Btrfs",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Btrfs continues seeing more performance improvements with the upstream Linux kernel. The upcoming Linux 7.5 merge window is set to land some more enhancements for delivering better Btrfs performance in 2027...",
+      "image": "",
+      "publishedAt": "2026-12-19T13:24:15.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.693,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.613,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -1401,11 +1414,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.73,
+      "rank": 0.683,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.65,
+        "recency": 0.603,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1433,11 +1446,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.729,
+      "rank": 0.683,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.649,
+        "recency": 0.603,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1467,17 +1480,17 @@
       ],
       "author": "Tilde A. Thurium",
       "readingTime": 7,
-      "score": 1.1239087794143645,
+      "score": 1.1286829763226196,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 43,
-        "comments": 15
+        "reactions": 46,
+        "comments": 16
       },
-      "rank": 0.713,
+      "rank": 0.679,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.495,
+        "recency": 0.459,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1507,55 +1520,22 @@
       ],
       "author": "Laurent Picard",
       "readingTime": 17,
-      "score": 1.0737371134703677,
+      "score": 1.0829900014453395,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 21,
+        "reactions": 24,
         "comments": 1
       },
-      "rank": 0.688,
+      "rank": 0.656,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.477,
+        "recency": 0.444,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.011
-      },
-      "section": "dev"
-    },
-    {
-      "id": "8a832cf8cf5b",
-      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
-      "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
-      "source": "Semiconductor Engineering",
-      "sourceId": "semieng",
-      "sourceKind": "rss",
-      "summary": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits.",
-      "image": "",
-      "publishedAt": "2026-12-18T22:04:56.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.79,
-      "categorySignal": 3.25,
-      "tags": [
-        "security",
-        "research"
-      ],
-      "author": "Technical Paper Link",
-      "score": 1.1,
-      "site": "https://semiengineering.com/",
-      "rank": 0.686,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.591,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.015
+        "editorial": 0.012
       },
       "section": "dev"
     },
@@ -1586,11 +1566,11 @@
         "reactions": 27,
         "comments": 11
       },
-      "rank": 0.686,
+      "rank": 0.652,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.472,
+        "recency": 0.438,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1619,11 +1599,41 @@
       "author": "Sergio De Simone",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.683,
+      "rank": 0.649,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.486,
+        "recency": 0.452,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "90508c3c419d",
+      "title": "Oracle squashes critical database bug that's been lurking since 2002",
+      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "source": "The Register",
+      "sourceId": "theregister",
+      "sourceKind": "rss",
+      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+      "image": "https://image.theregister.com/?imageId=228993&width=800",
+      "publishedAt": "2026-12-17T17:35:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.73,
+      "categorySignal": 1.25,
+      "tags": [],
+      "author": "Carly Page",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 0.644,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.447,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1649,46 +1659,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.679,
+      "rank": 0.636,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.599,
+        "recency": 0.556,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "90508c3c419d",
-      "title": "Oracle squashes critical database bug that's been lurking since 2002",
-      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-      "source": "The Register",
-      "sourceId": "theregister",
-      "sourceKind": "rss",
-      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
-      "image": "https://image.theregister.com/?imageId=228993&width=800",
-      "publishedAt": "2026-12-17T17:35:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
-      "tags": [],
-      "author": "Carly Page",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.678,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.481,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1712,11 +1692,11 @@
       "author": "Daniel Curtis",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.664,
+      "rank": 0.63,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.467,
+        "recency": 0.433,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1745,11 +1725,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.658,
+      "rank": 0.617,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.578,
+        "recency": 0.537,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1775,180 +1755,16 @@
       "author": "James Deller",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.649,
+      "rank": 0.608,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.578,
+        "recency": 0.537,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.009
-      },
-      "section": "dev"
-    },
-    {
-      "id": "617bc17b6bcc",
-      "title": "[$] Git prepares for its 3.0 release",
-      "url": "https://lwn.net/Articles/1113183/",
-      "source": "LWN.net",
-      "sourceId": "lwn",
-      "sourceKind": "rss",
-      "summary": "Junio C. Hamano announced the second release candidate for Git v2.98.0 on December 15. The new version adds a number of new features, and includes a good amount of preparatory work for version 3.0, which has been planned for some time.",
-      "image": "",
-      "publishedAt": "2026-12-18T14:53:37.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.82,
-      "categorySignal": 2.65,
-      "tags": [
-        "release"
-      ],
-      "author": "daroc",
-      "score": 1,
-      "site": "https://lwn.net",
-      "rank": 0.641,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.561,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "a8f46a5a7449",
-      "title": "Linux Mint 27 released",
-      "url": "https://lwn.net/Articles/1115134/",
-      "source": "LWN.net",
-      "sourceId": "lwn",
-      "sourceKind": "rss",
-      "summary": "Linux Mint 27 (\"Adrien\") has been released. This is a long-term-support release that will be updated through 2031. Notable changes include a new calendar application called \"Clockenstein\", a number of new tools for system administration, resurrection of hibernation mode, the Cinnamon 6.8 desktop,...",
-      "image": "",
-      "publishedAt": "2026-12-18T14:35:11.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.82,
-      "categorySignal": 2.65,
-      "tags": [
-        "linux",
-        "release"
-      ],
-      "author": "jzb",
-      "score": 1,
-      "site": "https://lwn.net",
-      "rank": 0.64,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.56,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "5fa6865bc323",
-      "title": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "For Linux 7.4 there were more than 17k lines of new Rust kernel code while for Linux 7.5 it looks like it will be another big cycle for bringing up more Linux kernel infrastructure in the Rust programming language...",
-      "image": "",
-      "publishedAt": "2026-12-18T14:35:08.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 8.5,
-      "tags": [
-        "linux",
-        "rust"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.64,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.56,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "732e08f1bb8f",
-      "title": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
-      "url": "https://www.phoronix.com/news/Linux-7.5-ARM64",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version...",
-      "image": "",
-      "publishedAt": "2026-12-18T13:52:45.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.63,
-      "categorySignal": 2.7,
-      "tags": [
-        "ai",
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.637,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.557,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "9aff133b7486",
-      "title": "Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support",
-      "url": "https://www.phoronix.com/news/Linux-Mint-27-Released",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Linux Mint 27 is officially out today as the newest major release of this popular desktop Linux distribution. Notable with Linux Mint 27 is shifting to Ubuntu 26.04 LTS for its package base and with plans of maintaining Linux Mint 27 to the year 2031...",
-      "image": "",
-      "publishedAt": "2026-12-18T12:48:04.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "linux",
-        "release"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.633,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.553,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     },
@@ -1980,16 +1796,180 @@
         "reactions": 32,
         "comments": 4
       },
-      "rank": 0.633,
+      "rank": 0.604,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.418,
+        "recency": 0.388,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.015
+      },
+      "section": "dev"
+    },
+    {
+      "id": "617bc17b6bcc",
+      "title": "[$] Git prepares for its 3.0 release",
+      "url": "https://lwn.net/Articles/1113183/",
+      "source": "LWN.net",
+      "sourceId": "lwn",
+      "sourceKind": "rss",
+      "summary": "Junio C. Hamano announced the second release candidate for Git v2.98.0 on December 15. The new version adds a number of new features, and includes a good amount of preparatory work for version 3.0, which has been planned for some time.",
+      "image": "",
+      "publishedAt": "2026-12-18T14:53:37.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.82,
+      "categorySignal": 2.65,
+      "tags": [
+        "release"
+      ],
+      "author": "daroc",
+      "score": 1,
+      "site": "https://lwn.net",
+      "rank": 0.601,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.521,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "a8f46a5a7449",
+      "title": "Linux Mint 27 released",
+      "url": "https://lwn.net/Articles/1115134/",
+      "source": "LWN.net",
+      "sourceId": "lwn",
+      "sourceKind": "rss",
+      "summary": "Linux Mint 27 (\"Adrien\") has been released. This is a long-term-support release that will be updated through 2031. Notable changes include a new calendar application called \"Clockenstein\", a number of new tools for system administration, resurrection of hibernation mode, the Cinnamon 6.8 desktop,...",
+      "image": "",
+      "publishedAt": "2026-12-18T14:35:11.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.82,
+      "categorySignal": 2.65,
+      "tags": [
+        "linux",
+        "release"
+      ],
+      "author": "jzb",
+      "score": 1,
+      "site": "https://lwn.net",
+      "rank": 0.6,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.52,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "5fa6865bc323",
+      "title": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "For Linux 7.4 there were more than 17k lines of new Rust kernel code while for Linux 7.5 it looks like it will be another big cycle for bringing up more Linux kernel infrastructure in the Rust programming language...",
+      "image": "",
+      "publishedAt": "2026-12-18T14:35:08.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 8.5,
+      "tags": [
+        "linux",
+        "rust"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.6,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.52,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "732e08f1bb8f",
+      "title": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
+      "url": "https://www.phoronix.com/news/Linux-7.5-ARM64",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version...",
+      "image": "",
+      "publishedAt": "2026-12-18T13:52:45.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.63,
+      "categorySignal": 2.7,
+      "tags": [
+        "ai",
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.597,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.517,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "9aff133b7486",
+      "title": "Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support",
+      "url": "https://www.phoronix.com/news/Linux-Mint-27-Released",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Linux Mint 27 is officially out today as the newest major release of this popular desktop Linux distribution. Notable with Linux Mint 27 is shifting to Ubuntu 26.04 LTS for its package base and with plans of maintaining Linux Mint 27 to the year 2031...",
+      "image": "",
+      "publishedAt": "2026-12-18T12:48:04.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux",
+        "release"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.593,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.513,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -2012,11 +1992,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.631,
+      "rank": 0.592,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.551,
+        "recency": 0.512,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2045,11 +2025,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.626,
+      "rank": 0.587,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.546,
+        "recency": 0.507,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2077,11 +2057,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.626,
+      "rank": 0.587,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.546,
+        "recency": 0.507,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2107,56 +2087,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.624,
+      "rank": 0.586,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.544,
+        "recency": 0.506,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "6f09e83f28dd",
-      "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
-      "url": "https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1.",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fexploring-decision-models-part-2%2Fbanner-exploring-decision-models-part-2.png",
-      "publishedAt": "2026-12-16T18:56:35Z",
-      "category": "dev",
-      "categoryConfidence": 0.83,
-      "categorySignal": 2.95,
-      "tags": [
-        "ai",
-        "googlecloud",
-        "gemini",
-        "agents"
-      ],
-      "author": "Patrick Kelly",
-      "readingTime": 4,
-      "score": 1.0961868757866104,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 29,
-        "comments": 2
-      },
-      "rank": 0.623,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.409,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.014
       },
       "section": "dev"
     },
@@ -2188,49 +2128,16 @@
         "reactions": 16,
         "comments": 2
       },
-      "rank": 0.6,
+      "rank": 0.572,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.391,
+        "recency": 0.364,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
-      },
-      "section": "dev"
-    },
-    {
-      "id": "2f8134e821db",
-      "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
-      "url": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...",
-      "image": "",
-      "publishedAt": "2026-12-18T01:56:46.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.56,
-      "categorySignal": 0,
-      "tags": [
-        "linux",
-        "gaming"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.591,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.511,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "dev"
     },
@@ -2261,11 +2168,11 @@
         "reactions": 16,
         "comments": 9
       },
-      "rank": 0.583,
+      "rank": 0.556,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.374,
+        "recency": 0.348,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2275,34 +2182,35 @@
       "section": "dev"
     },
     {
-      "id": "62f83eda3f78",
-      "title": "MySQL database dump left online for anyone to download",
-      "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
-      "source": "The Register",
-      "sourceId": "theregister",
+      "id": "2f8134e821db",
+      "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
+      "url": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
       "sourceKind": "rss",
-      "summary": "Don't put your .sql backups in the public web root",
-      "image": "https://image.theregister.com/?imageId=5317152&width=800",
-      "publishedAt": "2026-12-17T12:27:00.000Z",
+      "summary": "For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...",
+      "image": "",
+      "publishedAt": "2026-12-18T01:56:46.000Z",
       "category": "dev",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.95,
+      "categoryConfidence": 0.56,
+      "categorySignal": 0,
       "tags": [
-        "web"
+        "linux",
+        "gaming"
       ],
-      "author": "Avram Piltch",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.581,
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.555,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.464,
+        "recency": 0.475,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.12,
+        "presentation": 0.08,
         "preprint": 0,
-        "editorial": -0.003
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -2323,11 +2231,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.574,
+      "rank": 0.539,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.494,
+        "recency": 0.459,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2356,11 +2264,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.569,
+      "rank": 0.534,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.489,
+        "recency": 0.454,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2389,11 +2297,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.556,
+      "rank": 0.522,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.476,
+        "recency": 0.442,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2421,139 +2329,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.555,
+      "rank": 0.521,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.475,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "f0f058df4a68",
-      "title": "Amphenol Industrial Operations Releases a New AC Charging Adapter UL2252 with Interlock",
-      "url": "https://www.eejournal.com/industry_news/amphenol-industrial-operations-releases-a-new-ac-charging-adapter-ul2252-with-interlock/",
-      "source": "EE Journal",
-      "sourceId": "eejournal",
-      "sourceKind": "rss",
-      "summary": "Technical Specifications Enable Chargers with J1772 to power NACS Vehicles and vice versa Robust construction withstands rugged environments 10,000+ mating cycles over -30° to +50° operation Type 3R protection and CSA (UL 2252) certified for high reliability Poka yoke interlock to secure while...",
-      "image": "",
-      "publishedAt": "2026-12-17T18:50:12.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
-      "tags": [],
-      "author": "Amelia Dalton",
-      "score": 0.92,
-      "site": "https://www.eejournal.com",
-      "rank": 0.553,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.485,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "dev"
-    },
-    {
-      "id": "4721de0c7f02",
-      "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
-      "url": "https://www.phoronix.com/news/systemd-263",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Systemd 263 is out as stable as the first version of this Linux init system where programs can now be written in the Rust programming language but not yet any core code in Rust...",
-      "image": "",
-      "publishedAt": "2026-12-17T15:13:01.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 7.1,
-      "tags": [
-        "linux",
-        "rust",
-        "release"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.553,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.473,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "90f6457e3696",
-      "title": "Three developer predictions for 2027: Judgment, context, and discipline beat the hype",
-      "url": "https://sdtimes.com/agentic-ai/three-developer-predictions-for-2027-judgment-context-and-discipline-beat-the-hype/",
-      "source": "SD Times",
-      "sourceId": "sdtimes",
-      "sourceKind": "rss",
-      "summary": "Every December, a fresh wave of AI predictions lands like a blockbuster sequel. Bigger explosions, louder promises, and a plot that sounds a lot like last year’s. Developers have learned to tune most of it out, and honestly, I don’t blame you. Some real shifts are happening underneath the noise.",
-      "image": "",
-      "publishedAt": "2026-12-17T17:32:54.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.83,
-      "categorySignal": 2.7,
-      "tags": [
-        "ai"
-      ],
-      "author": "Max Vermeir",
-      "score": 0.94,
-      "site": "https://sdtimes.com/",
-      "rank": 0.552,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.481,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.009
-      },
-      "section": "dev"
-    },
-    {
-      "id": "dd7e65d812a8",
-      "title": "X.Org Xservers 26.1.0 released",
-      "url": "https://lwn.net/Articles/1114733/",
-      "source": "LWN.net",
-      "sourceId": "lwn",
-      "sourceKind": "rss",
-      "summary": "Version 26.1.0 of Xwayland, as well as version 26.1.0 of all of the non-Xwayland servers (Xorg, Xephyr, Xnest, Xvfb, Xwin, and Xquartz) have been released. Some of the major features in the Xorg release—mentioned in the first release candidate announcement in August—include addition of the DRM...",
-      "image": "",
-      "publishedAt": "2026-12-17T14:57:55.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.85,
-      "categorySignal": 3.65,
-      "tags": [
-        "release"
-      ],
-      "author": "jzb",
-      "score": 1,
-      "site": "https://lwn.net",
-      "rank": 0.552,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.472,
+        "recency": 0.441,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2586,19 +2366,252 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 215,
-        "comments": 151
+        "reactions": 216,
+        "comments": 153
       },
-      "rank": 0.543,
+      "rank": 0.52,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.32,
+        "recency": 0.297,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
+      },
+      "section": "dev"
+    },
+    {
+      "id": "f0f058df4a68",
+      "title": "Amphenol Industrial Operations Releases a New AC Charging Adapter UL2252 with Interlock",
+      "url": "https://www.eejournal.com/industry_news/amphenol-industrial-operations-releases-a-new-ac-charging-adapter-ul2252-with-interlock/",
+      "source": "EE Journal",
+      "sourceId": "eejournal",
+      "sourceKind": "rss",
+      "summary": "Technical Specifications Enable Chargers with J1772 to power NACS Vehicles and vice versa Robust construction withstands rugged environments 10,000+ mating cycles over -30° to +50° operation Type 3R protection and CSA (UL 2252) certified for high reliability Poka yoke interlock to secure while...",
+      "image": "",
+      "publishedAt": "2026-12-17T18:50:12.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.73,
+      "categorySignal": 1.25,
+      "tags": [],
+      "author": "Amelia Dalton",
+      "score": 0.92,
+      "site": "https://www.eejournal.com",
+      "rank": 0.519,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.451,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.012
+      },
+      "section": "dev"
+    },
+    {
+      "id": "4721de0c7f02",
+      "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
+      "url": "https://www.phoronix.com/news/systemd-263",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Systemd 263 is out as stable as the first version of this Linux init system where programs can now be written in the Rust programming language but not yet any core code in Rust...",
+      "image": "",
+      "publishedAt": "2026-12-17T15:13:01.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 7.1,
+      "tags": [
+        "linux",
+        "rust",
+        "release"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.519,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.439,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "dd7e65d812a8",
+      "title": "X.Org Xservers 26.1.0 released",
+      "url": "https://lwn.net/Articles/1114733/",
+      "source": "LWN.net",
+      "sourceId": "lwn",
+      "sourceKind": "rss",
+      "summary": "Version 26.1.0 of Xwayland, as well as version 26.1.0 of all of the non-Xwayland servers (Xorg, Xephyr, Xnest, Xvfb, Xwin, and Xquartz) have been released. Some of the major features in the Xorg release—mentioned in the first release candidate announcement in August—include addition of the DRM...",
+      "image": "",
+      "publishedAt": "2026-12-17T14:57:55.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.85,
+      "categorySignal": 3.65,
+      "tags": [
+        "release"
+      ],
+      "author": "jzb",
+      "score": 1,
+      "site": "https://lwn.net",
+      "rank": 0.519,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.439,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "90f6457e3696",
+      "title": "Three developer predictions for 2027: Judgment, context, and discipline beat the hype",
+      "url": "https://sdtimes.com/agentic-ai/three-developer-predictions-for-2027-judgment-context-and-discipline-beat-the-hype/",
+      "source": "SD Times",
+      "sourceId": "sdtimes",
+      "sourceKind": "rss",
+      "summary": "Every December, a fresh wave of AI predictions lands like a blockbuster sequel. Bigger explosions, louder promises, and a plot that sounds a lot like last year’s. Developers have learned to tune most of it out, and honestly, I don’t blame you. Some real shifts are happening underneath the noise.",
+      "image": "",
+      "publishedAt": "2026-12-17T17:32:54.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.83,
+      "categorySignal": 2.7,
+      "tags": [
+        "ai"
+      ],
+      "author": "Max Vermeir",
+      "score": 0.94,
+      "site": "https://sdtimes.com/",
+      "rank": 0.518,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.447,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.009
+      },
+      "section": "dev"
+    },
+    {
+      "id": "e86f91d709f4",
+      "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+      "url": "https://arxiv.org/abs/2612.29805",
+      "source": "arXiv cs.AI",
+      "sourceId": "arxiv-ai",
+      "sourceKind": "rss",
+      "summary": "arXiv:2612.29805v1 Announce Type: new Abstract: Schools may use a detector to flag writing as AI-generated. Text watermarks promise that honest writing is almost never flagged. We audit seven shipped decision rules from four public sources on text written before AI chatbots: U.S.",
+      "image": "",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.53,
+      "categorySignal": 1.25,
+      "tags": [
+        "paper",
+        "ai",
+        "release",
+        "research"
+      ],
+      "author": "Ye Ye, Weicheng Wang",
+      "score": 0.8,
+      "site": "http://rss.arxiv.org/rss/cs.AI",
+      "rank": 0.516,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.816,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": -0.35,
+        "editorial": -0.03
+      },
+      "section": "dev"
+    },
+    {
+      "id": "4367e9551e23",
+      "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
+      "url": "https://arxiv.org/abs/2612.29914",
+      "source": "arXiv cs.AI",
+      "sourceId": "arxiv-ai",
+      "sourceKind": "rss",
+      "summary": "arXiv:2612.29914v1 Announce Type: new Abstract: We propose ASPIRE, a mathematical framework for weight-space programming that uses the Schur complement to uncover and exploit functional redundancy in pretrained neural networks.",
+      "image": "",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.65,
+      "categorySignal": 0.65,
+      "tags": [
+        "paper",
+        "ai",
+        "security",
+        "research"
+      ],
+      "author": "Ziyang Huang, Xuan Yang, Yubin Guo, Kaiming Xu, Jiachen Zeng, Yifei Tong,...",
+      "score": 0.8,
+      "site": "http://rss.arxiv.org/rss/cs.AI",
+      "rank": 0.516,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.816,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": -0.35,
+        "editorial": -0.03
+      },
+      "section": "dev"
+    },
+    {
+      "id": "7b40da86827e",
+      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
+      "url": "https://arxiv.org/abs/2612.29913",
+      "source": "arXiv cs.AR",
+      "sourceId": "arxiv-ar",
+      "sourceKind": "rss",
+      "summary": "arXiv:2612.29913v1 Announce Type: new Abstract: Custom accelerators deliver the performance that neural network inference demands, but each needs a compiler that maps workloads onto it efficiently, and building one by hand takes substantial expert effort.",
+      "image": "",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.9,
+      "categorySignal": 6.3,
+      "tags": [
+        "paper",
+        "hardware",
+        "ai",
+        "research"
+      ],
+      "author": "Zhouhua Xie, Jeffrey Yu, Steve Dai, Ben Keller, Priyanka Raina",
+      "score": 0.78,
+      "site": "http://rss.arxiv.org/rss/cs.AR",
+      "rank": 0.513,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.816,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": -0.35,
+        "editorial": -0.033
       },
       "section": "dev"
     },
@@ -2622,11 +2635,11 @@
       "author": "David Rubinstein",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.483,
+      "rank": 0.453,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.412,
+        "recency": 0.382,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2654,11 +2667,11 @@
       "author": "jake",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.48,
+      "rank": 0.451,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.4,
+        "recency": 0.371,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2694,11 +2707,11 @@
         "reactions": 23,
         "comments": 3
       },
-      "rank": 0.452,
+      "rank": 0.435,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.24,
+        "recency": 0.223,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2735,11 +2748,11 @@
         "reactions": 213,
         "comments": 121
       },
-      "rank": 0.38,
+      "rank": 0.369,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.158,
+        "recency": 0.147,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2749,35 +2762,41 @@
       "section": "dev"
     },
     {
-      "id": "f4bf5d846eba",
-      "title": "OpenEverest 2.0: Reimagining Kubernetes DBaaS and AI Workload Orchestration",
-      "url": "https://sdtimes.com/data/openeverest-2-0-reimagining-kubernetes-dbaas-and-ai-workload-orchestration/",
-      "source": "SD Times",
-      "sourceId": "sdtimes",
-      "sourceKind": "rss",
-      "summary": "The Database-as-a-Service (DBaaS) landscape on Kubernetes has reached a key turning point with the release of the OpenEverest 2.0 alpha. Initially launched inside Percona in 2023 as Percona Everest, the platform was conceived to let organizations run production databases directly across their own...",
-      "image": "",
-      "publishedAt": "2026-12-14T19:17:17.000Z",
+      "id": "6fd2fdb4acca",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "source": "dev.to",
+      "sourceId": "devto",
+      "sourceKind": "devto",
+      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png",
+      "publishedAt": "2026-12-10T19:42:55Z",
       "category": "dev",
-      "categoryConfidence": 0.66,
-      "categorySignal": 4.4,
+      "categoryConfidence": 1,
+      "categorySignal": 4.05,
       "tags": [
-        "ai",
-        "release"
+        "presagechallenge",
+        "devchallenge",
+        "ai"
       ],
-      "author": "David Rubinstein",
-      "score": 0.94,
-      "site": "https://sdtimes.com/",
-      "rank": 0.361,
+      "author": "Jem",
+      "readingTime": 5,
+      "score": 1.149890091575597,
+      "site": "https://dev.to",
+      "stats": {
+        "reactions": 62,
+        "comments": 14
+      },
+      "rank": 0.357,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.29,
+        "recency": 0.135,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.08,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": -0.009
+        "editorial": 0.022
       },
       "section": "dev"
     },
@@ -2808,16 +2827,49 @@
         "reactions": 65,
         "comments": 44
       },
-      "rank": 0.36,
+      "rank": 0.35,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.138,
+        "recency": 0.128,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
+      },
+      "section": "dev"
+    },
+    {
+      "id": "f4bf5d846eba",
+      "title": "OpenEverest 2.0: Reimagining Kubernetes DBaaS and AI Workload Orchestration",
+      "url": "https://sdtimes.com/data/openeverest-2-0-reimagining-kubernetes-dbaas-and-ai-workload-orchestration/",
+      "source": "SD Times",
+      "sourceId": "sdtimes",
+      "sourceKind": "rss",
+      "summary": "The Database-as-a-Service (DBaaS) landscape on Kubernetes has reached a key turning point with the release of the OpenEverest 2.0 alpha. Initially launched inside Percona in 2023 as Percona Everest, the platform was conceived to let organizations run production databases directly across their own...",
+      "image": "",
+      "publishedAt": "2026-12-14T19:17:17.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.66,
+      "categorySignal": 4.4,
+      "tags": [
+        "ai",
+        "release"
+      ],
+      "author": "David Rubinstein",
+      "score": 0.94,
+      "site": "https://sdtimes.com/",
+      "rank": 0.34,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.269,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.009
       },
       "section": "dev"
     },
@@ -2848,11 +2900,11 @@
         "reactions": 191,
         "comments": 311
       },
-      "rank": 0.316,
+      "rank": 0.309,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.093,
+        "recency": 0.087,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,

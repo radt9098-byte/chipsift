@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T10:37:05.566Z",
+  "generatedAt": "2026-12-21T21:05:02.660Z",
   "section": "semiconductors",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-21T10:37:05.566Z",
+    "generatedAt": "2026-12-21T21:05:02.660Z",
     "day": "2026-12-21"
   },
   "facets": {
@@ -85,34 +85,34 @@
       },
       {
         "value": "Python",
-        "count": 31
+        "count": 32
       },
       {
         "value": "TypeScript",
-        "count": 25
+        "count": 23
       },
       {
         "value": "C++",
-        "count": 9
-      },
-      {
-        "value": "JavaScript",
-        "count": 7
+        "count": 11
       },
       {
         "value": "C",
         "count": 7
       },
       {
-        "value": "Unknown",
-        "count": 7
+        "value": "JavaScript",
+        "count": 6
       },
       {
-        "value": "Go",
-        "count": 4
+        "value": "Unknown",
+        "count": 6
       },
       {
         "value": "Shell",
+        "count": 3
+      },
+      {
+        "value": "Go",
         "count": 3
       },
       {
@@ -124,7 +124,15 @@
         "count": 1
       },
       {
-        "value": "Astro",
+        "value": "Java",
+        "count": 1
+      },
+      {
+        "value": "HTML",
+        "count": 1
+      },
+      {
+        "value": "Nix",
         "count": 1
       }
     ],
@@ -178,19 +186,19 @@
         "count": 2
       },
       {
-        "value": "Nand2Tetris",
-        "count": 1
-      },
-      {
         "value": "Rust Project",
         "count": 1
       },
       {
-        "value": "Raspberry Pi Foundation",
+        "value": "Nand2Tetris",
         "count": 1
       },
       {
         "value": "Arduino",
+        "count": 1
+      },
+      {
+        "value": "Raspberry Pi Foundation",
         "count": 1
       },
       {
@@ -217,23 +225,23 @@
     "tags": [
       {
         "value": "ai",
-        "count": 140
+        "count": 136
       },
       {
         "value": "new",
-        "count": 121
+        "count": 117
       },
       {
         "value": "video",
-        "count": 76
+        "count": 77
       },
       {
         "value": "release",
-        "count": 72
+        "count": 60
       },
       {
         "value": "mobile",
-        "count": 67
+        "count": 54
       },
       {
         "value": "chips",
@@ -241,71 +249,67 @@
       },
       {
         "value": "hardware",
-        "count": 29
-      },
-      {
-        "value": "hackernews",
-        "count": 27
-      },
-      {
-        "value": "gaming",
-        "count": 27
+        "count": 30
       },
       {
         "value": "linux",
-        "count": 27
-      },
-      {
-        "value": "gpu",
-        "count": 25
+        "count": 26
       },
       {
         "value": "devices",
+        "count": 26
+      },
+      {
+        "value": "gaming",
         "count": 25
       },
       {
         "value": "ml",
-        "count": 24
+        "count": 25
       },
       {
         "value": "new-all",
-        "count": 24
+        "count": 25
       },
       {
         "value": "active-popular",
-        "count": 23
+        "count": 22
+      },
+      {
+        "value": "gpu",
+        "count": 20
       },
       {
         "value": "research",
         "count": 18
       },
       {
+        "value": "hackernews",
+        "count": 17
+      },
+      {
         "value": "gamedev",
-        "count": 18
+        "count": 17
       },
       {
         "value": "python",
-        "count": 18
+        "count": 17
       },
       {
         "value": "electronics",
         "count": 16
       },
       {
-        "value": "security",
+        "value": "web",
         "count": 14
       },
       {
-        "value": "web",
+        "value": "security",
         "count": 13
       },
       {
-        "value": "datacenter",
-        "count": 12
-      },
-      {
         "value": "dev",
-        "count": 12
+        "count": 13
       },
       {
         "value": "paper",
@@ -324,11 +328,11 @@
         "count": 9
       },
       {
-        "value": "embedded",
+        "value": "cpu",
         "count": 8
       },
       {
-        "value": "gemini",
+        "value": "robotics",
         "count": 8
       },
       {
@@ -340,11 +344,19 @@
         "count": 7
       },
       {
-        "value": "cpu",
+        "value": "datacenter",
+        "count": 7
+      },
+      {
+        "value": "embedded",
+        "count": 7
+      },
+      {
+        "value": "llm",
         "count": 6
       },
       {
-        "value": "rust",
+        "value": "gemini",
         "count": 6
       },
       {
@@ -352,11 +364,15 @@
         "count": 6
       },
       {
-        "value": "llm",
-        "count": 5
+        "value": "startup",
+        "count": 4
       },
       {
         "value": "regulation",
+        "count": 4
+      },
+      {
+        "value": "rust",
         "count": 4
       },
       {
@@ -365,14 +381,6 @@
       },
       {
         "value": "laptops",
-        "count": 3
-      },
-      {
-        "value": "enterprise",
-        "count": 3
-      },
-      {
-        "value": "robotics",
         "count": 3
       }
     ],
@@ -384,116 +392,281 @@
   },
   "items": [
     {
-      "id": "ac0b0a5c0605",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "152 points and 52 comments on Hacker News. Source: github.com",
-      "image": "",
-      "publishedAt": "2026-12-20T02:43:03.000Z",
+      "id": "ead50fd5796e",
+      "title": "A new Moto G landed in Geekbench with a surprising chipset",
+      "url": "https://www.gsmarena.com/a_new_moto_g_landed_in_geekbench_with_a_surprising_chipset-news-76007.php",
+      "source": "GSMArena",
+      "sourceId": "gsmarena",
+      "sourceKind": "rss",
+      "summary": "The Moto G67 launched in January with the Dimensity 6300 chipset at the helm, and its one-year anniversary is coming up. So, naturally, you may be wondering when we should expect to see a successor. Well, one already appears to be in testing.",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/moto-g68-geekbench/-184x111/gsmarena_000.jpg",
+      "publishedAt": "2026-12-21T17:49:01.000Z",
       "category": "semiconductors",
-      "categoryConfidence": 0.41,
-      "categorySignal": 1.25,
-      "tags": [
-        "hackernews",
-        "chips"
-      ],
-      "author": "coderion",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50972864",
-      "stats": {
-        "points": 152,
-        "comments": 52
-      },
-      "rank": 1.267,
+      "categoryConfidence": 0.52,
+      "categorySignal": 1.95,
+      "tags": [],
+      "author": "",
+      "score": 1,
+      "site": "https://www.gsmarena.com/",
+      "rank": 1.03,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.675,
-        "hnPoints": 152,
-        "hn": 0.437,
-        "presentation": 0.08,
+        "recency": 0.83,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.075
+        "editorial": 0
       },
       "section": "semiconductors"
     },
     {
-      "id": "f4a8ab4da843",
-      "title": "Brilliant computer chip Diné weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "188 points and 21 comments on Hacker News. Source: righto.com",
-      "image": "",
-      "publishedAt": "2026-12-19T17:58:06.000Z",
+      "id": "11019615169d",
+      "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+      "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+      "source": "EE Times",
+      "sourceId": "eetimes",
+      "sourceKind": "rss",
+      "summary": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.",
+      "image": "https://www.eetimes.com/wp-content/uploads/image-403f8f25.jpeg",
+      "publishedAt": "2026-12-21T16:19:49.000Z",
       "category": "semiconductors",
-      "categoryConfidence": 0.58,
-      "categorySignal": 1.25,
-      "tags": [
-        "hackernews",
-        "chips"
-      ],
-      "author": "todsacerdoti",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50967977",
-      "stats": {
-        "points": 188,
-        "comments": 21
-      },
-      "rank": 1.244,
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "News Desk",
+      "score": 1.05,
+      "site": "https://www.eetimes.com/",
+      "rank": 1.029,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.634,
-        "hnPoints": 188,
-        "hn": 0.455,
-        "presentation": 0.08,
+        "recency": 0.821,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.075
+        "editorial": 0.008
       },
       "section": "semiconductors"
     },
     {
-      "id": "6cc23f04af1c",
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "104 points and 36 comments on Hacker News. Source: chipsandcheese.com",
-      "image": "",
-      "publishedAt": "2026-12-20T03:36:13.000Z",
+      "id": "cb518674441f",
+      "title": "Link the Supply Chain for Shared Resilience",
+      "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/",
+      "source": "EE Times",
+      "sourceId": "eetimes",
+      "sourceKind": "rss",
+      "summary": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around the world took part in a packed program of high-quality events.",
+      "image": "https://www.eetimes.com/wp-content/uploads/image-7a99c31a.jpg",
+      "publishedAt": "2026-12-21T15:30:45.000Z",
       "category": "semiconductors",
-      "categoryConfidence": 0.58,
-      "categorySignal": 1.25,
-      "tags": [
-        "hackernews",
-        "chips"
-      ],
-      "author": "zdw",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50973175",
-      "stats": {
-        "points": 104,
-        "comments": 36
-      },
-      "rank": 1.239,
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "EE Times",
+      "score": 1.05,
+      "site": "https://www.eetimes.com/",
+      "rank": 1.024,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.679,
-        "hnPoints": 104,
-        "hn": 0.404,
-        "presentation": 0.08,
+        "recency": 0.816,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.075
+        "editorial": 0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "b8cfbfd9da78",
+      "title": "Smarter Chip for A Clearer View Ahead",
+      "url": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead/",
+      "source": "EE Times",
+      "sourceId": "eetimes",
+      "sourceKind": "rss",
+      "summary": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel.",
+      "image": "https://www.eetimes.com/wp-content/uploads/image-5d4eee6b.jpg",
+      "publishedAt": "2026-12-21T15:15:20.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 1,
+      "categorySignal": 2,
+      "tags": [
+        "chips"
+      ],
+      "author": "EE Times",
+      "score": 1.05,
+      "site": "https://www.eetimes.com/",
+      "rank": 1.022,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.815,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "2b6b2a0ab713",
+      "title": "Micron says it holds zero strategic agreements with Chinese firms",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Company chairperson and CEO Sanjay Mehrotra says that Micron only expects a single-digit percentage of its revenue to come from China.",
+      "image": "https://cdn.mos.cms.futurecdn.net/BYt67avi3sTtpfCohBmJhh-1920-80.jpg",
+      "publishedAt": "2026-12-21T14:30:00.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.78,
+      "categorySignal": 1.95,
+      "tags": [],
+      "author": "Jowi Morales",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.018,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.811,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "e2013840ebe3",
+      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+      "url": "https://spectrum.ieee.org/chinese-memory-industry",
+      "source": "IEEE Spectrum",
+      "sourceId": "ieee",
+      "sourceKind": "rss",
+      "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone, which uses an advanced memory from Chinese memory maker CXMT.",
+      "image": "https://spectrum.ieee.org/media-library/a-decorative-glass-slab-with-two-grey-microchips-embedded-in-it.jpg?id=68908422&width=980",
+      "publishedAt": "2026-12-21T15:00:02.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.44,
+      "categorySignal": 1.25,
+      "tags": [
+        "engineering",
+        "chips",
+        "mobile"
+      ],
+      "author": "Matthew S. Smith",
+      "score": 1.02,
+      "site": "https://spectrum.ieee.org/",
+      "rank": 1.016,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.813,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.003
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "a2b57752ecae",
+      "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
+      "url": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification/",
+      "source": "EE Times",
+      "sourceId": "eetimes",
+      "sourceKind": "rss",
+      "summary": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments.",
+      "image": "https://www.eetimes.com/wp-content/uploads/Delta_600x340.jpg",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Delta Electronics, Inc.",
+      "score": 1.05,
+      "site": "https://www.eetimes.com/",
+      "rank": 1.015,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.808,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "e2f136dcad86",
+      "title": "Samsung Targets 160,000 Wafers per Month for HBM4E Production by 2027",
+      "url": "https://www.techpowerup.com/356000/samsung-targets-160-000-wafers-per-month-for-hbm4e-production-by-2027",
+      "source": "TechPowerUp",
+      "sourceId": "techpowerup",
+      "sourceKind": "rss",
+      "summary": "We are slowly closing in on 2026, and memory makers around the world seemingly have no intention of holding back their expansion plans for the prized HBM memory. According to a report from South Korean media, Samsung is looking to expand its production capacity for the latest HBM4E memory to the...",
+      "image": "https://www.techpowerup.com/img/WGXwBbcsQd65vpQy.jpg",
+      "publishedAt": "2026-12-21T15:49:35.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.89,
+      "categorySignal": 5.25,
+      "tags": [],
+      "author": "AleksandarK",
+      "score": 0.95,
+      "site": "https://www.techpowerup.com",
+      "rank": 1.011,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.818,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "28a98357c6df",
+      "title": "U.S. Senate passes overnight chip export control package targeting China",
+      "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "It seems that Congress is taking AI chip export controls in its own hands.",
+      "image": "https://cdn.mos.cms.futurecdn.net/vnmtvNusiyoT7MnEyNoKLS-1920-80.jpg",
+      "publishedAt": "2026-12-21T11:20:00.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.65,
+      "categorySignal": 1.95,
+      "tags": [
+        "ai",
+        "chips"
+      ],
+      "author": "Jowi Morales",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.792,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "semiconductors"
     },
@@ -517,11 +690,11 @@
       "author": "Ming-Xu Liu",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 1.049,
+      "rank": 0.989,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.834,
+        "recency": 0.774,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -531,8 +704,8 @@
       "section": "semiconductors"
     },
     {
-      "id": "81b1c2963b4f",
-      "title": "So Long And Thanks For All The MIPs",
+      "id": "15cffe55ef2f",
+      "title": "So Long, And Thanks For All The MIPs",
       "url": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips/",
       "source": "Semiconductor Engineering",
       "sourceId": "semieng",
@@ -547,11 +720,11 @@
       "author": "Brian Bailey",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 1.049,
+      "rank": 0.989,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.834,
+        "recency": 0.774,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -577,11 +750,11 @@
       "author": "Majeed Ahmad",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 1.036,
+      "rank": 0.975,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.828,
+        "recency": 0.768,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -609,16 +782,46 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.972,
+      "rank": 0.915,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.779,
+        "recency": 0.723,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "1fd40c9f2d3f",
+      "title": "TRI Introduces New 25MP High-Speed Camera Configuration for SPI and AOI",
+      "url": "https://www.eejournal.com/industry_news/tri-introduces-new-25mp-high-speed-camera-configuration-for-spi-and-aoi/",
+      "source": "EE Journal",
+      "sourceId": "eejournal",
+      "sourceKind": "rss",
+      "summary": "[December 15, 2026 –Taipei, Taiwan] Test Research, Inc. (TRI), the leading test and inspection systems provider for the electronics manufacturing industry, announces the introduction of a new high-end optical configuration featuring a 25MP ultra-high-resolution, high-speed camera for its TR7007Q...",
+      "image": "",
+      "publishedAt": "2026-12-21T17:53:59.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Amelia Dalton",
+      "score": 0.92,
+      "site": "https://www.eejournal.com",
+      "rank": 0.899,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.831,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.012
       },
       "section": "semiconductors"
     },
@@ -643,16 +846,143 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.953,
+      "rank": 0.899,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.746,
+        "recency": 0.692,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "74fc88f74b61",
+      "title": "Mouser’s Communications Resource Center Helps Engineers Enhance Connected Systems",
+      "url": "https://www.eejournal.com/industry_news/mousers-communications-resource-center-helps-engineers-enhance-connected-systems/",
+      "source": "EE Journal",
+      "sourceId": "eejournal",
+      "sourceKind": "rss",
+      "summary": "December 21, 2026 – Mouser Electronics, Inc., the New Product Introduction (NPI) leader™ empowering innovation, is showcasing its Communications resource center, providing engineers with the latest products and technologies to support connected, intelligent, and reliable systems.",
+      "image": "",
+      "publishedAt": "2026-12-21T17:44:35.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Amelia Dalton",
+      "score": 0.92,
+      "site": "https://www.eejournal.com",
+      "rank": 0.898,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.83,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.012
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "fa304a001598",
+      "title": "ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups",
+      "url": "https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/",
+      "source": "Semiconductor Digest",
+      "sourceId": "semidigest",
+      "sourceKind": "rss",
+      "summary": "ZEISS Semiconductor Manufacturing Technology (SMT) signed a partnership agreement with Ignite Next, Startup Factory boOst’s European scale-up program for deep-tech innovation, in early November.",
+      "image": "",
+      "publishedAt": "2026-12-21T17:03:32.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.74,
+      "categorySignal": 6.75,
+      "tags": [
+        "chips",
+        "startup"
+      ],
+      "author": "Shannon Davis",
+      "score": 0.95,
+      "site": "https://www.semiconductor-digest.com/",
+      "rank": 0.898,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.826,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "d2c41ff95a17",
+      "title": "Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort",
+      "url": "https://www.semiconductor-digest.com/thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport/",
+      "source": "Semiconductor Digest",
+      "sourceId": "semidigest",
+      "sourceKind": "rss",
+      "summary": "Enhanced Oregon facility helps customers across materials science, life sciences and semiconductor sectors solve complex scientific and industry challenges.",
+      "image": "",
+      "publishedAt": "2026-12-21T16:49:37.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.88,
+      "categorySignal": 1.75,
+      "tags": [
+        "chips"
+      ],
+      "author": "Shannon Davis",
+      "score": 0.95,
+      "site": "https://www.semiconductor-digest.com/",
+      "rank": 0.897,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.824,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "3d0eb2eb6cd9",
+      "title": "Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing",
+      "url": "https://www.semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing/",
+      "source": "Semiconductor Digest",
+      "sourceId": "semidigest",
+      "sourceKind": "rss",
+      "summary": "Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.",
+      "image": "",
+      "publishedAt": "2026-12-21T16:33:28.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "chips"
+      ],
+      "author": "Shannon Davis",
+      "score": 0.95,
+      "site": "https://www.semiconductor-digest.com/",
+      "rank": 0.895,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.823,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.008
       },
       "section": "semiconductors"
     },
@@ -673,11 +1003,11 @@
       "author": "Keysight",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.929,
+      "rank": 0.869,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.834,
+        "recency": 0.774,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -703,11 +1033,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.864,
+      "rank": 0.815,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.672,
+        "recency": 0.623,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -735,11 +1065,11 @@
       "author": "ChipAgents",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.849,
+      "rank": 0.789,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.834,
+        "recency": 0.774,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0,
@@ -767,48 +1097,16 @@
       "author": "SignatureIP",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.849,
+      "rank": 0.788,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.834,
+        "recency": 0.773,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0,
         "preprint": 0,
         "editorial": 0.015
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "e7b8d41cc926",
-      "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to cost $8 billion, according to a report.",
-      "image": "https://cdn.mos.cms.futurecdn.net/XSmGCAUBerwsBhZgUEkxS-1920-80.jpg",
-      "publishedAt": "2026-12-19T15:20:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.91,
-      "categorySignal": 7,
-      "tags": [
-        "chips"
-      ],
-      "author": "Anton Shilov",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.829,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.622,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "semiconductors"
     },
@@ -831,47 +1129,14 @@
       "author": "Anthony Ha",
       "score": 1.05,
       "site": "https://techcrunch.com/",
-      "rank": 0.778,
+      "rank": 0.722,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.771,
+        "recency": 0.715,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0,
-        "preprint": 0,
-        "editorial": 0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "f1337233608e",
-      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
-      "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/DHmiBDE6X7D5zmazQqdPfG-1920-80.jpg",
-      "publishedAt": "2026-12-18T21:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.65,
-      "categorySignal": 1.95,
-      "tags": [
-        "ai",
-        "release"
-      ],
-      "author": "Joel Loynds",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.752,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.545,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
       },
@@ -896,11 +1161,11 @@
       "author": "Pablo Valerio",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.752,
+      "rank": 0.713,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.545,
+        "recency": 0.505,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -926,49 +1191,16 @@
       "author": "Izhar Medalsy",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.736,
+      "rank": 0.697,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.528,
+        "recency": 0.49,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "9bcb0e53d5d2",
-      "title": "(PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26",
-      "url": "https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26",
-      "source": "TechPowerUp",
-      "sourceId": "techpowerup",
-      "sourceKind": "rss",
-      "summary": "TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefited.",
-      "image": "https://www.techpowerup.com/img/vYwwCxx1zA7Qt8jQ.jpg",
-      "publishedAt": "2026-12-18T11:05:51.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.8,
-      "categorySignal": 4.95,
-      "tags": [
-        "ai",
-        "gpu"
-      ],
-      "author": "TheLostSwede",
-      "score": 0.95,
-      "site": "https://www.techpowerup.com",
-      "rank": 0.7,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.507,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
       },
       "section": "semiconductors"
     },
@@ -991,11 +1223,11 @@
       "author": "Technical Paper Link",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.65,
+      "rank": 0.61,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.555,
+        "recency": 0.515,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1025,11 +1257,11 @@
       "author": "Technical Paper Link",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.649,
+      "rank": 0.609,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.554,
+        "recency": 0.514,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1039,65 +1271,66 @@
       "section": "semiconductors"
     },
     {
-      "id": "0ae44dd146b8",
-      "title": "De-Risk Electronics Design with Material Characterization",
-      "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
-      "source": "EE Times",
-      "sourceId": "eetimes",
+      "id": "c1f4f399b0b8",
+      "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
+      "url": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
       "sourceKind": "rss",
-      "summary": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits.",
-      "image": "https://www.eetimes.com/wp-content/uploads/EETime-eBook-425x230-2.png",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "summary": "Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads.",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/ODROID-R1-720x528.jpg",
+      "publishedAt": "2026-12-17T10:20:50.000Z",
       "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Waters Materials Sciences",
-      "score": 1.05,
-      "site": "https://www.eetimes.com/",
-      "rank": 0.646,
+      "categoryConfidence": 0.67,
+      "categorySignal": 2.25,
+      "tags": [
+        "embedded",
+        "chips",
+        "gpu"
+      ],
+      "author": "Jean-Luc Aufranc (CNXSoft)",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 0.572,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.439,
+        "recency": 0.393,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.008
+        "editorial": -0.021
       },
       "section": "semiconductors"
     },
     {
-      "id": "525dcc906923",
-      "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
-      "url": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
-      "source": "EE Times",
-      "sourceId": "eetimes",
+      "id": "bda027f80571",
+      "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+      "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+      "source": "The Register",
+      "sourceId": "theregister",
       "sourceKind": "rss",
-      "summary": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust.",
-      "image": "https://www.eetimes.com/wp-content/uploads/IC-Silicon-wafer-thumbnail_600x340.png",
-      "publishedAt": "2026-12-17T14:15:00.000Z",
+      "summary": "No wonder revenue grew 366 percent and margins were vast",
+      "image": "https://image.theregister.com/?imageId=4093671&width=800",
+      "publishedAt": "2026-12-18T05:24:13.000Z",
       "category": "semiconductors",
-      "categoryConfidence": 0.74,
-      "categorySignal": 6.75,
-      "tags": [
-        "ai",
-        "chips"
-      ],
-      "author": "Juan Rey, Jim Shiely",
-      "score": 1.05,
-      "site": "https://www.eetimes.com/",
-      "rank": 0.644,
+      "categoryConfidence": 0.92,
+      "categorySignal": 8.25,
+      "tags": [],
+      "author": "Simon Sharwood",
+      "score": 0.98,
+      "site": "https://www.theregister.com",
+      "rank": 0.568,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.436,
+        "recency": 0.451,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.2,
+        "presentation": 0.12,
         "preprint": 0,
-        "editorial": 0.008
+        "editorial": -0.003
       },
       "section": "semiconductors"
     },
@@ -1120,11 +1353,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.604,
+      "rank": 0.566,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.532,
+        "recency": 0.493,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1150,46 +1383,16 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.604,
+      "rank": 0.565,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.531,
+        "recency": 0.493,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "bda027f80571",
-      "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
-      "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
-      "source": "The Register",
-      "sourceId": "theregister",
-      "sourceKind": "rss",
-      "summary": "No wonder revenue grew 366 percent and margins were vast",
-      "image": "https://image.theregister.com/?imageId=4093671&width=800",
-      "publishedAt": "2026-12-18T05:24:13.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.92,
-      "categorySignal": 8.25,
-      "tags": [],
-      "author": "Simon Sharwood",
-      "score": 0.98,
-      "site": "https://www.theregister.com",
-      "rank": 0.604,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.487,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.12,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "semiconductors"
     },
@@ -1212,50 +1415,16 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.603,
+      "rank": 0.565,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.531,
+        "recency": 0.492,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "c1f4f399b0b8",
-      "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
-      "url": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/",
-      "source": "CNX Software",
-      "sourceId": "cnx-software",
-      "sourceKind": "rss",
-      "summary": "Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads.",
-      "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/ODROID-R1-720x528.jpg",
-      "publishedAt": "2026-12-17T10:20:50.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.67,
-      "categorySignal": 2.25,
-      "tags": [
-        "embedded",
-        "chips",
-        "gpu"
-      ],
-      "author": "Jean-Luc Aufranc (CNXSoft)",
-      "score": 0.86,
-      "site": "https://www.cnx-software.com/",
-      "rank": 0.603,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.424,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.021
       },
       "section": "semiconductors"
     },
@@ -1278,11 +1447,11 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.589,
+      "rank": 0.551,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.521,
+        "recency": 0.483,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1310,11 +1479,11 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.589,
+      "rank": 0.551,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.521,
+        "recency": 0.483,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1340,11 +1509,11 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.589,
+      "rank": 0.551,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.521,
+        "recency": 0.483,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1373,11 +1542,11 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.586,
+      "rank": 0.548,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.518,
+        "recency": 0.48,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1406,11 +1575,11 @@
       "author": "Pete Singer",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.559,
+      "rank": 0.532,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.366,
+        "recency": 0.34,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1436,11 +1605,11 @@
       "author": "Pete Singer",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.559,
+      "rank": 0.532,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.366,
+        "recency": 0.34,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1468,11 +1637,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.523,
+      "rank": 0.49,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.451,
+        "recency": 0.418,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1501,11 +1670,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.523,
+      "rank": 0.49,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.45,
+        "recency": 0.418,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1533,11 +1702,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.522,
+      "rank": 0.49,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.45,
+        "recency": 0.417,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1566,11 +1735,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.522,
+      "rank": 0.489,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.449,
+        "recency": 0.417,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1580,99 +1749,34 @@
       "section": "semiconductors"
     },
     {
-      "id": "fb3416151d26",
-      "title": "Infineon introduces next-generation medium-voltage GaN portfolio with CoolGaN™ Transistor 100 V G5 for high efficiency power conversion",
-      "url": "https://www.eejournal.com/industry_news/infineon-introduces-next-generation-medium-voltage-gan-portfolio-with-coolgan-transistor-100-v-g5-for-high-efficiency-power-conversion/",
-      "source": "EE Journal",
-      "sourceId": "eejournal",
+      "id": "72c270953bfe",
+      "title": "Connection Integrity in Semiconductor Gas and Fluid Delivery Systems",
+      "url": "https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/",
+      "source": "Semiconductor Digest",
+      "sourceId": "semidigest",
       "sourceKind": "rss",
-      "summary": "Munich, Germany – 17 December 2026 – Infineon Technologies AG (FSE: IFX / OTCQX: IFNNY) introduces its next-generation medium-voltage GaN technology with the launch of the CoolGaN™ Transistor 100 V G5.",
-      "image": "",
-      "publishedAt": "2026-12-17T18:48:02.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.87,
-      "categorySignal": 4.05,
-      "tags": [
-        "release"
-      ],
-      "author": "Amelia Dalton",
-      "score": 0.92,
-      "site": "https://www.eejournal.com",
-      "rank": 0.519,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.451,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "efb9195bb9aa",
-      "title": "Siemens brings Innexis ANA virtual SoC-based software development to Google Cloud",
-      "url": "https://www.eejournal.com/industry_news/siemens-brings-innexis-ana-virtual-soc-based-software-development-to-google-cloud/",
-      "source": "EE Journal",
-      "sourceId": "eejournal",
-      "sourceKind": "rss",
-      "summary": "Innexis ANA on Google Cloud gives software development teams access to a high-speed virtual system-on-chip (SoC) development environment Empowers distributed teams to develop, integrate and validate software before physical target hardware is available Delivers an Arm-native cloud environment for...",
-      "image": "",
-      "publishedAt": "2026-12-17T18:47:09.000Z",
+      "summary": "As device geometries approach 2 nm, choosing how to join gas and fluid lines has become a system-level reliability decision rather than a simple mechanical one.",
+      "image": "https://www.semiconductor-digest.com/wp-content/uploads/2026/12/Fig_2_Fitting_Cutaway-1024x384.jpg",
+      "publishedAt": "2026-12-15T14:05:40.000Z",
       "category": "semiconductors",
       "categoryConfidence": 1,
-      "categorySignal": 3.4,
+      "categorySignal": 6.75,
       "tags": [
-        "chips",
-        "datacenter"
+        "chips"
       ],
-      "author": "Amelia Dalton",
-      "score": 0.92,
-      "site": "https://www.eejournal.com",
-      "rank": 0.519,
+      "author": "Pete Singer",
+      "score": 0.95,
+      "site": "https://www.semiconductor-digest.com/",
+      "rank": 0.478,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.451,
+        "recency": 0.286,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.08,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "4a70506e2ee2",
-      "title": "Knowles Introduces Next-Generation Cornell Dubilier Brand DCMG Series of Screw-Terminal Capacitors",
-      "url": "https://www.eejournal.com/industry_news/knowles-introduces-next-generation-cornell-dubilier-brand-dcmg-series-of-screw-terminal-capacitors/",
-      "source": "EE Journal",
-      "sourceId": "eejournal",
-      "sourceKind": "rss",
-      "summary": "December 17, 2026 – ITASCA, IL, — Knowles Corporation (NYSE: KN), a leading manufacturer of specialty electronic components, including high-performance capacitors, radio frequency (“RF”) filters, advanced medtech microphones, and balanced armature (BA) speakers, today announced the introduction...",
-      "image": "",
-      "publishedAt": "2026-12-17T18:45:19.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "release"
-      ],
-      "author": "Amelia Dalton",
-      "score": 0.92,
-      "site": "https://www.eejournal.com",
-      "rank": 0.519,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.451,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.012
+        "editorial": -0.008
       },
       "section": "semiconductors"
     },
@@ -1699,11 +1803,11 @@
       "author": "Alosh Denny, Poojith Devan, Karthik Prakash",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.513,
+      "rank": 0.454,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.816,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1734,11 +1838,11 @@
       "author": "Sizhe Zhang, Mingzhe Li, Dongning Ma",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.513,
+      "rank": 0.454,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.816,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1769,11 +1873,11 @@
       "author": "Shafayat Mowla Anik, Dazhi Yang, Jeeho Ryoo, Byeong Kil Lee",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.513,
+      "rank": 0.454,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.816,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1803,11 +1907,11 @@
       "author": "Deyuan Guo, Ashish Venkat, Kevin Skadron",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.513,
+      "rank": 0.454,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.816,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1839,11 +1943,11 @@
       "author": "Shaivi Nandi, Madhav Rao",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.513,
+      "rank": 0.454,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.816,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1873,11 +1977,11 @@
       "author": "Taras V. Panchenko, Nikita D. Piatygorskiy",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.513,
+      "rank": 0.454,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.816,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1908,11 +2012,11 @@
       "author": "Arthur Fyon, Julien Brandoit, Loris Mendolia, Damien Ernst, Jean-Michel...",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.513,
+      "rank": 0.454,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.816,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1943,48 +2047,16 @@
       "author": "Yongjie Qian, Ke Gao, Yize Wu, Ling Li",
       "score": 0.78,
       "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.513,
+      "rank": 0.454,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.816,
+        "recency": 0.757,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": -0.35,
         "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "72c270953bfe",
-      "title": "Connection Integrity in Semiconductor Gas and Fluid Delivery Systems",
-      "url": "https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/",
-      "source": "Semiconductor Digest",
-      "sourceId": "semidigest",
-      "sourceKind": "rss",
-      "summary": "As device geometries approach 2 nm, choosing how to join gas and fluid lines has become a system-level reliability decision rather than a simple mechanical one.",
-      "image": "https://www.semiconductor-digest.com/wp-content/uploads/2026/12/Fig_2_Fitting_Cutaway-1024x384.jpg",
-      "publishedAt": "2026-12-15T14:05:40.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 6.75,
-      "tags": [
-        "chips"
-      ],
-      "author": "Pete Singer",
-      "score": 0.95,
-      "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.501,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.308,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
       },
       "section": "semiconductors"
     },
@@ -2007,11 +2079,11 @@
       "author": "Jean-Luc Aufranc (CNXSoft)",
       "score": 0.86,
       "site": "https://www.cnx-software.com/",
-      "rank": 0.473,
+      "rank": 0.452,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.294,
+        "recency": 0.273,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2039,78 +2111,16 @@
       "author": "Vic A",
       "score": 0.9,
       "site": "https://www.servethehome.com/",
-      "rank": 0.467,
+      "rank": 0.438,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.402,
+        "recency": 0.373,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.015
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "1d0781872529",
-      "title": "UMC and Silicon Box Demonstrate Integrated Panel-Level Packaging Platform",
-      "url": "https://www.semiconductor-digest.com/umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform/",
-      "source": "Semiconductor Digest",
-      "sourceId": "semidigest",
-      "sourceKind": "rss",
-      "summary": "Partnership brings together fan-out panel-level packaging and silicon power and interconnect technologies for scalable 2.5D and 3D integration.",
-      "image": "",
-      "publishedAt": "2026-12-16T21:45:23.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 2.7,
-      "tags": [
-        "chips"
-      ],
-      "author": "Shannon Davis",
-      "score": 0.95,
-      "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.46,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.387,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "65469a330f8a",
-      "title": "Micron and Apple Expand Partnership with American-made Memory",
-      "url": "https://www.semiconductor-digest.com/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "source": "Semiconductor Digest",
-      "sourceId": "semidigest",
-      "sourceKind": "rss",
-      "summary": "The two companies will collaborate on memory for Apple cellular modems to be built in Micron’s Virginia fab.",
-      "image": "",
-      "publishedAt": "2026-12-16T21:39:54.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 4.1,
-      "tags": [],
-      "author": "Shannon Davis",
-      "score": 0.95,
-      "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.46,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.387,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.008
       },
       "section": "semiconductors"
     },
@@ -2131,11 +2141,11 @@
       "author": "Pete Singer",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.458,
+      "rank": 0.438,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.265,
+        "recency": 0.246,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2163,11 +2173,11 @@
       "author": "Pete Singer",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.457,
+      "rank": 0.438,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.265,
+        "recency": 0.246,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2177,35 +2187,64 @@
       "section": "semiconductors"
     },
     {
-      "id": "18a52f0e4563",
-      "title": "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review",
-      "url": "https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/",
-      "source": "ServeTheHome",
-      "sourceId": "servethehome",
+      "id": "1d0781872529",
+      "title": "UMC and Silicon Box Demonstrate Integrated Panel-Level Packaging Platform",
+      "url": "https://www.semiconductor-digest.com/umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform/",
+      "source": "Semiconductor Digest",
+      "sourceId": "semidigest",
       "sourceKind": "rss",
-      "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance.",
+      "summary": "Partnership brings together fan-out panel-level packaging and silicon power and interconnect technologies for scalable 2.5D and 3D integration.",
       "image": "",
-      "publishedAt": "2026-12-15T23:00:35.000Z",
+      "publishedAt": "2026-12-16T21:45:23.000Z",
       "category": "semiconductors",
-      "categoryConfidence": 0.5,
-      "categorySignal": 1.35,
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
       "tags": [
-        "enterprise",
-        "datacenter"
+        "chips"
       ],
-      "author": "Eric Smith",
-      "score": 0.9,
-      "site": "https://www.servethehome.com/",
-      "rank": 0.394,
+      "author": "Shannon Davis",
+      "score": 0.95,
+      "site": "https://www.semiconductor-digest.com/",
+      "rank": 0.432,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.329,
+        "recency": 0.359,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
-        "editorial": -0.015
+        "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "65469a330f8a",
+      "title": "Micron and Apple Expand Partnership with American-made Memory",
+      "url": "https://www.semiconductor-digest.com/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "source": "Semiconductor Digest",
+      "sourceId": "semidigest",
+      "sourceKind": "rss",
+      "summary": "The two companies will collaborate on memory for Apple cellular modems to be built in Micron’s Virginia fab.",
+      "image": "",
+      "publishedAt": "2026-12-16T21:39:54.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 1,
+      "categorySignal": 4.1,
+      "tags": [],
+      "author": "Shannon Davis",
+      "score": 0.95,
+      "site": "https://www.semiconductor-digest.com/",
+      "rank": 0.431,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.359,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.008
       },
       "section": "semiconductors"
     },
@@ -2229,11 +2268,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.393,
+      "rank": 0.37,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.321,
+        "recency": 0.297,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2263,11 +2302,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.393,
+      "rank": 0.37,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.32,
+        "recency": 0.297,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2296,11 +2335,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.393,
+      "rank": 0.369,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.32,
+        "recency": 0.297,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2328,14 +2367,44 @@
       "author": "Pete Singer",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.381,
+      "rank": 0.358,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.308,
+        "recency": 0.286,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
+        "preprint": 0,
+        "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "54e9e2ac3fff",
+      "title": "Faster Fabs Start with Smarter Infrastructure Planning",
+      "url": "https://www.semiconductor-digest.com/faster-fabs-start-with-smarter-infrastructure-planning/",
+      "source": "Semiconductor Digest",
+      "sourceId": "semidigest",
+      "sourceKind": "rss",
+      "summary": "Ketan Maroo of Black & Veatch notes that more than 100 utility systems, from chemicals and gases to multiple grades of water and exhaust, must be planned around requirements that may keep changing.",
+      "image": "https://www.semiconductor-digest.com/wp-content/uploads/2026/12/Figure2-edited-1024x495.jpg",
+      "publishedAt": "2026-12-11T15:01:26.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 1,
+      "categorySignal": 4,
+      "tags": [],
+      "author": "Pete Singer",
+      "score": 0.95,
+      "site": "https://www.semiconductor-digest.com/",
+      "rank": 0.336,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.144,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
       },
@@ -2360,11 +2429,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.348,
+      "rank": 0.328,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.275,
+        "recency": 0.255,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2394,170 +2463,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.348,
+      "rank": 0.328,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.275,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "54e9e2ac3fff",
-      "title": "Faster Fabs Start with Smarter Infrastructure Planning",
-      "url": "https://www.semiconductor-digest.com/faster-fabs-start-with-smarter-infrastructure-planning/",
-      "source": "Semiconductor Digest",
-      "sourceId": "semidigest",
-      "sourceKind": "rss",
-      "summary": "Ketan Maroo of Black & Veatch notes that more than 100 utility systems, from chemicals and gases to multiple grades of water and exhaust, must be planned around requirements that may keep changing.",
-      "image": "https://www.semiconductor-digest.com/wp-content/uploads/2026/12/Figure2-edited-1024x495.jpg",
-      "publishedAt": "2026-12-11T15:01:26.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 4,
-      "tags": [],
-      "author": "Pete Singer",
-      "score": 0.95,
-      "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.348,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.155,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "c3ef0abb2baf",
-      "title": "Why Materials Are Driving the Next Era of Semiconductor Innovation",
-      "url": "https://www.semiconductor-digest.com/why-materials-are-driving-the-next-era-of-semiconductor-innovation/",
-      "source": "Semiconductor Digest",
-      "sourceId": "semidigest",
-      "sourceKind": "rss",
-      "summary": "René Jonker, chief product officer at Soitec, argues that the semiconductor roadmap has become a materials roadmap.",
-      "image": "https://www.semiconductor-digest.com/wp-content/uploads/2026/12/Soitec-CPO-Rene-Jonker-Headshot.jpg",
-      "publishedAt": "2026-12-11T14:54:17.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 6.75,
-      "tags": [
-        "chips"
-      ],
-      "author": "Pete Singer",
-      "score": 0.95,
-      "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.347,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.155,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "50088a693719",
-      "title": "When Does the Next Node Earn the Volume?",
-      "url": "https://www.semiconductor-digest.com/when-does-the-next-node-earn-the-volume/",
-      "source": "Semiconductor Digest",
-      "sourceId": "semidigest",
-      "sourceKind": "rss",
-      "summary": "Ron Honig, managing partner and co-CEO of From-Honig Family Office, revisits an Nvidia slide from around 2012 that showed rising wafer costs eroding the economic benefit of moving to 20 nm and 14 nm.",
-      "image": "https://www.semiconductor-digest.com/wp-content/uploads/2026/12/Ron_Honig_Headshot-edited.png",
-      "publishedAt": "2026-12-11T14:51:02.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.74,
-      "categorySignal": 4.9,
-      "tags": [
-        "chips",
-        "gpu"
-      ],
-      "author": "Pete Singer",
-      "score": 0.95,
-      "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.347,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.155,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "8780d2ffa724",
-      "title": "Positioning India in the Global Semiconductor Value Chain",
-      "url": "https://www.semiconductor-digest.com/positioning-india-in-the-global-semiconductor-value-chain/",
-      "source": "Semiconductor Digest",
-      "sourceId": "semidigest",
-      "sourceKind": "rss",
-      "summary": "International affairs researcher Angana Guha Roy explains that the second phase of the India Semiconductor Mission (ISM 2.0), approved in July, aims both to make India more self-sufficient in chipmaking and to position it as a critical node in the global supply chain by building on its strengths...",
-      "image": "https://www.semiconductor-digest.com/wp-content/uploads/2026/12/Angana-updated.jpg",
-      "publishedAt": "2026-12-11T14:46:34.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.96,
-      "categorySignal": 6.75,
-      "tags": [
-        "chips"
-      ],
-      "author": "Pete Singer",
-      "score": 0.95,
-      "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.347,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.155,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "90838fc6289f",
-      "title": "Lam Research and UC Berkeley Expand Partnership in Semiconductor Research and Workforce Development",
-      "url": "https://www.semiconductor-digest.com/lam-research-and-uc-berkeley-expand-partnership-in-semiconductor-research-and-workforce-development/",
-      "source": "Semiconductor Digest",
-      "sourceId": "semidigest",
-      "sourceKind": "rss",
-      "summary": "New, five-year collaboration marks the college’s largest single-company engagement to date.",
-      "image": "",
-      "publishedAt": "2026-12-10T23:04:05.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 5,
-      "tags": [
-        "chips"
-      ],
-      "author": "Shannon Davis",
-      "score": 0.95,
-      "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.211,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.138,
+        "recency": 0.255,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,

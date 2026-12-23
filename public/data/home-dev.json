@@ -1,38 +1,39 @@
 {
-  "generatedAt": "2026-12-23T10:01:23.589Z",
+  "generatedAt": "2026-12-23T19:00:35.468Z",
   "section": "dev",
   "items": [
     {
-      "id": "70a56af38adb",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "id": "1035c8d8720d",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "489 points and 262 comments on Hacker News. Source: developer.bosch-homecomfortgroup.com",
+      "summary": "290 points and 61 comments on Hacker News. Source: huggingface.co",
       "image": "",
-      "publishedAt": "2026-12-22T11:36:06.000Z",
+      "publishedAt": "2026-12-23T14:42:01.000Z",
       "category": "dev",
-      "categoryConfidence": 0.56,
-      "categorySignal": 2.7,
+      "categoryConfidence": 0.8,
+      "categorySignal": 2,
       "tags": [
-        "hackernews"
+        "hackernews",
+        "release"
       ],
-      "author": "n03dic0de3",
+      "author": "leumon",
       "score": 1.5,
       "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51005157",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51023701",
       "stats": {
-        "points": 489,
-        "comments": 262
+        "points": 290,
+        "comments": 61
       },
-      "rank": 1.416,
+      "rank": 1.472,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.723,
-        "hnPoints": 489,
-        "hn": 0.538,
+        "recency": 0.824,
+        "hnPoints": 290,
+        "hn": 0.493,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -40,145 +41,138 @@
       "section": "dev"
     },
     {
-      "id": "1e76c0bdcda2",
-      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
-      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul.",
-      "image": "https://res.infoq.com/news/2026/12/hashicorp-ci-credential-theft/en/headerimage/generatedHeaderImage-1797815119809.jpg",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0.7,
-      "tags": [
-        "release",
-        "datacenter"
-      ],
-      "author": "Matt Saunders",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 1.041,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.844,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "cd110ac13c49",
-      "title": "Next.js now supports Go route handlers",
-      "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
+      "id": "af9c2c5ba5f2",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "51 points and 19 comments on Hacker News. Source: nextjs.org",
+      "summary": "242 points and 60 comments on Hacker News. Source: github.com",
       "image": "",
-      "publishedAt": "2026-12-21T15:26:51.000Z",
+      "publishedAt": "2026-12-23T13:43:24.000Z",
       "category": "dev",
-      "categoryConfidence": 0.83,
-      "categorySignal": 2.7,
+      "categoryConfidence": 0.42,
+      "categorySignal": 3,
       "tags": [
-        "hackernews"
+        "hackernews",
+        "ai",
+        "rust"
       ],
-      "author": "SwiftyBug",
-      "score": 1.472001114544933,
+      "author": "erfanzar",
+      "score": 1.5,
       "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50991945",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
       "stats": {
-        "points": 51,
-        "comments": 19
+        "points": 242,
+        "comments": 60
       },
-      "rank": 1.039,
+      "rank": 1.45,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.625,
-        "hnPoints": 51,
-        "hn": 0.343,
-        "presentation": 0,
+        "recency": 0.818,
+        "hnPoints": 242,
+        "hn": 0.477,
+        "presentation": 0.08,
         "preprint": 0,
-        "editorial": 0.071
+        "editorial": 0.075
       },
       "section": "dev"
     },
     {
-      "id": "7a4d0028a04f",
-      "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
-      "url": "https://www.infoq.com/news/2026/12/node-27-alpha/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
+      "id": "88434a5a3e9a",
+      "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
+      "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
       "sourceKind": "rss",
-      "summary": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization formats and memory defaults. Breaking changes may still occur.",
-      "image": "https://res.infoq.com/news/2026/12/node-27-alpha/en/headerimage/generatedHeaderImage-1797960321199.jpg",
-      "publishedAt": "2026-12-23T07:21:00.000Z",
+      "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-music-logo-circle-1.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-23T18:09:26.000Z",
       "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 5.4,
+      "categoryConfidence": 0.84,
+      "categorySignal": 3.3,
       "tags": [
-        "release"
+        "mobile"
       ],
-      "author": "Daniel Curtis",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 1.031,
+      "author": "9to5Google",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 1.03,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.834,
+        "recency": 0.845,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
+      },
+      "section": "dev"
+    },
+    {
+      "id": "8ddd094bb094",
+      "title": "Spotify is working on a new tool to purge unused playlists from your library",
+      "url": "https://www.androidauthority.com/spotify-library-doctor-playlist-cleanup-apk-teardown-3749667/",
+      "source": "Android Authority",
+      "sourceId": "androidauthority",
+      "sourceKind": "rss",
+      "summary": "Known as ‘Library Doctor,’ this tool could also help users move unused playlists to a folder.",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/spotify-user-generated-playlists.jpg",
+      "publishedAt": "2026-12-23T14:43:09.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.84,
+      "categorySignal": 3.3,
+      "tags": [],
+      "author": "Chethan Rao",
+      "score": 0.92,
+      "site": "https://www.androidauthority.com/",
+      "rank": 1.012,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.824,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.012
+      },
+      "section": "dev"
+    },
+    {
+      "id": "2b80451a2282",
+      "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+      "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls,...",
+      "image": "https://res.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/en/mediumimage/medium-1795610013967.jpeg",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "regulation"
+      ],
+      "author": "Viktor Petersson",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.999,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.802,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "671513ac74f1",
-      "title": "What the Hack? Students on What They Really Learn at Hackathons",
-      "url": "https://blog.mlh.com/what-the-hack-students-on-what-they-really-learn-at-hackathons-21ka",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "What do you actually get out of a hackathon? Students answer that question best.  This fall, Darin...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm783ervhu84xl3di4sj8.png",
-      "publishedAt": "2026-12-22T20:38:17Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 1.25,
-      "tags": [
-        "hackathon",
-        "career"
-      ],
-      "author": "MLH Team",
-      "readingTime": 1,
-      "score": 0.9908496733357095,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 6,
-        "comments": 1
-      },
-      "rank": 0.97,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.772,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.001
       },
       "section": "dev"
     }
   ],
-  "total": 66
+  "total": 74
 }

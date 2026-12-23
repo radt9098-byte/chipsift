@@ -1,44 +1,7 @@
 {
-  "generatedAt": "2026-12-23T01:25:20.161Z",
+  "generatedAt": "2026-12-23T10:01:23.589Z",
   "section": "dev",
   "items": [
-    {
-      "id": "9019e6f4a31e",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.",
-      "image": "",
-      "publishedAt": "2026-12-22T18:13:58.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.75,
-      "categorySignal": 1.4,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "iamdamian",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
-      "stats": {
-        "points": 478,
-        "comments": 479
-      },
-      "rank": 1.498,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.807,
-        "hnPoints": 478,
-        "hn": 0.536,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.075
-      },
-      "section": "dev"
-    },
     {
       "id": "70a56af38adb",
       "title": "Bosch launches official heat pump APIs for local and remote access",
@@ -46,7 +9,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "468 points and 245 comments on Hacker News. Source: developer.bosch-homecomfortgroup.com",
+      "summary": "489 points and 262 comments on Hacker News. Source: developer.bosch-homecomfortgroup.com",
       "image": "",
       "publishedAt": "2026-12-22T11:36:06.000Z",
       "category": "dev",
@@ -60,19 +23,121 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51005157",
       "stats": {
-        "points": 468,
-        "comments": 245
+        "points": 489,
+        "comments": 262
       },
-      "rank": 1.459,
+      "rank": 1.416,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.769,
-        "hnPoints": 468,
-        "hn": 0.534,
+        "recency": 0.723,
+        "hnPoints": 489,
+        "hn": 0.538,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "1e76c0bdcda2",
+      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul.",
+      "image": "https://res.infoq.com/news/2026/12/hashicorp-ci-credential-theft/en/headerimage/generatedHeaderImage-1797815119809.jpg",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0.7,
+      "tags": [
+        "release",
+        "datacenter"
+      ],
+      "author": "Matt Saunders",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.041,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.844,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "cd110ac13c49",
+      "title": "Next.js now supports Go route handlers",
+      "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "51 points and 19 comments on Hacker News. Source: nextjs.org",
+      "image": "",
+      "publishedAt": "2026-12-21T15:26:51.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.83,
+      "categorySignal": 2.7,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "SwiftyBug",
+      "score": 1.472001114544933,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50991945",
+      "stats": {
+        "points": 51,
+        "comments": 19
+      },
+      "rank": 1.039,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.625,
+        "hnPoints": 51,
+        "hn": 0.343,
+        "presentation": 0,
+        "preprint": 0,
+        "editorial": 0.071
+      },
+      "section": "dev"
+    },
+    {
+      "id": "7a4d0028a04f",
+      "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
+      "url": "https://www.infoq.com/news/2026/12/node-27-alpha/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization formats and memory defaults. Breaking changes may still occur.",
+      "image": "https://res.infoq.com/news/2026/12/node-27-alpha/en/headerimage/generatedHeaderImage-1797960321199.jpg",
+      "publishedAt": "2026-12-23T07:21:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 5.4,
+      "tags": [
+        "release"
+      ],
+      "author": "Daniel Curtis",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.031,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.834,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -95,90 +160,25 @@
       ],
       "author": "MLH Team",
       "readingTime": 1,
-      "score": 0.9796918750639406,
+      "score": 0.9908496733357095,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 5,
-        "comments": 0
+        "reactions": 6,
+        "comments": 1
       },
-      "rank": 1.018,
+      "rank": 0.97,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.821,
+        "recency": 0.772,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "38b4ff66c046",
-      "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted workflows are changing Linux development, will be widely available after Linux kernel 7.5's stable...",
-      "image": "https://cdn.mos.cms.futurecdn.net/wsenVePzWYxwm5o7q2Yeza-1920-80.jpg",
-      "publishedAt": "2026-12-22T15:40:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.67,
-      "categorySignal": 2.25,
-      "tags": [
-        "ai",
-        "linux"
-      ],
-      "author": "Andrew Heinzman",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 1,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.792,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
-      },
-      "section": "dev"
-    },
-    {
-      "id": "2195f03a2447",
-      "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
-      "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints.",
-      "image": "https://res.infoq.com/news/2026/12/strands-harness-optimizer/en/headerimage/generatedHeaderImage-1797775067249.jpg",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0.7,
-      "tags": [
-        "release"
-      ],
-      "author": "Anthony Alford",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.974,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.777,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
+        "editorial": -0.001
       },
       "section": "dev"
     }
   ],
-  "total": 64
+  "total": 66
 }

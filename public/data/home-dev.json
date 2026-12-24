@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:29:39.644Z",
+  "generatedAt": "2026-12-24T10:25:10.740Z",
   "section": "dev",
   "items": [
     {
@@ -9,7 +9,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "296 points and 121 comments on Hacker News. Source: vectorware.com",
+      "summary": "366 points and 143 comments on Hacker News. Source: vectorware.com",
       "image": "",
       "publishedAt": "2026-12-23T16:29:20.000Z",
       "category": "dev",
@@ -24,16 +24,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51025260",
       "stats": {
-        "points": 296,
-        "comments": 121
+        "points": 366,
+        "comments": 143
       },
-      "rank": 1.446,
+      "rank": 1.415,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.796,
-        "hnPoints": 296,
-        "hn": 0.495,
+        "recency": 0.747,
+        "hnPoints": 366,
+        "hn": 0.513,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -47,7 +47,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "297 points and 89 comments on Hacker News. Source: github.com",
+      "summary": "321 points and 97 comments on Hacker News. Source: github.com",
       "image": "",
       "publishedAt": "2026-12-23T13:43:24.000Z",
       "category": "dev",
@@ -63,16 +63,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
       "stats": {
-        "points": 297,
-        "comments": 89
+        "points": 321,
+        "comments": 97
       },
-      "rank": 1.431,
+      "rank": 1.389,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.781,
-        "hnPoints": 297,
-        "hn": 0.495,
+        "recency": 0.732,
+        "hnPoints": 321,
+        "hn": 0.502,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -80,33 +80,61 @@
       "section": "dev"
     },
     {
-      "id": "73b18d2e9a6e",
-      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
-      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/",
+      "id": "14d9c37f423e",
+      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+      "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/",
       "source": "InfoQ",
       "sourceId": "infoq",
       "sourceKind": "rss",
-      "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
-      "image": "https://res.infoq.com/news/2026/12/exact-cross-platform-apps/en/headerimage/google-gemma-scope-2-1798058309810.jpeg",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in...",
+      "image": "https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg",
+      "publishedAt": "2026-12-24T09:46:00.000Z",
       "category": "dev",
-      "categoryConfidence": 0.82,
-      "categorySignal": 8.55,
+      "categoryConfidence": 1,
+      "categorySignal": 5.45,
       "tags": [
-        "ai",
-        "mobile",
-        "linux",
-        "web",
-        "rust"
+        "release"
       ],
-      "author": "Sergio De Simone",
+      "author": "Almir Vuk",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 1.02,
+      "rank": 1.043,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.823,
+        "recency": 0.846,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "11e8be14c8a9",
+      "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+      "url": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript.",
+      "image": "https://res.infoq.com/news/2026/12/skullet-skeleton-loader-react/en/headerimage/generatedHeaderImage-1798014100855.jpg",
+      "publishedAt": "2026-12-24T07:19:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.64,
+      "categorySignal": 11.4,
+      "tags": [
+        "web"
+      ],
+      "author": "Daniel Curtis",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.028,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.831,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -134,11 +162,11 @@
       "author": "9to5Google",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.991,
+      "rank": 0.941,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.806,
+        "recency": 0.756,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -146,37 +174,7 @@
         "editorial": -0.015
       },
       "section": "dev"
-    },
-    {
-      "id": "8ddd094bb094",
-      "title": "Spotify is working on a new tool to purge unused playlists from your library",
-      "url": "https://www.androidauthority.com/spotify-library-doctor-playlist-cleanup-apk-teardown-3749667/",
-      "source": "Android Authority",
-      "sourceId": "androidauthority",
-      "sourceKind": "rss",
-      "summary": "Known as ‘Library Doctor,’ this tool could also help users move unused playlists to a folder.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/spotify-user-generated-playlists.jpg",
-      "publishedAt": "2026-12-23T14:43:09.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.84,
-      "categorySignal": 3.3,
-      "tags": [],
-      "author": "Chethan Rao",
-      "score": 0.92,
-      "site": "https://www.androidauthority.com/",
-      "rank": 0.974,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.786,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.012
-      },
-      "section": "dev"
     }
   ],
-  "total": 73
+  "total": 72
 }

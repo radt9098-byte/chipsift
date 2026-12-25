@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:21:48.774Z",
+  "generatedAt": "2026-12-25T10:34:53.333Z",
   "section": "dev",
   "items": [
     {
@@ -9,7 +9,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "272 points and 99 comments on Hacker News. Source: community.smartthings.com",
+      "summary": "280 points and 102 comments on Hacker News. Source: community.smartthings.com",
       "image": "",
       "publishedAt": "2026-12-24T08:12:25.000Z",
       "category": "dev",
@@ -23,16 +23,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51034783",
       "stats": {
-        "points": 272,
-        "comments": 99
+        "points": 280,
+        "comments": 102
       },
-      "rank": 1.393,
+      "rank": 1.347,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.751,
-        "hnPoints": 272,
-        "hn": 0.487,
+        "recency": 0.703,
+        "hnPoints": 280,
+        "hn": 0.49,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -46,7 +46,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "176 points and 33 comments on Hacker News. Source: blog.rust-lang.org",
+      "summary": "191 points and 39 comments on Hacker News. Source: blog.rust-lang.org",
       "image": "",
       "publishedAt": "2026-12-24T14:10:34.000Z",
       "category": "dev",
@@ -61,19 +61,49 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51037898",
       "stats": {
-        "points": 176,
-        "comments": 33
+        "points": 191,
+        "comments": 39
       },
-      "rank": 1.389,
+      "rank": 1.345,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.784,
-        "hnPoints": 176,
-        "hn": 0.45,
+        "recency": 0.734,
+        "hnPoints": 191,
+        "hn": 0.457,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "85679ed88aa0",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters.",
+      "image": "https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg",
+      "publishedAt": "2026-12-25T07:09:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 3.4,
+      "tags": [],
+      "author": "Renato Losio",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.026,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.829,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -96,11 +126,11 @@
       "author": "Mark Tyson",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.99,
+      "rank": 0.939,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.782,
+        "recency": 0.732,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -128,43 +158,11 @@
       "author": "Craig Risi",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.969,
+      "rank": 0.919,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.772,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "14d9c37f423e",
-      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
-      "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in...",
-      "image": "https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg",
-      "publishedAt": "2026-12-24T09:46:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 5.45,
-      "tags": [
-        "release"
-      ],
-      "author": "Almir Vuk",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.956,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.759,
+        "recency": 0.722,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -174,5 +172,5 @@
       "section": "dev"
     }
   ],
-  "total": 65
+  "total": 63
 }

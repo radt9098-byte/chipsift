@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T01:12:31.287Z",
+  "generatedAt": "2026-12-26T10:00:23.520Z",
   "section": "semiconductors",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-26T01:12:31.287Z",
+    "generatedAt": "2026-12-26T10:00:23.520Z",
     "day": "2026-12-26"
   },
   "facets": {
@@ -71,7 +71,6 @@
       "Two Minute Papers",
       "University of Michigan",
       "Wired",
-      "arXiv cs.AR",
       "dev.to",
       "edX (free audit)",
       "fast.ai",
@@ -80,20 +79,20 @@
     ],
     "languages": [
       {
-        "value": "Python",
-        "count": 45
+        "value": "Rust",
+        "count": 49
       },
       {
-        "value": "Rust",
-        "count": 40
+        "value": "Python",
+        "count": 39
       },
       {
         "value": "TypeScript",
-        "count": 20
+        "count": 19
       },
       {
         "value": "C++",
-        "count": 14
+        "count": 12
       },
       {
         "value": "C",
@@ -101,18 +100,18 @@
       },
       {
         "value": "Go",
-        "count": 6
+        "count": 7
       },
       {
-        "value": "Unknown",
-        "count": 5
+        "value": "JavaScript",
+        "count": 4
       },
       {
         "value": "HTML",
         "count": 4
       },
       {
-        "value": "JavaScript",
+        "value": "Unknown",
         "count": 3
       },
       {
@@ -178,11 +177,11 @@
         "count": 2
       },
       {
-        "value": "Rust Project",
+        "value": "Nand2Tetris",
         "count": 1
       },
       {
-        "value": "Nand2Tetris",
+        "value": "Rust Project",
         "count": 1
       },
       {
@@ -217,11 +216,11 @@
     "tags": [
       {
         "value": "ai",
-        "count": 149
+        "count": 139
       },
       {
         "value": "new",
-        "count": 123
+        "count": 122
       },
       {
         "value": "video",
@@ -229,19 +228,19 @@
       },
       {
         "value": "mobile",
-        "count": 58
+        "count": 63
       },
       {
         "value": "release",
-        "count": 55
+        "count": 50
       },
       {
         "value": "chips",
         "count": 38
       },
       {
-        "value": "hardware",
-        "count": 34
+        "value": "hackernews",
+        "count": 28
       },
       {
         "value": "gaming",
@@ -256,10 +255,6 @@
         "count": 26
       },
       {
-        "value": "hackernews",
-        "count": 25
-      },
-      {
         "value": "active-popular",
         "count": 25
       },
@@ -272,8 +267,8 @@
         "count": 23
       },
       {
-        "value": "research",
-        "count": 18
+        "value": "hardware",
+        "count": 22
       },
       {
         "value": "python",
@@ -284,11 +279,11 @@
         "count": 17
       },
       {
-        "value": "security",
-        "count": 16
+        "value": "web",
+        "count": 17
       },
       {
-        "value": "web",
+        "value": "security",
         "count": 15
       },
       {
@@ -304,19 +299,15 @@
         "count": 13
       },
       {
-        "value": "paper",
-        "count": 12
-      },
-      {
         "value": "dev",
         "count": 12
       },
       {
-        "value": "cpu",
-        "count": 11
+        "value": "embedded",
+        "count": 10
       },
       {
-        "value": "datacenter",
+        "value": "cpu",
         "count": 10
       },
       {
@@ -324,7 +315,7 @@
         "count": 10
       },
       {
-        "value": "embedded",
+        "value": "datacenter",
         "count": 9
       },
       {
@@ -340,12 +331,16 @@
         "count": 8
       },
       {
-        "value": "maker",
+        "value": "rust",
         "count": 7
       },
       {
-        "value": "rust",
-        "count": 7
+        "value": "maker",
+        "count": 6
+      },
+      {
+        "value": "research",
+        "count": 6
       },
       {
         "value": "math",
@@ -374,6 +369,10 @@
       {
         "value": "computervision",
         "count": 3
+      },
+      {
+        "value": "javascript",
+        "count": 3
       }
     ],
     "levels": [
@@ -383,6 +382,43 @@
     ]
   },
   "items": [
+    {
+      "id": "56d9815001b3",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "81 points and 52 comments on Hacker News. Source: asminternational.org",
+      "image": "",
+      "publishedAt": "2026-12-26T00:39:14.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.58,
+      "categorySignal": 1.25,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "rbanffy",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51055742",
+      "stats": {
+        "points": 81,
+        "comments": 52
+      },
+      "rank": 1.332,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.794,
+        "hnPoints": 81,
+        "hn": 0.383,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "semiconductors"
+    },
     {
       "id": "41305aea2db4",
       "title": "Gigaphoton Enhances Laser Data Delivery Capabilities of Fabscape",
@@ -406,11 +442,11 @@
       "alsoOn": [
         "EE Journal"
       ],
-      "rank": 1.224,
+      "rank": 1.194,
       "rankParts": {
         "coverage": 2,
         "coverageScore": 0.55,
-        "recency": 0.482,
+        "recency": 0.452,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -439,11 +475,11 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.984,
+      "rank": 0.936,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.776,
+        "recency": 0.728,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -473,11 +509,11 @@
       "author": "Chandraveer Mathur",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.903,
+      "rank": 0.861,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.696,
+        "recency": 0.653,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -505,11 +541,11 @@
       "author": "Tobias Mann",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.878,
+      "rank": 0.836,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.681,
+        "recency": 0.639,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -537,11 +573,11 @@
       "author": "Anton Shilov",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.869,
+      "rank": 0.828,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.662,
+        "recency": 0.621,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -567,11 +603,11 @@
       "author": "Shane Downing",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.868,
+      "rank": 0.828,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.661,
+        "recency": 0.62,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -599,11 +635,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.866,
+      "rank": 0.824,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.673,
+        "recency": 0.632,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -631,11 +667,11 @@
       "author": "Pablo Valerio",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.858,
+      "rank": 0.818,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.65,
+        "recency": 0.61,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -661,11 +697,11 @@
       "author": "Microchip Technology Inc.",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.843,
+      "rank": 0.804,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.636,
+        "recency": 0.597,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -693,11 +729,11 @@
       "author": "Pat Brans",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.799,
+      "rank": 0.763,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.592,
+        "recency": 0.555,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -725,11 +761,11 @@
       "author": "Ashley Belanger",
       "score": 1.12,
       "site": "https://arstechnica.com",
-      "rank": 0.786,
+      "rank": 0.751,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.568,
+        "recency": 0.533,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -758,11 +794,11 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.773,
+      "rank": 0.738,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.565,
+        "recency": 0.53,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -788,11 +824,44 @@
       "author": "Telink",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.767,
+      "rank": 0.732,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.559,
+        "recency": 0.525,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "9d487688d4ba",
+      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+      "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+      "source": "EE Times",
+      "sourceId": "eetimes",
+      "sourceKind": "rss",
+      "summary": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication.",
+      "image": "https://www.eetimes.com/wp-content/uploads/fabric-projects-covercarousel.png",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.59,
+      "categorySignal": 3.15,
+      "tags": [
+        "chips",
+        "startup"
+      ],
+      "author": "Gary Hilson",
+      "score": 1.05,
+      "site": "https://www.eetimes.com/",
+      "rank": 0.724,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.516,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -820,49 +889,16 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.758,
+      "rank": 0.723,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.565,
+        "recency": 0.531,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "9d487688d4ba",
-      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
-      "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
-      "source": "EE Times",
-      "sourceId": "eetimes",
-      "sourceKind": "rss",
-      "summary": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication.",
-      "image": "https://www.eetimes.com/wp-content/uploads/fabric-projects-covercarousel.png",
-      "publishedAt": "2026-12-23T13:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.59,
-      "categorySignal": 3.15,
-      "tags": [
-        "chips",
-        "startup"
-      ],
-      "author": "Gary Hilson",
-      "score": 1.05,
-      "site": "https://www.eetimes.com/",
-      "rank": 0.758,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.55,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "semiconductors"
     },
@@ -883,11 +919,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.731,
+      "rank": 0.698,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.538,
+        "recency": 0.505,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -913,11 +949,11 @@
       "author": "EE Times",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.694,
+      "rank": 0.664,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.487,
+        "recency": 0.457,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -943,11 +979,11 @@
       "author": "EE Times",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.694,
+      "rank": 0.664,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.486,
+        "recency": 0.456,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -975,11 +1011,11 @@
       "author": "Tobias Mann",
       "score": 0.98,
       "site": "https://www.theregister.com",
-      "rank": 0.681,
+      "rank": 0.652,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.484,
+        "recency": 0.455,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1007,11 +1043,11 @@
       "author": "Lauren Goode",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.678,
+      "rank": 0.648,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.478,
+        "recency": 0.448,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1040,11 +1076,11 @@
       "author": "Liz Allan",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.662,
+      "rank": 0.634,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.447,
+        "recency": 0.419,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1070,11 +1106,11 @@
       "author": "Massimiliano Calloni",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.661,
+      "rank": 0.634,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.446,
+        "recency": 0.419,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1102,11 +1138,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.66,
+      "rank": 0.623,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.587,
+        "recency": 0.551,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1134,11 +1170,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.659,
+      "rank": 0.623,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.587,
+        "recency": 0.551,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1166,11 +1202,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.659,
+      "rank": 0.623,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.586,
+        "recency": 0.55,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1199,11 +1235,11 @@
       "author": "Siemens EDA",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.626,
+      "rank": 0.593,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.531,
+        "recency": 0.498,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1233,11 +1269,11 @@
       "author": "Linda Christensen",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.626,
+      "rank": 0.593,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.531,
+        "recency": 0.498,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1265,11 +1301,11 @@
       "author": "Jesse Allen",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.626,
+      "rank": 0.593,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.531,
+        "recency": 0.498,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1299,11 +1335,11 @@
       "author": "Matthew S. Smith",
       "score": 1.02,
       "site": "https://spectrum.ieee.org/",
-      "rank": 0.598,
+      "rank": 0.574,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.395,
+        "recency": 0.371,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1332,11 +1368,11 @@
       "author": "Sagar Saxena",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.582,
+      "rank": 0.554,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.447,
+        "recency": 0.419,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
@@ -1365,11 +1401,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.555,
+      "rank": 0.525,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.482,
+        "recency": 0.452,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1398,11 +1434,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.554,
+      "rank": 0.524,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.481,
+        "recency": 0.452,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1430,11 +1466,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.554,
+      "rank": 0.524,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.481,
+        "recency": 0.452,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1460,11 +1496,11 @@
       "author": "Andy Nightingale",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.542,
+      "rank": 0.514,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.447,
+        "recency": 0.419,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1493,11 +1529,11 @@
       "author": "Brian Bailey",
       "score": 1.1,
       "site": "https://semiengineering.com/",
-      "rank": 0.542,
+      "rank": 0.514,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.447,
+        "recency": 0.419,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1523,11 +1559,11 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.481,
+      "rank": 0.456,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.413,
+        "recency": 0.388,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1556,11 +1592,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.473,
+      "rank": 0.449,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.401,
+        "recency": 0.376,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1588,11 +1624,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.473,
+      "rank": 0.448,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.4,
+        "recency": 0.375,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1620,11 +1656,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.472,
+      "rank": 0.447,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.399,
+        "recency": 0.375,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1650,11 +1686,11 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.471,
+      "rank": 0.446,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.403,
+        "recency": 0.378,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1680,360 +1716,16 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.471,
+      "rank": 0.446,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.403,
+        "recency": 0.378,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.012
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "f7816d9c23e6",
-      "title": "Minimum Central Twiddle Dictionaries for Vector and Streaming NTTs",
-      "url": "https://arxiv.org/abs/2612.40350",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.40350v1 Announce Type: new Abstract: Shifting the origins of the short transforms in a two-pass number-theoretic transform (NTT) changes which central twiddle factors coincide.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "paper",
-        "hardware",
-        "research"
-      ],
-      "author": "Yunjie Li, Jianfei Wang, Chen Yang",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "f2dc4422b233",
-      "title": "HiVa-GRPO: Calibrated Hints and Harder Variants for Reinforcement Learning of Verilog Generation",
-      "url": "https://arxiv.org/abs/2612.40506",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.40506v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has become the main recipe for training large language models (LLMs) to write Verilog, and group relative policy optimization (GRPO) is its most common form.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.76,
-      "categorySignal": 4.05,
-      "tags": [
-        "paper",
-        "hardware",
-        "research"
-      ],
-      "author": "Armin Abdollahi, Negin Ashrafi, Mehdi Kamal, Massoud Pedram",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "e5480822d32f",
-      "title": "StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure",
-      "url": "https://arxiv.org/abs/2612.40530",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.40530v1 Announce Type: new Abstract: Coverage closure, i.e., writing and refining stimulus until the coverage of a design under test reaches its target, remains one of the most labor-intensive steps of hardware verification.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "paper",
-        "hardware",
-        "research"
-      ],
-      "author": "Armin Abdollahi, Negin Ashrafi, Mehdi Kamal, Massoud Pedram",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "de86ad6bbd86",
-      "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
-      "url": "https://arxiv.org/abs/2612.40572",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.40572v1 Announce Type: new Abstract: Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.68,
-      "categorySignal": 0,
-      "tags": [
-        "paper",
-        "hardware",
-        "ai",
-        "research"
-      ],
-      "author": "Trong-An Bui, Wei-Ming Chen, Shu-Hung Chou, Fang-Hao Hsu, Tien-Yu Chang,...",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "22c8d4f75d2a",
-      "title": "DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation",
-      "url": "https://arxiv.org/abs/2612.40697",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.40697v1 Announce Type: new Abstract: Generating multi-module RTL designs with large language models requires consistent behavior across module boundaries. Existing LLM-based flows entangle specification reasoning with RTL implementation in a single generation step, and integration...",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.73,
-      "categorySignal": 3,
-      "tags": [
-        "paper",
-        "hardware",
-        "ai",
-        "research"
-      ],
-      "author": "Yan Tan, Xiangchen Meng, Zijun Jiang, Yangdi Lyu",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "db8eac54532f",
-      "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
-      "url": "https://arxiv.org/abs/2612.40755",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.40755v1 Announce Type: new Abstract: This work presents a 28nm tactile-to-control processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision-based and taxel-array inputs.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 6.75,
-      "tags": [
-        "paper",
-        "hardware",
-        "cpu",
-        "research"
-      ],
-      "author": "Shuyuan Zhang, Zizhu Chen, Tengxun Ye, Yuan Yin, Yixuan Li, Hanqing Lu, Keyu...",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "3ad5eaff43e6",
-      "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
-      "url": "https://arxiv.org/abs/2612.40014",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.40014v1 Announce Type: cross Abstract: Scientific sensing tasks such as seismic inversion stream raw waveforms from distributed sensor arrays at rates that saturate the wireless uplink of a centralized workflow.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "paper",
-        "hardware",
-        "research"
-      ],
-      "author": "Yuchen Yuan, Alberta Dadeboe, Ramashish Gaurav, Youzuo Lin, Yang Yi, Lei Yang",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "9e0e245fb0ca",
-      "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
-      "url": "https://arxiv.org/abs/2612.40988",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.40988v1 Announce Type: cross Abstract: Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "paper",
-        "hardware",
-        "research"
-      ],
-      "author": "Ruiyang Chen, Pingyi Huo, Zhuoran Song, Yihan Lu, Xiaolong Lin, Haozhe Jiang,...",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "d4bd651068db",
-      "title": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
-      "url": "https://arxiv.org/abs/2612.14543",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.14543v3 Announce Type: replace Abstract: Long-context LLM serving requires substantial KV-cache capacity, making SSDs an attractive storage tier beyond HBM and DRAM.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.75,
-      "categorySignal": 2.45,
-      "tags": [
-        "paper",
-        "hardware",
-        "ai",
-        "research"
-      ],
-      "author": "Chenxuan Yao, Longfei Luo, Erci Xu, Yuchong Hu, Yixiao Gao, Jun Liu, Gong...",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "110c0b410a03",
-      "title": "LigerMoE: Efficient Expert Parallelism via Warp-Specialized Communication-Compute Fusion",
-      "url": "https://arxiv.org/abs/2612.13720",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.13720v2 Announce Type: replace-cross Abstract: State-of-the-art large language models rely on Mixture-of-Experts (MoE) layers to scale model capacity while maintaining computational efficiency.",
-      "image": "",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.52,
-      "categorySignal": 0,
-      "tags": [
-        "paper",
-        "hardware",
-        "research"
-      ],
-      "author": "Jari Kolehmainen, Chun-Mao Lai, Vaibhav Jindal, Autinn Au-Yeung, Chen Zhu, Arup...",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.432,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.735,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
       },
       "section": "semiconductors"
     },
@@ -2058,11 +1750,11 @@
       "author": "Jean-Luc Aufranc (CNXSoft)",
       "score": 0.86,
       "site": "https://www.cnx-software.com/",
-      "rank": 0.37,
+      "rank": 0.358,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.191,
+        "recency": 0.179,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2091,11 +1783,11 @@
       "author": "Pete Singer",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.357,
+      "rank": 0.347,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.165,
+        "recency": 0.155,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2121,16 +1813,48 @@
       "author": "Pete Singer",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.357,
+      "rank": 0.347,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.165,
+        "recency": 0.155,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
+      },
+      "section": "semiconductors"
+    },
+    {
+      "id": "288894ccc3c8",
+      "title": "AGM Micro AG32 – A 248 MHz RISC-V MCU with CPLD programmable logic, optional 8MB PSRAM",
+      "url": "https://www.cnx-software.com/2026/12/15/agm-micro-ag32-a-248-mhz-risc-v-mcu-with-cpld-programmable-logic-optional-8mb-psram/",
+      "source": "CNX Software",
+      "sourceId": "cnx-software",
+      "sourceKind": "rss",
+      "summary": "AGM Micro AG32 is a 248 MHz 32-bit RISC-V MCU family that embeds a 2K CPLD programmable logic device and an optional 8MB PSRAM. The microcontroller features 128 KB SRAM, 256KB or 1MB flash, a 10/100 Mbps Ethernet MAC, a USB full-speed + OTG interface, a CAN 2.0 Bus, and various analog and digital...",
+      "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/AG32-STM32-demo-v1.2-board-720x679.webp",
+      "publishedAt": "2026-12-15T07:33:23.000Z",
+      "category": "semiconductors",
+      "categoryConfidence": 0.82,
+      "categorySignal": 2.65,
+      "tags": [
+        "embedded"
+      ],
+      "author": "Jean-Luc Aufranc (CNXSoft)",
+      "score": 0.86,
+      "site": "https://www.cnx-software.com/",
+      "rank": 0.303,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.124,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.021
       },
       "section": "semiconductors"
     },
@@ -2153,11 +1877,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.312,
+      "rank": 0.297,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.239,
+        "recency": 0.225,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2183,11 +1907,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.312,
+      "rank": 0.297,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.239,
+        "recency": 0.224,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2215,48 +1939,16 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.311,
+      "rank": 0.297,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.239,
+        "recency": 0.224,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "semiconductors"
-    },
-    {
-      "id": "288894ccc3c8",
-      "title": "AGM Micro AG32 – A 248 MHz RISC-V MCU with CPLD programmable logic, optional 8MB PSRAM",
-      "url": "https://www.cnx-software.com/2026/12/15/agm-micro-ag32-a-248-mhz-risc-v-mcu-with-cpld-programmable-logic-optional-8mb-psram/",
-      "source": "CNX Software",
-      "sourceId": "cnx-software",
-      "sourceKind": "rss",
-      "summary": "AGM Micro AG32 is a 248 MHz 32-bit RISC-V MCU family that embeds a 2K CPLD programmable logic device and an optional 8MB PSRAM. The microcontroller features 128 KB SRAM, 256KB or 1MB flash, a 10/100 Mbps Ethernet MAC, a USB full-speed + OTG interface, a CAN 2.0 Bus, and various analog and digital...",
-      "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/AG32-STM32-demo-v1.2-board-720x679.webp",
-      "publishedAt": "2026-12-15T07:33:23.000Z",
-      "category": "semiconductors",
-      "categoryConfidence": 0.82,
-      "categorySignal": 2.65,
-      "tags": [
-        "embedded"
-      ],
-      "author": "Jean-Luc Aufranc (CNXSoft)",
-      "score": 0.86,
-      "site": "https://www.cnx-software.com/",
-      "rank": 0.311,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.132,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.021
       },
       "section": "semiconductors"
     },
@@ -2279,11 +1971,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.275,
+      "rank": 0.263,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.203,
+        "recency": 0.19,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2312,11 +2004,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.275,
+      "rank": 0.263,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.203,
+        "recency": 0.19,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2344,11 +2036,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.275,
+      "rank": 0.262,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.202,
+        "recency": 0.19,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2377,11 +2069,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.275,
+      "rank": 0.262,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.202,
+        "recency": 0.19,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2409,11 +2101,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.247,
+      "rank": 0.236,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.174,
+        "recency": 0.164,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2439,11 +2131,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.247,
+      "rank": 0.236,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.174,
+        "recency": 0.163,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2472,11 +2164,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.217,
+      "rank": 0.208,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.144,
+        "recency": 0.135,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2506,11 +2198,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.217,
+      "rank": 0.208,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.144,
+        "recency": 0.135,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2539,11 +2231,11 @@
       "author": "Shannon Davis",
       "score": 0.95,
       "site": "https://www.semiconductor-digest.com/",
-      "rank": 0.217,
+      "rank": 0.208,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.144,
+        "recency": 0.135,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,

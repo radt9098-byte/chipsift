@@ -1,7 +1,45 @@
 {
-  "generatedAt": "2026-12-27T05:47:14.851Z",
+  "generatedAt": "2026-12-27T13:19:17.075Z",
   "section": "dev",
   "items": [
+    {
+      "id": "0d316e347c9b",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "118 points and 60 comments on Hacker News. Source: asahilinux.org",
+      "image": "",
+      "publishedAt": "2026-12-27T10:13:54.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.8,
+      "categorySignal": 2,
+      "tags": [
+        "hackernews",
+        "linux"
+      ],
+      "author": "hjun1052",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51072336",
+      "stats": {
+        "points": 118,
+        "comments": 60
+      },
+      "rank": 1.401,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.831,
+        "hnPoints": 118,
+        "hn": 0.415,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "dev"
+    },
     {
       "id": "1db426b2ac90",
       "title": "C/C++: Faster Than Light Compiler",
@@ -9,7 +47,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "134 points and 120 comments on Hacker News. Source: rysana.com",
+      "summary": "182 points and 161 comments on Hacker News. Source: rysana.com",
       "image": "",
       "publishedAt": "2026-12-26T20:23:20.000Z",
       "category": "dev",
@@ -23,16 +61,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51066178",
       "stats": {
-        "points": 134,
-        "comments": 120
+        "points": 182,
+        "comments": 161
       },
-      "rank": 1.375,
+      "rank": 1.36,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.794,
-        "hnPoints": 134,
-        "hn": 0.426,
+        "recency": 0.752,
+        "hnPoints": 182,
+        "hn": 0.452,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -40,40 +78,34 @@
       "section": "dev"
     },
     {
-      "id": "154481a6f55e",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "167 points and 31 comments on Hacker News. Source: github.com",
-      "image": "",
-      "publishedAt": "2026-12-25T19:02:26.000Z",
+      "id": "6d6d6ea3d495",
+      "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+      "url": "https://www.infoq.com/news/2026/12/claude-local-machine/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild.",
+      "image": "https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg",
+      "publishedAt": "2026-12-27T06:06:00.000Z",
       "category": "dev",
-      "categoryConfidence": 0.64,
-      "categorySignal": 3,
+      "categoryConfidence": 1,
+      "categorySignal": 0,
       "tags": [
-        "hackernews",
-        "rust"
+        "linux"
       ],
-      "author": "ejboy",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51052680",
-      "stats": {
-        "points": 167,
-        "comments": 31
-      },
-      "rank": 1.261,
+      "author": "Olimpiu Pop",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.004,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.661,
-        "hnPoints": 167,
-        "hn": 0.445,
-        "presentation": 0.08,
+        "recency": 0.807,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.075
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -96,11 +128,11 @@
       "author": "Bruno Couriol",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 1.016,
+      "rank": 0.973,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.819,
+        "recency": 0.776,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -110,63 +142,30 @@
       "section": "dev"
     },
     {
-      "id": "c20fb0116d7b",
-      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency.",
-      "image": "https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.44,
-      "categorySignal": 4.05,
-      "tags": [
-        "ai",
-        "gpu",
-        "rust"
-      ],
-      "author": "Sergio De Simone",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.934,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.737,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "19d25908351e",
-      "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+      "id": "70cbee4336fe",
+      "title": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
+      "url": "https://www.phoronix.com/news/dav1d-1.6-Released",
       "source": "Phoronix",
       "sourceId": "phoronix",
       "sourceKind": "rss",
-      "summary": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
+      "summary": "As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today's high core count processors...",
       "image": "",
-      "publishedAt": "2026-12-26T23:11:06.000Z",
+      "publishedAt": "2026-12-27T11:18:30.000Z",
       "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
+      "categoryConfidence": 0.61,
+      "categorySignal": 3.4,
       "tags": [
-        "linux"
+        "cpu",
+        "release"
       ],
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.89,
+      "rank": 0.918,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.81,
+        "recency": 0.838,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,

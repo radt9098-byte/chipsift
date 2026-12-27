@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T13:19:17.075Z",
+  "generatedAt": "2026-12-27T19:49:12.072Z",
   "section": "devices",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-27T13:19:17.075Z",
+    "generatedAt": "2026-12-27T19:49:12.072Z",
     "day": "2026-12-27"
   },
   "facets": {
@@ -26,7 +26,6 @@
       "Eurogamer",
       "Fireship",
       "GSMArena",
-      "Game Developer",
       "GamesIndustry.biz",
       "GitHub",
       "Google",
@@ -80,11 +79,11 @@
     "languages": [
       {
         "value": "Rust",
-        "count": 50
+        "count": 51
       },
       {
         "value": "Python",
-        "count": 36
+        "count": 35
       },
       {
         "value": "TypeScript",
@@ -96,15 +95,15 @@
       },
       {
         "value": "C",
-        "count": 10
-      },
-      {
-        "value": "JavaScript",
-        "count": 6
+        "count": 11
       },
       {
         "value": "Go",
         "count": 6
+      },
+      {
+        "value": "JavaScript",
+        "count": 5
       },
       {
         "value": "Unknown",
@@ -123,11 +122,11 @@
         "count": 1
       },
       {
-        "value": "Swift",
+        "value": "CSS",
         "count": 1
       },
       {
-        "value": "CSS",
+        "value": "Swift",
         "count": 1
       }
     ],
@@ -181,19 +180,19 @@
         "count": 2
       },
       {
-        "value": "Nand2Tetris",
-        "count": 1
-      },
-      {
         "value": "Rust Project",
         "count": 1
       },
       {
-        "value": "Raspberry Pi Foundation",
+        "value": "Nand2Tetris",
         "count": 1
       },
       {
         "value": "Arduino",
+        "count": 1
+      },
+      {
+        "value": "Raspberry Pi Foundation",
         "count": 1
       },
       {
@@ -220,19 +219,23 @@
     "tags": [
       {
         "value": "ai",
-        "count": 134
+        "count": 132
       },
       {
         "value": "new",
-        "count": 118
+        "count": 117
       },
       {
         "value": "video",
-        "count": 73
+        "count": 70
       },
       {
         "value": "mobile",
-        "count": 60
+        "count": 61
+      },
+      {
+        "value": "release",
+        "count": 41
       },
       {
         "value": "gaming",
@@ -240,22 +243,18 @@
       },
       {
         "value": "chips",
-        "count": 39
-      },
-      {
-        "value": "release",
-        "count": 38
+        "count": 36
       },
       {
         "value": "linux",
-        "count": 32
-      },
-      {
-        "value": "devices",
-        "count": 26
+        "count": 31
       },
       {
         "value": "active-popular",
+        "count": 25
+      },
+      {
+        "value": "devices",
         "count": 25
       },
       {
@@ -276,11 +275,11 @@
       },
       {
         "value": "hackernews",
-        "count": 20
+        "count": 19
       },
       {
         "value": "python",
-        "count": 19
+        "count": 18
       },
       {
         "value": "security",
@@ -288,7 +287,7 @@
       },
       {
         "value": "web",
-        "count": 14
+        "count": 15
       },
       {
         "value": "cpu",
@@ -303,12 +302,12 @@
         "count": 13
       },
       {
-        "value": "dev",
-        "count": 12
+        "value": "laptops",
+        "count": 11
       },
       {
-        "value": "laptops",
-        "count": 10
+        "value": "dev",
+        "count": 11
       },
       {
         "value": "semiconductors",
@@ -323,7 +322,7 @@
         "count": 9
       },
       {
-        "value": "regulation",
+        "value": "startup",
         "count": 8
       },
       {
@@ -331,19 +330,19 @@
         "count": 8
       },
       {
+        "value": "maker",
+        "count": 7
+      },
+      {
         "value": "rust",
         "count": 7
       },
       {
-        "value": "maker",
-        "count": 6
-      },
-      {
-        "value": "startup",
-        "count": 6
-      },
-      {
         "value": "research",
+        "count": 6
+      },
+      {
+        "value": "regulation",
         "count": 6
       },
       {
@@ -351,16 +350,8 @@
         "count": 6
       },
       {
-        "value": "datacenter",
-        "count": 5
-      },
-      {
         "value": "llm",
         "count": 5
-      },
-      {
-        "value": "gemini",
-        "count": 4
       },
       {
         "value": "enterprise",
@@ -371,11 +362,19 @@
         "count": 3
       },
       {
+        "value": "datacenter",
+        "count": 3
+      },
+      {
+        "value": "gamedev",
+        "count": 3
+      },
+      {
         "value": "testing",
         "count": 3
       },
       {
-        "value": "computervision",
+        "value": "gemini",
         "count": 3
       }
     ],
@@ -393,7 +392,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "1090 points and 426 comments on Hacker News. Source: epoch.ai",
+      "summary": "1151 points and 450 comments on Hacker News. Source: epoch.ai",
       "image": "",
       "publishedAt": "2026-12-26T16:19:19.000Z",
       "category": "devices",
@@ -409,16 +408,53 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
       "stats": {
-        "points": 1090,
-        "comments": 426
+        "points": 1151,
+        "comments": 450
       },
-      "rank": 1.493,
+      "rank": 1.464,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.73,
-        "hnPoints": 1090,
-        "hn": 0.608,
+        "recency": 0.697,
+        "hnPoints": 1151,
+        "hn": 0.612,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.075
+      },
+      "section": "devices"
+    },
+    {
+      "id": "359e0195a6a5",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "sourceId": "hackernews",
+      "sourceKind": "hackernews",
+      "summary": "218 points and 49 comments on Hacker News. Source: chunkofcoal.com",
+      "image": "",
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.58,
+      "categorySignal": 1.25,
+      "tags": [
+        "hackernews"
+      ],
+      "author": "matthewmatthew",
+      "score": 1.5,
+      "site": "https://news.ycombinator.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51075712",
+      "stats": {
+        "points": 218,
+        "comments": 49
+      },
+      "rank": 1.455,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.832,
+        "hnPoints": 218,
+        "hn": 0.468,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -432,7 +468,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "208 points and 87 comments on Hacker News. Source: stepsecurity.io",
+      "summary": "214 points and 93 comments on Hacker News. Source: stepsecurity.io",
       "image": "",
       "publishedAt": "2026-12-26T17:35:31.000Z",
       "category": "devices",
@@ -447,16 +483,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51063954",
       "stats": {
-        "points": 208,
-        "comments": 87
+        "points": 214,
+        "comments": 93
       },
-      "rank": 1.356,
+      "rank": 1.325,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.737,
-        "hnPoints": 208,
-        "hn": 0.464,
+        "recency": 0.703,
+        "hnPoints": 214,
+        "hn": 0.466,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -464,46 +500,324 @@
       "section": "devices"
     },
     {
-      "id": "5ce72a7f743c",
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet?",
-      "image": "",
-      "publishedAt": "2026-12-26T14:04:54.000Z",
+      "id": "18a2eea24ab5",
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
+      "image": "https://cdn.mos.cms.futurecdn.net/kmAr7fk8rstnEidvU5eGF4-1920-80.jpg",
+      "publishedAt": "2026-12-27T18:25:00.000Z",
       "category": "devices",
-      "categoryConfidence": 0.74,
-      "categorySignal": 3.3,
+      "categoryConfidence": 0.7,
+      "categorySignal": 11.85,
       "tags": [
-        "hackernews",
+        "laptops",
+        "gpu",
+        "cpu",
+        "gaming"
+      ],
+      "author": "Kunal Khullar",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.049,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.841,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "b8d769f7a734",
+      "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
+      "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Roughly Here is a website that uses the latency between your browser and the 50+ public servers it sends requests to in order to get an estimated area.",
+      "image": "https://cdn.mos.cms.futurecdn.net/MeFmiq44a7fmBb2yAo6WiA-1920-80.jpg",
+      "publishedAt": "2026-12-27T17:35:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "web"
+      ],
+      "author": "Jhet Borja",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.044,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.836,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "cfaee16c62e0",
+      "title": "AI-Powered Reverse Engineering Comes for Monitor Firware: MSI QD-OLED Monitor Gets Slew of New Features with Custom Firmware",
+      "url": "https://www.techpowerup.com/356157/ai-powered-reverse-engineering-comes-for-monitor-firware-msi-qd-oled-monitor-gets-slew-of-new-features-with-custom-firmware",
+      "source": "TechPowerUp",
+      "sourceId": "techpowerup",
+      "sourceKind": "rss",
+      "summary": "While the impact of generative AI and LLMs has been hotly debated on and off the internet, it can be argued that it has enabled amateur developers and even non-technical users to get more out of their hardware and software via AI-powered decompilation and reverse-engineering.",
+      "image": "https://www.techpowerup.com/img/fhKqx2vVDs7SVSB5.jpg",
+      "publishedAt": "2026-12-27T19:09:37.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.5,
+      "categorySignal": 4,
+      "tags": [
+        "ai"
+      ],
+      "author": "Cpt.Jank",
+      "score": 0.95,
+      "site": "https://www.techpowerup.com",
+      "rank": 1.038,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.846,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "5a9a57a6a46b",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "sourceKind": "rss",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.8,
+      "categorySignal": 2.25,
+      "tags": [],
+      "author": "Cameron Faulkner",
+      "score": 1.15,
+      "site": "https://www.theverge.com",
+      "rank": 1.038,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.815,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.022
+      },
+      "section": "devices"
+    },
+    {
+      "id": "335a65d3b1d0",
+      "title": "Popular torrent site EZTV hijacked with Windows malware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip files carrying a Windows executable. TorrentFreak found 498 of 500 listings affected, including 'Game of Thrones' torrents dating back to 2016.",
+      "image": "https://cdn.mos.cms.futurecdn.net/e3faGJG6wCb2Kaeofk6ydH-1920-80.jpg",
+      "publishedAt": "2026-12-27T16:21:19.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.52,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Andrew Heinzman",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.036,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.829,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "1043c10094b8",
+      "title": "Acer Nitro XZ340CKR 34-inch WUHD dual-mode gaming monitor review: Extra-fine pixel density with speedy performance",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Acer’s 34-inch Ultra-wide Nitro XZ340CKR is a 5120 x 2160 pixel VA panel that runs at 180 Hz. It can also do 360 Hz at 2560 x 1080 with HDR10, Adaptive-Sync, and wide gamut color. It delivers premium game performance for a surprisingly low price.",
+      "image": "https://cdn.mos.cms.futurecdn.net/xpLifxkFohL5iGrQmhEe23-1920-80.jpg",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.64,
+      "categorySignal": 7.05,
+      "tags": [
+        "mobile",
+        "gaming"
+      ],
+      "author": "Christian Eberle",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.034,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.827,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "b8a3876b5c17",
+      "title": "2026 Winners and losers: Samsung",
+      "url": "https://www.gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
+      "source": "GSMArena",
+      "sourceId": "gsmarena",
+      "sourceKind": "rss",
+      "summary": "2026 was a tough year in the smartphone world. Squeezed by the skyrocketing memory prices, brands limited their R&D budgets and focused on refining existing technologies like batteries, displays and cameras, instead of delivering more groundbreaking innovations.",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/winners-and-losers-samsung/-184x111/gsmarena_000.jpg",
+      "publishedAt": "2026-12-27T17:01:02.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 1.75,
+      "tags": [
         "mobile"
       ],
-      "author": "ilumanty",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51061126",
-      "stats": {
-        "points": 182,
-        "comments": 154
-      },
-      "rank": 1.326,
+      "author": "",
+      "score": 1,
+      "site": "https://www.gsmarena.com/",
+      "rank": 1.033,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.719,
-        "hnPoints": 182,
-        "hn": 0.452,
-        "presentation": 0.08,
+        "recency": 0.833,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.075
+        "editorial": 0
       },
       "section": "devices"
     },
     {
-      "id": "7d0e8414eac0",
-      "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
+      "id": "c8cba11e4f6f",
+      "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+      "image": "https://cdn.mos.cms.futurecdn.net/j39nDAiDP2KXree97qb6JE-1920-80.jpg",
+      "publishedAt": "2026-12-27T15:20:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Anton Shilov",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.03,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.823,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "339bcd6cfcb1",
+      "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+      "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
+      "image": "https://cdn.mos.cms.futurecdn.net/yi3scqPi9VogDLEj3iQiVN-1920-80.jpg",
+      "publishedAt": "2026-12-27T14:35:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Mark Tyson",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 1.026,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.818,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "1043b115b92b",
+      "title": "How Computers Align 3D Scans With Iterative Closest Point",
+      "url": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "sourceKind": "rss",
+      "summary": "When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common …",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg",
+      "publishedAt": "2026-12-27T18:00:20.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "maker"
+      ],
+      "author": "Maya Posch",
+      "score": 0.88,
+      "site": "https://hackaday.com",
+      "rank": 1.021,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.839,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.018
+      },
+      "section": "devices"
+    },
+    {
+      "id": "5adf4819ee14",
+      "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
       "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -518,11 +832,11 @@
       "author": "Mark Tyson",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 1.057,
+      "rank": 1.018,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.849,
+        "recency": 0.81,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -532,8 +846,8 @@
       "section": "devices"
     },
     {
-      "id": "b1cad8b61589",
-      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99",
+      "id": "74e003364e06",
+      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
       "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -552,11 +866,11 @@
       "author": "Stewart Bendle",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 1.056,
+      "rank": 1.017,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.848,
+        "recency": 0.809,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -566,8 +880,8 @@
       "section": "devices"
     },
     {
-      "id": "214a45f30b67",
-      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+      "id": "a1552d853027",
+      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement",
       "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -577,18 +891,18 @@
       "publishedAt": "2026-12-27T12:20:00.000Z",
       "category": "devices",
       "categoryConfidence": 1,
-      "categorySignal": 4.7,
+      "categorySignal": 2.7,
       "tags": [
         "cpu"
       ],
       "author": "Shane Downing",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 1.051,
+      "rank": 1.013,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.844,
+        "recency": 0.805,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -598,8 +912,8 @@
       "section": "devices"
     },
     {
-      "id": "32d974588c2b",
-      "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+      "id": "0543a06dafb5",
+      "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables",
       "url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -614,16 +928,48 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 1.049,
+      "rank": 1.011,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.842,
+        "recency": 0.803,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "42f7695be44a",
+      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?w=1600",
+      "publishedAt": "2026-12-27T15:30:32.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 9,
+      "tags": [
+        "mobile"
+      ],
+      "author": "Zac Hall",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 1.009,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.824,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
       },
       "section": "devices"
     },
@@ -644,11 +990,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 1.048,
+      "rank": 1.009,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.848,
+        "recency": 0.809,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -658,8 +1004,8 @@
       "section": "devices"
     },
     {
-      "id": "1f4dc4dee671",
-      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
+      "id": "2d6b9c6cb301",
+      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -676,11 +1022,11 @@
       "author": "Bruno Ferreira",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 1.045,
+      "rank": 1.007,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.838,
+        "recency": 0.799,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -690,8 +1036,8 @@
       "section": "devices"
     },
     {
-      "id": "4431986c7e2b",
-      "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs — custom 32-bit OS switches between BIOS and UEFI while needing just a 486DX2 and 32 MB of RAM",
+      "id": "0c9f0485fa07",
+      "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs",
       "url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -708,16 +1054,48 @@
       "author": "Bruno Ferreira",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 1.043,
+      "rank": 1.005,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.836,
+        "recency": 0.798,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "acc4a6f4e85c",
+      "title": "Building a Rover to Explore a Collapsed Tunnel",
+      "url": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "sourceKind": "rss",
+      "summary": "Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, “Exploration is really the essence of the human spirit“. There are plenty of exploration opportunities in your own …",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg",
+      "publishedAt": "2026-12-27T15:00:19.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "maker"
+      ],
+      "author": "Jeremy Geppert",
+      "score": 0.88,
+      "site": "https://hackaday.com",
+      "rank": 1.003,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.821,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.018
       },
       "section": "devices"
     },
@@ -738,11 +1116,11 @@
       "author": "John Brandon",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 1.042,
+      "rank": 1.003,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.842,
+        "recency": 0.803,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -768,11 +1146,11 @@
       "author": "Molly Higgins",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 1.036,
+      "rank": 0.998,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.836,
+        "recency": 0.798,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -801,11 +1179,11 @@
       "author": "Bruno Couriol",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 1.035,
+      "rank": 0.996,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.838,
+        "recency": 0.799,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -833,11 +1211,11 @@
       "author": "TheLostSwede",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 1.033,
+      "rank": 0.995,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.841,
+        "recency": 0.802,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -865,11 +1243,41 @@
       "author": "Reece Rogers",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 1.033,
+      "rank": 0.995,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.833,
+        "recency": 0.795,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "1bfb682ff7fb",
+      "title": "Ulefone Armor 35 Pro hands-on",
+      "url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
+      "source": "GSMArena",
+      "sourceId": "gsmarena",
+      "sourceKind": "rss",
+      "summary": "Rugged phones have been the unorthodox proving ground, embracing maximalist “everything but the kitchen-sink” engineering that mainstream brands wouldn't dare touch. We’ve seen just about everything from devices with 25,000 mAh batteries and built-in projectors to units with lighters and...",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ulefone-armor-35-pro-hands-on/-184x111/gsmarena_000.jpg",
+      "publishedAt": "2026-12-27T09:02:03.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 4.05,
+      "tags": [],
+      "author": "",
+      "score": 1,
+      "site": "https://www.gsmarena.com/",
+      "rank": 0.986,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.786,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -897,46 +1305,16 @@
       "author": "Fenix Guthrie",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 1.024,
+      "rank": 0.985,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.842,
+        "recency": 0.803,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.018
-      },
-      "section": "devices"
-    },
-    {
-      "id": "1bfb682ff7fb",
-      "title": "Ulefone Armor 35 Pro hands-on",
-      "url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
-      "sourceKind": "rss",
-      "summary": "Rugged phones have been the unorthodox proving ground, embracing maximalist “everything but the kitchen-sink” engineering that mainstream brands wouldn't dare touch. We’ve seen just about everything from devices with 25,000 mAh batteries and built-in projectors to units with lighters and...",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/ulefone-armor-35-pro-hands-on/-184x111/gsmarena_000.jpg",
-      "publishedAt": "2026-12-27T09:02:03.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 4.05,
-      "tags": [],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 1.024,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.824,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "devices"
     },
@@ -960,11 +1338,11 @@
       "author": "Maya Posch",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 1.007,
+      "rank": 0.969,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.825,
+        "recency": 0.787,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -990,11 +1368,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 1.004,
+      "rank": 0.967,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.804,
+        "recency": 0.767,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1023,11 +1401,11 @@
       "author": "Jeremy Geppert",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 0.988,
+      "rank": 0.951,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.806,
+        "recency": 0.769,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1053,11 +1431,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.984,
+      "rank": 0.948,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.799,
+        "recency": 0.763,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1083,11 +1461,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.984,
+      "rank": 0.948,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.784,
+        "recency": 0.748,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1115,11 +1493,11 @@
       "author": "Vik Olliver",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 0.971,
+      "rank": 0.935,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.789,
+        "recency": 0.753,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1147,11 +1525,11 @@
       "author": "Michael Burkhardt",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.969,
+      "rank": 0.934,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.784,
+        "recency": 0.749,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1179,11 +1557,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.967,
+      "rank": 0.932,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.767,
+        "recency": 0.732,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1212,11 +1590,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.962,
+      "rank": 0.927,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.769,
+        "recency": 0.734,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1242,49 +1620,16 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.959,
+      "rank": 0.924,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.766,
+        "recency": 0.731,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "77decc476b7e",
-      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
-      "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Save $400 and skip the hassle of building your own PC with the prebuilt ABS Kaze II Mini Aqua gaming PC. Snag 260K, 32GB of RAM, 1TB M.2 SSD, and RTX 5060 Ti 16GB",
-      "image": "https://cdn.mos.cms.futurecdn.net/GYAcPWhzEjfRLnYhm63MFT-1920-80.png",
-      "publishedAt": "2026-12-26T20:00:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.59,
-      "categorySignal": 7.05,
-      "tags": [
-        "cpu",
-        "gaming"
-      ],
-      "author": "Joe Shields",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.958,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.75,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -1307,11 +1652,11 @@
       "author": "Jeremy Geppert",
       "score": 0.88,
       "site": "https://hackaday.com",
-      "rank": 0.954,
+      "rank": 0.919,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.772,
+        "recency": 0.737,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1337,11 +1682,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.95,
+      "rank": 0.916,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.75,
+        "recency": 0.716,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1367,11 +1712,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.945,
+      "rank": 0.91,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.76,
+        "recency": 0.725,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1381,8 +1726,8 @@
       "section": "devices"
     },
     {
-      "id": "11a6f7fddf34",
-      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+      "id": "a0736937adb4",
+      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD",
       "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -1392,18 +1737,18 @@
       "publishedAt": "2026-12-26T17:30:00.000Z",
       "category": "devices",
       "categoryConfidence": 1,
-      "categorySignal": 6.7,
+      "categorySignal": 2.7,
       "tags": [
         "gpu"
       ],
       "author": "Kunal Khullar",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.944,
+      "rank": 0.91,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.737,
+        "recency": 0.703,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1429,11 +1774,11 @@
       "author": "Sarah Jacobsson Purewal",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.942,
+      "rank": 0.908,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.734,
+        "recency": 0.7,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1443,8 +1788,8 @@
       "section": "devices"
     },
     {
-      "id": "ae47eea7dd4d",
-      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+      "id": "aece0e524201",
+      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle",
       "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -1453,8 +1798,8 @@
       "image": "https://cdn.mos.cms.futurecdn.net/VKjcHnm4z45vXxawghVFQ6-1920-80.png",
       "publishedAt": "2026-12-26T16:30:00.000Z",
       "category": "devices",
-      "categoryConfidence": 0.63,
-      "categorySignal": 6.05,
+      "categoryConfidence": 0.69,
+      "categorySignal": 3.25,
       "tags": [
         "cpu",
         "gaming"
@@ -1462,11 +1807,11 @@
       "author": "Joe Shields",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.939,
+      "rank": 0.905,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.731,
+        "recency": 0.698,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1494,11 +1839,11 @@
       "author": "Michael Burkhardt",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.938,
+      "rank": 0.903,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.753,
+        "recency": 0.718,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1526,48 +1871,16 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.934,
+      "rank": 0.901,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.734,
+        "recency": 0.701,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "da07f1664a24",
-      "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
-      "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $420 off at W00t! The all-time low price of $679.99 makes this Editor's Choice an incredible upgrade at a great price.",
-      "image": "https://cdn.mos.cms.futurecdn.net/rzA93UVxBxRcTuRfm5KnRc-1920-80.png",
-      "publishedAt": "2026-12-26T15:30:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.5,
-      "categorySignal": 4.7,
-      "tags": [
-        "gaming"
-      ],
-      "author": "Joe Shields",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.934,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.726,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -1592,11 +1905,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.932,
+      "rank": 0.898,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.74,
+        "recency": 0.706,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1606,8 +1919,8 @@
       "section": "devices"
     },
     {
-      "id": "b528490c8bf3",
-      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+      "id": "8c5bf64913c5",
+      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger",
       "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
       "source": "Tom's Hardware",
       "sourceId": "toms",
@@ -1624,11 +1937,11 @@
       "author": "Jowi Morales",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.931,
+      "rank": 0.898,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.723,
+        "recency": 0.69,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1656,11 +1969,11 @@
       "author": "Michael Burkhardt",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.929,
+      "rank": 0.895,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.744,
+        "recency": 0.71,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1691,48 +2004,16 @@
       "author": "Shane Downing",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.926,
+      "rank": 0.893,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.718,
+        "recency": 0.685,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "e11494e0d347",
-      "title": "Excuse Me While I Boot My Font",
-      "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "sourceKind": "rss",
-      "summary": "Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can’t type Enter, …",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
-      "publishedAt": "2026-12-26T18:00:07.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "maker"
-      ],
-      "author": "Al Williams",
-      "score": 0.88,
-      "site": "https://hackaday.com",
-      "rank": 0.921,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.739,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.018
       },
       "section": "devices"
     },
@@ -1753,41 +2034,11 @@
       "author": "Ben Stockton",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.921,
+      "rank": 0.888,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.713,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "c83e19dfe222",
-      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld.",
-      "image": "https://cdn.mos.cms.futurecdn.net/8XptPw9iVPNNu8JEWnLoC7-1920-80.png",
-      "publishedAt": "2026-12-26T12:40:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.53,
-      "categorySignal": 1.25,
-      "tags": [],
-      "author": "Jowi Morales",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.919,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.711,
+        "recency": 0.68,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1813,16 +2064,46 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.918,
+      "rank": 0.886,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.718,
+        "recency": 0.686,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "c83e19dfe222",
+      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+      "source": "Tom's Hardware",
+      "sourceId": "toms",
+      "sourceKind": "rss",
+      "summary": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld.",
+      "image": "https://cdn.mos.cms.futurecdn.net/8XptPw9iVPNNu8JEWnLoC7-1920-80.png",
+      "publishedAt": "2026-12-26T12:40:00.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.53,
+      "categorySignal": 1.25,
+      "tags": [],
+      "author": "Jowi Morales",
+      "score": 1.05,
+      "site": "https://www.tomshardware.com/feeds.xml",
+      "rank": 0.886,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.679,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -1847,11 +2128,11 @@
       "author": "Shane Downing",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.917,
+      "rank": 0.884,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.709,
+        "recency": 0.677,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1879,11 +2160,11 @@
       "author": "Mark Tyson",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.915,
+      "rank": 0.882,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.707,
+        "recency": 0.675,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1912,11 +2193,11 @@
       "author": "Michael Burkhardt",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.913,
+      "rank": 0.88,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.728,
+        "recency": 0.695,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1944,11 +2225,11 @@
       "author": "Julian Chokkattu",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.908,
+      "rank": 0.876,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.708,
+        "recency": 0.676,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1976,11 +2257,11 @@
       "author": "Bruno Ferreira",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.908,
+      "rank": 0.876,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.7,
+        "recency": 0.668,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2006,11 +2287,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.903,
+      "rank": 0.871,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.703,
+        "recency": 0.671,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2036,11 +2317,11 @@
       "author": "Christopher Null",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.903,
+      "rank": 0.871,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.703,
+        "recency": 0.671,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2069,11 +2350,11 @@
       "author": "Kate O'Flaherty",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.898,
+      "rank": 0.866,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.698,
+        "recency": 0.666,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2101,11 +2382,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.888,
+      "rank": 0.856,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.688,
+        "recency": 0.656,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2133,11 +2414,43 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.873,
+      "rank": 0.842,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.673,
+        "recency": 0.642,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "584bbe9a5063",
+      "title": "iQOO 16R shows up in a carrier listing with a huge battery",
+      "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
+      "source": "GSMArena",
+      "sourceId": "gsmarena",
+      "sourceKind": "rss",
+      "summary": "According to a tipster on X, the iQOO 16R has surfaced in a China Telecom listing, along with the official images you can see below, with a January 13 launch date attached.",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16r-listed/-184x111/gsmarena_000.jpg",
+      "publishedAt": "2026-12-26T02:03:02.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0.7,
+      "tags": [
+        "release"
+      ],
+      "author": "",
+      "score": 1,
+      "site": "https://www.gsmarena.com/",
+      "rank": 0.829,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.629,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2167,46 +2480,14 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.86,
+      "rank": 0.825,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.78,
+        "recency": 0.745,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "584bbe9a5063",
-      "title": "iQOO 16R shows up in a carrier listing with a huge battery",
-      "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
-      "sourceKind": "rss",
-      "summary": "According to a tipster on X, the iQOO 16R has surfaced in a China Telecom listing, along with the official images you can see below, with a January 13 launch date attached.",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16r-listed/-184x111/gsmarena_000.jpg",
-      "publishedAt": "2026-12-26T02:03:02.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0.7,
-      "tags": [
-        "release"
-      ],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 0.859,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.659,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
       },
@@ -2229,11 +2510,11 @@
       "author": "Denise Bertacchi",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.856,
+      "rank": 0.823,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.729,
+        "recency": 0.695,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
@@ -2261,11 +2542,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.85,
+      "rank": 0.819,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.665,
+        "recency": 0.634,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2293,11 +2574,11 @@
       "author": "Debashis Das",
       "score": 0.86,
       "site": "https://www.cnx-software.com/",
-      "rank": 0.847,
+      "rank": 0.817,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.668,
+        "recency": 0.638,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2325,11 +2606,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.845,
+      "rank": 0.816,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.645,
+        "recency": 0.616,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2358,11 +2639,11 @@
       "author": "Nomad76",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.842,
+      "rank": 0.812,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.649,
+        "recency": 0.62,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2390,11 +2671,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.84,
+      "rank": 0.81,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.648,
+        "recency": 0.618,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2422,11 +2703,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.837,
+      "rank": 0.808,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.645,
+        "recency": 0.615,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2452,11 +2733,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.835,
+      "rank": 0.805,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.642,
+        "recency": 0.613,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2485,11 +2766,11 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.828,
+      "rank": 0.799,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.628,
+        "recency": 0.599,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2515,11 +2796,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.827,
+      "rank": 0.798,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.642,
+        "recency": 0.613,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2545,41 +2826,11 @@
       "author": "Mark Tyson",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.818,
+      "rank": 0.79,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.61,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "9135b029b18a",
-      "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-      "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the existing competition?",
-      "image": "https://cdn.mos.cms.futurecdn.net/JpBNWPDrJ4GTGtuGKs4cDh-1920-80.jpg",
-      "publishedAt": "2026-12-25T15:00:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 1,
-      "tags": [],
-      "author": "Zhiye Liu",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.816,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.608,
+        "recency": 0.582,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2605,43 +2856,11 @@
       "author": "Mark Tyson",
       "score": 1.05,
       "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.816,
+      "rank": 0.788,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.608,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "8ddff91c66c3",
-      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Inzai City residents are suing the private company that approved the project, arguing that these are factories and shouldn't be placed near homes.",
-      "image": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png",
-      "publishedAt": "2026-12-25T14:30:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "datacenter"
-      ],
-      "author": "Jowi Morales",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.814,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.606,
+        "recency": 0.58,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2669,46 +2888,16 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.813,
+      "rank": 0.785,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.613,
+        "recency": 0.585,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "cb72931d398d",
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity.",
-      "image": "https://cdn.mos.cms.futurecdn.net/ham7YNNptEDdKwBvCDFpQ7-1920-80.jpg",
-      "publishedAt": "2026-12-25T14:00:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Mark Tyson",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.811,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.604,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -2731,11 +2920,43 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.808,
+      "rank": 0.78,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.608,
+        "recency": 0.58,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "847837d479a9",
+      "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
+      "url": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
+      "source": "GSMArena",
+      "sourceId": "gsmarena",
+      "sourceKind": "rss",
+      "summary": "OnePlus expanded its affordable N series in India this year with the N6 Lite, a 4G-only budget phone. Today, a tipster is claiming its successor, the N7 Lite, will move to 5G while also getting a bigger battery and a sharper display.",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-n7-lite-leak/-184x111/gsmarena_000.jpg",
+      "publishedAt": "2026-12-25T14:01:03.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 1.05,
+      "tags": [
+        "mobile"
+      ],
+      "author": "",
+      "score": 1,
+      "site": "https://www.gsmarena.com/",
+      "rank": 0.776,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.576,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2763,144 +2984,16 @@
       "author": "Yash Wate",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.806,
+      "rank": 0.774,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.698,
+        "recency": 0.666,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.12,
         "preprint": 0,
         "editorial": -0.012
-      },
-      "section": "devices"
-    },
-    {
-      "id": "847837d479a9",
-      "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
-      "url": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
-      "sourceKind": "rss",
-      "summary": "OnePlus expanded its affordable N series in India this year with the N6 Lite, a 4G-only budget phone. Today, a tipster is claiming its successor, the N7 Lite, will move to 5G while also getting a bigger battery and a sharper display.",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-n7-lite-leak/-184x111/gsmarena_000.jpg",
-      "publishedAt": "2026-12-25T14:01:03.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 1.05,
-      "tags": [
-        "mobile"
-      ],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 0.804,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.604,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "e15fc01f62e0",
-      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
-      "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
-      "image": "https://cdn.mos.cms.futurecdn.net/647JyWQmcf8XicFXN9oVcM-1920-80.jpg",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 5.4,
-      "tags": [
-        "gpu"
-      ],
-      "author": "Zhiye Liu",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.803,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.595,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "ee9882930487",
-      "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
-      "url": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in...",
-      "image": "",
-      "publishedAt": "2026-12-26T14:39:09.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.91,
-      "categorySignal": 6.4,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.802,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.722,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "4d0a01071d40",
-      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
-      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
-      "image": "https://cdn.mos.cms.futurecdn.net/NEtVwmnEYYbsRdAy4b6GBh-1920-80.jpg",
-      "publishedAt": "2026-12-25T11:44:57.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.83,
-      "categorySignal": 2.7,
-      "tags": [
-        "linux"
-      ],
-      "author": "Mark Tyson",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.802,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.594,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -2923,14 +3016,46 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.797,
+      "rank": 0.77,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.597,
+        "recency": 0.57,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
+        "preprint": 0,
+        "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "ee9882930487",
+      "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
+      "url": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in...",
+      "image": "",
+      "publishedAt": "2026-12-26T14:39:09.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.91,
+      "categorySignal": 6.4,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.769,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.689,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
       },
@@ -2955,48 +3080,16 @@
       "author": "David Nield",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.795,
+      "rank": 0.768,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.595,
+        "recency": 0.568,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "4f858da26f7f",
-      "title": "Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look",
-      "url": "https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look/",
-      "source": "ServeTheHome",
-      "sourceId": "servethehome",
-      "sourceKind": "rss",
-      "summary": "Today we are taking a quick look at Dell's Pro 7 Rechargeable Compact Keyboard and Mouse, which offer Bluetooth plus USB RF dongle connectivity for the supercapacitor-powered peripherals",
-      "image": "",
-      "publishedAt": "2026-12-26T15:34:48.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.84,
-      "categorySignal": 3.3,
-      "tags": [
-        "enterprise"
-      ],
-      "author": "Ryan Smith",
-      "score": 0.9,
-      "site": "https://www.servethehome.com/",
-      "rank": 0.792,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.727,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": -0.015
       },
       "section": "devices"
     },
@@ -3017,11 +3110,11 @@
       "author": "John Brandon",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.792,
+      "rank": 0.765,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.592,
+        "recency": 0.565,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3049,46 +3142,16 @@
       "author": "",
       "score": 1,
       "site": "https://www.gsmarena.com/",
-      "rank": 0.792,
+      "rank": 0.765,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.592,
+        "recency": 0.565,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "a3f8c97b2885",
-      "title": "What’s new with the Carv digital ski coach and how it’s making me better",
-      "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
-      "source": "9to5Mac",
-      "sourceId": "9to5mac",
-      "sourceKind": "rss",
-      "summary": "I’ve been using Carv, the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/carv-review-ski-coach.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "publishedAt": "2026-12-25T14:29:45.000Z",
-      "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Michael Potuck",
-      "score": 0.9,
-      "site": "https://9to5mac.com/",
-      "rank": 0.791,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.606,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.015
       },
       "section": "devices"
     },
@@ -3111,11 +3174,11 @@
       "author": "Julian Chokkattu",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.791,
+      "rank": 0.764,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.591,
+        "recency": 0.564,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3141,16 +3204,46 @@
       "author": "Elana Klein",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.791,
+      "rank": 0.764,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.591,
+        "recency": 0.564,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0
+      },
+      "section": "devices"
+    },
+    {
+      "id": "a3f8c97b2885",
+      "title": "What’s new with the Carv digital ski coach and how it’s making me better",
+      "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
+      "source": "9to5Mac",
+      "sourceId": "9to5mac",
+      "sourceKind": "rss",
+      "summary": "I’ve been using Carv, the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/carv-review-ski-coach.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "publishedAt": "2026-12-25T14:29:45.000Z",
+      "category": "devices",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Michael Potuck",
+      "score": 0.9,
+      "site": "https://9to5mac.com/",
+      "rank": 0.763,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.578,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.015
       },
       "section": "devices"
     },
@@ -3173,11 +3266,11 @@
       "author": "Luke Larsen, Scott Gilbertson",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 0.789,
+      "rank": 0.762,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.589,
+        "recency": 0.562,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3187,35 +3280,34 @@
       "section": "devices"
     },
     {
-      "id": "8a489b5865d1",
-      "title": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
-      "url": "https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php",
-      "source": "GSMArena",
-      "sourceId": "gsmarena",
+      "id": "4f858da26f7f",
+      "title": "Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look",
+      "url": "https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look/",
+      "source": "ServeTheHome",
+      "sourceId": "servethehome",
       "sourceKind": "rss",
-      "summary": "Apple is expected to launch the iPhone Air 2 next spring alongside the standard iPhone 18, but the two phones are apparently being planned at very different scales. Tipster Fixed Focus Digital claims on Weibo that Apple's shipment plan through September 2027 calls for 45 million units of the...",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-air-2-units-rumor/-184x111/gsmarena_000.jpg",
-      "publishedAt": "2026-12-25T09:11:02.000Z",
+      "summary": "Today we are taking a quick look at Dell's Pro 7 Rechargeable Compact Keyboard and Mouse, which offer Bluetooth plus USB RF dongle connectivity for the supercapacitor-powered peripherals",
+      "image": "",
+      "publishedAt": "2026-12-26T15:34:48.000Z",
       "category": "devices",
-      "categoryConfidence": 1,
-      "categorySignal": 10.25,
+      "categoryConfidence": 0.84,
+      "categorySignal": 3.3,
       "tags": [
-        "mobile",
-        "release"
+        "enterprise"
       ],
-      "author": "",
-      "score": 1,
-      "site": "https://www.gsmarena.com/",
-      "rank": 0.783,
+      "author": "Ryan Smith",
+      "score": 0.9,
+      "site": "https://www.servethehome.com/",
+      "rank": 0.758,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.583,
+        "recency": 0.693,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.2,
+        "presentation": 0.08,
         "preprint": 0,
-        "editorial": 0
+        "editorial": -0.015
       },
       "section": "devices"
     },
@@ -3238,48 +3330,16 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.744,
+      "rank": 0.718,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.551,
+        "recency": 0.526,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "0c256b12c821",
-      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips",
-      "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-      "source": "Tom's Hardware",
-      "sourceId": "toms",
-      "sourceKind": "rss",
-      "summary": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
-      "image": "https://cdn.mos.cms.futurecdn.net/Jy2YSXbQ24V6QaV7hLx5Wn-1920-80.jpg",
-      "publishedAt": "2026-12-24T20:30:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.52,
-      "categorySignal": 1.4,
-      "tags": [
-        "gpu"
-      ],
-      "author": "Zhiye Liu",
-      "score": 1.05,
-      "site": "https://www.tomshardware.com/feeds.xml",
-      "rank": 0.74,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.532,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.008
       },
       "section": "devices"
     },
@@ -3300,11 +3360,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.738,
+      "rank": 0.713,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.546,
+        "recency": 0.521,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3332,11 +3392,11 @@
       "author": "Chance Miller",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.737,
+      "rank": 0.712,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.552,
+        "recency": 0.527,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3362,11 +3422,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.737,
+      "rank": 0.712,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.544,
+        "recency": 0.519,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3392,11 +3452,11 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.735,
+      "rank": 0.71,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.542,
+        "recency": 0.518,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3425,46 +3485,16 @@
       "author": "DrUsmanSaleem",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.733,
+      "rank": 0.709,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.541,
+        "recency": 0.516,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "10a1df191e54",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "source": "Ars Technica",
-      "sourceId": "ars",
-      "sourceKind": "rss",
-      "summary": "This holiday season, give the gift of repairability.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "publishedAt": "2026-12-25T11:00:28.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2.25,
-      "tags": [],
-      "author": "Aakash Gautam, The Converstation",
-      "score": 1.12,
-      "site": "https://arstechnica.com",
-      "rank": 0.729,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.591,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.12,
-        "preprint": 0,
-        "editorial": 0.018
       },
       "section": "devices"
     },
@@ -3487,16 +3517,46 @@
       "author": "Moshe Zalcberg",
       "score": 1.05,
       "site": "https://www.eetimes.com/",
-      "rank": 0.728,
+      "rank": 0.704,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.52,
+        "recency": 0.496,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.008
+      },
+      "section": "devices"
+    },
+    {
+      "id": "10a1df191e54",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "source": "Ars Technica",
+      "sourceId": "ars",
+      "sourceKind": "rss",
+      "summary": "This holiday season, give the gift of repairability.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+      "publishedAt": "2026-12-25T11:00:28.000Z",
+      "category": "devices",
+      "categoryConfidence": 0.8,
+      "categorySignal": 2.25,
+      "tags": [],
+      "author": "Aakash Gautam, The Converstation",
+      "score": 1.12,
+      "site": "https://arstechnica.com",
+      "rank": 0.702,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.564,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.12,
+        "preprint": 0,
+        "editorial": 0.018
       },
       "section": "devices"
     },
@@ -3519,11 +3579,11 @@
       "author": "Karandeep Singh Oberoi",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.726,
+      "rank": 0.701,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.538,
+        "recency": 0.513,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3549,11 +3609,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.723,
+      "rank": 0.698,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.538,
+        "recency": 0.513,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3581,11 +3641,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.72,
+      "rank": 0.695,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.535,
+        "recency": 0.51,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3611,11 +3671,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.718,
+      "rank": 0.694,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.533,
+        "recency": 0.509,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3641,11 +3701,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.716,
+      "rank": 0.692,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.524,
+        "recency": 0.5,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3671,11 +3731,11 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.714,
+      "rank": 0.69,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.521,
+        "recency": 0.497,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3701,11 +3761,11 @@
       "author": "Marcus Mendes",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.713,
+      "rank": 0.689,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.528,
+        "recency": 0.504,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3733,11 +3793,11 @@
       "author": "Karandeep Singh Oberoi",
       "score": 0.92,
       "site": "https://www.androidauthority.com/",
-      "rank": 0.711,
+      "rank": 0.687,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.523,
+        "recency": 0.499,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3763,11 +3823,11 @@
       "author": "Zac Hall",
       "score": 0.9,
       "site": "https://9to5mac.com/",
-      "rank": 0.708,
+      "rank": 0.684,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.523,
+        "recency": 0.499,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -3795,78 +3855,16 @@
       "author": "AleksandarK",
       "score": 0.95,
       "site": "https://www.techpowerup.com",
-      "rank": 0.705,
+      "rank": 0.682,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.513,
+        "recency": 0.489,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.008
-      },
-      "section": "devices"
-    },
-    {
-      "id": "de224315c4a0",
-      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-      "source": "Wired",
-      "sourceId": "wired",
-      "sourceKind": "rss",
-      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-      "image": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
-      "publishedAt": "2026-12-24T11:30:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2.25,
-      "tags": [
-        "mobile"
-      ],
-      "author": "Matthew S. Smith",
-      "score": 1,
-      "site": "https://www.wired.com",
-      "rank": 0.699,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.499,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "devices"
-    },
-    {
-      "id": "8e4f771f3075",
-      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "source": "Wired",
-      "sourceId": "wired",
-      "sourceKind": "rss",
-      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-      "image": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
-      "publishedAt": "2026-12-24T11:02:00.000Z",
-      "category": "devices",
-      "categoryConfidence": 0.57,
-      "categorySignal": 0.25,
-      "tags": [],
-      "author": "Christopher Null",
-      "score": 1,
-      "site": "https://www.wired.com",
-      "rank": 0.697,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.497,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0
       },
       "section": "devices"
     }

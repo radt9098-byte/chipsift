@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:30:10.405Z",
+  "generatedAt": "2026-12-30T17:01:15.337Z",
   "section": "dev",
   "items": [
     {
@@ -23,16 +23,16 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51104864",
       "stats": {
-        "points": 140,
-        "comments": 69
+        "points": 259,
+        "comments": 112
       },
-      "rank": 1.346,
+      "rank": 1.344,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.761,
-        "hnPoints": 140,
-        "hn": 0.43,
+        "recency": 0.706,
+        "hnPoints": 259,
+        "hn": 0.483,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
@@ -40,157 +40,135 @@
       "section": "dev"
     },
     {
-      "id": "9b325b649dff",
-      "title": "How Postgres Gets Developed",
-      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "id": "71cf19fa9a40",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "55 points and 13 comments on Hacker News. Source: snowflake.com",
+      "summary": "159 points and 53 comments on Hacker News. Source: arxiv.org",
       "image": "",
-      "publishedAt": "2026-12-29T20:16:18.000Z",
+      "publishedAt": "2026-12-30T07:55:12.000Z",
       "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
+      "categoryConfidence": 0.91,
+      "categorySignal": 6,
       "tags": [
-        "hackernews"
+        "hackernews",
+        "research"
       ],
-      "author": "craigkerstiens",
-      "score": 1.4827293423354002,
+      "author": "matt_d",
+      "score": 1.5,
       "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51109285",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51115843",
       "stats": {
-        "points": 55,
-        "comments": 13
+        "points": 159,
+        "comments": 53
       },
-      "rank": 1.292,
+      "rank": 1.312,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.789,
-        "hnPoints": 55,
-        "hn": 0.35,
-        "presentation": 0.08,
+        "recency": 0.796,
+        "hnPoints": 159,
+        "hn": 0.441,
+        "presentation": 0,
         "preprint": 0,
-        "editorial": 0.072
+        "editorial": 0.075
       },
       "section": "dev"
     },
     {
-      "id": "94c5843916a5",
-      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
-      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuimgrsvsyoir9725ph91.jpg",
-      "publishedAt": "2026-12-29T14:32:00Z",
+      "id": "93a3cfa6e73c",
+      "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+      "url": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently parse, while application-controlled mappings and SQL parameter binding...",
+      "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+      "publishedAt": "2026-12-30T14:49:00.000Z",
       "category": "dev",
       "categoryConfidence": 1,
-      "categorySignal": 3,
-      "tags": [
-        "typescript",
-        "mlflow",
-        "debugging",
-        "webdev",
-        "web"
-      ],
-      "author": "Raju Dandigam",
-      "readingTime": 4,
-      "score": 1.0410213392797063,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 13,
-        "comments": 2
-      },
-      "rank": 0.964,
+      "categorySignal": 0.3,
+      "tags": [],
+      "author": "Leela Kumili",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.034,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.757,
+        "recency": 0.837,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.006
+        "editorial": -0.003
       },
       "section": "dev"
     },
     {
-      "id": "aeaaca7d461e",
-      "title": "From AWS to Google Cloud: How MCP and Agentic AI Can Transform Cloud Migration",
-      "url": "https://dev.to/gde/from-aws-to-google-cloud-how-mcp-and-agentic-ai-can-transform-cloud-migration-4mjc",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "Cloud migration is no longer just about moving virtual machines, databases, storage, and...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftibs6mpx60zyjuvhp7av.png",
-      "publishedAt": "2026-12-29T08:51:02Z",
+      "id": "dc4ac5b3fe98",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "source": "Wired",
+      "sourceId": "wired",
+      "sourceKind": "rss",
+      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
+      "publishedAt": "2026-12-30T11:30:00.000Z",
       "category": "dev",
-      "categoryConfidence": 0.58,
+      "categoryConfidence": 0.73,
       "categorySignal": 1.25,
       "tags": [
-        "cloud",
-        "googlecloud",
-        "ai",
-        "aiops",
-        "datacenter"
+        "release"
       ],
-      "author": "Saurabh Mishra",
-      "readingTime": 7,
-      "score": 1.0550748202297122,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 16,
-        "comments": 1
-      },
-      "rank": 0.935,
+      "author": "Nathaniel Janowitz",
+      "score": 1,
+      "site": "https://www.wired.com",
+      "rank": 1.017,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.727,
+        "recency": 0.817,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.008
+        "editorial": 0
       },
       "section": "dev"
     },
     {
-      "id": "c28739c9a670",
-      "title": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
-      "url": "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/",
-      "source": "ServeTheHome",
-      "sourceId": "servethehome",
+      "id": "fab802cb1ef3",
+      "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+      "url": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
       "sourceKind": "rss",
-      "summary": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node",
-      "image": "",
-      "publishedAt": "2026-12-30T04:56:35.000Z",
+      "summary": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct UI state and how ownership and cancellation govern an operation’s lifetime, while commit...",
+      "image": "https://res.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/en/headerimage/swift-concurrency-stale-results-cancellation-races-header-1797933465394.jpg",
+      "publishedAt": "2026-12-30T09:00:00.000Z",
       "category": "dev",
-      "categoryConfidence": 0.78,
-      "categorySignal": 1.95,
-      "tags": [
-        "enterprise",
-        "cpu"
-      ],
-      "author": "Eric Smith",
-      "score": 0.9,
-      "site": "https://www.servethehome.com/",
-      "rank": 0.905,
+      "categoryConfidence": 1,
+      "categorySignal": 2,
+      "tags": [],
+      "author": "Abhishek Gang Deb",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.999,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.84,
+        "recency": 0.802,
         "hnPoints": 0,
         "hn": 0,
-        "presentation": 0.08,
+        "presentation": 0.2,
         "preprint": 0,
-        "editorial": -0.015
+        "editorial": -0.003
       },
       "section": "dev"
     }
   ],
-  "total": 61
+  "total": 62
 }

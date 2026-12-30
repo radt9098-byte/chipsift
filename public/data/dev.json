@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T17:01:15.337Z",
+  "generatedAt": "2026-12-30T23:39:34.570Z",
   "section": "dev",
   "meta": {
     "version": 2,
-    "generatedAt": "2026-12-30T17:01:15.337Z",
+    "generatedAt": "2026-12-30T23:39:34.570Z",
     "day": "2026-12-30"
   },
   "facets": {
@@ -80,23 +80,23 @@
     "languages": [
       {
         "value": "Rust",
-        "count": 34
+        "count": 42
       },
       {
         "value": "Python",
-        "count": 34
+        "count": 29
       },
       {
         "value": "TypeScript",
-        "count": 24
+        "count": 25
       },
       {
         "value": "C++",
-        "count": 15
+        "count": 13
       },
       {
         "value": "C",
-        "count": 13
+        "count": 12
       },
       {
         "value": "JavaScript",
@@ -107,7 +107,7 @@
         "count": 5
       },
       {
-        "value": "Unknown",
+        "value": "Go",
         "count": 4
       },
       {
@@ -115,12 +115,12 @@
         "count": 3
       },
       {
-        "value": "Go",
+        "value": "HTML",
         "count": 3
       },
       {
-        "value": "HTML",
-        "count": 3
+        "value": "Unknown",
+        "count": 2
       },
       {
         "value": "Markdown",
@@ -232,51 +232,47 @@
     "tags": [
       {
         "value": "ai",
-        "count": 145
+        "count": 140
       },
       {
         "value": "new",
-        "count": 117
+        "count": 116
       },
       {
         "value": "video",
-        "count": 69
-      },
-      {
-        "value": "mobile",
-        "count": 64
+        "count": 68
       },
       {
         "value": "release",
-        "count": 62
+        "count": 66
+      },
+      {
+        "value": "mobile",
+        "count": 57
       },
       {
         "value": "gaming",
-        "count": 42
+        "count": 37
+      },
+      {
+        "value": "security",
+        "count": 35
       },
       {
         "value": "chips",
         "count": 33
       },
       {
-        "value": "linux",
-        "count": 31
-      },
-      {
         "value": "hardware",
         "count": 30
       },
       {
-        "value": "security",
-        "count": 28
-      },
-      {
-        "value": "hackernews",
-        "count": 27
+        "value": "linux",
+        "count": 29
       },
       {
         "value": "gpu",
-        "count": 26
+        "count": 28
       },
       {
         "value": "devices",
@@ -284,7 +280,7 @@
       },
       {
         "value": "research",
-        "count": 23
+        "count": 24
       },
       {
         "value": "active-popular",
@@ -299,51 +295,55 @@
         "count": 21
       },
       {
+        "value": "hackernews",
+        "count": 18
+      },
+      {
         "value": "engineering",
-        "count": 16
+        "count": 17
       },
       {
         "value": "web",
-        "count": 15
+        "count": 16
       },
       {
         "value": "python",
         "count": 14
       },
       {
-        "value": "cpu",
+        "value": "electronics",
         "count": 12
       },
       {
-        "value": "electronics",
-        "count": 12
+        "value": "cpu",
+        "count": 11
       },
       {
         "value": "semiconductors",
         "count": 11
       },
       {
-        "value": "dev",
-        "count": 11
-      },
-      {
-        "value": "laptops",
-        "count": 10
-      },
-      {
         "value": "embedded",
         "count": 10
+      },
+      {
+        "value": "dev",
+        "count": 10
+      },
+      {
+        "value": "startup",
+        "count": 9
       },
       {
         "value": "cs",
         "count": 9
       },
       {
-        "value": "paper",
+        "value": "regulation",
         "count": 8
       },
       {
-        "value": "startup",
+        "value": "paper",
         "count": 8
       },
       {
@@ -355,15 +355,19 @@
         "count": 8
       },
       {
-        "value": "regulation",
-        "count": 7
-      },
-      {
         "value": "maker",
         "count": 7
       },
       {
+        "value": "laptops",
+        "count": 7
+      },
+      {
         "value": "rust",
+        "count": 6
+      },
+      {
+        "value": "datacenter",
         "count": 6
       },
       {
@@ -377,10 +381,6 @@
       {
         "value": "llm",
         "count": 5
-      },
-      {
-        "value": "datacenter",
-        "count": 4
       },
       {
         "value": "javascript",
@@ -399,50 +399,13 @@
   },
   "items": [
     {
-      "id": "9aea624360b6",
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work.",
-      "image": "",
-      "publishedAt": "2026-12-29T15:16:26.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 5.1,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "JohnLeitch",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51104864",
-      "stats": {
-        "points": 259,
-        "comments": 112
-      },
-      "rank": 1.344,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.706,
-        "hnPoints": 259,
-        "hn": 0.483,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.075
-      },
-      "section": "dev"
-    },
-    {
       "id": "71cf19fa9a40",
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
       "url": "https://arxiv.org/abs/2612.42643",
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "159 points and 53 comments on Hacker News. Source: arxiv.org",
+      "summary": "197 points and 65 comments on Hacker News. Source: arxiv.org",
       "image": "",
       "publishedAt": "2026-12-30T07:55:12.000Z",
       "category": "dev",
@@ -457,54 +420,17 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51115843",
       "stats": {
-        "points": 159,
-        "comments": 53
+        "points": 197,
+        "comments": 65
       },
-      "rank": 1.312,
+      "rank": 1.293,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.796,
-        "hnPoints": 159,
-        "hn": 0.441,
+        "recency": 0.759,
+        "hnPoints": 197,
+        "hn": 0.459,
         "presentation": 0,
-        "preprint": 0,
-        "editorial": 0.075
-      },
-      "section": "dev"
-    },
-    {
-      "id": "9b325b649dff",
-      "title": "How Postgres Gets Developed",
-      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-      "source": "Hacker News",
-      "sourceId": "hackernews",
-      "sourceKind": "hackernews",
-      "summary": "79 points and 16 comments on Hacker News. Source: snowflake.com",
-      "image": "",
-      "publishedAt": "2026-12-29T20:16:18.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.8,
-      "categorySignal": 2,
-      "tags": [
-        "hackernews"
-      ],
-      "author": "craigkerstiens",
-      "score": 1.5,
-      "site": "https://news.ycombinator.com",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51109285",
-      "stats": {
-        "points": 79,
-        "comments": 16
-      },
-      "rank": 1.267,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.732,
-        "hnPoints": 79,
-        "hn": 0.381,
-        "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
       },
@@ -517,7 +443,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "47 points and 4 comments on Hacker News. Source: github.com",
+      "summary": "96 points and 8 comments on Hacker News. Source: github.com",
       "image": "",
       "publishedAt": "2026-12-29T14:48:19.000Z",
       "category": "dev",
@@ -527,23 +453,23 @@
         "hackernews"
       ],
       "author": "gidellav",
-      "score": 1.4604137457918624,
+      "score": 1.5,
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51104448",
       "stats": {
-        "points": 47,
-        "comments": 4
+        "points": 96,
+        "comments": 8
       },
-      "rank": 1.109,
+      "rank": 1.143,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.703,
-        "hnPoints": 47,
-        "hn": 0.336,
+        "recency": 0.67,
+        "hnPoints": 96,
+        "hn": 0.397,
         "presentation": 0,
         "preprint": 0,
-        "editorial": 0.069
+        "editorial": 0.075
       },
       "section": "dev"
     },
@@ -554,7 +480,7 @@
       "source": "Hacker News",
       "sourceId": "hackernews",
       "sourceKind": "hackernews",
-      "summary": "129 points and 67 comments on Hacker News. Source: github.com",
+      "summary": "132 points and 68 comments on Hacker News. Source: github.com",
       "image": "",
       "publishedAt": "2026-12-27T22:56:12.000Z",
       "category": "dev",
@@ -569,19 +495,51 @@
       "site": "https://news.ycombinator.com",
       "discussionUrl": "https://news.ycombinator.com/item?id=51079151",
       "stats": {
-        "points": 129,
-        "comments": 67
+        "points": 132,
+        "comments": 68
       },
-      "rank": 1.105,
+      "rank": 1.083,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.527,
-        "hnPoints": 129,
-        "hn": 0.423,
+        "recency": 0.503,
+        "hnPoints": 132,
+        "hn": 0.425,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0.075
+      },
+      "section": "dev"
+    },
+    {
+      "id": "d85607783af4",
+      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+      "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process.",
+      "image": "https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg",
+      "publishedAt": "2026-12-30T17:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "datacenter"
+      ],
+      "author": "Sergio De Simone",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 1.007,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.81,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -602,11 +560,11 @@
       "author": "Leela Kumili",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 1.034,
+      "rank": 0.994,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.837,
+        "recency": 0.797,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -634,11 +592,11 @@
       "author": "Nathaniel Janowitz",
       "score": 1,
       "site": "https://www.wired.com",
-      "rank": 1.017,
+      "rank": 0.979,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.817,
+        "recency": 0.779,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -664,11 +622,11 @@
       "author": "Abhishek Gang Deb",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.999,
+      "rank": 0.962,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.802,
+        "recency": 0.765,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -698,16 +656,49 @@
       "author": "Daniel Curtis",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.993,
+      "rank": 0.955,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.796,
+        "recency": 0.758,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "81a95f0b2db0",
+      "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+      "url": "https://www.phoronix.com/news/EndeavourOS-Triton",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "Before closing out the year, EndeavourOS is out with its new \"Triton\" release that brings a variety of improvements to this Arch Linux based distribution...",
+      "image": "",
+      "publishedAt": "2026-12-30T21:08:16.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 2.7,
+      "tags": [
+        "linux",
+        "release"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.915,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.835,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -730,44 +721,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.923,
+      "rank": 0.884,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.843,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "79e7c70a347d",
-      "title": "Three stable kernels for Wednesday",
-      "url": "https://lwn.net/Articles/1117028/",
-      "source": "LWN.net",
-      "sourceId": "lwn",
-      "sourceKind": "rss",
-      "summary": "Greg Kroah-Hartman has announced the release of the 6.12.124, 6.6.167, and 6.1.197 stable kernels. He has also explained why there was no -rc announcement ahead of their release: I was trying to take it a bit easy over the holiday break, but the constant \"why isn't this CVE fix in this older LTS...",
-      "image": "",
-      "publishedAt": "2026-12-30T13:59:55.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.65,
-      "categorySignal": 0.65,
-      "tags": [
-        "security",
-        "release"
-      ],
-      "author": "jzb",
-      "score": 1,
-      "site": "https://lwn.net",
-      "rank": 0.912,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.832,
+        "recency": 0.804,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -798,22 +756,55 @@
       ],
       "author": "Raju Dandigam",
       "readingTime": 4,
-      "score": 1.0550748202297122,
+      "score": 1.0592120841838844,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 16,
-        "comments": 4
+        "reactions": 17,
+        "comments": 9
       },
-      "rank": 0.91,
+      "rank": 0.878,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.702,
+        "recency": 0.669,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
-        "editorial": 0.008
+        "editorial": 0.009
+      },
+      "section": "dev"
+    },
+    {
+      "id": "79e7c70a347d",
+      "title": "Three stable kernels for Wednesday",
+      "url": "https://lwn.net/Articles/1117028/",
+      "source": "LWN.net",
+      "sourceId": "lwn",
+      "sourceKind": "rss",
+      "summary": "Greg Kroah-Hartman has announced the release of the 6.12.124, 6.6.167, and 6.1.197 stable kernels. He has also explained why there was no -rc announcement ahead of their release: I was trying to take it a bit easy over the holiday break, but the constant \"why isn't this CVE fix in this older LTS...",
+      "image": "",
+      "publishedAt": "2026-12-30T13:59:55.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.65,
+      "categorySignal": 0.65,
+      "tags": [
+        "security",
+        "release"
+      ],
+      "author": "jzb",
+      "score": 1,
+      "site": "https://lwn.net",
+      "rank": 0.873,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.793,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -836,11 +827,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.899,
+      "rank": 0.861,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.819,
+        "recency": 0.781,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -869,11 +860,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.897,
+      "rank": 0.859,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.817,
+        "recency": 0.779,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -901,11 +892,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.894,
+      "rank": 0.856,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.814,
+        "recency": 0.776,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -942,11 +933,11 @@
         "reactions": 19,
         "comments": 1
       },
-      "rank": 0.884,
+      "rank": 0.852,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.674,
+        "recency": 0.642,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -975,11 +966,11 @@
       "author": "Eric Smith",
       "score": 0.9,
       "site": "https://www.servethehome.com/",
-      "rank": 0.844,
+      "rank": 0.808,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.779,
+        "recency": 0.743,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1016,49 +1007,16 @@
         "reactions": 24,
         "comments": 8
       },
-      "rank": 0.815,
+      "rank": 0.786,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.602,
+        "recency": 0.574,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.012
-      },
-      "section": "dev"
-    },
-    {
-      "id": "68a54645931f",
-      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse...",
-      "image": "https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.58,
-      "categorySignal": 2.4,
-      "tags": [
-        "ai",
-        "release"
-      ],
-      "author": "Michael Redlich",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.807,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.61,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1090,16 +1048,49 @@
         "reactions": 8,
         "comments": 5
       },
-      "rank": 0.807,
+      "rank": 0.779,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.606,
+        "recency": 0.578,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.001
+      },
+      "section": "dev"
+    },
+    {
+      "id": "68a54645931f",
+      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse...",
+      "image": "https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.58,
+      "categorySignal": 2.4,
+      "tags": [
+        "ai",
+        "release"
+      ],
+      "author": "Michael Redlich",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.778,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.581,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1128,13 +1119,13 @@
       "site": "https://dev.to",
       "stats": {
         "reactions": 45,
-        "comments": 37
+        "comments": 38
       },
-      "rank": 0.791,
+      "rank": 0.764,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.572,
+        "recency": 0.545,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1160,11 +1151,11 @@
       "author": "Leela Kumili",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.786,
+      "rank": 0.758,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.589,
+        "recency": 0.561,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1190,11 +1181,71 @@
       "author": "Craig Risi",
       "score": 0.98,
       "site": "https://www.infoq.com",
-      "rank": 0.777,
+      "rank": 0.75,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.58,
+        "recency": 0.553,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "4b9cf9a4a0e8",
+      "title": "Article: InfoQ Java Trends Report 2026",
+      "url": "https://www.infoq.com/articles/java-trends-report-2026/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026.",
+      "image": "https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Michael Redlich, Annelore Egger, Adam Bien, Nicolai Parlog, Sharat Chander",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.746,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.549,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.2,
+        "preprint": 0,
+        "editorial": -0.003
+      },
+      "section": "dev"
+    },
+    {
+      "id": "c8ed109ed6f1",
+      "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
+      "url": "https://www.infoq.com/podcasts/java-trends-report-2026/",
+      "source": "InfoQ",
+      "sourceId": "infoq",
+      "sourceKind": "rss",
+      "summary": "In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026.",
+      "image": "https://res.infoq.com/podcasts/java-trends-report-2026/en/smallimage/trend-reports-thumbnail-1797341736568.jpg",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [],
+      "author": "Holly Cummins",
+      "score": 0.98,
+      "site": "https://www.infoq.com",
+      "rank": 0.746,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.549,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1222,76 +1273,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.775,
+      "rank": 0.743,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.695,
+        "recency": 0.663,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "4b9cf9a4a0e8",
-      "title": "Article: InfoQ Java Trends Report 2026",
-      "url": "https://www.infoq.com/articles/java-trends-report-2026/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026.",
-      "image": "https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Michael Redlich, Annelore Egger, Adam Bien, Nicolai Parlog, Sharat Chander",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.772,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.575,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
-      },
-      "section": "dev"
-    },
-    {
-      "id": "c8ed109ed6f1",
-      "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
-      "url": "https://www.infoq.com/podcasts/java-trends-report-2026/",
-      "source": "InfoQ",
-      "sourceId": "infoq",
-      "sourceKind": "rss",
-      "summary": "In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026.",
-      "image": "https://res.infoq.com/podcasts/java-trends-report-2026/en/smallimage/trend-reports-thumbnail-1797341736568.jpg",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [],
-      "author": "Holly Cummins",
-      "score": 0.98,
-      "site": "https://www.infoq.com",
-      "rank": 0.772,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.575,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": -0.003
       },
       "section": "dev"
     },
@@ -1314,11 +1305,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.766,
+      "rank": 0.734,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.686,
+        "recency": 0.654,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1346,11 +1337,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.765,
+      "rank": 0.733,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.685,
+        "recency": 0.653,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1378,11 +1369,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.764,
+      "rank": 0.732,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.684,
+        "recency": 0.652,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1410,11 +1401,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.763,
+      "rank": 0.731,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.683,
+        "recency": 0.651,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1448,84 +1439,19 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 157,
-        "comments": 149
+        "reactions": 160,
+        "comments": 150
       },
-      "rank": 0.725,
+      "rank": 0.701,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.502,
+        "recency": 0.479,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
-      },
-      "section": "dev"
-    },
-    {
-      "id": "3597d14e76c8",
-      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
-      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
-      "image": "",
-      "publishedAt": "2026-12-29T01:47:58.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.37,
-      "categorySignal": 2.7,
-      "tags": [
-        "ai",
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.72,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.64,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "89d27d214ba3",
-      "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
-      "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
-      "source": "Semiconductor Engineering",
-      "sourceId": "semieng",
-      "sourceKind": "rss",
-      "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA).",
-      "image": "",
-      "publishedAt": "2026-12-28T22:16:42.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.65,
-      "categorySignal": 0.65,
-      "tags": [
-        "research"
-      ],
-      "author": "Technical Paper Link",
-      "score": 1.1,
-      "site": "https://semiengineering.com/",
-      "rank": 0.719,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.624,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0.015
       },
       "section": "dev"
     },
@@ -1554,14 +1480,14 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 187,
-        "comments": 108
+        "reactions": 188,
+        "comments": 118
       },
-      "rank": 0.718,
+      "rank": 0.694,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.495,
+        "recency": 0.472,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -1571,34 +1497,67 @@
       "section": "dev"
     },
     {
-      "id": "b8d8fa17aa00",
-      "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
+      "id": "3597d14e76c8",
+      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
       "source": "Phoronix",
       "sourceId": "phoronix",
       "sourceKind": "rss",
-      "summary": "The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem.",
+      "summary": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
       "image": "",
-      "publishedAt": "2026-12-28T20:15:06.000Z",
+      "publishedAt": "2026-12-29T01:47:58.000Z",
       "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
+      "categoryConfidence": 0.37,
+      "categorySignal": 2.7,
       "tags": [
+        "ai",
         "linux"
       ],
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.695,
+      "rank": 0.69,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.615,
+        "recency": 0.61,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
+      },
+      "section": "dev"
+    },
+    {
+      "id": "89d27d214ba3",
+      "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+      "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+      "source": "Semiconductor Engineering",
+      "sourceId": "semieng",
+      "sourceKind": "rss",
+      "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA).",
+      "image": "",
+      "publishedAt": "2026-12-28T22:16:42.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.65,
+      "categorySignal": 0.65,
+      "tags": [
+        "research"
+      ],
+      "author": "Technical Paper Link",
+      "score": 1.1,
+      "site": "https://semiengineering.com/",
+      "rank": 0.69,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.595,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0.015
       },
       "section": "dev"
     },
@@ -1629,16 +1588,48 @@
         "reactions": 19,
         "comments": 2
       },
-      "rank": 0.689,
+      "rank": 0.667,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.479,
+        "recency": 0.457,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.01
+      },
+      "section": "dev"
+    },
+    {
+      "id": "b8d8fa17aa00",
+      "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
+      "source": "Phoronix",
+      "sourceId": "phoronix",
+      "sourceKind": "rss",
+      "summary": "The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem.",
+      "image": "",
+      "publishedAt": "2026-12-28T20:15:06.000Z",
+      "category": "dev",
+      "categoryConfidence": 1,
+      "categorySignal": 0,
+      "tags": [
+        "linux"
+      ],
+      "author": "Michael Larabel",
+      "score": 1,
+      "site": "https://www.phoronix.com/",
+      "rank": 0.666,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.586,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": 0,
+        "editorial": 0
       },
       "section": "dev"
     },
@@ -1664,11 +1655,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.68,
+      "rank": 0.652,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.6,
+        "recency": 0.572,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1696,11 +1687,11 @@
       "author": "corbet",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.673,
+      "rank": 0.645,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.593,
+        "recency": 0.565,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1729,11 +1720,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.666,
+      "rank": 0.638,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.586,
+        "recency": 0.558,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1762,11 +1753,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.664,
+      "rank": 0.637,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.584,
+        "recency": 0.557,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1795,11 +1786,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.657,
+      "rank": 0.63,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.577,
+        "recency": 0.55,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1828,11 +1819,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.656,
+      "rank": 0.629,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.576,
+        "recency": 0.549,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1860,11 +1851,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.655,
+      "rank": 0.628,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.575,
+        "recency": 0.548,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1895,11 +1886,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.597,
+      "rank": 0.573,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.517,
+        "recency": 0.493,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1928,11 +1919,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.573,
+      "rank": 0.55,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.493,
+        "recency": 0.47,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1960,11 +1951,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.572,
+      "rank": 0.549,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.492,
+        "recency": 0.469,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -1993,11 +1984,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.565,
+      "rank": 0.542,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.485,
+        "recency": 0.462,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2026,11 +2017,11 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.565,
+      "rank": 0.542,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.485,
+        "recency": 0.462,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2059,84 +2050,16 @@
       "author": "Michael Larabel",
       "score": 1,
       "site": "https://www.phoronix.com/",
-      "rank": 0.564,
+      "rank": 0.541,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.484,
+        "recency": 0.461,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
         "preprint": 0,
         "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "19d25908351e",
-      "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
-      "source": "Phoronix",
-      "sourceId": "phoronix",
-      "sourceKind": "rss",
-      "summary": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
-      "image": "",
-      "publishedAt": "2026-12-26T23:11:06.000Z",
-      "category": "dev",
-      "categoryConfidence": 1,
-      "categorySignal": 0,
-      "tags": [
-        "linux"
-      ],
-      "author": "Michael Larabel",
-      "score": 1,
-      "site": "https://www.phoronix.com/",
-      "rank": 0.524,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.444,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": 0,
-        "editorial": 0
-      },
-      "section": "dev"
-    },
-    {
-      "id": "851a7315a954",
-      "title": "VigenFlow: A Full-Stack DiT Framework for Ryzen AI NPUs",
-      "url": "https://arxiv.org/abs/2612.45582",
-      "source": "arXiv cs.AR",
-      "sourceId": "arxiv-ar",
-      "sourceKind": "rss",
-      "summary": "arXiv:2612.45582v1 Announce Type: new Abstract: We present VigenFlow, a full-stack dataflow framework that accelerates diffusion transformer (DiT) models for image generation and editing on AMD Ryzen AI NPUs. The framework combines four complementary techniques.",
-      "image": "",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "category": "dev",
-      "categoryConfidence": 0.45,
-      "categorySignal": 5.25,
-      "tags": [
-        "paper",
-        "hardware",
-        "ai",
-        "cpu",
-        "research"
-      ],
-      "author": "Yazhe Zhang (Clemson University), Shouyu Du (Clemson University), Zhenyu Xu...",
-      "score": 0.78,
-      "site": "http://rss.arxiv.org/rss/cs.AR",
-      "rank": 0.476,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.779,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.08,
-        "preprint": -0.35,
-        "editorial": -0.033
       },
       "section": "dev"
     },
@@ -2164,19 +2087,55 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 163,
-        "comments": 107
+        "reactions": 164,
+        "comments": 108
       },
-      "rank": 0.476,
+      "rank": 0.464,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.253,
+        "recency": 0.241,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
+      },
+      "section": "dev"
+    },
+    {
+      "id": "851a7315a954",
+      "title": "VigenFlow: A Full-Stack DiT Framework for Ryzen AI NPUs",
+      "url": "https://arxiv.org/abs/2612.45582",
+      "source": "arXiv cs.AR",
+      "sourceId": "arxiv-ar",
+      "sourceKind": "rss",
+      "summary": "arXiv:2612.45582v1 Announce Type: new Abstract: We present VigenFlow, a full-stack dataflow framework that accelerates diffusion transformer (DiT) models for image generation and editing on AMD Ryzen AI NPUs. The framework combines four complementary techniques.",
+      "image": "",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "category": "dev",
+      "categoryConfidence": 0.45,
+      "categorySignal": 5.25,
+      "tags": [
+        "paper",
+        "hardware",
+        "ai",
+        "cpu",
+        "research"
+      ],
+      "author": "Yazhe Zhang (Clemson University), Shouyu Du (Clemson University), Zhenyu Xu...",
+      "score": 0.78,
+      "site": "http://rss.arxiv.org/rss/cs.AR",
+      "rank": 0.44,
+      "rankParts": {
+        "coverage": 1,
+        "coverageScore": 0,
+        "recency": 0.743,
+        "hnPoints": 0,
+        "hn": 0,
+        "presentation": 0.08,
+        "preprint": -0.35,
+        "editorial": -0.033
       },
       "section": "dev"
     },
@@ -2199,11 +2158,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.438,
+      "rank": 0.422,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.358,
+        "recency": 0.342,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2235,59 +2194,19 @@
       "score": 1.15,
       "site": "https://dev.to",
       "stats": {
-        "reactions": 172,
-        "comments": 216
+        "reactions": 173,
+        "comments": 217
       },
-      "rank": 0.413,
+      "rank": 0.404,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.19,
+        "recency": 0.181,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
         "preprint": 0,
         "editorial": 0.022
-      },
-      "section": "dev"
-    },
-    {
-      "id": "411e5f4f7842",
-      "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
-      "url": "https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62",
-      "source": "dev.to",
-      "sourceId": "devto",
-      "sourceKind": "devto",
-      "summary": "The client reported that it could not reach the receipt service. The service's counter stayed at one....",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc359t4xijihgfvygu2k7.jpg",
-      "publishedAt": "2026-12-21T14:40:00Z",
-      "category": "dev",
-      "categoryConfidence": 0.73,
-      "categorySignal": 2,
-      "tags": [
-        "containers",
-        "docker",
-        "devops",
-        "testing"
-      ],
-      "author": "Raju Dandigam",
-      "readingTime": 3,
-      "score": 1.0800352069519343,
-      "site": "https://dev.to",
-      "stats": {
-        "reactions": 23,
-        "comments": 19
-      },
-      "rank": 0.388,
-      "rankParts": {
-        "coverage": 1,
-        "coverageScore": 0,
-        "recency": 0.176,
-        "hnPoints": 0,
-        "hn": 0,
-        "presentation": 0.2,
-        "preprint": 0,
-        "editorial": 0.012
       },
       "section": "dev"
     },
@@ -2311,11 +2230,11 @@
       "author": "daroc",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.378,
+      "rank": 0.364,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.298,
+        "recency": 0.284,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2343,11 +2262,11 @@
       "author": "jzb",
       "score": 1,
       "site": "https://lwn.net",
-      "rank": 0.375,
+      "rank": 0.361,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.295,
+        "recency": 0.281,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2383,11 +2302,11 @@
         "reactions": 67,
         "comments": 115
       },
-      "rank": 0.356,
+      "rank": 0.349,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.133,
+        "recency": 0.127,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2417,11 +2336,11 @@
       "author": "Jean-Luc Aufranc (CNXSoft)",
       "score": 0.86,
       "site": "https://www.cnx-software.com/",
-      "rank": 0.345,
+      "rank": 0.337,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.166,
+        "recency": 0.158,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.2,
@@ -2449,11 +2368,11 @@
       "author": "Amelia Dalton",
       "score": 0.92,
       "site": "https://www.eejournal.com",
-      "rank": 0.28,
+      "rank": 0.27,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.212,
+        "recency": 0.202,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2479,11 +2398,11 @@
       "author": "James Deller",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.179,
+      "rank": 0.174,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.108,
+        "recency": 0.103,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
@@ -2511,11 +2430,11 @@
       "author": "Max Vermeir",
       "score": 0.94,
       "site": "https://sdtimes.com/",
-      "rank": 0.161,
+      "rank": 0.156,
       "rankParts": {
         "coverage": 1,
         "coverageScore": 0,
-        "recency": 0.09,
+        "recency": 0.085,
         "hnPoints": 0,
         "hn": 0,
         "presentation": 0.08,
